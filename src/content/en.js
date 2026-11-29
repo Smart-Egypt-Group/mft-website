@@ -51,6 +51,7 @@ module.exports = {
       { label: 'MFT Intelligence', href: 'intelligence/' },
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
+      { label: 'Careers', href: 'careers/' },
       { label: 'Training', href: 'training/' },
       { label: 'Contact', href: 'contact/' }
     ],
@@ -94,6 +95,7 @@ module.exports = {
         links: [
           { label: 'About MFT', href: 'about/' },
           { label: 'MFT Intelligence AI Agents', href: 'intelligence/' },
+          { label: 'Careers', href: 'careers/' },
           { label: 'Graduate Program', href: 'training/' },
           { label: 'Request a quote', href: 'request-quote/' },
           { label: 'Insights (blog)', href: 'blog/' },
