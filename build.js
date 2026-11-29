@@ -50,6 +50,7 @@ const quote = require('./src/templates/pages/quote');
 const locationPage = require('./src/templates/pages/locations');
 const blog = require('./src/templates/pages/blog');
 const training = require('./src/templates/pages/training');
+const careers = require('./src/templates/pages/careers');
 // Blog = base file + extra post batches + AEO fields (short answer, takeaways, FAQ) for the original posts.
 function loadBlog(lang) {
   const b = require(`./src/content/blog.${lang}.js`);
@@ -103,6 +104,7 @@ function pageList(c) {
     { path: 'trust/', render: (ctx) => trust(ctx) },
     { path: 'partners/', render: (ctx) => partners(ctx) },
     // Graduate program: landing + admission test (raw = full document, no site header/footer; noindex in its own head).
+    { path: 'careers/', render: (ctx) => careers(ctx) },
     { path: 'training/', render: (ctx) => training.landing(ctx) },
     { path: 'training/test/', render: (ctx) => training.test(ctx), raw: true, noindex: true },
     ...(config.founding && config.founding.enabled ? [{ path: 'founding-members/', render: (ctx) => founding(ctx) }, { path: 'founding-members/apply/', render: (ctx) => foundingApply(ctx) }] : []),
