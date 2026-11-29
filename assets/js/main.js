@@ -26,6 +26,20 @@
       var after = foot.querySelector('a[href="/' + lang + '/intelligence/"]');
       if (after && after.parentNode.parentNode) after.parentNode.parentNode.insertBefore(make(footLabel), after.parentNode.nextSibling);
     }
+    // Careers: same bridge, placed before Training in the menu and the footer.
+    var cHref = '/' + lang + '/careers/';
+    var cLabel = lang === 'en' ? 'Careers' : 'الوظائف';
+    var cHas = function (root) { return root && root.querySelector('a[href="' + cHref + '"]'); };
+    var cMake = function () {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = cHref; a.textContent = cLabel; if (location.pathname.indexOf(cHref) === 0) a.setAttribute('aria-current', 'page');
+      li.appendChild(a); return li;
+    };
+    [menu, foot && foot.querySelector('a[href="' + href + '"]') && foot.querySelector('a[href="' + href + '"]').parentNode.parentNode].forEach(function (ul) {
+      if (!ul || cHas(ul)) return;
+      var tr = ul.querySelector('a[href="' + href + '"]');
+      ul.insertBefore(cMake(), tr ? tr.parentNode : null);
+    });
   })();
 
   /* ---------- Mobile navigation ---------- */
