@@ -1,0 +1,28 @@
+/* Careers page: open positions from Odoo (mft_web_forms /mft/jobs) and the application form. */
+.cr-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.cr-job{display:flex;flex-direction:column;gap:10px;padding:22px;text-align:start;cursor:pointer;border:1px solid #e3e8ef;background:#fff;border-radius:12px;font:inherit;color:inherit;transition:border-color .15s,box-shadow .15s}
+.cr-job:hover,.cr-job:focus-visible{border-color:#1BB7CD;box-shadow:0 6px 20px rgba(13,27,62,.08);outline:none}
+.cr-job h3{margin:0;font-size:1.2rem}
+.cr-job p{margin:0;color:#5b6880;font-size:.97rem}
+.cr-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding:0;list-style:none}
+.cr-tags li{background:#eef7f9;color:#0f6e7c;border-radius:999px;padding:2px 10px;font-size:.85rem}
+.cr-more{color:#0F7C8C;font-weight:700;font-size:.95rem}
+.cr-note{color:#5b6880}
+.cr-note.card{padding:22px}
+.cr-back{font-weight:700;color:#0F7C8C;text-decoration:none}
+.cr-back::before{content:"\2192";margin-inline-end:.4rem}
+html[dir="ltr"] .cr-back::before{content:"\2190"}
+.cr-body{margin-top:18px}
+.cr-hint{display:block;margin:-8px 0 18px;color:#5b6880;font-size:.88rem}
+.cr-done{padding:28px}
+.cr-done h2{margin-top:0}
+.cr-grad{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cr-grad h2{margin:0 0 6px}
+.cr-grad p{margin:0;color:#5b6880;max-width:640px}
+.cr-detail .contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+@media (max-width:899px){.cr-detail .contact-grid{grid-template-columns:1fr}}
+#cr-title:focus{outline:none}
+.cr-body h3{margin:18px 0 8px;font-size:1.1rem}
+.cr-body ul,.cr-body ol{margin:0 0 12px;padding-inline-start:22px}
+.cr-body ul{list-style:disc}
+.cr-body li{margin-bottom:6px;color:#3b465e}
