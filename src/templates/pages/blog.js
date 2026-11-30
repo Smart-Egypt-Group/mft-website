@@ -126,7 +126,7 @@ function article(ctx, post) {
       ${post.answer ? `<aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">${t(B.labels.answer)}</p><p class="answer-text">${t(post.answer)}</p>${post.takeaways && post.takeaways.length ? `<p class="takeaways-title">${t(B.labels.takeaways)}</p><ul class="check-list">${post.takeaways.map((k) => `<li>${t(k)}</li>`).join('')}</ul>` : ''}</aside>` : ''}
       ${renderBody(ctx, post.body)}
       ${sourcesBlock(ctx, post)}
-      <p class="cta-row article-cta">${btn(ctx, { label: B.labels.cta, href: post.topic === 'odoo' || post.topic === 'compliance' ? 'request-quote/' : 'contact/' }, 'btn btn-primary')}</p>
+      <p class="cta-row article-cta">${btn(ctx, { label: B.labels.cta, href: post.topic === 'odoo' || post.topic === 'compliance' || post.topic === 'tax' ? 'request-quote/' : 'contact/' }, 'btn btn-primary')}</p>
     </div>
   </section>
   ${faqBlock(ctx, B.labels.faq, post.faq)}
@@ -150,7 +150,7 @@ function article(ctx, post) {
   </div>
 </section>
 ${seeAlso(ctx, [
-    { label: ctx.c.services.page.eyebrow, href: post.topic === 'compliance' ? 'services/odoo-erp/' : post.topic === 'audit' ? 'services/internal-audit/' : post.topic === 'odoo' ? 'services/odoo-erp/' : 'intelligence/' },
+    { label: ctx.c.services.page.eyebrow, href: post.topic === 'tax' ? 'services/tax-solutions/' : post.topic === 'compliance' ? 'services/odoo-erp/' : post.topic === 'audit' ? 'services/internal-audit/' : post.topic === 'odoo' ? 'services/odoo-erp/' : 'intelligence/' },
     { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' },
     ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))
   ])}

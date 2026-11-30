@@ -585,6 +585,17 @@ const MOTIFS = {
   }
 };
 
+// One-file motifs: scripts/motifs/<slug>.js exports (h) => ({ svg, to, node, rows }), where h holds the
+// page primitives and grid constants above. Used for the guide series so authors never share a file.
+const MOTIF_DIR = path.join(__dirname, 'motifs');
+if (fs.existsSync(MOTIF_DIR)) {
+  const h = { NAVY, CYAN, W, H, SEAM, PAGE, OX, C1, C2, M, X0, X1, f, bar, cbar, hair, box, ring, dot, pth, tick, glow, tint, cyanCheck, bang, doc, qr, sparkle, rng };
+  for (const file of fs.readdirSync(MOTIF_DIR).filter((x) => x.endsWith('.js'))) {
+    const fn = require(path.join(MOTIF_DIR, file));
+    MOTIFS[file.replace(/\.js$/, '')] = () => fn(h);
+  }
+}
+
 // ---- Shared frame ----
 const R = 'filterUnits="userSpaceOnUse" x="-400" y="-400" width="2400" height="1700"';
 const DEFS = `

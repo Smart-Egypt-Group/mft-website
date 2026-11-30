@@ -96,6 +96,7 @@ module.exports = {
         'Drafts piling up: unapproved drafts at lock date mean the period closes on numbers nobody owns. Make "no open drafts" a lock precondition.',
         'Evidence in the wrong place: Odoo 20 keeps stored AI conversations up to 30 days after the last message, so anything that supports a closing entry belongs in the close file, not in a chat.'
       ] },
+      { p: 'The year-end close adds counts, confirmations and adjusting entries to the monthly routine; see the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]].' },
       { h2: 'Where should you start this month?' },
       { ol: [
         'Write your close calendar as a list of tasks with the working days each takes and who owns it.',
@@ -214,6 +215,7 @@ module.exports = {
         'تراكم المسودات: مسودات غير معتمدة في تاريخ القفل تعني فترة تُقفل على أرقام لا يملكها أحد. اجعل "لا مسودات مفتوحة" شرطًا للقفل.',
         'الدليل في المكان الخطأ: يحتفظ {lat}Odoo 20{/lat} بمحادثات الذكاء الاصطناعي حتى {lat}30{/lat} يومًا بعد آخر رسالة، فكل ما يسند قيد إقفال مكانه ملف الإقفال لا المحادثة.'
       ] },
+      { p: 'يضيف إقفال السنة إلى الروتين الشهري الجرد والمصادقات وقيود التسوية؛ راجع [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية]].' },
       { h2: 'من أين تبدأ هذا الشهر؟' },
       { ol: [
         'اكتب جدول الإقفال قائمةَ مهام، مع عدد أيام العمل لكل مهمة ومن يملكها.',

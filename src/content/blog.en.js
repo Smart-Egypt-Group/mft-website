@@ -13,7 +13,7 @@ module.exports = {
     intro: 'Short, practical articles from MFT’s accountants on audit, compliance in Egypt and Saudi Arabia, and Odoo, written for owners and finance teams, not for other consultants.'
   },
   labels: { readingTime: 'min read', readingTimeOne: '{lat}1{/lat} min read', readingTimeTwo: '{lat}2{/lat} min read', by: 'By', published: 'Published', updated: 'Updated', topic: 'Topic', related: 'Related articles', all: 'All articles', author: 'About the author', latest: 'Latest insights', rss: 'RSS feed', answer: 'Short answer', takeaways: 'Key takeaways', faq: 'Questions people ask', cta: 'Talk to MFT about this', sources: 'Sources', reviewedBy: 'Reviewed by', lastReviewed: 'last reviewed' },
-  topics: { audit: 'Internal audit', compliance: 'Compliance', odoo: 'Odoo', intelligence: 'MFT Intelligence', ai: 'AI in accounting' },
+  topics: { audit: 'Internal audit', compliance: 'Compliance', odoo: 'Odoo', intelligence: 'MFT Intelligence', ai: 'AI in accounting', tax: 'Tax and legislation' },
   reviewers: {
     practice: { name: 'MFT audit and Odoo practice', role: 'Audit and Odoo implementation team, Modern Financial Technology' }
   },
@@ -108,6 +108,7 @@ module.exports = {
           'Never revisiting it during the year when a major event changes the base.'
         ] },
         { quote: 'A threshold you cannot explain to your board in one sentence is not a threshold. It is a guess with a decimal point.' },
+        { p: 'Materiality matters most at year-end, when it decides which adjustments are booked and which are left. The [[blog/year-end-adjusting-entries-audit-ready/|guide to year-end adjusting entries]] and the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]] show where the threshold is applied.' },
         { h2: 'What changes for your team once materiality is documented?' },
         { p: 'Two things. First, the review becomes explainable: this entry was flagged because it exceeds a documented threshold derived from your own numbers. Second, approvals become proportionate: below the line one registered approver, at or above it a second person. That is the same logic MFT applies when an agent drafts a correcting entry and a person approves it, described in [[blog/agents-draft-people-approve/|why our agents draft and people approve]].' },
         { p: 'If you want the threshold set, documented and used in a running review rather than in a binder, our [[services/internal-audit/|internal audit service]] starts every engagement with exactly this calculation, and our guide to [[blog/what-is-internal-audit/|what internal audit is and what it is not]] explains where it fits.' }
@@ -373,6 +374,7 @@ module.exports = {
         { h2: 'Who should own continuous auditing in a mid-sized company?' },
         { p: 'Continuous auditing should be owned by someone independent of the processes being tested: the internal audit function where one exists, or an outsourced provider reporting to the audit committee or the owner. The finance team owns the fixes, not the tests.' },
         { p: 'In owner-managed companies in Egypt and Saudi Arabia we often see the chief accountant asked to “audit” the payables team that reports to them. That is monitoring, and useful, but it is not independent. A simple split works: finance runs daily monitoring reports as part of its controls, and an independent reviewer runs the audit tests weekly, reviews the exceptions and reports to the board. Where there is no internal audit function, an outsourced internal audit function can provide that independence from the first month.' },
+        { p: 'Continuous audit is an internal audit method, not a replacement for the statutory audit. For the full comparison of the two roles, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]], and for the business case, [[blog/why-internal-audit-matters/|why internal audit matters]].' },
         { h2: 'Does continuous auditing replace your external auditor?' },
         { p: 'No. Continuous auditing complements the external audit; it does not replace the auditor’s independent opinion. Under ISA 610 (Revised 2013) the external auditor decides whether and how far to use the internal audit function’s work, so better internal evidence can make the annual audit smoother, but reliance is never automatic.' },
         { p: 'What helps is evidence the auditor can follow. Findings are classified against ISA, the evidence trail is already there, and the AI run log is retained for seven years by default. Offer your external auditor the run log on day one, and agree early which tests they would find useful.' },

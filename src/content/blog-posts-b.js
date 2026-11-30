@@ -224,6 +224,7 @@ module.exports = {
           'Treating approvals as segregation when the approver is the same person who prepared the transaction.'
         ] },
         { quote: 'Segregation of duties is not about trusting people less. It is about not asking anyone to be the only control.' },
+        { p: 'Segregation of duties is tested by internal audit during the year and relied on, or not, by the external auditor at year-end; [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]] explains who looks at what.' },
         { h2: 'Where does segregation of duties connect to other controls?' },
         { p: 'Segregation is what makes the other controls credible. A [[blog/three-way-match-purchase-controls/|three-way match]] means little if the same user raises the order and validates the receipt, and a [[blog/bank-reconciliation-controls/|bank reconciliation]] proves little if it is prepared by the person who pays. If you use approval rules in recent versions, our guide to [[blog/odoo-20-purchase-approvals-automation/|purchase approvals and automation in Odoo 20]] shows where they fit.' },
         { p: 'This is part of how MFT runs an [[services/odoo-erp/|Odoo implementation]]: the access matrix is signed off by the finance lead before users are created, so the system starts with the separation built in instead of having it retrofitted after the first audit.' }
@@ -353,6 +354,7 @@ module.exports = {
           'Leaving the month-end list of received-not-billed and billed-not-received items unreviewed; it belongs in the [[blog/month-end-close-checklist-odoo/|month-end close checklist]].'
         ] },
         { quote: 'A bill without a receipt is a request for payment. A bill with one is evidence.' },
+        { p: 'Purchase controls are one of the first areas an internal audit function tests. For what that function adds beyond the external audit, see [[blog/why-internal-audit-matters/|why internal audit matters]].' },
         { h2: 'Where should you start?' },
         { p: 'Start with stocked goods and your largest vendors: set received quantities, enable 3-way matching, and add the payment-run rule. Then extend to services with requester confirmation. If you are on a recent version, approval rules can carry the price tolerance, as shown in [[blog/odoo-20-purchase-approvals-automation/|purchase approvals and automation in Odoo 20]]. When MFT runs an [[services/odoo-erp/|Odoo implementation]], the bill control policy, the matching setting and the payment-run procedure are configured and tested with the finance team before the first payment run.' }
       ],
@@ -481,6 +483,7 @@ module.exports = {
           'Letting the preparer obtain the statement from the bank portal they also use to pay.',
           'Skipping the reconciliation in the month-end close because the close is late.'
         ] },
+        { p: 'At year-end the bank reconciliation is joined by bank confirmations to the auditor; both appear in the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]].' },
         { h2: 'Why does it matter beyond the close?' },
         { p: 'A reconciled bank balance is the starting point of every cash decision, including the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]]. When MFT runs an [[services/odoo-erp/|Odoo implementation]], the statement import, the reconciliation models and the lock-date procedure are configured and tested with the finance team before the first close, and the review step is written into the close calendar with a named reviewer.' }
       ],
@@ -615,6 +618,7 @@ module.exports = {
           'Forecasts without variance review: a forecast nobody compares with actuals is a document, not a tool.',
           'On the hiring side, recruiting a CFO before the books are reliable, which turns a strategic hire into a clean-up project.'
         ] },
+        { p: 'The first test of any finance lead is the year-end close; the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]] shows what a well-run close looks like.' },
         { h2: 'Can you combine the two?' },
         { p: 'Yes, and many companies do. A Virtual CFO builds the reporting, the forecast and the controls; the company then hires a full-time CFO into a function that already works, with the Virtual CFO helping to define the role and hand over. Year-end is a natural checkpoint, because the [[blog/year-end-close-checklist-egypt-saudi/|year-end close]] shows quickly whether the function is ready. Where AI tools are part of the close, our guide to [[blog/ai-month-end-close-financial-reporting/|AI in the month-end close and reporting]] shows what a CFO should still review personally.' },
         { p: 'At MFT the [[services/virtual-cfo/|Virtual CFO service]] starts with the ledger: the books are reviewed and the close is stabilised before the first management pack is issued, because every decision in the role depends on numbers the owners can trust.' }
@@ -991,6 +995,7 @@ module.exports = {
           'اعتبار الاعتماد فصلًا للمهام بينما المعتمِد هو نفسه من أعدّ المعاملة.'
         ] },
         { quote: 'الفصل بين المهام لا يعني أن نثق بالناس أقل، بل ألا نطلب من أحد أن يكون الضابط الوحيد.' },
+        { p: 'تختبر المراجعة الداخلية الفصل بين المهام خلال السنة، ويقرر المراجع الخارجي في نهايتها مدى اعتماده عليه؛ ويوضح مقال [[blog/internal-audit-vs-external-audit/|الفرق بين المراجعة الداخلية والمراجعة الخارجية]] من يفحص ماذا.' },
         { h2: 'كيف يرتبط الفصل بين المهام بالضوابط الأخرى؟' },
         { p: 'الفصل هو ما يجعل الضوابط الأخرى ذات معنى. فلا تعني [[blog/three-way-match-purchase-controls/|المطابقة الثلاثية]] الكثير إذا كان المستخدم نفسه يُصدر الأمر ويؤكد الاستلام، ولا تثبت [[blog/bank-reconciliation-controls/|التسوية البنكية]] الكثير إذا أعدّها من يصرف. وإن كنت تستخدم قواعد الاعتماد في الإصدارات الحديثة، فدليلنا عن [[blog/odoo-20-purchase-approvals-automation/|اعتمادات المشتريات والأتمتة في {lat}Odoo 20{/lat}]] يوضح موقعها.' },
         { p: 'وهذا جزء من طريقة {lat}MFT{/lat} في [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]]: يوقّع مسؤول المالية مصفوفة الصلاحيات قبل إنشاء المستخدمين، فيبدأ النظام والفصل مبني فيه بدل أن يُضاف بعد أول مراجعة.' }
@@ -1120,6 +1125,7 @@ module.exports = {
           'ترك قائمة «مستلم غير مفوتر» و«مفوتر غير مستلم» في نهاية الشهر دون مراجعة؛ ومكانها [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري]].'
         ] },
         { quote: 'الفاتورة بلا إذن استلام طلبُ دفع. والفاتورة معه دليل.' },
+        { p: 'ضوابط المشتريات من أول ما تختبره المراجعة الداخلية. ولمعرفة ما تضيفه هذه الوظيفة فوق المراجعة الخارجية راجع [[blog/why-internal-audit-matters/|أهمية المراجعة الداخلية]].' },
         { h2: 'من أين تبدأ؟' },
         { p: 'ابدأ بالبضاعة المخزنية وكبار الموردين: اضبط الكميات المستلمة، وفعّل المطابقة الثلاثية، وأضف قاعدة دورة السداد. ثم وسّعها إلى الخدمات بتأكيد الطالب. وإن كنت على إصدار حديث، فقواعد الاعتماد تستطيع أن تحمل حد تسامح السعر، كما في [[blog/odoo-20-purchase-approvals-automation/|اعتمادات المشتريات والأتمتة في {lat}Odoo 20{/lat}]]. وحين تتولى {lat}MFT{/lat} [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]]، تُضبط سياسة الفوترة وخيار المطابقة وإجراء دورة السداد وتُختبر مع الفريق المالي قبل أول دورة سداد.' }
       ],
@@ -1248,6 +1254,7 @@ module.exports = {
           'ترك من يُعدّ التسوية يحصل على الكشف من بوابة البنك نفسها التي يصرف منها.',
           'تخطي التسوية في الإقفال الشهري لأن الإقفال متأخر.'
         ] },
+        { p: 'في نهاية السنة تُضاف إلى التسوية البنكية مصادقات البنوك للمراجع، وكلاهما في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية]].' },
         { h2: 'لماذا تهم التسوية بعد الإقفال أيضًا؟' },
         { p: 'الرصيد البنكي المُسوّى هو نقطة بداية كل قرار نقدي، ومنه [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لمدة {lat}13{/lat} أسبوعًا]]. وحين تتولى {lat}MFT{/lat} [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]]، يُضبط استيراد الكشوف ونماذج التسوية وإجراء تواريخ القفل ويُختبر مع الفريق المالي قبل أول إقفال، وتُكتب خطوة المراجعة في تقويم الإقفال باسم مراجع محدد.' }
       ],
@@ -1382,6 +1389,7 @@ module.exports = {
           'توقعات بلا مراجعة انحرافات: التوقعات التي لا يقارنها أحد بالفعلي وثيقة لا أداة.',
           'وفي جانب التوظيف، تعيين مدير مالي قبل أن تصبح الدفاتر موثوقة، فيتحول التوظيف الاستراتيجي إلى مشروع تنظيف.'
         ] },
+        { p: 'أول اختبار لأي قائد مالي هو إقفال السنة؛ وتعرض [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية]] شكل الإقفال المنضبط.' },
         { h2: 'هل يمكن الجمع بين النموذجين؟' },
         { p: 'نعم، وكثير من الشركات تفعل. يبني المدير المالي الافتراضي التقارير والتوقعات والضوابط، ثم توظف الشركة مديرًا ماليًا متفرغًا داخل وظيفة تعمل بالفعل، ويساعد المدير الافتراضي في تحديد الدور والتسليم. ونهاية السنة نقطة فحص طبيعية، لأن [[blog/year-end-close-checklist-egypt-saudi/|إقفال السنة المالية]] يُظهر سريعًا هل الوظيفة جاهزة. وحين تكون أدوات الذكاء الاصطناعي جزءًا من الإقفال، يوضح دليلنا عن [[blog/ai-month-end-close-financial-reporting/|الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية]] ما يجب أن يراجعه المدير المالي بنفسه.' },
         { p: 'وفي {lat}MFT{/lat} تبدأ [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]] من الدفاتر: نراجعها ونثبّت الإقفال قبل إصدار أول تقرير إداري، لأن كل قرار في هذا الدور يعتمد على أرقام يثق بها الملّاك.' }

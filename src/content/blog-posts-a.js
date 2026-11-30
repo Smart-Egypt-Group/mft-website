@@ -89,6 +89,7 @@ module.exports = {
         ] },
         { p: 'Our practice is to restrict who can create or edit taxes, require the supplier’s tax registration number on any vendor bill that carries input VAT, and treat the duplicate check as a control, not a courtesy. Who can do what in Odoo is covered in [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]].' },
         { quote: 'If the return cannot be rebuilt from the ledger in ten minutes, it was not prepared from the ledger.' },
+        { p: 'At year-end the monthly VAT reconciliations roll up into one annual check against the e-invoices and the ledger, covered in the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]].' },
         { h2: 'Where does the VAT return sit in the monthly close?' },
         { p: 'The VAT work belongs inside the month-end close, after bank reconciliation and before the period is locked. Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] puts it in that order for a reason: a VAT figure prepared before the bank and payables are reconciled will move again.' },
         { p: 'Once the return is filed, set the tax return lock date in Odoo so that nothing can be posted into a declared period without a deliberate, logged change. When MFT runs an [[services/odoo-erp/|Odoo implementation]] for Egyptian companies, tax grid mapping and this reconciliation are acceptance tests, not later improvements, and our [[services/tax-solutions/|tax team]] reviews the first returns produced from the new system.' }
@@ -315,6 +316,7 @@ module.exports = {
           'Computing the ownership split once a year when the register changed mid-year.',
           'Preparing the computation only after the audit, leaving no time to fix classifications before the 120-day deadline.'
         ] },
+        { p: 'Both returns start from the closed financial statements, so a clean year-end close is the first zakat and tax control. See the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]].' },
         { h2: 'How should a finance team prepare during the year?' },
         { p: 'Design the chart of accounts and analytic tags with both computations in mind, prepare a draft zakat base and income tax computation at each quarter close, and keep a reconciliation from the audited financial statements to every line of the returns. VAT, which runs alongside at 15%, draws on the same customer and vendor data, so the controls in [[blog/zatca-phase-two-odoo-checklist/|our ZATCA Phase 2 checklist for Odoo]] support this work too. The year-end steps are covered in [[blog/year-end-close-checklist-egypt-saudi/|our year-end close checklist for Egypt and Saudi Arabia]].' },
         { p: 'MFT does this as part of [[services/tax-solutions/|our tax solutions]] and, where we act as Virtual CFO, within the quarterly close described in [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. When ZATCA asks a question during an assessment, the answer should already be in the file.' }
@@ -532,6 +534,7 @@ module.exports = {
           'Open receipts, returns and landed costs that straddle the change are easy to misvalue.'
         ] },
         { p: 'If a change is genuinely needed, make it at a period end after a stock count, document the reason, record the revaluation separately and agree the approach with your external auditor beforehand.' },
+        { p: 'Whatever the method, inventory is tested again at year-end against net realisable value; the [[blog/year-end-adjusting-entries-audit-ready/|guide to year-end adjusting entries]] explains the write-down and the evidence the auditor expects.' },
         { h2: 'How does MFT set up inventory valuation in Odoo?' },
         { p: 'In an [[services/odoo-erp/|Odoo implementation]], we decide the method per product category with the finance lead, configure automated valuation with dedicated accounts, and reconcile the stock valuation report to the ledger before go-live and at every month end. The same reconciliation is one of the first checks in our [[services/internal-audit/|internal audit work]], because inventory valuation drift is rarely visible anywhere else; it is also one of the patterns listed in [[blog/continuous-auditing-ai-vs-traditional-audit/|continuous auditing with AI]].' }
       ],
@@ -759,6 +762,7 @@ module.exports = {
         ] },
         { p: 'ممارستنا أن نقصر صلاحية إنشاء الضرائب وتعديلها على عدد محدود، وأن نشترط رقم التسجيل الضريبي للمورد في كل فاتورة شراء تحمل ضريبة مدخلات، وأن نعامل فحص التكرار كضابط رقابي لا كإجراء اختياري. أما توزيع الصلاحيات في النظام فنشرحه في [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]].' },
         { quote: 'إذا لم تستطع إعادة بناء الإقرار من دفتر الأستاذ في عشر دقائق، فهو لم يُعدّ من دفتر الأستاذ.' },
+        { p: 'في نهاية السنة تتجمع المطابقات الشهرية لضريبة القيمة المضافة في مطابقة سنوية واحدة مع الفواتير الإلكترونية ودفتر الأستاذ، وتجدها في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية]].' },
         { h2: 'أين يقع إقرار القيمة المضافة في الإقفال الشهري؟' },
         { p: 'مكان عمل ضريبة القيمة المضافة داخل الإقفال الشهري، بعد التسوية البنكية وقبل قفل الفترة. وتضعه [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في {lat}Odoo{/lat}]] في هذا الترتيب لسبب واضح: رقم الضريبة الذي يُعدّ قبل تسوية البنوك والموردين سيتحرك مرة أخرى.' },
         { p: 'وبعد التقديم اضبط تاريخ قفل الإقرار الضريبي في {lat}Odoo{/lat} حتى لا يُرحّل شيء في فترة مُقرّ عنها إلا بتغيير متعمد ومسجّل. وعندما تنفّذ {lat}MFT{/lat} مشروع [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]] لشركة مصرية، يكون ربط الشبكات الضريبية وهذه المطابقة جزءًا من اختبارات القبول لا تحسينًا لاحقًا، ويراجع [[services/tax-solutions/|فريق الحلول الضريبية]] لدينا أول إقرارات تخرج من النظام الجديد.' }
@@ -985,6 +989,7 @@ module.exports = {
           'حساب تقسيم الملكية مرة واحدة في السنة مع أن سجل الشركاء تغيّر في منتصفها.',
           'إعداد الحساب بعد انتهاء المراجعة فقط، فلا يبقى وقت لتصحيح التصنيفات قبل مهلة الـ{lat}120{/lat} يومًا.'
         ] },
+        { p: 'يبدأ الإقراران من القوائم المالية بعد الإقفال، فالإقفال السنوي السليم هو أول ضابط للزكاة والضريبة. راجع [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
         { h2: 'كيف تستعد الإدارة المالية خلال السنة؟' },
         { p: 'صمّم دليل الحسابات والوسوم التحليلية مع وضع الحسابين في الاعتبار، وأعدّ مسودة للوعاء الزكوي ولحساب ضريبة الدخل عند كل إقفال ربع سنوي، واحتفظ بمطابقة من القوائم المالية المدققة إلى كل سطر في الإقرارات. وضريبة القيمة المضافة التي تجري بجانبهما بنسبة {lat}15%{/lat} تعتمد على بيانات العملاء والموردين نفسها، لذا تدعم ضوابط [[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية من الفوترة الإلكترونية في {lat}Odoo{/lat}]] هذا العمل أيضًا. وخطوات نهاية السنة مفصّلة في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
         { p: 'تقوم {lat}MFT{/lat} بهذا العمل ضمن [[services/tax-solutions/|الحلول الضريبية]] لدينا، وحين نعمل كمدير مالي افتراضي ضمن الإقفال الربع سنوي الموصوف في [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]. وحين تسأل الهيئة سؤالًا أثناء الربط، يجب أن يكون الجواب في الملف بالفعل.' }
@@ -1202,6 +1207,7 @@ module.exports = {
           'الاستلامات المفتوحة والمرتجعات والتكاليف الإضافية التي تمتد عبر تاريخ التغيير يسهل تقييمها خطأً.'
         ] },
         { p: 'وإن كان التغيير ضروريًا فعلًا، فنفّذه في نهاية فترة بعد جرد، ووثّق السبب، وسجّل إعادة التقييم منفصلة، واتفق على المعالجة مع المراجع الخارجي مسبقًا.' },
+        { p: 'أيًّا كانت الطريقة، يُختبر المخزون مرة أخرى في نهاية السنة مقابل صافي القيمة القابلة للتحقق؛ ويشرح [[blog/year-end-adjusting-entries-audit-ready/|دليل قيود التسوية الجردية]] التخفيض والأدلة التي يطلبها المراجع.' },
         { h2: 'كيف تضبط {lat}MFT{/lat} تقييم المخزون في {lat}Odoo{/lat}؟' },
         { p: 'في مشروع [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]] نقرر الطريقة لكل فئة أصناف مع المسؤول المالي، ونضبط التقييم الآلي بحسابات مخصصة، ونطابق تقرير تقييم المخزون مع الأستاذ قبل الإطلاق وفي نهاية كل شهر. والمطابقة نفسها من أوائل فحوصنا في [[services/internal-audit/|المراجعة الداخلية]]، لأن انحراف تقييم المخزون نادرًا ما يظهر في مكان آخر؛ وهو أيضًا من الأنماط المذكورة في [[blog/continuous-auditing-ai-vs-traditional-audit/|المراجعة المستمرة بالذكاء الاصطناعي]].' }
       ],
