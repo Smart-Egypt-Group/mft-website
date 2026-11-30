@@ -70,10 +70,11 @@ module.exports = {
   // Decision (Ahmed, 8 Nov 2026): no seat cap and no seat counter any more; applications close at a
   // deadline, and there is no confirmation e-mail (an application goes straight to MFT's review queue).
   founding: {
-    // Off (CEO, 30 Nov 2026): the Founding Members offer is removed from the site: no launch bar,
-    // no home band, no founding-members/ pages and no footer link. Content stays in the content
-    // files; set back to true to restore it.
-    enabled: false,
+    // On, closed (CEO, 30 Nov 2026): the offer ended at closesAt. The pages stay up in their
+    // "applications closed" state (no 404 for ads and shared links); the launch bar, home band and
+    // apply CTAs are hidden, and the apply page points to the free check. Set to false to remove the
+    // founding-members/ pages, the bar, the band and the footer link altogether.
+    enabled: true,
     // Applications close (Cairo time, UTC+2 in November). The ONE place the date lives: the founder
     // price and the application form close for good at this moment. The platform's own deadline
     // (api.seats → deadline) wins in the browser when it gives one; keep the two the same.
