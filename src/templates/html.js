@@ -111,4 +111,11 @@ const fmh = (ctx, key) => closeHtml(ctx, key.split('.').reduce((o, k) => o && o[
 const signupUrl = (ctx, content) =>
   `${ctx.config.founding.signup[ctx.lang]}?utm_source=website&utm_medium=owned&utm_campaign=founding-members-2026&utm_content=${encodeURIComponent(content)}`;
 
-module.exports = { esc, t, plain, url, attrs, link, btn, eyebrow, sectionHead, phTag, pad2, MONTHS, seats, closeHtml, fm, fmh, windowPanel, signupUrl };
+// Founding applications closed at build time (site.config → founding.closesAt is in the past).
+function closedAtBuild(ctx) {
+  const F = ctx.config.founding;
+  const end = F && F.enabled ? Date.parse(F.closesAt || '') : NaN;
+  return !isNaN(end) && Date.now() >= end;
+}
+
+module.exports = { closedAtBuild, esc, t, plain, url, attrs, link, btn, eyebrow, sectionHead, phTag, pad2, MONTHS, seats, closeHtml, fm, fmh, windowPanel, signupUrl };

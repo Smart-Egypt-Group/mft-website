@@ -1,6 +1,6 @@
 // Page shell: <head>, header, footer. Every page template returns { title,
 // description, body } and this wraps it.
-const { esc, t, plain, url, link, btn, fmh, MONTHS } = require('./html');
+const { esc, t, plain, url, link, btn, fmh, MONTHS, closedAtBuild } = require('./html');
 
 // Founding applications state (main.js): the platform endpoint, the close date from site.config
 // (used when the platform gives none) and the month names to write a platform deadline in this language.
@@ -218,11 +218,6 @@ function ctaBand(ctx) {
 // Founding applications closed at build time (site.config → founding.closesAt is in the past): render
 // the closed state in the HTML itself, so the launch bar, home band and apply CTAs never flash before
 // main.js runs, and the page reads right without JS. main.js still re-checks the platform's answer.
-function closedAtBuild(ctx) {
-  const F = ctx.config.founding;
-  const end = F && F.enabled ? Date.parse(F.closesAt || '') : NaN;
-  return !isNaN(end) && Date.now() >= end;
-}
 function renderClosed(html) {
   return html.replace(/<[a-z][a-z0-9]*\b[^>]*\sdata-seats-(hide|show)="([^"]*)"[^>]*>/g, (tag, kind, states) => {
     if (!states.split(' ').includes('closed')) return tag;
