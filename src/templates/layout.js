@@ -153,6 +153,7 @@ function footer(ctx) {
       (col) => `<div class="footer-col">
         <h2 class="footer-title">${t(col.title)}</h2>
         <ul>${col.links
+          .filter((l) => (config.founding && config.founding.enabled) || !/^founding-members\//.test(l.href))
           .map(
             (l) =>
               `<li><a href="${url(ctx, l.href)}"${l.external ? ' rel="noopener" target="_blank"' : ''}>${t(l.label)}</a></li>`
