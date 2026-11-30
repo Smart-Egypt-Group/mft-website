@@ -529,6 +529,60 @@ const MOTIFS = {
     s += pth(`M1100 290 L1190 272 L1280 280 L1370 252 L1460 240`, { so: .6, sw: 2 }) + dot(1460, 240, 5, NAVY, 1) + hair(1100, 300, 1460, 300, .15);
     return { svg: s, to: 1100, node: false };
   }
+,
+
+  // ---------- Guides (Nov 2026) ----------
+  // Year-end close checklist: the twelve months of the fiscal year; the last month closes on the golden line.
+  'year-end-close-checklist-egypt-saudi': () => {
+    let s = '';
+    const x0 = 1088, step = 104, sz = 76;
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) {
+      const x = x0 + c * step, y = H + (r - 2) * step - sz / 2;
+      if (r === 2 && c === 3) { s += glow(`<rect x="${x}" y="${y}" width="${sz}" height="${sz}" rx="12" fill="${CYAN}"/>`) + tick(x + sz / 2, y + sz / 2, 13, W, 3.4); continue; }
+      s += `<rect x="${x}" y="${y}" width="${sz}" height="${sz}" rx="12" fill="${NAVY}" opacity=".88"/>` + bar(x + 16, y + 22, 30, .9, 5).replace(NAVY, W) + tick(x + sz / 2, y + sz / 2 + 10, 9, W, 2.4);
+    }
+    s += bar(x0, H - 3 * step - 4, 89, .4) + hair(x0, H + step * .75, x0 + 3 * step + sz, H + step * .75, .4) + hair(x0, H + step * .75 + 6, x0 + 3 * step + sz, H + step * .75 + 6, .4);
+    s += bar(x0, H + step * .75 + 40, 144, .55, 5) + bar(x0, H + step * .75 + 62, 89, .45, 5);
+    return { svg: s, to: x0, node: false };
+  },
+
+  // Year-end adjusting entries: a trial balance with an adjustments column; one adjustment on the golden line.
+  'year-end-adjusting-entries-audit-ready': () => {
+    let s = doc(1080, 250, 410, 450, 0, { head: 44 });
+    const colA = 1104, colB = 1250, colC = 1380;
+    s += hair(colB - 14, 310, colB - 14, 680, .3) + hair(colC - 14, 310, colC - 14, 680, .3);
+    [-6, -5, -4, -3, -2, -1, 0, 1, 2, 3].forEach((k, i) => {
+      const y = H + k * 34;
+      s += bar(colA, y, [96, 72, 110, 60, 88, 104, 80, 66, 98, 76][i], .7, 5) + bar(colB, y, [70, 54, 82, 46, 64, 76, 58, 50, 72, 60][i], .55, 5);
+      if (k === 0) s += glow(cbar(colC, y, 84));
+      else if (k % 3 === 0) s += bar(colC, y, 44, .4, 5);
+    });
+    s += hair(colA, H + 4 * 34 - 4, 1466, H + 4 * 34 - 4, .55) + hair(colA, H + 4 * 34 + 2, 1466, H + 4 * 34 + 2, .55);
+    return { svg: s, to: colC, node: false };
+  },
+
+  // Why internal audit matters: a shield over the columns of cash and assets; the control checkpoint glows.
+  'why-internal-audit-matters': () => {
+    const cx = 1285; let s = '';
+    [-3, -2, -1, 1, 2, 3].forEach((k, i) => { const x = cx + k * 52 - 14, h = [150, 210, 260, 240, 190, 130][i]; s += `<rect x="${x}" y="${700 - h}" width="28" height="${h}" rx="6" fill="${NAVY}" opacity=".18"/>`; });
+    s += pth(`M${cx} 300 L${cx + 150} 352 V${H - 10} C ${cx + 150} 650, ${cx + 70} 700, ${cx} 730 C ${cx - 70} 700, ${cx - 150} 650, ${cx - 150} ${H - 10} V352 Z`, { sw: 4, so: .9 });
+    s += pth(`M${cx} 330 L${cx + 122} 373 V${H - 10} C ${cx + 122} 634, ${cx + 58} 676, ${cx} 702 C ${cx - 58} 676, ${cx - 122} 634, ${cx - 122} ${H - 10} V373 Z`, { sw: 1.5, so: .35 });
+    s += cyanCheck(cx, H, 30);
+    s += hair(1100, 760, 1470, 760, .45);
+    return { svg: s, to: cx - 30, node: false };
+  },
+
+  // Internal vs external audit: two lenses, one on the process, one on the statements; the shared evidence glows.
+  'internal-audit-vs-external-audit': () => {
+    let s = '';
+    const a = 1210, b = 1360, r = 118;
+    s += box(a - 70, H - 150, 46, 34, { r: 8, so: .6, sw: 1.5 }) + box(a - 10, H - 150, 46, 34, { r: 8, so: .6, sw: 1.5 }) + hair(a - 24, H - 133, a - 10, H - 133, .5);
+    s += doc(b - 20, H + 60, 110, 130, 3, { head: 28, gap: 20 });
+    s += ring(a, H, r, { sw: 4, so: .9 }) + ring(b, H, r, { sw: 4, so: .9 });
+    s += pth(`M${a - r * .7} ${H + r * .7} L${a - r * 1.15} ${H + r * 1.15}`, { sw: 13, so: .9 }) + pth(`M${b + r * .7} ${H - r * .7} L${b + r * 1.15} ${H - r * 1.15}`, { sw: 13, so: .9 });
+    s += tint((a + b) / 2 - 28, H - 28, 56, 56, 10) + glow(`<rect x="${(a + b) / 2 - 18}" y="${H - 18}" width="36" height="36" rx="8" fill="${CYAN}"/>`) + tick((a + b) / 2, H, 8, W, 2.8);
+    return { svg: s, to: (a + b) / 2 - 18, node: false };
+  }
 };
 
 // ---- Shared frame ----
@@ -607,7 +661,7 @@ function scene(slug) {
   fs.mkdirSync(OUT, { recursive: true });
   const only = process.argv.slice(2);
   const slugs = Object.keys(MOTIFS).filter((s) => !only.length || only.includes(s));
-  const browser = await chromium.launch({ channel: 'chrome' });
+  const browser = await chromium.launch(process.env.PW_BUNDLED ? {} : { channel: 'chrome' }); // PW_BUNDLED=1: use Playwright's own Chromium
   const page = await browser.newPage();
   await page.goto('about:blank');
   await page.evaluate(async (d) => { const ff = new FontFace('Inter', `url(data:font/woff2;base64,${d})`, { weight: '400 900' }); await ff.load(); document.fonts.add(ff); }, INTER);
