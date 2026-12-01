@@ -148,12 +148,14 @@ ${bar}
 
 function footer(ctx) {
   const { c, config } = ctx;
+  // No link to the founding-members/ pages while the offer is off (those URLs only redirect then).
+  const foundingOn = !!(config.founding && config.founding.enabled);
   const cols = c.footer.columns
     .map(
       (col) => `<div class="footer-col">
         <h2 class="footer-title">${t(col.title)}</h2>
         <ul>${col.links
-          .filter((l) => (config.founding && config.founding.enabled) || !/^founding-members\//.test(l.href))
+          .filter((l) => foundingOn || !/^founding-members\//.test(l.href))
           .map(
             (l) =>
               `<li><a href="${url(ctx, l.href)}"${l.external ? ' rel="noopener" target="_blank"' : ''}>${t(l.label)}</a></li>`

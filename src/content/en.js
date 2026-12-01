@@ -834,6 +834,8 @@ module.exports = {
     ogAlt: 'Founding Members: applications closed on {closeDay} {closeMonth}',
     bar: 'SEG Founding Members: the founder-price window closes {closeDay} {closeMonth}, by application and selection. Learn more',
     page: { eyebrow: 'Founding Members' },
+    // Shown on the old founding-members/ URLs once the offer is off (site.config → founding.enabled).
+    ended: { title: 'The Founding Members offer has ended', body: 'Applications to the SEG Founding Members programme are closed.', link: 'Go to the home page' },
     hero: {
       headline: 'SEG {accent}Founding Members{/accent}: the founder-price window closed on {closeDay} {closeMonth}',
       subhead: 'We opened SEG, the governance platform from MFT, with its continuous audit product SEG Audit, to selected companies as Founding Members. Membership was by application: the MFT team reviewed every one by hand, and accepted companies receive the founder price in their acceptance letter. Applications closed on {closeDay} {closeMonth}. The platform stays open for sign-up, without the founder price.',

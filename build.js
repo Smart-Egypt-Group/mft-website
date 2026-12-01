@@ -101,7 +101,10 @@ function pageList(c) {
     { path: 'privacy/', render: (ctx) => privacy(ctx) },
     { path: 'trust/', render: (ctx) => trust(ctx) },
     { path: 'partners/', render: (ctx) => partners(ctx) },
-    ...(config.founding && config.founding.enabled ? [{ path: 'founding-members/', render: (ctx) => founding(ctx) }, { path: 'founding-members/apply/', render: (ctx) => foundingApply(ctx) }] : []),
+    ...(config.founding && config.founding.enabled
+      ? [{ path: 'founding-members/', render: (ctx) => founding(ctx) }, { path: 'founding-members/apply/', render: (ctx) => foundingApply(ctx) }]
+      // Offer off: the old URLs still answer, with an "offer ended" note that forwards to the home page.
+      : ['founding-members/', 'founding-members/apply/'].map((p) => ({ path: p, render: (ctx) => founding.ended(ctx), noindex: true, redirect: '' }))),
     { path: '404.html', render: (ctx) => notFound(ctx), file: true, noindex: true },
     // Review-only preview of the alternative hero. Excluded from sitemap, disallowed in robots.
     { path: '_preview/hero-b/', render: (ctx) => home(ctx, { heroVariant: 'B' }), noindex: true },
@@ -138,7 +141,8 @@ function build() {
       const rendered = page.render(ctx);
       let html = layout(ctx, rendered);
       if (page.noindex) html = html.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n  <meta name="viewport"');
-      if (page.redirect) {
+      // redirect '' = the language home page.
+      if (page.redirect != null) {
         const to = `/${lang}/${page.redirect}`;
         html = html
           .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${config.siteUrl}/${lang}/${page.redirect.split('#')[0]}">`)
