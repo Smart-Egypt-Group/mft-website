@@ -832,6 +832,8 @@ module.exports = {
     ogAlt: 'الأعضاء المؤسِّسون: بالتقديم والانتقاء، ونافذة سعر المؤسِّس تُغلق {lat}{closeDay}{/lat} {closeMonth}',
     bar: 'الأعضاء المؤسِّسون في {lat}SEG{/lat}: نافذة سعر المؤسِّس تُغلق {lat}{closeDay}{/lat} {closeMonth}، والعضوية بالتقديم والانتقاء. اعرف أكثر',
     page: { eyebrow: 'الأعضاء المؤسِّسون' },
+    // Shown on the old founding-members/ URLs once the offer is off (site.config → founding.enabled).
+    ended: { title: 'انتهى عرض الأعضاء المؤسِّسين', body: 'أُغلق باب التقديم على برنامج الأعضاء المؤسِّسين في {lat}SEG{/lat}.', link: 'الانتقال إلى الصفحة الرئيسية' },
     hero: {
       headline: '{accent}الأعضاء المؤسِّسون{/accent} في {lat}Standard Enterprise Governance (SEG){/lat}: بالتقديم والانتقاء، ونافذة سعر المؤسِّس تُغلق {lat}{closeDay}{/lat} {closeMonth}',
       subhead: 'نفتح منصة {lat}SEG{/lat} للحوكمة من {lat}MFT{/lat}، ومعها منتج المراجعة المستمرة {lat}SEG Audit{/lat}، لشركات مختارة بصفة أعضاء مؤسِّسين. العضوية بالتقديم: يراجع فريق {lat}MFT{/lat} كل طلب يدويًا، وليس كل طلب يُقبل. ومن يُقبل طلبه يحصل على سعر المؤسِّس، وتفاصيله في خطاب القبول. نافذة التقديم بسعر المؤسِّس تُغلق {lat}{closeDay}{/lat} {closeMonth}.',

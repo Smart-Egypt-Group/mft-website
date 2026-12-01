@@ -90,3 +90,18 @@ ${seeAlso(ctx, [
     jsonld: [faqSchema(P.faq.map((f) => ({ q: seats(ctx, f.q), a: seats(ctx, f.a) })))].filter(Boolean)
   };
 };
+
+// Offer off (site.config → founding.enabled false): the old founding-members/ URLs render this short
+// note; build.js adds a noindex and an immediate redirect to the home page.
+module.exports.ended = function ended(ctx) {
+  const E = ctx.c.founding.ended;
+  const body = `<section class="section page-header">
+  <div class="container narrow">
+    <p class="eyebrow">${t(ctx.c.founding.page.eyebrow)}</p>
+    <h1>${t(E.title)}</h1>
+    <p class="lead">${t(E.body)}</p>
+    <p class="cta-row"><a class="btn btn-navy" href="${url(ctx, '')}">${t(E.link)}</a></p>
+  </div>
+</section>`;
+  return { title: `${plain(E.title)} | ${ctx.c.meta.siteName}`, description: plain(E.body), body, bodyClass: 'page-founding-ended', motion: false };
+};

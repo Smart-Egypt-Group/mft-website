@@ -69,8 +69,11 @@ module.exports = {
   // Founding Members launch of the platform, Standard Enterprise Governance (SEG); founder price: 50% off for life.
   // Decision (Ahmed, 8 Nov 2026): no seat cap and no seat counter any more; applications close at a
   // deadline, and there is no confirmation e-mail (an application goes straight to MFT's review queue).
+  // Offer ended (Ahmed, 1 Dec 2026): enabled false removes the launch bar, the home band, the footer
+  // link and both founding-members/ pages; their old URLs become noindex redirects to the home page
+  // (build.js), so ad and shared links do not end on a 404.
   founding: {
-    enabled: true,
+    enabled: false,
     // Applications close (Cairo time, UTC+2 in November). The ONE place the date lives: the founder
     // price and the application form close for good at this moment. The platform's own deadline
     // (api.seats → deadline) wins in the browser when it gives one; keep the two the same.
