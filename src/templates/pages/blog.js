@@ -87,7 +87,7 @@ function renderBody(ctx, blocks) {
 
 // Article artwork (scripts/article-images.js): 16:9 hero as WebP (800/1600) with a JPEG fallback,
 // and a 1200x630 JPEG for og:image / twitter:image. One file set per slug serves both languages.
-const imgBase = (post) => `/assets/img/blog/${post.slug}`;
+const imgBase = (post) => `/assets/img/blog/${post.imageSlug || post.slug}`;
 function heroFigure(post) {
   if (!post.image) return '';
   const b = imgBase(post);
