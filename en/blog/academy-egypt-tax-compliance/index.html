@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Egypt E-Invoicing and VAT Compliance Checks in Odoo | MFT</title>
+  <meta name="description" content="How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/academy-egypt-tax-compliance/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/academy-egypt-tax-compliance/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Egypt E-Invoicing and VAT Compliance Checks in Odoo | MFT">
+  <meta property="og:description" content="How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/academy-egypt-tax-compliance-en-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEG Academy: Posted in Odoo But did the ETA system accept it?">
+  <meta property="article:published_time" content="2026-11-15">
+  <meta property="article:modified_time" content="2026-11-15">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Egypt E-Invoicing and VAT Compliance Checks in Odoo | MFT">
+  <meta name="twitter:description" content="How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/academy-egypt-tax-compliance-en-og.jpg">
+  <meta name="twitter:image:alt" content="SEG Academy: Posted in Odoo But did the ETA system accept it?">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mx5ck67t">
+  <script src="/assets/js/pre.js?v=mx5ck67t"></script>
+  
+  <script src="/assets/js/pixel.js?v=mx5ck67t" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization"},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/","name":"Egypt E-Invoicing and VAT Compliance Checks in Odoo | MFT","description":"How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"blog","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"academy-egypt-tax-compliance","item":"https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Tax Compliance Report (Egypt): E-Invoicing and VAT","description":"How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.","inLanguage":"en","datePublished":"2026-11-15","dateModified":"2026-11-15","wordCount":731,"articleSection":"Compliance","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-egypt-tax-compliance-en-og.jpg","width":1200,"height":630,"caption":"SEG Academy: Posted in Odoo But did the ETA system accept it?"},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-egypt-tax-compliance-en-1600.jpg","width":1600,"height":900,"caption":"SEG Academy: Posted in Odoo But did the ETA system accept it?"}],"abstract":"The Egypt tax compliance report reads your invoices and taxes in Odoo and reviews four areas: electronic invoicing with the Egyptian Tax Authority, product data, reconciliation of the VAT return to the ledger, and withholding tax on supplier invoices. It appears only for companies registered in Egypt, because its content is tied to Egyptian law and the ETA system.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"Egypt e-invoicing compliance Odoo, ETA rejected invoices, ETA item code in Odoo, Egypt VAT return reconciliation, Egypt withholding tax on supplier invoices, Egypt tax compliance checklist","about":[{"@type":"Thing","name":"Egyptian Tax Authority (ETA)"},{"@type":"Thing","name":"Egyptian e-invoicing system"},{"@type":"Thing","name":"Value added tax in Egypt"},{"@type":"Thing","name":"Withholding tax (discount and addition system)"},{"@type":"Thing","name":"Odoo"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/","url":"https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/","name":"Tax Compliance Report (Egypt): E-Invoicing and VAT","inLanguage":"en","lastReviewed":"2026-11-15","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which companies see the Egypt tax compliance report?","acceptedAnswer":{"@type":"Answer","text":"Only companies registered in Egypt, because its content is tied to Egyptian law and the ETA system. Reports linked to a specific country’s law are limited to that country."}},{"@type":"Question","name":"Is the 72 hour signing window the legal deadline?","acceptedAnswer":{"@type":"Answer","text":"No. The 72 hours are a tolerance set in the report, not the legal deadline, and they are confirmed against the submission time on the portal. Invoices signed after that window are flagged at medium severity."}},{"@type":"Question","name":"Why do I have to enter the VAT return figure manually?","acceptedAnswer":{"@type":"Answer","text":"Because the VAT return is not held in Odoo. The report calculates output and input tax from the ledger and compares them with the figure you enter, flagging any difference above rounding."}},{"@type":"Question","name":"Is a supplier invoice without withholding tax always a violation?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. Invoices from suppliers registered in another country are excluded, and some transactions are exempt by nature. The report flags them for review, and the final judgement rests with the reviewer."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="682" decoding="async" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/academy-egypt-tax-compliance/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="#">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Compliance</li></ol></nav>
+      <p class="eyebrow">Compliance</p>
+      <h1>Tax Compliance Report (Egypt): E-Invoicing and VAT</h1>
+      <p class="lead">The invoice is posted in Odoo. Did it reach the ETA system, and was it accepted?</p>
+      <p class="post-meta"><span class="topic-tag">Compliance</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-11-15"><span class="lat">15 November 2026</span></time><span><span class="lat">3</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-11-15"><span class="lat">15 November 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/academy-egypt-tax-compliance-en-800.webp 800w, /assets/img/blog/academy-egypt-tax-compliance-en-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/academy-egypt-tax-compliance-en-1600.jpg" width="1600" height="900" alt="SEG Academy: Posted in Odoo But did the ETA system accept it?" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">The Egypt tax compliance report reads your invoices and taxes in Odoo and reviews four areas: electronic invoicing with the Egyptian Tax Authority, product data, reconciliation of the VAT return to the ledger, and withholding tax on supplier invoices. It appears only for companies registered in Egypt, because its content is tied to Egyptian law and the ETA system.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>The report is limited to Egyptian companies, because its content is tied to Egyptian law and the ETA system.</li><li>A posted invoice that is unsigned, unsent or not accepted is flagged at critical severity.</li><li>Reconciling the return to the ledger requires you to enter the return figure manually, because it is not in Odoo.</li><li>Supplier invoices of EGP 300 or more with no withholding tax line are flagged for review.</li></ul></aside>
+      <p>The invoice is posted in Odoo. Did it reach the ETA system, and was it accepted?</p>
+<p>Tax compliance in Egypt is now daily work: every invoice must be signed, submitted and accepted, there is a VAT return every month, and any supplier invoice may be subject to withholding tax. The Egypt tax compliance report in Standard Enterprise Governance (SEG), from MFT, appears only for companies registered in Egypt, because reports tied to a specific country’s law are limited to that country. Here are the six things it reveals that matter most.</p>
+<h2>What does the Egypt tax compliance report flag?</h2>
+<h3>1. The company is still on the test environment (critical severity)</h3>
+<p>If the company’s configuration in Odoo is still pointing at the ETA sandbox rather than the production environment, its invoices have no effect with the tax authority. The question: have we actually moved to production, or did someone forget the setting?</p>
+<h3>2. Invoices unsigned, unsent or not accepted (critical severity)</h3>
+<p>Invoices posted in the period without an electronic signature, never submitted to the portal, or submitted but with no UUID, meaning they are still pending or were rejected. Alongside them sits a medium indicator: invoices signed more than 72 hours after their date. Those 72 hours are a tolerance set in the report, not the legal deadline, and are confirmed against the submission time on the portal. The question: who follows up rejected invoices every day? Common causes are covered in <a href="/en/blog/egypt-eta-einvoicing-odoo-mistakes/">the most frequent ETA e-invoicing mistakes in Odoo</a>.</p>
+<h3>3. A VAT rate other than 14% (medium or high severity)</h3>
+<p>A sales tax at a rate other than 14% that was actually used on posted customer invoices. Zero-rated and exempt taxes are excluded, and a tax that is defined but never used does not count. If the rate is 15%, which is the Saudi rate, the severity is high. The question: why was this rate selected on this invoice?</p>
+<h3>4. Products without an item code (high severity)</h3>
+<p>Products that were invoiced with no ETA item code and no barcode, so there is no code to submit and the invoice is rejected. If the product has an internal reference, the report notes that the code could be built from it. The question: who is responsible for product data before a product is sold?</p>
+<h3>5. A difference between the ledger and the return (high severity)</h3>
+<p>The report calculates output and input tax from the ledger and compares them with the return figure that you enter manually, because the return is not held in Odoo. Any difference above rounding to the piastre is flagged, and the high severity is calibrated to materiality. The question: can I explain the difference line by line before an inspection? The full method is in <a href="/en/blog/egypt-vat-return-odoo/">how to prepare the Egypt VAT return from Odoo</a>.</p>
+<h3>6. Supplier invoices without withholding tax (high severity)</h3>
+<p>Local supplier invoices of EGP 300 or more with no withholding tax line under the discount and addition system. Invoices from suppliers registered in another country are excluded, some transactions are exempt by nature, and the final judgement rests with the reviewer. The question: was the deduction made outside the system, or was it forgotten?</p>
+<h2>Why does e-invoicing and VAT compliance matter?</h2>
+<p>An invoice the system has not accepted remains an open problem until it is resolved, and an invoice issued on a test environment has no effect at all. A difference between the return and the ledger is the first question in any tax inspection, which is why <a href="/en/blog/egypt-tax-inspection-readiness/">inspection readiness</a> starts with this reconciliation.</p>
+<h2>How to read the report</h2>
+<p>Start with critical: the environment and invoices outside the system. Each finding shows the invoice and product numbers that were read. If the Egyptian e-invoicing module is not installed, the report says so instead of showing a clean result. An indicator is a question worth examining, not a finding of a violation.</p>
+<h2>The practical step (do it today)</h2>
+<p>Open this month’s customer invoices in Odoo and filter for posted invoices whose electronic invoice status is not accepted. Then open the taxes list and look for any sales tax with a rate other than 14%. In 20 minutes you will know where you stand.</p>
+<p>This report is one of 22 reports in SEG. It reads Odoo with read-only access, and every finding comes with its evidence. You can start today with <a href="https://app.seg-audit.com/en/signup?utm_source=blog&amp;utm_medium=academy&amp;utm_campaign=academy-nov-2026&amp;utm_content=academy-egypt-tax-compliance">a free check of your company’s ledger</a>.</p>
+      
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/request-quote/">Talk to MFT about this</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>Which companies see the Egypt tax compliance report?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Only companies registered in Egypt, because its content is tied to Egyptian law and the ETA system. Reports linked to a specific country’s law are limited to that country.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Is the 72 hour signing window the legal deadline?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. The 72 hours are a tolerance set in the report, not the legal deadline, and they are confirmed against the submission time on the portal. Invoices signed after that window are flagged at medium severity.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Why do I have to enter the VAT return figure manually?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Because the VAT return is not held in Odoo. The report calculates output and input tax from the ledger and compares them with the figure you enter, flagging any difference above rounding.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Is a supplier invoice without withholding tax always a violation?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Not necessarily. Invoices from suppliers registered in another country are excluded, and some transactions are exempt by nature. The report flags them for review, and the final judgement rests with the reviewer.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Compliance</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/zatca-phase-two-odoo-checklist/">ZATCA Phase 2 in Odoo: the go-live checklist for e-invoicing integration</a></h2>
+    <p>Integration, clearance and reporting are configuration decisions, not a button. The checklist we run before any Saudi Odoo implementation goes live, and the monthly check after it.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Compliance</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/egypt-eta-einvoicing-odoo-mistakes/">ETA e-invoice rejected in Odoo? Seven configuration mistakes and how to fix them</a></h2>
+    <p>Many Egyptian Tax Authority rejections are not tax problems. They are master-data problems that were visible in Odoo weeks earlier, and each one can be blocked at the point of entry.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Compliance</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-18"><span class="lat">18 September 2026</span></time><span><span class="lat">7</span> min read</span></p>
+    <h2><a href="/en/blog/egypt-vat-return-odoo/">Egypt VAT return from Odoo: a monthly method without the spreadsheet</a></h2>
+    <p>The return should come out of the ledger, and the ledger should agree with what the Egyptian Tax Authority already holds from your e-invoices and e-receipts.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Book a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="683" loading="lazy" decoding="async">
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mx5ck67t" defer></script>
+<script src="/assets/js/main.js?v=mx5ck67t" defer></script>
+
+</body>
+</html>

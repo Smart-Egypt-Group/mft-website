@@ -2,8 +2,10 @@
 (function () {
   'use strict';
 
-  /* ---------- Graduate program link (header menu + footer) ----------
-     Bridge until the next full build, which renders these links from src/content (nav + footer). */
+  /* ---------- Training (graduate program) and Careers links in the header menu and footer ----------
+     The training/ and careers/ pages live on gh-pages only (not built from src), so the build cannot link
+     them without failing the internal-link check; this adds the links in the browser instead. Ported from
+     the live main.js (gh-pages, Nov 2026) so full deploys from main keep them. */
   (function () {
     var lang = document.documentElement.lang === 'en' ? 'en' : 'ar';
     var href = '/' + lang + '/training/';
@@ -41,7 +43,6 @@
       ul.insertBefore(cMake(), tr ? tr.parentNode : null);
     });
   })();
-
   /* ---------- Mobile navigation ---------- */
   var header = document.querySelector('.site-header');
   var toggle = document.querySelector('.nav-toggle');

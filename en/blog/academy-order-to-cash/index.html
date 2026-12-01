@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order-to-Cash Audit in Odoo: 6 Revenue Leakage Checks | MFT</title>
+  <meta name="description" content="How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/academy-order-to-cash/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/academy-order-to-cash/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/academy-order-to-cash/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/academy-order-to-cash/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Order-to-Cash Audit in Odoo: 6 Revenue Leakage Checks | MFT">
+  <meta property="og:description" content="How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/academy-order-to-cash/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/academy-order-to-cash-en-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEG Academy: The sale is made But will the cash arrive in full?">
+  <meta property="article:published_time" content="2026-11-11">
+  <meta property="article:modified_time" content="2026-11-11">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Order-to-Cash Audit in Odoo: 6 Revenue Leakage Checks | MFT">
+  <meta name="twitter:description" content="How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/academy-order-to-cash-en-og.jpg">
+  <meta name="twitter:image:alt" content="SEG Academy: The sale is made But will the cash arrive in full?">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mx5ck67t">
+  <script src="/assets/js/pre.js?v=mx5ck67t"></script>
+  
+  <script src="/assets/js/pixel.js?v=mx5ck67t" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization"},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/academy-order-to-cash/","name":"Order-to-Cash Audit in Odoo: 6 Revenue Leakage Checks | MFT","description":"How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"blog","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"academy-order-to-cash","item":"https://www.seg-audit.com/en/blog/academy-order-to-cash/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Order-to-Cash (O2C) Report: 6 Places Where Revenue Leaks","description":"How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.","inLanguage":"en","datePublished":"2026-11-11","dateModified":"2026-11-11","wordCount":703,"articleSection":"Internal audit","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-order-to-cash/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-order-to-cash-en-og.jpg","width":1200,"height":630,"caption":"SEG Academy: The sale is made But will the cash arrive in full?"},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-order-to-cash-en-1600.jpg","width":1600,"height":900,"caption":"SEG Academy: The sale is made But will the cash arrive in full?"}],"abstract":"The order-to-cash report reads sales orders, customer invoices, credit notes and stock movements in Odoo, and looks for the points where revenue can be lost or recorded incorrectly: orders never invoiced, duplicate invoices, prices below the approved order, customers over their credit limit, and credit notes with no matching return. Each finding comes with its severity and supporting documents.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"order to cash audit checklist, revenue leakage controls, uninvoiced sales orders Odoo, duplicate sales invoices detection, customer credit limit exceeded, credit notes without returns","about":[{"@type":"Thing","name":"Order to cash (O2C)"},{"@type":"Thing","name":"Revenue leakage"},{"@type":"Thing","name":"Credit notes"},{"@type":"Thing","name":"Customer credit limit"},{"@type":"Thing","name":"Odoo"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-order-to-cash/","url":"https://www.seg-audit.com/en/blog/academy-order-to-cash/","name":"Order-to-Cash (O2C) Report: 6 Places Where Revenue Leaks","inLanguage":"en","lastReviewed":"2026-11-11","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which sales orders count as not invoiced?","acceptedAnswer":{"@type":"Answer","text":"The report looks at every sales order still open at period end, not only those confirmed during the period. The part that was delivered but not invoiced is revenue that has not yet been recorded."}},{"@type":"Question","name":"Is an exchange rate difference treated as a price discount?","acceptedAnswer":{"@type":"Answer","text":"No. The report compares the effective invoice price after discount with the approved sales order price and flags differences above 5%. Exchange rate differences are not counted as price variances."}},{"@type":"Question","name":"Does a high credit note ratio indicate fraud?","acceptedAnswer":{"@type":"Answer","text":"No. It may reflect billing errors being corrected or genuine returns. The report flags the ratio when it exceeds 5% of invoice value, and the indicator is a question to examine, not an accusation."}},{"@type":"Question","name":"What if invoice lines are not linked to sales order lines in my Odoo?","acceptedAnswer":{"@type":"Answer","text":"The report states that the check was not performed rather than showing a clean result. That way, the absence of a finding is never mistaken for the absence of a problem."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="682" decoding="async" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/academy-order-to-cash/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="#">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Internal audit</li></ol></nav>
+      <p class="eyebrow">Internal audit</p>
+      <h1>Order-to-Cash (O2C) Report: 6 Places Where Revenue Leaks</h1>
+      <p class="lead">The sale has been made. Will the cash arrive in full?</p>
+      <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-11-11"><span class="lat">11 November 2026</span></time><span><span class="lat">3</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-11-11"><span class="lat">11 November 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/academy-order-to-cash-en-800.webp 800w, /assets/img/blog/academy-order-to-cash-en-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/academy-order-to-cash-en-1600.jpg" width="1600" height="900" alt="SEG Academy: The sale is made But will the cash arrive in full?" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">The order-to-cash report reads sales orders, customer invoices, credit notes and stock movements in Odoo, and looks for the points where revenue can be lost or recorded incorrectly: orders never invoiced, duplicate invoices, prices below the approved order, customers over their credit limit, and credit notes with no matching return. Each finding comes with its severity and supporting documents.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>A confirmed sales order still open at period end with no revenue invoice may mean understated revenue.</li><li>An invoice priced more than 5% below its sales order is flagged at high severity.</li><li>A credit note on a stockable product with no goods return deserves a question.</li><li>An indicator is a question worth examining, not an accusation against anyone.</li></ul></aside>
+      <p>The sale has been made. Will the cash arrive in full?</p>
+<p>The order-to-cash (O2C) cycle has many stations: sales order, delivery, invoice, collection, and sometimes a return or a credit note. At each one, a small difference can slip through unnoticed. The order-to-cash report in Standard Enterprise Governance (SEG), from MFT, reads these stations in Odoo and surfaces the differences. Here are the six that matter most.</p>
+<h2>What does the order-to-cash report flag?</h2>
+<h3>1. Confirmed sales orders not invoiced (high severity)</h3>
+<p>The report covers every sales order still open at the end of the period, not only those confirmed within it. Anything delivered and not invoiced is revenue that has not yet been recorded. The question: are these orders waiting for an invoice, or should they have been closed or cancelled?</p>
+<h3>2. Duplicate sales invoices (high severity)</h3>
+<p>Invoices to the same customer, for the same amount, on the same date. An invoice reversed by a credit note and reissued on the same day is excluded, because that is a correction. The question: does each of these invoices reflect a separate supply, or will the customer come back with a dispute?</p>
+<h3>3. Invoice price below the sales order (high severity)</h3>
+<p>The effective invoice price after discount is more than 5% below the approved sales order price. That is a discount granted at invoicing, outside the approval. Exchange rate differences do not count as a variance. The question: who approved this price, and where is the approval?</p>
+<h3>4. Customers over their credit limit (high severity)</h3>
+<p>A customer has a recorded credit limit, and the ledger balance at period end exceeds it. The report uses the balance at the period date, not today’s balance, so the judgement relates to the same day. The question: who approved continued sales to a customer over the limit?</p>
+<h3>5. A high ratio of credit notes (high severity)</h3>
+<p>If the value of customer credit notes in the period exceeds 5% of the value of sales invoices, the report flags it and shows the ratio by count alongside. This severity is a ceiling that is calibrated to materiality. The question: are these billing errors being corrected, or genuine returns?</p>
+<h3>6. Credit notes with no goods return (medium severity)</h3>
+<p>A credit note on a stockable product for a customer who previously received that product, with no return movement from that customer in the 30 days before or after the credit note. A corrective invoice for the same quantity is excluded. The question: did the goods actually come back, and if they did, why are they not in the warehouse?</p>
+<h2>Why does revenue leakage matter?</h2>
+<p>Revenue is the first line of the income statement, and any difference in it flows through to net profit, tax and collections. An uninvoiced order means understated revenue, a duplicate invoice means overstated revenue and an unhappy customer, and an unapproved discount means margin eroding quietly. The control question matters just as much: who can change a price or issue a credit note? That is a <a href="/en/blog/segregation-of-duties-odoo/">segregation of duties</a> question as much as an accounting one.</p>
+<h2>How to read the report</h2>
+<p>Each finding comes with its severity and the documents that were read: order, invoice and credit note numbers. Start with high. If a check cannot run, for example because the link between invoice lines and sales order lines is not available in your database, the report tells you it was not performed instead of showing it as clean. For a wider view of how the same cycle can be analysed end to end, see <a href="/en/blog/process-mining-audit-p2p-o2c/">process mining for P2P and O2C audits</a>.</p>
+<h2>The practical step (do it today)</h2>
+<p>Open Sales in Odoo and filter orders whose invoice status is “To Invoice”. Sort them by date and look at the oldest 10. Then open this month’s customer credit notes and compare their total with total invoices. If the ratio is high or old orders are sitting there, that is where your review starts. Twenty minutes is enough. Once invoicing is clean, <a href="/en/blog/ai-accounts-receivable-collections/">collections</a> become the next lever.</p>
+<p>This report is one of 22 reports in SEG. It reads Odoo with read-only access, and every finding comes with its evidence. You can start today with <a href="https://app.seg-audit.com/en/signup?utm_source=blog&amp;utm_medium=academy&amp;utm_campaign=academy-nov-2026&amp;utm_content=academy-order-to-cash">a free check of your company’s ledger</a>.</p>
+      
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/">Talk to MFT about this</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>Which sales orders count as not invoiced?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>The report looks at every sales order still open at period end, not only those confirmed during the period. The part that was delivered but not invoiced is revenue that has not yet been recorded.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Is an exchange rate difference treated as a price discount?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. The report compares the effective invoice price after discount with the approved sales order price and flags differences above 5%. Exchange rate differences are not counted as price variances.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Does a high credit note ratio indicate fraud?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. It may reflect billing errors being corrected or genuine returns. The report flags the ratio when it exceeds 5% of invoice value, and the indicator is a question to examine, not an accusation.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>What if invoice lines are not linked to sales order lines in my Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>The report states that the check was not performed rather than showing a clean result. That way, the absence of a finding is never mistaken for the absence of a problem.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">7</span> min read</span></p>
+    <h2><a href="/en/blog/materiality-isa-320-threshold/">Materiality threshold under ISA 320: a method, not a round number</a></h2>
+    <p>How ISA 320 turns “what matters” into a threshold your team can apply every day, and why a fixed round figure is the wrong answer for every company at once.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/continuous-audit-eleven-months/">Continuous auditing: the eleven months your annual audit does not see</a></h2>
+    <p>Sampling once a year is a design choice from a paper era. What continuous internal audit finds, how to set it up in a quarter, and how it changes the relationship with your external auditor.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">8</span> min read</span></p>
+    <h2><a href="/en/blog/what-is-internal-audit/">What is internal audit? Definition, standards and how an engagement works</a></h2>
+    <p>Internal audit is not a smaller external audit. It answers a different question, for a different reader, on a different timetable. Here is what it is, which standards govern it, and what a real engagement produces.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/internal-audit/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Book a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="683" loading="lazy" decoding="async">
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mx5ck67t" defer></script>
+<script src="/assets/js/main.js?v=mx5ck67t" defer></script>
+
+</body>
+</html>

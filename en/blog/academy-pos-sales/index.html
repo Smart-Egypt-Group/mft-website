@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Odoo POS Audit: Sessions, Cash and Discounts | MFT</title>
+  <meta name="description" content="SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/academy-pos-sales/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/academy-pos-sales/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/academy-pos-sales/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/academy-pos-sales/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Odoo POS Audit: Sessions, Cash and Discounts | MFT">
+  <meta property="og:description" content="SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/academy-pos-sales/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/academy-pos-sales-en-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEG Academy: One session entry Every problem sits in the orders">
+  <meta property="article:published_time" content="2026-11-23">
+  <meta property="article:modified_time" content="2026-11-23">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Odoo POS Audit: Sessions, Cash and Discounts | MFT">
+  <meta name="twitter:description" content="SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/academy-pos-sales-en-og.jpg">
+  <meta name="twitter:image:alt" content="SEG Academy: One session entry Every problem sits in the orders">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mx5ck67t">
+  <script src="/assets/js/pre.js?v=mx5ck67t"></script>
+  
+  <script src="/assets/js/pixel.js?v=mx5ck67t" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization"},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/academy-pos-sales/","name":"Odoo POS Audit: Sessions, Cash and Discounts | MFT","description":"SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"blog","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"academy-pos-sales","item":"https://www.seg-audit.com/en/blog/academy-pos-sales/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Point of sale report: what happens at the till and never shows in the journal entry","description":"SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.","inLanguage":"en","datePublished":"2026-11-23","dateModified":"2026-11-23","wordCount":777,"articleSection":"Internal audit","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-pos-sales/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-pos-sales-en-og.jpg","width":1200,"height":630,"caption":"SEG Academy: One session entry Every problem sits in the orders"},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-pos-sales-en-1600.jpg","width":1600,"height":900,"caption":"SEG Academy: One session entry Every problem sits in the orders"}],"abstract":"The point of sale report reads every order and every session in Odoo Point of Sale, not just the summarised journal entry. It surfaces orders that never reached the books, cash differences at closing, and discounts and returns that need an explanation, each with its evidence, so retail and restaurant businesses can see what the session total hides.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"Odoo POS audit, point of sale cash difference, POS discount control, POS returns ratio retail, Odoo POS session not closed, retail sales audit checklist","about":[{"@type":"Thing","name":"Point of sale (POS)"},{"@type":"Thing","name":"Retail sales controls"},{"@type":"Thing","name":"Cash handling"},{"@type":"Thing","name":"Odoo Point of Sale"},{"@type":"Thing","name":"Standard Enterprise Governance (SEG)"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/academy-pos-sales/","url":"https://www.seg-audit.com/en/blog/academy-pos-sales/","name":"Point of sale report: what happens at the till and never shows in the journal entry","inLanguage":"en","lastReviewed":"2026-11-23","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is reviewing the POS session entry not enough?","acceptedAnswer":{"@type":"Answer","text":"Each session is posted as one summarised entry covering hundreds of orders. Discounts, cash differences and orders that were never posted all sit inside the orders and do not show in the total."}},{"@type":"Question","name":"What thresholds does the point of sale report use?","acceptedAnswer":{"@type":"Answer","text":"A line discount above 20%, returns above 5% of sales, and a cash difference greater than 50 in the report currency. These are the thresholds written into the checks themselves."}},{"@type":"Question","name":"If Point of Sale is not installed, will the report show as clean?","acceptedAnswer":{"@type":"Answer","text":"No. The report states that the area is out of scope, because “no findings” would then mean “no check”, not that everything is fine."}},{"@type":"Question","name":"Are sales without a customer a problem?","acceptedAnswer":{"@type":"Answer","text":"In retail they are normal, so the report shows them as a measure rather than a finding, rising to medium severity above half of all orders. The point is to know how much of your sales you could not link to a customer if asked."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="682" decoding="async" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/academy-pos-sales/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="#">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Internal audit</li></ol></nav>
+      <p class="eyebrow">Internal audit</p>
+      <h1>Point of sale report: what happens at the till and never shows in the journal entry</h1>
+      <p class="lead">The session entry gives you one figure. The problems are all inside the orders.</p>
+      <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-11-23"><span class="lat">23 November 2026</span></time><span><span class="lat">4</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-11-23"><span class="lat">23 November 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/academy-pos-sales-en-800.webp 800w, /assets/img/blog/academy-pos-sales-en-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/academy-pos-sales-en-1600.jpg" width="1600" height="900" alt="SEG Academy: One session entry Every problem sits in the orders" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">The point of sale report reads every order and every session in Odoo Point of Sale, not just the summarised journal entry. It surfaces orders that never reached the books, cash differences at closing, and discounts and returns that need an explanation, each with its evidence, so retail and restaurant businesses can see what the session total hides.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>An order marked as posted with no invoice and no session closing entry is the most serious finding in the report (critical).</li><li>A session left open for a long time means sales and cash are still outside the books.</li><li>A line discount above 20% and returns above 5% of sales are the thresholds written into the checks.</li><li>If Point of Sale is not installed, the report states it is out of scope instead of showing a clean result.</li></ul></aside>
+      <p>The session entry gives you one figure. The problems are all inside the orders.</p>
+<p>A point of sale session is posted to accounting in summary: one entry for a session that may hold hundreds of orders. What the accountant sees is the total, not the order, the discount or the cash difference. Those are exactly where the risk sits in retail and restaurants. The “Point of sale” report in Standard Enterprise Governance (SEG), from MFT, reads all of the period’s orders and sessions, not a sample. That is the same logic as <a href="/en/blog/full-population-testing-ai-vs-sampling/">full-population testing instead of sampling</a>, applied to the till.</p>
+<h2>What does the point of sale report flag?</h2>
+<p>1. Orders declared posted with no entry (critical). An order whose status says it was posted, with no invoice and no session closing entry. A posting was declared and did not happen. The question: where is the revenue from these orders in the books?</p>
+<p>2. Paid orders that were not posted (high). Orders that were paid while their session is still not closed, so the revenue and cash stay outside the books until the session closes. The report ignores sessions opened less than a day ago, because they are work in progress, and shows the open sessions with the oldest order in each. The question: why has this session been open for weeks?</p>
+<p>3. A cash difference at closing (high). Sessions closed with a cash difference greater than 50 in the report currency, the threshold written into the check, each needing a documented explanation. The severity drops if the differences are below materiality. The question: who signs off the cash difference, and where is the explanation?</p>
+<p>4. Discounts above policy (high). Lines with a discount above 20%. A POS discount is in the cashier’s hands at the moment of sale, does not go through approval and does not appear in the summarised entry. The amount counted is the value of the discount itself. The question: who is allowed to give this discount, and where is the approval? Access rights for discounts are a <a href="/en/blog/segregation-of-duties-odoo/">segregation of duties in Odoo</a> question as much as a sales one.</p>
+<p>5. A high returns ratio (high). If the value of returns exceeds 5% of sales in the period, the indicator is raised; below that, the figure is recorded for information. The question: are these returns backed by goods that actually came back?</p>
+<p>6. Sales with no customer (measure). The share of orders with no registered customer. This is normal in retail, so the report presents it as a measure rather than a finding, and its severity becomes medium if it exceeds half of all orders. The purpose is to know how much of your sales you could not link to a customer if asked about them for tax purposes. The question: is this share reasonable for my type of business?</p>
+<h2>Why do point of sale controls matter?</h2>
+<p>In retail, money passes through the cashier before it reaches the accountant. An order that was not posted, a discount without approval, or a recurring cash shortage all affect revenue and cash, and none of them ever appears in the summarised entry. In Egypt, where B2C sales also feed the e-receipt system, the same orders are the starting point for <a href="/en/blog/egypt-e-receipt-b2c/">e-receipt compliance</a>.</p>
+<blockquote class="pull"><p>The summarised entry tells you how much was sold. The orders tell you how it was sold.</p></blockquote>
+<h2>How to read the report</h2>
+<p>Each finding shows its severity and its evidence: order and session numbers and their amounts. Start with the critical item, then the high ones. If the Point of Sale module is not installed, the report states that the area is out of scope, because “no findings” would then mean “no check”. Any indicator here is a question worth reviewing, not an accusation against a cashier.</p>
+<h2>The practical step (do it today)</h2>
+<ul class="check-list"><li>Open Point of Sale sessions in Odoo and filter on open ones: any session open for more than a day should be closed or its reason known.</li><li>Open the sessions closed this month, check the cash difference on each one, and mark those that need an explanation.</li><li>Open the order lines, sort by discount from largest, and see which cashier is behind the top 10.</li></ul>
+<p>For illustration: if the same cashier has the five largest discounts and the two largest cash differences in the same week, that is a question worth a conversation. Fifteen minutes and you will know whether your tills are following the policy.</p>
+<p>This report is one of 22 reports in SEG. It reads Odoo with read-only access, and every finding comes with its evidence. You can start today with a <a href="https://app.seg-audit.com/en/signup?utm_source=blog&amp;utm_medium=academy&amp;utm_campaign=academy-nov-2026&amp;utm_content=academy-pos-sales">free check of your company’s trial balance</a>.</p>
+      
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/">Talk to MFT about this</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>Why is reviewing the POS session entry not enough?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Each session is posted as one summarised entry covering hundreds of orders. Discounts, cash differences and orders that were never posted all sit inside the orders and do not show in the total.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>What thresholds does the point of sale report use?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>A line discount above 20%, returns above 5% of sales, and a cash difference greater than 50 in the report currency. These are the thresholds written into the checks themselves.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>If Point of Sale is not installed, will the report show as clean?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. The report states that the area is out of scope, because “no findings” would then mean “no check”, not that everything is fine.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Are sales without a customer a problem?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>In retail they are normal, so the report shows them as a measure rather than a finding, rising to medium severity above half of all orders. The point is to know how much of your sales you could not link to a customer if asked.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">7</span> min read</span></p>
+    <h2><a href="/en/blog/materiality-isa-320-threshold/">Materiality threshold under ISA 320: a method, not a round number</a></h2>
+    <p>How ISA 320 turns “what matters” into a threshold your team can apply every day, and why a fixed round figure is the wrong answer for every company at once.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/continuous-audit-eleven-months/">Continuous auditing: the eleven months your annual audit does not see</a></h2>
+    <p>Sampling once a year is a design choice from a paper era. What continuous internal audit finds, how to set it up in a quarter, and how it changes the relationship with your external auditor.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Internal audit</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">8</span> min read</span></p>
+    <h2><a href="/en/blog/what-is-internal-audit/">What is internal audit? Definition, standards and how an engagement works</a></h2>
+    <p>Internal audit is not a smaller external audit. It answers a different question, for a different reader, on a different timetable. Here is what it is, which standards govern it, and what a real engagement produces.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/internal-audit/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Book a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="683" loading="lazy" decoding="async">
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mx5ck67t" defer></script>
+<script src="/assets/js/main.js?v=mx5ck67t" defer></script>
+
+</body>
+</html>

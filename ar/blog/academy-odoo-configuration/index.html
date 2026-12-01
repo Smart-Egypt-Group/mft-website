@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مراجعة إعدادات Odoo المحاسبية: 6 أخطاء بتتكرر | MFT</title>
+  <meta name="description" content="تقرير مراجعة إعدادات أودو بيقرا دليل الحسابات والضرائب واليوميات وقفل الفترات من بياناتك، ويطلّع الإعدادات اللي بتغيّر أرقامك من غير ما حد ياخد باله.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/academy-odoo-configuration/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/academy-odoo-configuration/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/academy-odoo-configuration/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/academy-odoo-configuration/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="مراجعة إعدادات Odoo المحاسبية: 6 أخطاء بتتكرر | MFT">
+  <meta property="og:description" content="تقرير مراجعة إعدادات أودو بيقرا دليل الحسابات والضرائب واليوميات وقفل الفترات من بياناتك، ويطلّع الإعدادات اللي بتغيّر أرقامك من غير ما حد ياخد باله.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/academy-odoo-configuration/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/academy-odoo-configuration-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="أكاديمية SEG: أودو شغّال من سنين، مين راجع إعداداته؟">
+  <meta property="article:published_time" content="2026-11-27">
+  <meta property="article:modified_time" content="2026-11-27">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مراجعة إعدادات Odoo المحاسبية: 6 أخطاء بتتكرر | MFT">
+  <meta name="twitter:description" content="تقرير مراجعة إعدادات أودو بيقرا دليل الحسابات والضرائب واليوميات وقفل الفترات من بياناتك، ويطلّع الإعدادات اللي بتغيّر أرقامك من غير ما حد ياخد باله.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/academy-odoo-configuration-og.jpg">
+  <meta name="twitter:image:alt" content="أكاديمية SEG: أودو شغّال من سنين، مين راجع إعداداته؟">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mx5ck67t">
+  <script src="/assets/js/pre.js?v=mx5ck67t"></script>
+  
+  <script src="/assets/js/pixel.js?v=mx5ck67t" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization"},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/academy-odoo-configuration/","name":"مراجعة إعدادات Odoo المحاسبية: 6 أخطاء بتتكرر | MFT","description":"تقرير مراجعة إعدادات أودو بيقرا دليل الحسابات والضرائب واليوميات وقفل الفترات من بياناتك، ويطلّع الإعدادات اللي بتغيّر أرقامك من غير ما حد ياخد باله.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"blog","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"academy-odoo-configuration","item":"https://www.seg-audit.com/ar/blog/academy-odoo-configuration/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"تقرير مراجعة إعدادات أودو: هل نظامك اتظبط صح من أول يوم تشغيل؟","description":"تقرير مراجعة إعدادات أودو بيقرا دليل الحسابات والضرائب واليوميات وقفل الفترات من بياناتك، ويطلّع الإعدادات اللي بتغيّر أرقامك من غير ما حد ياخد باله.","inLanguage":"ar","datePublished":"2026-11-27","dateModified":"2026-11-27","wordCount":647,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/academy-odoo-configuration/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-odoo-configuration-og.jpg","width":1200,"height":630,"caption":"أكاديمية SEG: أودو شغّال من سنين، مين راجع إعداداته؟"},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/academy-odoo-configuration-1600.jpg","width":1600,"height":900,"caption":"أكاديمية SEG: أودو شغّال من سنين، مين راجع إعداداته؟"}],"abstract":"تقرير مراجعة إعدادات أودو بيجاوب على سؤال واحد: النظام اتظبط صح؟ بيقرا دليل الحسابات والضرائب واليوميات وتقييم المخزون وإقفال السنة وتواريخ القفل من بيانات Odoo نفسها، ويقول لقى إيه بدليله.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"مراجعة إعدادات أودو, أخطاء إعداد دليل الحسابات في أودو, تاريخ قفل القيود في أودو, قيد إقفال السنة في أودو, إعداد الضرائب في أودو","about":[{"@type":"Thing","name":"Odoo"},{"@type":"Thing","name":"دليل الحسابات"},{"@type":"Thing","name":"إعداد الضرائب"},{"@type":"Thing","name":"تواريخ القفل"},{"@type":"Thing","name":"مراجعة تنفيذ ERP"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/academy-odoo-configuration/","url":"https://www.seg-audit.com/ar/blog/academy-odoo-configuration/","name":"تقرير مراجعة إعدادات أودو: هل نظامك اتظبط صح من أول يوم تشغيل؟","inLanguage":"ar","lastReviewed":"2026-11-27","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ليه أراجع إعدادات Odoo لو الأرقام بتطلع متوازنة؟","acceptedAnswer":{"@type":"Answer","text":"لأن الإعداد الغلط بيطلّع قيود متوازنة برضه. ضريبة نازلة على حساب إيراد أو حساب عملاء من غير مطابقة مش هيبوّظوا الميزان، بس هيبوّظوا أعمار الديون ورصيد الضريبة في كل فترة."}},{"@type":"Question","name":"هل لازم أعمل قيد إقفال في نهاية السنة على Odoo؟","acceptedAnswer":{"@type":"Answer","text":"مش محتاج قيد يصفّر حسابات الإيرادات والمصروفات، لأن Odoo بيعرض نتيجة السنة في حساب أرباح السنة الحالية. التوزيع على حقوق الملكية قيد على الحساب ده بس، والقيد اللي بيصفّر الإيراد والمصروف هو اللي التقرير بيطلّعه."}},{"@type":"Question","name":"تاريخ القفل المفروض يكون فين؟","acceptedAnswer":{"@type":"Answer","text":"التقرير بيعتبر الشركة سليمة لو فيه قفل على القيود واصل لنهاية آخر سنة مالية خلصت. قفل ضريبي بعد إقرار، أو قفل قديم من سنين، مبيكفيش لأنه مبيمنعش قيد يدوي بتاريخ قديم."}},{"@type":"Question","name":"التقرير بيعتمد على رقم إصدار Odoo؟","acceptedAnswer":{"@type":"Answer","text":"لأ. هو بيقرا الإعداد نفسه أو أثره في القيود المرحّلة، ومبيستنتجش حاجة من رقم الإصدار. وزي كل تقارير SEG، بيقرا بصلاحية قراءة بس."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="682" decoding="async" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/academy-odoo-configuration/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="#">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page"><span class="lat">Odoo</span></li></ol></nav>
+      <p class="eyebrow"><span class="lat">Odoo</span></p>
+      <h1>تقرير مراجعة إعدادات أودو: هل نظامك اتظبط صح من أول يوم تشغيل؟</h1>
+      <p class="lead">أودو شغّال من سنين… بس مين راجع إعداداته؟</p>
+      <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-11-27">27 نوفمبر 2026</time><span><span class="lat">4</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-11-27">27 نوفمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/academy-odoo-configuration-800.webp 800w, /assets/img/blog/academy-odoo-configuration-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/academy-odoo-configuration-1600.jpg" width="1600" height="900" alt="أكاديمية SEG: أودو شغّال من سنين، مين راجع إعداداته؟" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">تقرير مراجعة إعدادات أودو بيجاوب على سؤال واحد: النظام اتظبط صح؟ بيقرا دليل الحسابات والضرائب واليوميات وتقييم المخزون وإقفال السنة وتواريخ القفل من بيانات <span class="lat">Odoo</span> نفسها، ويقول لقى إيه بدليله.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>حساب بيشيل أرصدة عملاء أو موردين ومش مسموح فيه بالمطابقة معناه إن أعمار الذمم كلها على الحساب ده مش مظبوطة.</li><li>ضريبة نازلة على حساب إيراد أو مصروف معناها إن الضريبة المحصّلة ممكن تظهر كإيراد.</li><li><span class="lat">Odoo</span> مش محتاج قيد يصفّر حسابات الإيرادات والمصروفات في نهاية السنة، والقيد ده لو اتعمل بيبوّظ أي مقارنة بتعدّي اليوم ده.</li><li>التقرير بيقرا الإعداد أو أثره في القيود المرحّلة، ومبيستنتجش حاجة من رقم الإصدار.</li></ul></aside>
+      <p>أودو شغّال من سنين… بس مين راجع إعداداته؟</p>
+<p>أغلب الشركات بتراجع أرقامها كل شهر، بس نادرًا ما حد بيراجع الإعداد اللي بيطلّع الأرقام دي. وإعداد غلط واحد في دليل الحسابات أو في ضريبة بيكرّر نفسه في كل قيد من يوم التشغيل. تقرير «مراجعة إعدادات أودو» في <span class="lat">Standard Enterprise Governance (SEG)</span> من <span class="lat">MFT</span> أول تقرير من تلاتة لمراجعة التنفيذ، وسؤاله: النظام اتظبط صح؟ (التاني: مستخدم بالكامل؟ والتالت: مناسب لنشاطك؟)</p>
+<h2>التقرير ده بيكشف إيه</h2>
+<p>1. حسابات بتشيل أرصدة عملاء أو موردين ومش مسموح فيها بالمطابقة (شدّة عالية). <span class="lat">Odoo</span> بيفرض المطابقة على أي حساب نوعه «مدينون» أو «دائنون»، فالحالة دي غالبًا بتيجي من حساب عملاء أو موردين اتعمل بنوع تاني، زي أصول أو خصوم متداولة. ومن غير المطابقة، الفاتورة عمرها ما بتتربط بسدادها، فالأعمار والبنود المفتوحة بتفضل غلط لكل طرف على الحساب ده. السؤال: تقرير أعمار الديون عندي بيقول الحقيقة، ولا كل حاجة باينة مفتوحة؟</p>
+<p>2. ضريبة نازلة على حساب إيراد أو مصروف (شدّة متوسطة). لما سطر توزيع الضريبة يكون من غير حساب، المبلغ بينزل على حساب سطر الفاتورة نفسه، فالضريبة المحصّلة تظهر كإيراد. التقرير بيقرا الأثر ده في القيود المرحّلة. السؤال: رصيد الضريبة في الميزانية هو كل الضريبة فعلًا؟</p>
+<p>3. تكلفة مبيعات بقيود جرد يدوية (شدّة عالية). بيدوّر على إشارتين: مشتريات نازلة على حساب مصروف باسم مشتريات من غير ما تعدّي على المخزون، وقيود يدوية في آخر الشهر بتسجّل تكلفة المبيعات. وكل قيد بيتعرض بتاريخه وتاريخ إنشائه، لأن قيد اتعمل بعد الفترة بأسابيع بيغيّر نتيجتها. السؤال: المخزون عندي بيتقيّم مع كل حركة، ولا بقيد آخر الربع؟</p>
+<p>4. قيد إقفال سنة يدوي (شدّة عالية). <span class="lat">Odoo</span> بيعرض نتيجة السنة في حساب أرباح السنة الحالية من غير ما حد يقفل حسابات الإيراد والمصروف، وتوزيعها على حقوق الملكية قيد على الحساب ده بس. أما القيد اليدوي اللي بيصفّر الإيرادات والمصروفات في آخر يوم، فبيخلّي كل مقارنة بتعدّي اليوم ده تطلع مشوّهة. السؤال: مين قرر يعمل قيد الإقفال ده، وعلى أي أساس؟</p>
+<p>5. الدفاتر مش مقفولة لحد آخر سنة مالية خلصت (شدّة متوسطة). الشركة بتعدّي الفحص بس لو فيه قفل على القيود واصل لنهاية آخر سنة مالية. قفل ضريبي بعد إقرار، أو قفل قديم من سنين، مبيمنعش قيد يدوي بتاريخ قديم. السؤال: أي حد عنده صلاحية يقدر يرحّل قيد في سنة اتقفلت؟ والقفل ده خطوة أساسية في <a href="/ar/blog/year-end-close-checklist-egypt-saudi/">قائمة إقفال السنة المالية</a>.</p>
+<p>6. شركة شقيقة أو حساب وسيط جوه العملاء (شدّة عالية). طرف من المجموعة متسجّل في حساب العملاء أو الموردين بيخلط العملاء الحقيقيين بأرصدة المجموعة. التقرير بيدوّر عليه بأسماء الشركات التانية وكلمات الوسيط، من سطور الحساب نفسه. السؤال: رصيد العملاء عندي كله عملاء فعلًا؟</p>
+<p>وجنبهم فحوص تانية زي اليوميات بعملة أجنبية من غير عملة، والتعديلات المخصّصة اللي بتشتغل جوه الدورة المالية.</p>
+<h2>ليه ده مهم</h2>
+<p>الإعداد الغلط مبيعملش غلطة مرة واحدة، بيعملها في كل عملية. ولأن القيود بتطلع متوازنة، محدش بيلاحظ. النتيجة: أعمار ديون مش حقيقية، وضريبة جوه الإيراد، وتكلفة مبيعات بتتحدد بقيد يدوي، ومقارنات سنوية مش بتقارن نفس الحاجة. وأغلب الإعدادات دي بتتحدد في أول أسابيع التنفيذ، وده سبب إننا بنعاملها كاختبارات قبول في <a href="/ar/blog/odoo-accounting-implementation-steps/">مراحل تنفيذ <span class="lat">Odoo</span> المحاسبي</a>.</p>
+<blockquote class="pull"><p>القيد المتوازن مش معناه إن الإعداد اللي طلّعه صح.</p></blockquote>
+<h2>إزاي تقراه</h2>
+<p>كل ملاحظة بشدّتها والسجلات اللي اتقرت: أكواد الحسابات، أو أرقام القيود، أو أسماء الأطراف. ابدأ بالعالي، لأنه غالبًا بيأثر على كل الفترات مش على فترة واحدة. واعتبر كل مؤشر سؤال لاستشاري التنفيذ أو للمحاسب، مش حكم على حد.</p>
+<h2>الخطوة العملية (نفّذها النهاردة)</h2>
+<p>افتح دليل الحسابات في <span class="lat">Odoo</span> من إعدادات المحاسبة، وابحث بالاسم عن أي حساب فيه «عملاء» أو «موردين» أو «أوراق قبض». شوف نوع كل واحد: لو مش «مدينون» أو «دائنون»، اتأكد إن خانة السماح بالمطابقة متعلّمة عليه. بعدين افتح شاشة تواريخ القفل (<span class="lat">Lock Dates</span>) من قايمة المحاسبة، ومكانها بيختلف شوية حسب الإصدار، وشوف تاريخ القفل: واصل لنهاية آخر سنة خلصت ولا لأ؟ مثال توضيحي: لو السنة بتخلص 31 ديسمبر واحنا في نوفمبر، يبقى القفل المفروض على الأقل 31 ديسمبر من السنة اللي فاتت. عشرين دقيقة، وهتعرف لو فيه بابين مفتوحين.</p>
+<p>التقرير ده واحد من 22 تقرير في <span class="lat">SEG</span>، بيقرا <span class="lat">Odoo</span> بصلاحية قراءة بس، ولكل ملاحظة دليلها. وتقدر تبدأ من النهاردة بـ<a href="https://app.seg-audit.com/ar/signup?utm_source=blog&amp;utm_medium=academy&amp;utm_campaign=academy-nov-2026&amp;utm_content=academy-odoo-configuration">فحص مجاني لميزان شركتك</a>.</p>
+      
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/request-quote/">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>ليه أراجع إعدادات <span class="lat">Odoo</span> لو الأرقام بتطلع متوازنة؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لأن الإعداد الغلط بيطلّع قيود متوازنة برضه. ضريبة نازلة على حساب إيراد أو حساب عملاء من غير مطابقة مش هيبوّظوا الميزان، بس هيبوّظوا أعمار الديون ورصيد الضريبة في كل فترة.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>هل لازم أعمل قيد إقفال في نهاية السنة على <span class="lat">Odoo</span>؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>مش محتاج قيد يصفّر حسابات الإيرادات والمصروفات، لأن <span class="lat">Odoo</span> بيعرض نتيجة السنة في حساب أرباح السنة الحالية. التوزيع على حقوق الملكية قيد على الحساب ده بس، والقيد اللي بيصفّر الإيراد والمصروف هو اللي التقرير بيطلّعه.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>تاريخ القفل المفروض يكون فين؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>التقرير بيعتبر الشركة سليمة لو فيه قفل على القيود واصل لنهاية آخر سنة مالية خلصت. قفل ضريبي بعد إقرار، أو قفل قديم من سنين، مبيكفيش لأنه مبيمنعش قيد يدوي بتاريخ قديم.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>التقرير بيعتمد على رقم إصدار <span class="lat">Odoo</span>؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لأ. هو بيقرا الإعداد نفسه أو أثره في القيود المرحّلة، ومبيستنتجش حاجة من رقم الإصدار. وزي كل تقارير <span class="lat">SEG</span>، بيقرا بصلاحية قراءة بس.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-27">27 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/odoo-accounting-implementation-steps/">مراحل تنفيذ نظام <span class="lat">Odoo</span> المحاسبي، والأخطاء الأعلى تكلفة</a></h2>
+    <p>تثبيت <span class="lat">Odoo</span> يستغرق ظهيرة واحدة. أما التطبيق الذي يقبله المراجع فيمر بمراحل، وكل مرحلة تنتهي بمطابقة.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-30">30 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/odoo-inventory-valuation-fifo-avco/">الوارد أولًا صادر أولًا أم المتوسط المرجح في <span class="lat">Odoo</span>: اختيار طريقة تقييم المخزون</a></h2>
+    <p>طريقة التكلفة تحدد مجمل الربح الذي يراه مجلس الإدارة كل شهر. اختيارها سهل أثناء الإعداد، وتغييرها لاحقًا مكلف.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-10-03">3 أكتوبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/month-end-close-checklist-odoo/">قائمة الإقفال الشهري في <span class="lat">Odoo</span> يستطيع المراجع أن يوقّعها</a></h2>
+    <p>أغلب الأدوات موجودة بالفعل في <span class="lat">Odoo</span>. أما ما ينقص عادة فهو الترتيب والدليل والتوقيع.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/services/odoo-erp/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">احجز مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo/mft-lockup-white.png" alt="Modern Financial Technology" width="2000" height="683" loading="lazy" decoding="async">
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mx5ck67t" defer></script>
+<script src="/assets/js/main.js?v=mx5ck67t" defer></script>
+
+</body>
+</html>

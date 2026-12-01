@@ -6,7 +6,375 @@
     <atom:link href="https://www.seg-audit.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical writing from MFT on internal audit, materiality, Saudi ZATCA and Egyptian e-invoicing compliance, and running Odoo as a finance system.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:42:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:47:36 GMT</lastBuildDate>
+    <item>
+      <title>Year-end close checklist for Egypt and Saudi Arabia: from T-60 to filing</title>
+      <link>https://www.seg-audit.com/en/blog/year-end-close-checklist-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/year-end-close-checklist-egypt-saudi/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>A year-end close checklist for Egypt and Saudi Arabia: a T-60 to filing timeline, owners, stock and cash counts, confirmations, e-invoicing and deadlines.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Year-end adjusting entries: a practical guide to getting audit-ready</title>
+      <link>https://www.seg-audit.com/en/blog/year-end-adjusting-entries-audit-ready/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/year-end-adjusting-entries-audit-ready/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Year-end adjusting entries explained: accruals, cut-off, inventory, credit losses, provisions, end of service, tax and FX, with the evidence, PBC list and Odoo steps.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Why internal audit matters: the value case for owners and boards</title>
+      <link>https://www.seg-audit.com/en/blog/why-internal-audit-matters/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/why-internal-audit-matters/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Why internal audit matters to owners and boards: protecting cash, catching control failures early, lender-ready numbers, governance rules and growth readiness.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Internal audit vs external audit: the differences that matter</title>
+      <link>https://www.seg-audit.com/en/blog/internal-audit-vs-external-audit/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/internal-audit-vs-external-audit/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Internal audit vs external audit: objective, reporting line, appointment, independence, standards, scope, output, qualifications and how the two work together.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>AI in accounts payable: invoice automation that keeps the controls</title>
+      <link>https://www.seg-audit.com/en/blog/ai-accounts-payable-invoice-automation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-accounts-payable-invoice-automation/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI in accounts payable: invoice capture, PO matching, duplicate checks, approvals, exceptions, KPIs, and how ETA and ZATCA e-invoices change capture.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI in accounts receivable and collections: who to call first, and why</title>
+      <link>https://www.seg-audit.com/en/blog/ai-accounts-receivable-collections/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-accounts-receivable-collections/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI in accounts receivable and collections: payment prediction, ranked call lists, risk scores, cash application, dunning drafts, IFRS 9 and controls.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI cash-flow forecasting: how to build, test and govern a better forecast</title>
+      <link>https://www.seg-audit.com/en/blog/ai-cash-flow-forecasting-treasury/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-cash-flow-forecasting-treasury/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI cash flow forecasting: direct vs indirect methods, drivers like Ramadan and Eid, back-testing, MAPE and bias, governance and a 30-60-90 day plan.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI for tax compliance review: VAT, e-invoices and withholding tax checks</title>
+      <link>https://www.seg-audit.com/en/blog/ai-tax-compliance-vat-einvoicing-review/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-tax-compliance-vat-einvoicing-review/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI for tax compliance review: reconcile the VAT return, check ETA and ZATCA e-invoices against the ledger, run anomaly and withholding tax checks.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI in internal audit risk assessment and annual audit planning</title>
+      <link>https://www.seg-audit.com/en/blog/ai-internal-audit-risk-assessment-planning/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-internal-audit-risk-assessment-planning/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How to use AI in internal audit risk assessment and annual planning: audit universe, risk scoring from ledger data, work programmes, IIA Standards, guardrails.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>How to audit AI systems in finance: governance frameworks and an audit programme</title>
+      <link>https://www.seg-audit.com/en/blog/auditing-ai-systems-governance-frameworks/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/auditing-ai-systems-governance-frameworks/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How to audit AI systems in finance: IIA AI Auditing Framework, NIST AI RMF 1.0, ISO/IEC 42001, model inventory, risk tiers, controls and an audit programme.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI and personal data in finance: what Egypt’s and Saudi Arabia’s data protection laws require</title>
+      <link>https://www.seg-audit.com/en/blog/ai-financial-data-privacy-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-financial-data-privacy-egypt-saudi/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI with financial and personal data under Egypt’s Personal Data Protection Law 151 of 2020 and the Saudi PDPL: ledger data, cross-border AI and a checklist.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>Process mining for auditors: see the real procure-to-pay and order-to-cash flows</title>
+      <link>https://www.seg-audit.com/en/blog/process-mining-audit-p2p-o2c/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/process-mining-audit-p2p-o2c/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Process mining for auditors: build an event log from Odoo or any ERP, discover real procure-to-pay and order-to-cash flows, test conformance and SoD conflicts.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>ERP data readiness for AI: clean the master data before the models</title>
+      <link>https://www.seg-audit.com/en/blog/erp-data-readiness-for-ai/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/erp-data-readiness-for-ai/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>ERP data readiness for AI: chart of accounts, vendor, customer and product master data, tax codes, analytics, attachments, data ownership and a scorecard.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI demand forecasting for inventory in an ERP: a practical guide</title>
+      <link>https://www.seg-audit.com/en/blog/ai-inventory-demand-forecasting-erp/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-inventory-demand-forecasting-erp/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI demand forecasting for inventory in an ERP: methods in plain language, reorder points, safety stock, slow-moving stock, Odoo, controls and a pilot plan.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI roadmap for the finance function: a CFO’s 90-day plan</title>
+      <link>https://www.seg-audit.com/en/blog/ai-roadmap-finance-function-cfo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-roadmap-finance-function-cfo/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI roadmap for finance: a use-case portfolio, a 30-60-90 day plan, roles, governance, honest benefit measurement, budget logic and what to tell the board.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>AI prompts for accountants and auditors: 18 ready prompts and the rules</title>
+      <link>https://www.seg-audit.com/en/blog/ai-prompts-for-accountants-auditors/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/ai-prompts-for-accountants-auditors/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>AI prompts for accountants and auditors: a five-part structure, 18 ready prompts for reconciliations, variances, policies, findings and tax, plus guardrails.</description>
+      <category>AI in accounting</category>
+    </item>
+    <item>
+      <title>Tax problems in Egypt: the ten most common company issues and their legal solutions</title>
+      <link>https://www.seg-audit.com/en/blog/egypt-tax-problems-legal-solutions/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-tax-problems-legal-solutions/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Tax problems in Egypt for companies: estimated assessments, input VAT without e-invoices, withholding, payroll, penalties, stamp duty, transfer pricing, fixes.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>Tax disputes in Egypt: objection, appeal committees and courts under Law 206 of 2020</title>
+      <link>https://www.seg-audit.com/en/blog/egypt-tax-disputes-objection-appeal/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-tax-disputes-objection-appeal/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Tax disputes in Egypt: objecting to an assessment under Law 206 of 2020, internal and appeal committees, courts, the settlement window and costly mistakes.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>New tax laws in Egypt 2025 and 2026: what changed and what companies should do now</title>
+      <link>https://www.seg-audit.com/en/blog/egypt-new-tax-laws-2025-2026/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-new-tax-laws-2025-2026/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>New tax laws in Egypt 2025 and 2026: facilitation packages, simplified regime, Law 7 of 2025, VAT Laws 157 of 2025 and 149 of 2026, and dispute settlement.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>Tax inspection in Egypt: how to prepare, what to reconcile and how to respond to findings</title>
+      <link>https://www.seg-audit.com/en/blog/egypt-tax-inspection-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-tax-inspection-readiness/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Tax inspection in Egypt: open years, the inspection notice, VAT, e-invoice, payroll and withholding reconciliations, responding to findings, and a checklist.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>Zakat and tax problems in Saudi Arabia: legal solutions for companies</title>
+      <link>https://www.seg-audit.com/en/blog/saudi-zakat-tax-problems-legal-solutions/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/saudi-zakat-tax-problems-legal-solutions/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Zakat and tax problems in Saudi Arabia: zakat base, mixed ownership, VAT input, FATOORA, withholding tax, RETT and transfer pricing, with legal remedies.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>How to object to a ZATCA assessment and appeal to the tax committees</title>
+      <link>https://www.seg-audit.com/en/blog/saudi-zatca-objection-appeal-gstc/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/saudi-zatca-objection-appeal-gstc/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How to object to a ZATCA assessment: the 60-day objection, ZATCA’s 90-day decision, settlement, the dispute circuits, the appellate committee and documents.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>New laws for companies in Saudi Arabia in 2025 and 2026: what changed</title>
+      <link>https://www.seg-audit.com/en/blog/saudi-new-laws-2025-2026-companies/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/saudi-new-laws-2025-2026-companies/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>New laws for companies in Saudi Arabia in 2025 and 2026: zakat rules, VAT amendments, RETT, e-invoicing waves, Investment Law and the fines waiver.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>ZATCA penalties and audit readiness: how to stay ready for a review</title>
+      <link>https://www.seg-audit.com/en/blog/saudi-zatca-penalties-audit-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/saudi-zatca-penalties-audit-readiness/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>ZATCA penalties for VAT, zakat, withholding tax and e-invoicing, how a ZATCA review or field visit works, records, reconciliations and a readiness checklist.</description>
+      <category>Tax and legislation</category>
+    </item>
+    <item>
+      <title>The industry best practice report: is Odoo set up for the way your business works?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-odoo-best-practice/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-odoo-best-practice/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s industry best practice report applies Odoo rules for trading, retail, manufacturing and services: automated valuation, three-way match, work orders.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>The Odoo adoption report: are you using the system you paid for, or only part of it?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-odoo-adoption/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-odoo-adoption/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s Odoo adoption report measures how much work really flows through Odoo, area by area: sales and purchase orders, bank statements, matching, manual entries.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>The Odoo configuration review report: was your system set up correctly from go-live?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-odoo-configuration/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-odoo-configuration/</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s Odoo configuration review reads the chart of accounts, taxes, journals and lock dates from your data and flags settings that quietly change your figures.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>The local content readiness report: are your books ready before you apply for the certificate?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-local-content/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-local-content/</guid>
+      <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s local content readiness report for Saudi companies measures Odoo purchase spend by supplier country and flags suppliers with no country before you apply.</description>
+      <category>Compliance</category>
+    </item>
+    <item>
+      <title>The manufacturing and quality report: what your manufacturing orders say about cost and quality</title>
+      <link>https://www.seg-audit.com/en/blog/academy-manufacturing-quality/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-manufacturing-quality/</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s manufacturing and quality report reads Odoo production orders, BoMs and quality checks: missing consumption, BoM variance, zero-cost scrap, failed lots.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Point of sale report: what happens at the till and never shows in the journal entry</title>
+      <link>https://www.seg-audit.com/en/blog/academy-pos-sales/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-pos-sales/</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s point of sale report reads Odoo POS orders and sessions: unposted orders, cash differences, discounts above policy, high returns, sales with no customer.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Zakat report: a zakat base calculated from your books before you reconcile it to the return</title>
+      <link>https://www.seg-audit.com/en/blog/academy-zakat/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-zakat/</guid>
+      <pubDate>Sun, 22 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s zakat report for Saudi companies calculates the zakat base from Odoo balances by the indirect method, reconciles it to the return and flags deductions.</description>
+      <category>Compliance</category>
+    </item>
+    <item>
+      <title>Accounting treatment and fixed assets report: 6 questions before you sign off the numbers</title>
+      <link>https://www.seg-audit.com/en/blog/academy-accounting-treatment-fixed-assets/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-accounting-treatment-fixed-assets/</guid>
+      <pubDate>Fri, 20 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s accounting treatment and fixed assets report reads Odoo for reversed balances, growing suspense accounts, prepayments, depreciation and capitalised costs.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Related parties report: relationships that show up in partner data before disclosure</title>
+      <link>https://www.seg-audit.com/en/blog/academy-related-parties/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-related-parties/</guid>
+      <pubDate>Thu, 19 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The SEG related parties report reads Odoo partner data for shared bank accounts, duplicate tax IDs, sister-company trades and partner current accounts.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Tax file readiness report: 5 things to close before a tax inspection starts</title>
+      <link>https://www.seg-audit.com/en/blog/academy-tax-file-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-tax-file-readiness/</guid>
+      <pubDate>Tue, 17 Nov 2026 09:00:00 GMT</pubDate>
+      <description>The SEG tax file readiness report reads Odoo before an inspection: company tax ID, invoice sequence gaps, drafts, lock dates and customer tax IDs.</description>
+      <category>Compliance</category>
+    </item>
+    <item>
+      <title>Tax Compliance Report (Saudi Arabia): Fatoora, VAT and Withholding Tax</title>
+      <link>https://www.seg-audit.com/en/blog/academy-saudi-tax-compliance/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-saudi-tax-compliance/</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How the SEG Saudi tax compliance report checks Odoo: Fatoora onboarding, invoices without a UUID, hash chain gaps, the 15% rate, VAT return and withholding tax.</description>
+      <category>Compliance</category>
+    </item>
+    <item>
+      <title>Tax Compliance Report (Egypt): E-Invoicing and VAT</title>
+      <link>https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How the SEG Egypt tax compliance report checks Odoo: ETA e-invoices, item codes, the 14% VAT rate, VAT return to ledger reconciliation and withholding tax.</description>
+      <category>Compliance</category>
+    </item>
+    <item>
+      <title>Inventory Report: Valuation and Movements, 6 Indicators Before You Approve the Stock Figure</title>
+      <link>https://www.seg-audit.com/en/blog/academy-inventory-valuation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-inventory-valuation/</guid>
+      <pubDate>Fri, 13 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s inventory report checks Odoo for negative stock and values, zero cost moves, slow-moving stock with no provision, and backdated or undocumented moves.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Liquidity and Going Concern Report: Can Your Company Keep Paying Its Obligations?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-liquidity-going-concern/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-liquidity-going-concern/</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How the SEG liquidity and going concern report reads Odoo: negative equity, working capital deficit, losses at half of capital, cash runway and distress models.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Order-to-Cash (O2C) Report: 6 Places Where Revenue Leaks</title>
+      <link>https://www.seg-audit.com/en/blog/academy-order-to-cash/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-order-to-cash/</guid>
+      <pubDate>Wed, 11 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How the SEG order-to-cash report finds revenue leakage in Odoo: uninvoiced sales orders, duplicate invoices, price overrides, credit limits and credit notes.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>Financial Statements Review Report: 6 Questions Before You Sign Off</title>
+      <link>https://www.seg-audit.com/en/blog/academy-financial-statements-review/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-financial-statements-review/</guid>
+      <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
+      <description>How SEG reviews Odoo financial statements: unbalanced balance sheet, negative gross profit, missing depreciation, tax provision, cash and analytical variances.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The aging analysis report: 6 things in customer and supplier balances worth a closer look</title>
+      <link>https://www.seg-audit.com/en/blog/academy-aging-analysis/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-aging-analysis/</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s aging report reads customer and supplier balances in Odoo by days overdue and flags reversed balances, unapplied payments and sales to overdue customers.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The period boundary report: cut-off and subsequent events in 6 tests</title>
+      <link>https://www.seg-audit.com/en/blog/academy-period-cut-off/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-period-cut-off/</guid>
+      <pubDate>Sat, 07 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s period boundary report tests cut-off and subsequent events in Odoo: back-dated entries, invoices before delivery and credit notes after period-end.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The access rights and segregation of duties report: who can do what in Odoo?</title>
+      <link>https://www.seg-audit.com/en/blog/academy-access-and-sod/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-access-and-sod/</guid>
+      <pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s access and segregation of duties report tests Odoo for dormant and generic users, excess administrators and one person both billing and paying.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The procure-to-pay (P2P) report: 6 gaps between the purchase order and the payment</title>
+      <link>https://www.seg-audit.com/en/blog/academy-procure-to-pay/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-procure-to-pay/</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s procure-to-pay report tests Odoo for bank detail changes before payment, missed approvals, three-way match breaks, duplicate bills and unbilled payments.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The bank reconciliation and open items report: 6 things that hide in the bank</title>
+      <link>https://www.seg-audit.com/en/blog/academy-bank-reconciliation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-bank-reconciliation/</guid>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s bank reconciliation report tests Odoo for negative balances, items open over 90 days, drafts, duplicate statement lines and statements that do not tie.</description>
+      <category>Internal audit</category>
+    </item>
+    <item>
+      <title>The ledger and journal integrity report: 6 signs to read before you close</title>
+      <link>https://www.seg-audit.com/en/blog/academy-ledger-integrity/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/en/blog/academy-ledger-integrity/</guid>
+      <pubDate>Sun, 01 Nov 2026 09:00:00 GMT</pubDate>
+      <description>SEG’s ledger integrity report tests Odoo for unbalanced entries, missing or duplicate numbers, manual entries and posting after the close, with evidence.</description>
+      <category>Internal audit</category>
+    </item>
     <item>
       <title>AI in accounting: a practical 2026 guide for finance teams</title>
       <link>https://www.seg-audit.com/en/blog/ai-in-accounting-guide-2026/</link>
@@ -104,11 +472,11 @@
       <category>Odoo</category>
     </item>
     <item>
-      <title>Odoo 20 for finance teams: what changes, what to ignore, what to test</title>
+      <title>What’s new in Odoo 20 for finance teams: what changes, what to ignore, what to test</title>
       <link>https://www.seg-audit.com/en/blog/odoo-20-whats-new-for-finance-teams/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-20-whats-new-for-finance-teams/</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
-      <description>What Odoo 20 changes for finance teams in Egypt and Saudi Arabia: bank entries, bill payments, duplicate checks, valuation, the AI assistant and what to test.</description>
+      <description>What’s new in Odoo 20 for finance teams: bank entries, bill payments, duplicate warnings, inventory valuation, AI credits, ETA and ZATCA, and what to test.</description>
       <category>Odoo</category>
     </item>
     <item>
@@ -116,7 +484,7 @@
       <link>https://www.seg-audit.com/en/blog/odoo-20-ai-agents-finance-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-20-ai-agents-finance-controls/</guid>
       <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
-      <description>What Odoo 20 AI agents can do in finance, what they cost in IAP credits, and how to govern them: agents draft, a named person approves, run logs are kept.</description>
+      <description>Odoo 20 AI agents explained for finance: skills, sources, triggers, IAP credits and MCP, with a control framework: agents draft, a named person approves.</description>
       <category>MFT Intelligence</category>
     </item>
     <item>
@@ -124,15 +492,15 @@
       <link>https://www.seg-audit.com/en/blog/odoo-20-bank-reconciliation-and-bill-payments/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-20-bank-reconciliation-and-bill-payments/</guid>
       <pubDate>Sun, 04 Oct 2026 09:00:00 GMT</pubDate>
-      <description>Odoo 20 bank reconciliation and bill payments: bank-originated entries, the summary report, matching rules, PISP, duplicate warnings and the controls they need.</description>
+      <description>Odoo 20 bank reconciliation: bank-originated entries, the summary report, matching rules, PISP bill payments, duplicate warnings and the controls they need.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>A month-end close checklist for Odoo that a reviewer can sign</title>
+      <title>Month-end close checklist for Odoo that a reviewer can sign</title>
       <link>https://www.seg-audit.com/en/blog/month-end-close-checklist-odoo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/month-end-close-checklist-odoo/</guid>
       <pubDate>Sat, 03 Oct 2026 09:00:00 GMT</pubDate>
-      <description>A practical month-end close checklist for Odoo: bank reconciliation, AR and AP ageing, accruals, inventory valuation, depreciation, VAT, review and lock dates.</description>
+      <description>A month-end close checklist for Odoo: cut-off, bank, AR and AP, accruals, inventory, assets, VAT, review and lock dates, and how it differs from year-end.</description>
       <category>Odoo</category>
     </item>
     <item>
@@ -140,7 +508,7 @@
       <link>https://www.seg-audit.com/en/blog/odoo-20-upgrade-plan-17-18-19/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-20-upgrade-plan-17-18-19/</guid>
       <pubDate>Sat, 03 Oct 2026 09:00:00 GMT</pubDate>
-      <description>When to upgrade to Odoo 20 from 17, 18 or 19, the risk of skipping versions, and a finance-first test plan: tie-outs, taxes, e-invoicing, parallel close.</description>
+      <description>When to upgrade to Odoo 20 from 17, 18 or 19: support dates, what changes, a finance-first checklist with tie-outs, e-invoicing tests and a parallel close.</description>
       <category>Odoo</category>
     </item>
     <item>
@@ -148,15 +516,15 @@
       <link>https://www.seg-audit.com/en/blog/odoo-20-inventory-valuation-changes/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-20-inventory-valuation-changes/</guid>
       <pubDate>Fri, 02 Oct 2026 09:00:00 GMT</pubDate>
-      <description>Odoo 20 inventory valuation changes and their effect on COGS and margin: closing accruals, retroactive COGS, landed costs, aging, and month-end controls.</description>
+      <description>Odoo 20 inventory valuation changes and their effect on COGS and margin: closing accruals, retroactive costs, landed costs, aging, past-date stock and controls.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>FIFO or average cost in Odoo: choosing a valuation method you can live with</title>
+      <title>FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</title>
       <link>https://www.seg-audit.com/en/blog/odoo-inventory-valuation-fifo-avco/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-inventory-valuation-fifo-avco/</guid>
       <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
-      <description>FIFO or average cost in Odoo: the effect on COGS and margin, why automated perpetual valuation matters, landed costs, and the risk of changing method mid-year.</description>
+      <description>FIFO vs AVCO in Odoo: how each affects COGS and margin under IAS 2, automated valuation, landed costs, and why changing method mid-year is a policy change.</description>
       <category>Odoo</category>
     </item>
     <item>
@@ -164,7 +532,7 @@
       <link>https://www.seg-audit.com/en/blog/thirteen-week-cash-flow-forecast/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/thirteen-week-cash-flow-forecast/</guid>
       <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
-      <description>How to build a 13-week cash flow forecast from the ledger with the direct method: receipts, payments, a weekly roll-forward and variance review against actuals.</description>
+      <description>How to build a 13-week cash flow forecast from the ledger: the direct method, a template, realistic receipts, tax timing, the weekly roll and variance review.</description>
       <category>Internal audit</category>
     </item>
     <item>
@@ -172,31 +540,31 @@
       <link>https://www.seg-audit.com/en/blog/virtual-cfo-vs-full-time-cfo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/virtual-cfo-vs-full-time-cfo/</guid>
       <pubDate>Mon, 28 Sep 2026 09:00:00 GMT</pubDate>
-      <description>When a Virtual CFO makes sense and when to hire a full-time CFO: the scope, cadence and deliverables to expect, and the red flags to watch for in either model.</description>
+      <description>Virtual CFO vs full-time CFO: what each does, a side-by-side comparison, a decision rule, what the engagement letter covers, the first 90 days, red flags.</description>
       <category>Internal audit</category>
     </item>
     <item>
-      <title>The phases of an Odoo accounting implementation, and the mistakes that cost the most</title>
+      <title>Odoo accounting implementation steps, and the mistakes that cost the most</title>
       <link>https://www.seg-audit.com/en/blog/odoo-accounting-implementation-steps/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/odoo-accounting-implementation-steps/</guid>
       <pubDate>Sun, 27 Sep 2026 09:00:00 GMT</pubDate>
-      <description>The phases of a sound Odoo accounting implementation, from chart of accounts and taxes to opening balances, parallel run and go-live, and the costly mistakes.</description>
+      <description>The Odoo accounting implementation steps that hold up in audit: scoping, chart of accounts, taxes, access rights, opening balances, parallel run and go-live.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>Bank reconciliation is a control, not a chore</title>
+      <title>Bank reconciliation is a control, not a chore: how to do it properly</title>
       <link>https://www.seg-audit.com/en/blog/bank-reconciliation-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/bank-reconciliation-controls/</guid>
       <pubDate>Sat, 26 Sep 2026 09:00:00 GMT</pubDate>
-      <description>Bank reconciliation as an internal control: how often to reconcile, reconciling items, unexplained differences, Odoo reconciliation models, and who reviews.</description>
+      <description>Bank reconciliation as an internal control: the steps, how often to reconcile, reconciling items, unexplained differences, Odoo reconciliation and review.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>Zakat or corporate income tax in Saudi Arabia: who pays which, and what the ledger must show</title>
+      <title>Zakat vs corporate income tax in Saudi Arabia: who pays which, and what the ledger must show</title>
       <link>https://www.seg-audit.com/en/blog/zakat-vs-corporate-income-tax-saudi/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/zakat-vs-corporate-income-tax-saudi/</guid>
       <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
-      <description>Zakat versus corporate income tax in Saudi Arabia: who pays which based on ownership, what each one measures, and what the ledger must support all year round.</description>
+      <description>Zakat vs corporate income tax in Saudi Arabia: who pays which, the 2.5% and 20% bases, the 120-day deadline, mixed ownership and what the ledger must support.</description>
       <category>Compliance</category>
     </item>
     <item>
@@ -204,7 +572,7 @@
       <link>https://www.seg-audit.com/en/blog/three-way-match-purchase-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/three-way-match-purchase-controls/</guid>
       <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
-      <description>How a three-way match of purchase order, receipt and vendor bill works, how to set tolerances, and how Odoo bill control handles partial deliveries and returns.</description>
+      <description>What a three-way match is, how PO, receipt and vendor bill are compared, how to set tolerances, and how Odoo bill control and 3-way matching work.</description>
       <category>Internal audit</category>
     </item>
     <item>
@@ -212,71 +580,71 @@
       <link>https://www.seg-audit.com/en/blog/segregation-of-duties-odoo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/segregation-of-duties-odoo/</guid>
       <pubDate>Tue, 22 Sep 2026 09:00:00 GMT</pubDate>
-      <description>Segregation of duties explained: the classic conflicting pairs, enforcing them with Odoo access groups and approvals, and compensating controls for small teams.</description>
+      <description>Segregation of duties in Odoo: conflicting duties, a role matrix, access rights, approvals, lock dates, compensating controls for small teams and testing.</description>
       <category>Internal audit</category>
     </item>
     <item>
-      <title>Egypt’s e-receipt system: what changes for retail, and what Odoo POS needs</title>
+      <title>Egypt e-receipt system: what retailers must do and what Odoo POS needs</title>
       <link>https://www.seg-audit.com/en/blog/egypt-e-receipt-b2c/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-e-receipt-b2c/</guid>
       <pubDate>Mon, 21 Sep 2026 09:00:00 GMT</pubDate>
-      <description>What Egypt’s B2C e-receipt system is, how it differs from B2B e-invoicing, and what POS and Odoo setup a retailer needs before the first receipt goes live.</description>
+      <description>What Egypt’s e-receipt system requires from B2C sellers, how it differs from e-invoicing, the Odoo POS setup, daily reconciliation and the go-live steps.</description>
       <category>Compliance</category>
     </item>
     <item>
-      <title>What is internal audit, and what does a mid-sized company actually get from it?</title>
+      <title>What is internal audit? Definition, standards and how an engagement works</title>
       <link>https://www.seg-audit.com/en/blog/what-is-internal-audit/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/what-is-internal-audit/</guid>
       <pubDate>Sun, 20 Sep 2026 09:00:00 GMT</pubDate>
-      <description>What internal audit is, how it differs from external audit, how the IIA frames it, and what a small or mid-sized company should expect to receive from it.</description>
+      <description>What is internal audit? The IIA definition, the 2024 Global Internal Audit Standards, the Three Lines Model, how an engagement runs and what a finding contains.</description>
       <category>Internal audit</category>
     </item>
     <item>
-      <title>Preparing Egypt’s monthly VAT return from Odoo, without the spreadsheet</title>
+      <title>Egypt VAT return from Odoo: a monthly method without the spreadsheet</title>
       <link>https://www.seg-audit.com/en/blog/egypt-vat-return-odoo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-vat-return-odoo/</guid>
       <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
-      <description>How to prepare Egypt’s monthly VAT return from Odoo: tax grid mapping, input versus output tax, reconciling to the general ledger and matching ETA e-invoices.</description>
+      <description>How to prepare the Egypt VAT return from Odoo each month: due date, tax grid mapping, GL reconciliation, matching ETA e-invoices and the mistakes to avoid.</description>
       <category>Compliance</category>
     </item>
     <item>
-      <title>Materiality is a method, not a round number</title>
+      <title>Materiality threshold under ISA 320: a method, not a round number</title>
       <link>https://www.seg-audit.com/en/blog/materiality-isa-320-threshold/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/materiality-isa-320-threshold/</guid>
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>A practical guide to setting an ISA 320 materiality threshold for internal audit and continuous review: the benchmarks, the calibration, and how MFT applies it inside Odoo.</description>
+      <description>How to set a materiality threshold under ISA 320: benchmarks, percentages, performance materiality, the clearly trivial line, and how internal audit applies it.</description>
       <category>Internal audit</category>
     </item>
     <item>
-      <title>ZATCA phase two inside Odoo: what must be right before go-live</title>
+      <title>ZATCA Phase 2 in Odoo: the go-live checklist for e-invoicing integration</title>
       <link>https://www.seg-audit.com/en/blog/zatca-phase-two-odoo-checklist/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/zatca-phase-two-odoo-checklist/</guid>
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>The MFT checklist for ZATCA phase two e-invoicing in Odoo: device onboarding, clearance versus reporting, invoice fields, sandbox testing and the data-residency question.</description>
+      <description>ZATCA Phase 2 e-invoicing in Odoo: who must integrate, clearance versus reporting, journal onboarding, the checks before go-live and the rejections to avoid.</description>
       <category>Compliance</category>
     </item>
     <item>
-      <title>Egyptian e-invoicing in Odoo: seven configuration mistakes that block submissions</title>
+      <title>ETA e-invoice rejected in Odoo? Seven configuration mistakes and how to fix them</title>
       <link>https://www.seg-audit.com/en/blog/egypt-eta-einvoicing-odoo-mistakes/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/egypt-eta-einvoicing-odoo-mistakes/</guid>
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>The seven Odoo configuration errors MFT sees most often behind Egyptian Tax Authority e-invoice rejections, and how to fix each one at the source.</description>
+      <description>Why the Egyptian Tax Authority rejects e-invoices from Odoo: seven master-data mistakes, the credit note rules, a setup procedure and a monthly reconciliation.</description>
       <category>Compliance</category>
     </item>
     <item>
-      <title>The eleven months your annual audit does not see</title>
+      <title>Continuous auditing: the eleven months your annual audit does not see</title>
       <link>https://www.seg-audit.com/en/blog/continuous-audit-eleven-months/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/continuous-audit-eleven-months/</guid>
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>Why annual sampling leaves most of the year uncovered, what continuous internal audit finds in practice (duplicate payments, near-duplicate vendors, cut-off), and how it complements the external audit.</description>
+      <description>Continuous auditing: what it finds that annual audits miss (duplicate payments, cut-off, approvals), how to set it up and how it fits the external audit.</description>
       <category>Internal audit</category>
     </item>
     <item>
-      <title>Agents draft. People approve. Why we built it that way.</title>
+      <title>Agents draft, people approve: human approval controls for AI in accounting</title>
       <link>https://www.seg-audit.com/en/blog/agents-draft-people-approve/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/agents-draft-people-approve/</guid>
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>How MFT Intelligence executes after approval: agents draft correcting entries and adjustments, named registered approvers sign them by materiality tier, and corrections are reversals, never deletions.</description>
+      <description>Human approval controls for AI in accounting: why AI agents should only draft entries, how materiality-tiered approval works, and what to ask any AI tool.</description>
       <category>MFT Intelligence</category>
     </item>
   </channel>
