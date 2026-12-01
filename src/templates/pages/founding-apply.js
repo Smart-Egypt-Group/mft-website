@@ -3,7 +3,7 @@
 // docs/api/founding-applications.md. Applications close at site.config → founding.closesAt, or at the
 // platform's own deadline (founding.api.seats, read by main.js). Past it main.js hides the form and
 // shows the "applications closed" card; with the offer switched off it shows the "paused" card.
-const { t, esc, plain, url, seats, closeHtml, windowPanel, signupUrl } = require('../html');
+const { t, esc, plain, url, seats, closeHtml, windowPanel, signupUrl, closedAtBuild } = require('../html');
 const { seeAlso } = require('./services');
 
 module.exports = function foundingApply(ctx) {
@@ -42,7 +42,7 @@ module.exports = function foundingApply(ctx) {
       <nav class="breadcrumb breadcrumb-light" aria-label="Breadcrumb"><ol><li><a href="${url(ctx, '')}">${t(ctx.c.ui.breadcrumbHome)}</a></li><li><a href="${url(ctx, 'founding-members/')}">${t(P.page.eyebrow)}</a></li><li aria-current="page">${t(A.eyebrow)}</li></ol></nav>
       <p class="eyebrow">${t(A.eyebrow)}</p>
       <h1 id="ap-title">${t(A.headline)}</h1>
-      <p class="lead">${t(A.intro)}</p>
+      <p class="lead">${s(A.intro)}</p>
     </div>
     ${windowPanel(ctx, ' apply-counter')}
   </div>
@@ -128,6 +128,6 @@ ${seeAlso(ctx, [
     bodyClass: 'page-founding page-apply',
     motion: false,
     scripts: ['apply.js'],
-    ogImage: { url: `/assets/img/launch/founding-og-${ctx.lang}.jpg`, width: 1200, height: 630, alt: plain(seats(ctx, A.title)) }
+    ...(closedAtBuild(ctx) ? {} : { ogImage: { url: `/assets/img/launch/founding-og-${ctx.lang}.jpg`, width: 1200, height: 630, alt: plain(seats(ctx, A.title)) } })
   };
 };

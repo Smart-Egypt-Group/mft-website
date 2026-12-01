@@ -829,16 +829,16 @@ module.exports = {
     // Approved direction (CEO, 7 Nov 2026): the founder-price window closes at site.config → founding.closesAt
     // ({closeDay} {closeMonth}), and membership is by application and selection. Never here: a seat number,
     // «for life» (said in the acceptance letter only), or any discount figure or price (pricing not approved).
-    title: 'Standard Enterprise Governance (SEG) Founding Members | By application and selection. The founder-price window closes {closeDay} {closeMonth}',
-    description: 'The Standard Enterprise Governance (SEG) Founding Members programme: membership is by application and selection, and not every application is accepted. The founder-price window closes {closeDay} {closeMonth}. Start with a free check of your company’s trial balance at app.seg-audit.com.',
-    ogAlt: 'Founding Members: by application and selection. The founder-price window closes {closeDay} {closeMonth}',
+    title: 'Standard Enterprise Governance (SEG) Founding Members | Applications closed on {closeDay} {closeMonth}',
+    description: 'The Standard Enterprise Governance (SEG) Founding Members programme: membership was by application and selection, and the founder-price window closed on {closeDay} {closeMonth}. The platform stays open: start with a free check of your company’s trial balance at app.seg-audit.com.',
+    ogAlt: 'Founding Members: applications closed on {closeDay} {closeMonth}',
     bar: 'SEG Founding Members: the founder-price window closes {closeDay} {closeMonth}, by application and selection. Learn more',
     page: { eyebrow: 'Founding Members' },
     // Shown on the old founding-members/ URLs once the offer is off (site.config → founding.enabled).
     ended: { title: 'The Founding Members offer has ended', body: 'Applications to the SEG Founding Members programme are closed.', link: 'Go to the home page' },
     hero: {
-      headline: 'SEG {accent}Founding Members{/accent}: by application and selection. The founder-price window closes {closeDay} {closeMonth}',
-      subhead: 'We are opening SEG, the governance platform from MFT, with its continuous audit product SEG Audit, to selected companies as Founding Members. Membership is by application: the MFT team reviews every one by hand, and not every application is accepted. Accepted companies get the founder price, set out in the acceptance letter. The founder-price window closes {closeDay} {closeMonth}.',
+      headline: 'SEG {accent}Founding Members{/accent}: the founder-price window closed on {closeDay} {closeMonth}',
+      subhead: 'We opened SEG, the governance platform from MFT, with its continuous audit product SEG Audit, to selected companies as Founding Members. Membership was by application: the MFT team reviewed every one by hand, and accepted companies receive the founder price in their acceptance letter. Applications closed on {closeDay} {closeMonth}. The platform stays open for sign-up, without the founder price.',
       cta: 'Apply now',
       secondary: 'How to join',
       assurance: ['Read-only access to your system', 'Evidence behind every finding', 'Reports in Arabic and English'],
@@ -851,8 +851,8 @@ module.exports = {
       more: 'Programme details'
     },
     final: {
-      title: 'The founder-price window closes {closeDay} {closeMonth}.',
-      body: 'Start with a free trial-balance check, and apply before the window closes. Not every application is accepted.'
+      title: 'The founder-price window closed on {closeDay} {closeMonth}.',
+      body: 'The platform stays open for sign-up, without the founder price. Start with a free check of your company’s trial balance.'
     },
     // The lead magnet (CEO, 3 Nov 2026): trial-balance indicators only, not a full audit report.
     check: {
@@ -875,7 +875,7 @@ module.exports = {
       items: [
         { title: 'Onboarding with the MFT team', body: 'We connect your system read-only and walk through your first trial-balance check with you in one session, not a manual you read alone.' },
         { title: 'A direct line to the product team', body: 'Your feedback goes straight to the people building the platform, and you have a say in what we build next.' },
-        { title: 'The founder price', body: 'A price for Founding Members only, offered to accepted applicants and set out with its terms in the acceptance letter. Not offered to applications that arrive after the window closes on {closeDay} {closeMonth}.' },
+        { title: 'The founder price', body: 'A price for Founding Members only, offered to accepted applicants and set out with its terms in the acceptance letter. Not offered to applications that arrived after the window closed on {closeDay} {closeMonth}.' },
         { title: 'The Founding Member title', body: 'Your company listed among the Founding Members, only with your written consent.' }
       ]
     },
@@ -883,14 +883,14 @@ module.exports = {
       eyebrow: 'How to join',
       title: 'Three steps to the risk points in your trial balance, in minutes.',
       steps: [
-        { title: 'Sign up', body: 'Create your company account at app.seg-audit.com and start the free check. To join the Founding Members, apply through the application form before {closeDay} {closeMonth}: the MFT team reviews each one by hand, and not every application is accepted.' },
+        { title: 'Sign up', body: 'Create your company account at app.seg-audit.com and start the free check. Founding Member applications closed on {closeDay} {closeMonth}; the free check stays open to every company.' },
         { title: 'Upload your trial balance', body: 'Upload the trial balance of your last closed month, or connect Odoo read-only.' },
         { title: 'Get your trial-balance check', body: 'From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report.' }
       ]
     },
     faq: [
       { q: 'Is every application accepted?', a: 'No. Every Founding Member works directly with the MFT team on setup and follow-up, so the team reviews each application by hand and selects the companies it can serve well in the first phase.' },
-      { q: 'What happens after {closeDay} {closeMonth}?', a: 'The founder-price window closes. The platform stays open for sign-up, without the founder price.' },
+      { q: 'Can we still apply after {closeDay} {closeMonth}?', a: 'No. The founder-price window closed on {closeDay} {closeMonth}. The platform stays open for sign-up, without the founder price.' },
       { q: 'What is the “founder price”?', a: 'A price for Founding Members only, offered to accepted applicants. Its value and terms reach you in writing in the acceptance letter.' },
       { q: 'Can the platform change my data?', a: 'No. It reads only. The Odoo connection is read-only and the platform writes nothing to your system.' },
       { q: 'We are not on Odoo. Can we join?', a: 'Yes. Send your last closed month as a trial balance or spreadsheet and we work from that with you.' }
@@ -898,11 +898,11 @@ module.exports = {
     // Founding membership application (page founding-members/apply/). Option values are the contract's
     // exactly (seg-audit docs/api/founding-applications.md); only the labels change.
     apply: {
-      title: 'Apply for Founding membership | Standard Enterprise Governance (SEG)',
-      description: 'Apply to join the Standard Enterprise Governance (SEG) Founding Members from MFT: by application and selection, every application reviewed by hand by the MFT team. The founder-price window closes {closeDay} {closeMonth}.',
+      title: 'Founding membership applications closed | Standard Enterprise Governance (SEG)',
+      description: 'Apply to join the Standard Enterprise Governance (SEG) Founding Members from MFT: by application and selection, applications closed on {closeDay} {closeMonth}. The platform stays open for sign-up, without the founder price.',
       eyebrow: 'Founding membership application',
-      headline: 'Apply to join the {accent}Founding Members{/accent}',
-      intro: 'Two minutes of your time. The MFT team reviews every application by hand, and not every one is accepted. If yours is, you receive the acceptance letter with the founder price, then sign up on the platform with the same e-mail you applied with. Acceptance stays valid for 14 days; if you have not signed up and connected Odoo by then, it lapses.',
+      headline: '{accent}Founding Members{/accent} applications are closed',
+      intro: 'Applications closed on {closeDay} {closeMonth}. If you applied before then, the MFT team reviews your application by hand; if it is accepted, you receive the acceptance letter with the founder price, then sign up on the platform with the same e-mail you applied with. Acceptance stays valid for 14 days; if you have not signed up and connected Odoo by then, it lapses.',
       // off: the platform switched the offer off. closed: past the deadline (or a 410 from the platform).
       state: {
         off: 'Founding membership applications are paused for now. Get in touch and we will tell you if they reopen.',

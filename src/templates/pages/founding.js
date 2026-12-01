@@ -5,7 +5,7 @@
 // panel says "applications closed on <date>" and the apply CTAs hide.
 // "Apply" CTAs go to the application form (founding-members/apply/); the free check goes
 // to the app sign-up with a UTM tag per placement.
-const { t, esc, plain, url, seats, closeHtml, fm, fmh, windowPanel, signupUrl } = require('../html');
+const { t, esc, plain, url, seats, closeHtml, fm, fmh, windowPanel, signupUrl, closedAtBuild } = require('../html');
 const { faqBlock, faqSchema, seeAlso } = require('./services');
 
 module.exports = function founding(ctx) {
@@ -86,7 +86,8 @@ ${seeAlso(ctx, [
     description: fm(ctx, 'description'),
     body,
     bodyClass: 'page-founding',
-    ogImage: { url: `/assets/img/launch/founding-og-${ctx.lang}.jpg`, width: 1200, height: 630, alt: plain(fm(ctx, 'ogAlt')) },
+    // The launch card says "apply" and "closes": once closed, the site's default og image is used instead.
+    ...(closedAtBuild(ctx) ? {} : { ogImage: { url: `/assets/img/launch/founding-og-${ctx.lang}.jpg`, width: 1200, height: 630, alt: plain(fm(ctx, 'ogAlt')) } }),
     jsonld: [faqSchema(P.faq.map((f) => ({ q: seats(ctx, f.q), a: seats(ctx, f.a) })))].filter(Boolean)
   };
 };

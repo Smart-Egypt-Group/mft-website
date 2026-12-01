@@ -147,7 +147,8 @@ console.log('\nContent:');
 // Every content source: base files, blog batches and the one-file-per-article series in ai-articles/.
 const CONTENT_FILES = ['en', 'ar', 'blog.en', 'blog.ar']
   .concat(fs.readdirSync(path.join(ROOT, 'src/content')).filter((f) => /^blog-posts-.*\.js$/.test(f)).map((f) => f.replace(/\.js$/, '')))
-  .concat(fs.existsSync(path.join(ROOT, 'src/content/ai-articles')) ? fs.readdirSync(path.join(ROOT, 'src/content/ai-articles')).filter((f) => f.endsWith('.js')).map((f) => `ai-articles/${f.replace(/\.js$/, '')}`) : []);
+  .concat(fs.existsSync(path.join(ROOT, 'src/content/ai-articles')) ? fs.readdirSync(path.join(ROOT, 'src/content/ai-articles')).filter((f) => f.endsWith('.js')).map((f) => `ai-articles/${f.replace(/\.js$/, '')}`) : [])
+  .concat(fs.existsSync(path.join(ROOT, 'src/content/articles')) ? fs.readdirSync(path.join(ROOT, 'src/content/articles')).filter((f) => f.endsWith('.js')).map((f) => `articles/${f.replace(/\.js$/, '')}`) : []);
 let todo = 0;
 for (const lang of CONTENT_FILES) {
   const src = fs.readFileSync(path.join(ROOT, `src/content/${lang}.js`), 'utf8');
