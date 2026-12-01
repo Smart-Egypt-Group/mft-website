@@ -6,8 +6,17 @@ module.exports = { ar: {
   reviewer: 'practice',
   date: '2026-11-07',
   title: 'تقرير حدود الفترة: القطع ({lat}Cut-off{/lat}) والأحداث اللاحقة في 6 فحوص',
+  metaTitle: 'اختبار القطع والأحداث اللاحقة في {lat}Odoo{/lat}: 6 فحوص',
   dek: 'أسهل طريقة تغيّر بيها ربح الشهر إنك تنقل قيد يوم واحد بس.',
   description: 'تقرير حدود الفترة في SEG بيفحص القطع والأحداث اللاحقة في Odoo: قيود بتاريخ رجعي بعد الإقفال، وفواتير قبل التسليم، وإشعارات دائنة بعد نهاية الفترة.',
+  keywords: [
+    'اختبار القطع',
+    'الأحداث اللاحقة لتاريخ القوائم المالية',
+    'قيود بتاريخ رجعي',
+    'إشعارات دائنة بعد نهاية السنة',
+    'الإيراد في الفترة الصح'
+  ],
+  about: ['{lat}Odoo{/lat}', 'القطع ({lat}Cut-off{/lat})', 'الأحداث اللاحقة', 'إقفال الفترة', 'الاعتراف بالإيراد'],
   answer: 'تقرير حدود الفترة بيبص على آخر أيام الفترة وأول 90 يوم بعدها في {lat}Odoo{/lat}، ويسأل: كل إيراد ومصروف اتسجّل في فترته الصح؟ وهل حصل بعد نهاية الفترة حاجة بتعدّل أرقامها؟',
   takeaways: [
     'القيد اليدوي اللي اتعمل بعد نهاية الفترة بتاريخ جواها بيظهر بشدة عالية.',
@@ -43,5 +52,75 @@ module.exports = { ar: {
     { h2: 'الخطوة العملية (نفّذها النهاردة)' },
     { p: 'في {lat}Odoo{/lat} افتح القيود اليومية، وفلتر على تاريخ قيد جوه الشهر اللي فات، وتاريخ إنشاء بعد آخر يوم فيه. صدّر النتيجة لإكسل وابعد الفواتير والمدفوعات. اللي فاضل قيود تسوية، اكتب جنب كل واحد مستنده ومين اعتمده. عشرين دقيقة.' },
     { p: 'التقرير ده واحد من 22 تقرير في {lat}SEG{/lat}، بيقرا {lat}Odoo{/lat} بصلاحية قراءة بس، ولكل ملاحظة دليلها. وتقدر تبدأ من النهاردة بـ[[https://app.seg-audit.com/ar/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-period-cut-off|فحص مجاني لميزان شركتك]].' }
+  ],
+  faq: [
+    { q: 'يعني إيه القطع ({lat}Cut-off{/lat})؟', a: 'إن كل إيراد ومصروف يتسجّل في فترته الصح. القطع الغلط مش بيغيّر إجمالي السنين، بس بيغيّر ربح الفترة اللي بتتقرا وبتتحاسب عليها، زي المكافآت وحدود القروض والإقرارات الضريبية.' },
+    { q: 'هل كل قيد يدوي بعد نهاية الفترة غلط؟', a: 'لأ. قيود التسوية طبيعية، بس ده بالظبط المكان اللي النتيجة بتتنقل فيه بين فترتين، فشدّته «عالي» ومحتاج مستند وسبب مكتوب. الفواتير والمدفوعات وقيد الإقفال السنوي مستبعدين، لأن طبيعتهم كده.' },
+    { q: 'التقرير بيبص على أد إيه بعد نهاية الفترة؟', a: 'نافذة الأحداث اللاحقة 90 يوم بعد نهاية الفترة. ولو النافذة لسه مخلصتش وقت التشغيل، التقرير بيقول إن التغطية ناقصة بدل ما يعرضها سليمة.' },
+    { q: 'إزاي التقرير بيعرف إن الفاتورة اتعملت قبل التسليم؟', a: 'بيقارن الفاتورة بحركة التسليم من المخزون. فاتورة عميل جوه الفترة وبضاعتها كلها خرجت بعد نهايتها شدّتها «عالي». ولو ربط الفاتورة بالتسليم مش متاح على نظامك، الفحص بيقول إنه ما اتعملش.' }
   ]
+},
+en: {
+  slug: 'academy-period-cut-off',
+  topic: 'audit',
+  author: 'ahmed',
+  reviewer: 'practice',
+  date: '2026-11-07',
+  title: 'The period boundary report: cut-off and subsequent events in 6 tests',
+  metaTitle: 'Cut-off Testing and Subsequent Events in Odoo: 6 Tests',
+  dek: 'The easiest way to change a month’s profit is to move a single entry by a single day.',
+  description: 'SEG’s period boundary report tests cut-off and subsequent events in Odoo: back-dated entries, invoices before delivery and credit notes after period-end.',
+  keywords: [
+    'cut-off testing',
+    'subsequent events review',
+    'revenue cut-off audit',
+    'back-dated journal entries',
+    'credit notes after year-end'
+  ],
+  about: ['Odoo', 'Cut-off', 'Subsequent events', 'Period-end close', 'Revenue recognition'],
+  answer: 'The period boundary report looks at the last days of the period and the first 90 days after it in Odoo. It asks two questions: was every revenue and expense recorded in the right period, and did anything happen after period-end that adjusts its figures? It flags back-dated manual entries, invoices out of step with deliveries, period-end spikes, later credit notes and subsequent manual entries.',
+  takeaways: [
+    'A manual entry made after period-end but dated inside the period is rated high.',
+    'The invoice is compared with the actual delivery date from inventory.',
+    'The subsequent events window is 90 days, and if it has not ended yet the report says so.',
+    'A flag is a question worth testing, not an accusation.'
+  ],
+  body: [
+    { p: 'The easiest way to change a month’s profit is to move a single entry by a single day.' },
+    { p: 'The period boundary report (cut-off and subsequent events) in Standard Enterprise Governance (SEG), from MFT, combines two sides of the same question. Cut-off means everything sits in its correct period; subsequent events means what happened after period-end that affects it. These are the six things it tests first.' },
+    { h2: 'What does the cut-off and subsequent events report flag?' },
+    { h3: '1. Manual entries made after period-end but dated inside it' },
+    { p: 'An entry recorded in the system after the last day of the period, with an accounting date inside the period, is rated high. This is not wrong in itself, since adjusting entries are normal, but it is exactly where results move between two periods. Invoices, payments and the annual closing entry are excluded, because that is their nature.' },
+    { p: 'The question: does each of these entries have a document and a written reason?' },
+    { h3: '2. An invoice dated inside the period, recorded after it' },
+    { p: 'The second side: an invoice dated inside the period whose entry was recorded with a date after period-end. Severity is high, and it suggests the period is missing something. A sales or purchase invoice recorded late leaves the period short of activity; a late credit note leaves it overstated.' },
+    { p: 'The question: are there expenses or purchases from this month still waiting to be recorded next month?' },
+    { h3: '3. Invoice before delivery, or delivery before invoice' },
+    { p: 'The report compares the invoice with the delivery movement from inventory. A customer invoice inside the period whose goods all left after period-end is rated high, because it may pull next period’s revenue into this one. The reverse also counts: goods delivered inside the period, invoiced after it, with no earlier invoice, is high as well.' },
+    { p: 'The question: when was this revenue actually earned, on the invoice date or the delivery date?' },
+    { h3: '4. Activity bunched into the last 3 days' },
+    { p: 'The report computes the average debit activity over the last 3 days of the period and compares it with the daily average for the whole period. If the end of the period runs at more than 3 times the average, severity is medium.' },
+    { p: 'The question: is this rush real work, or an attempt to reach a number?' },
+    { h3: '5. Credit notes after the period that reverse its invoices' },
+    { p: 'Within a 90-day window after period-end, the report looks for customer or supplier credit notes linked to an original invoice dated inside the period. Severity is high, because they adjust the period itself. A credit note not linked to an original invoice is counted separately for manual review.' },
+    { p: 'The question: has any of the revenue you approved come back a month later?' },
+    { h3: '6. Manual entries in the subsequent period' },
+    { p: 'Manual entries made in the 90 days after period-end are rated medium. This is where adjusting events get recorded, so they are reviewed one by one. If the window has not ended when the report runs, it states that coverage is incomplete instead of presenting it as clean.' },
+    { p: 'The question: did anything happen after the close that should have been reflected in its figures?' },
+    { h2: 'Why cut-off matters' },
+    { p: 'Wrong cut-off does not change the total across the years, but it changes the profit of the period that is read and acted on: bonuses, loan covenants and tax returns. It is among the first things an external auditor tests, and it sits at the centre of the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]] and of [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]].' },
+    { quote: 'Cut-off errors do not change the total. They change which period gets the credit.' },
+    { h2: 'How to read the report' },
+    { p: 'Each finding carries its severity and its evidence: the entry, invoice and delivery numbers read. Start with high. If the link between invoice and delivery is not available on your system, the check says it was not performed. And a flag is a question worth testing, not an accusation.' },
+    { h2: 'The practical step (do it today)' },
+    { p: 'In Odoo, open Journal Entries and filter on an entry date inside last month and a creation date after its last day. Export the result to a spreadsheet and remove invoices and payments. What remains are adjusting entries: next to each one, note its supporting document and who approved it. Twenty minutes. The same filter is worth adding to your [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]].' },
+    { p: 'This report is one of the 22 reports in SEG. It reads Odoo with read-only access, and every finding carries its evidence. You can start today with a [[https://app.seg-audit.com/en/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-period-cut-off|free check of your company’s trial balance]].' }
+  ],
+  faq: [
+    { q: 'What does cut-off mean in accounting?', a: 'Cut-off means every revenue and expense is recorded in its correct period. Wrong cut-off does not change the total across years, but it changes the profit of the period that drives bonuses, loan covenants and tax returns.' },
+    { q: 'Is every manual entry after period-end an error?', a: 'No. Adjusting entries are normal, but they are exactly where results move between periods, so they are rated high and need a document and a written reason. Invoices, payments and the annual closing entry are excluded.' },
+    { q: 'How far after period-end does the report look?', a: 'The subsequent events window is 90 days after period-end. If that window has not ended when the report runs, it states that coverage is incomplete instead of presenting it as clean.' },
+    { q: 'How does the report detect an invoice issued before delivery?', a: 'It compares the invoice with the delivery movement from inventory. A customer invoice inside the period whose goods all left after period-end is rated high, and if the invoice to delivery link is not available, the check says it was not performed.' }
+  ],
+  imageHook: ['Move one entry by one day', 'And the whole month’s profit changes']
 } };

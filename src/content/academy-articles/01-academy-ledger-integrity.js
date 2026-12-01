@@ -6,8 +6,17 @@ module.exports = { ar: {
   reviewer: 'practice',
   date: '2026-11-01',
   title: 'تقرير سلامة الدفتر والقيود اليومية: 6 علامات تقراها قبل الإقفال',
+  metaTitle: 'فحص القيود اليومية في {lat}Odoo{/lat}: 6 علامات قبل الإقفال',
   dek: 'الميزان ممكن يطلع متوازن، والدفتر اللي تحته فيه حاجات محدش شافها.',
   description: 'تقرير سلامة الدفتر والقيود اليومية في SEG بيفحص القيود غير المتوازنة والأرقام الناقصة والقيود اليدوية والترحيل بعد الإقفال في Odoo، ولكل ملاحظة دليلها.',
+  keywords: [
+    'فحص القيود اليومية',
+    'مراجعة القيود اليدوية',
+    'قيود بعد الإقفال',
+    'أرقام قيود ناقصة في أودو',
+    'سلامة دفتر الأستاذ العام'
+  ],
+  about: ['{lat}Odoo{/lat}', 'دفتر الأستاذ العام', 'القيود اليومية', 'إقفال الفترة', 'المراجعة الداخلية'],
   answer: 'تقرير سلامة الدفتر والقيود اليومية بيقرا القيود المرحّلة في الفترة من {lat}Odoo{/lat} ويسأل: الأرقام دي دخلت الدفتر إزاي؟ بيطلّعلك القيود غير المتوازنة، والأرقام المكررة أو الناقصة، والقيود اليدوية الحساسة، واللي اتدخل بعد الإقفال، كل واحدة بشدّتها ودليلها.',
   takeaways: [
     'القيد غير المتوازن ملاحظة «حرجة»، والتقرير بيتتبّعه لحد القيد نفسه.',
@@ -43,5 +52,75 @@ module.exports = { ar: {
     { h2: 'الخطوة العملية (نفّذها النهاردة)' },
     { p: 'في {lat}Odoo{/lat} افتح القيود اليومية، وفلتر على دفتر القيود المتنوعة ({lat}Miscellaneous{/lat}) للشهر اللي فات، وضيف عمود تاريخ الإنشاء جنب تاريخ القيد. اعمل تجميع حسب «أنشأه» ({lat}Created by{/lat}). في 20 دقيقة هتعرف: مين بيعمل قيود يدوية، وكام قيد اتدخل بعد آخر الشهر، وهل في قيود على العملاء أو البنك من غير مستند. كل قيد مش لاقي سببه، اكتبه في ورقة وراجعه.' },
     { p: 'التقرير ده واحد من 22 تقرير في {lat}SEG{/lat}، بيقرا {lat}Odoo{/lat} بصلاحية قراءة بس، ولكل ملاحظة دليلها. وتقدر تبدأ من النهاردة بـ[[https://app.seg-audit.com/ar/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-ledger-integrity|فحص مجاني لميزان شركتك]].' }
+  ],
+  faq: [
+    { q: 'لو الميزان متوازن، ليه أفحص القيود اليومية؟', a: 'لأن الميزان بيقولك إن الإجماليات متساوية، مش إن كل قيد دخل الدفتر من طريقه الصح. قيد يدوي على العملاء، أو قيد اتدخل بعد الإقفال، أو رقم ناقص من التسلسل، كلهم ممكن يعيشوا جوه ميزان متوازن.' },
+    { q: 'إمتى التقرير يعتبر القيد «بعد الإقفال»؟', a: 'لما يكون تاريخه في شهر واتدخل على السيستم بعد آخر الشهر ده بأكتر من 5 أيام، وساعتها الشدة «عالي». ولو اتدخل بتاريخ رجعي أقدم من يوم إدخاله بأكتر من 5 أيام جوه نفس الشهر، بيظهر «متوسط».' },
+    { q: 'كل قيد يدوي يبقى غلط؟', a: 'لأ. القيد اليدوي أداة طبيعية للتسويات، والتقرير بيعتبره سؤال يستاهل فحص مش اتهام. اللي بيخلّيه ملاحظة إنه يكون على العملاء أو الموردين أو النقدية أو الإيراد، أو إن محدش لمسه غير اللي عمله، أو إن نسبة القيود اليدوية عدّت 20% من قيود الفترة.' },
+    { q: 'هل التقرير بيعدّل أي حاجة في {lat}Odoo{/lat}؟', a: 'لأ. {lat}SEG{/lat} بيقرا {lat}Odoo{/lat} بصلاحية قراءة بس، والتقرير بيعرض كل ملاحظة بشدّتها ودليلها: أرقام القيود اللي اتقرت فعلًا. التصحيح قرار فريقك جوه {lat}Odoo{/lat}.' }
   ]
+},
+en: {
+  slug: 'academy-ledger-integrity',
+  topic: 'audit',
+  author: 'ahmed',
+  reviewer: 'practice',
+  date: '2026-11-01',
+  title: 'The ledger and journal integrity report: 6 signs to read before you close',
+  metaTitle: 'Journal Entry Testing in Odoo: 6 Signs Before Close',
+  dek: 'A trial balance can balance perfectly while the ledger underneath holds entries nobody has looked at.',
+  description: 'SEG’s ledger integrity report tests Odoo for unbalanced entries, missing or duplicate numbers, manual entries and posting after the close, with evidence.',
+  keywords: [
+    'journal entry testing',
+    'manual journal entries audit',
+    'posting after period close',
+    'journal entry sequence gaps in Odoo',
+    'general ledger integrity checks'
+  ],
+  about: ['Odoo', 'General ledger', 'Journal entries', 'Period-end close', 'Internal audit'],
+  answer: 'The ledger and journal integrity report reads every journal entry posted in the period in Odoo and asks how each figure reached the ledger. It flags unbalanced entries, duplicate or missing entry numbers, posted entries later cancelled or reset to draft, sensitive manual entries and entries made after the month was closed, each with a severity and the entry numbers as evidence.',
+  takeaways: [
+    'An unbalanced entry is a critical finding, and the report traces it down to the entry itself.',
+    'A gap in the numbering counts only if the number exists nowhere: not as a draft, not cancelled, not in another period.',
+    'An entry recorded more than 5 days after month-end changes the figures of a month already closed.',
+    'A flag is a question worth testing, not an accusation.'
+  ],
+  body: [
+    { p: 'A trial balance can balance perfectly while the ledger underneath holds entries nobody has looked at.' },
+    { p: 'The ledger and journal integrity report in Standard Enterprise Governance (SEG), from MFT, reads the journal entries posted in the period in Odoo from three angles: general ledger integrity, journal entries and the close, and tax differences between the invoice and its entry. It does not recompute your trial balance. It asks a different question: how did these figures get into the ledger? These are the six things it tests first.' },
+    { h2: 'What does the ledger and journal integrity report flag?' },
+    { h3: '1. Unbalanced entries' },
+    { p: 'In a posted entry, debits must equal credits. The report checks each month in the period, and where a month does not balance it works through the entries inside it until it reaches the entry carrying the difference. Severity is critical, because the ledger should not allow this at all; when it appears, data has entered by an unusual route.' },
+    { p: 'The question: how did this entry reach the ledger, and who entered it?' },
+    { h3: '2. Duplicate or missing entry numbers' },
+    { p: 'An entry number identifies one document. The same number used twice within one company is rated high. For a gap in the sequence, the report searches for the missing number by name across every status and date, and counts it as missing only if it exists nowhere. That gap is rated medium.' },
+    { p: 'The question: was the missing number deleted, and by whom?' },
+    { h3: '3. Posted entries later cancelled or reset to draft' },
+    { p: 'A posted entry that was later cancelled appears as high; one reset to draft after posting appears as medium. Either can be a legitimate correction, but both change a figure that someone had already relied on.' },
+    { p: 'The question: does every entry reset to draft have a written reason and an approver?' },
+    { h3: '4. Manual entries on receivables, payables and cash' },
+    { p: 'In Odoo these accounts should move through an invoice, a bill or a payment. A manual entry on them is rated high, as is a manual entry on revenue accounts. The reason is that a manual entry here bypasses the whole cycle: no sales order, no invoice, no matching. Who is allowed to post such entries is a question of [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]].' },
+    { p: 'The question: why was this entry made by hand instead of flowing from its source document?' },
+    { h3: '5. Entries made after the month was closed' },
+    { p: 'If an entry is dated in one month and was recorded in the system more than 5 days after that month ended, the report treats it as posting after close and rates it high. If it was back-dated by more than 5 days within the same month, it appears as medium.' },
+    { p: 'The question: are the figures you approved last month still the same figures?' },
+    { h3: '6. Manual entries nobody touched except their author' },
+    { p: 'A manual entry whose last editor is the person who created it leaves no trace in the system of anyone else having seen it. Severity is medium, because this is a proxy for approval, not proof. Alongside it, the report measures manual entries as a share of all entries in the period: above 20%, it is rated high.' },
+    { p: 'The question: who apart from me saw this entry before it was posted?' },
+    { h2: 'Why journal entry integrity matters' },
+    { p: 'Every financial statement comes out of this ledger. A duplicated entry, or one slipped in after the close, changes profit or balances without anyone noticing, and manual entries and post-close entries are among the first things an external auditor asks about. The [[blog/internal-audit-vs-external-audit/|difference between internal and external audit]] matters less here than the fact that both will start with the same journal.' },
+    { quote: 'The trial balance tells you the totals agree. The ledger tells you how they got there.' },
+    { h2: 'How to read the report' },
+    { p: 'Each finding comes with its severity and its evidence: the entry numbers actually read. Start with critical, then high. If a check could not run because the data is not available on your system, the report says so plainly and does not present it as clean. And remember that a flag is a question worth testing, not an accusation: an entry after the close may be a legitimate adjustment with its own support.' },
+    { h2: 'The practical step (do it today)' },
+    { p: 'In Odoo, open Journal Entries, filter on the Miscellaneous journal for last month, and add the creation date column next to the entry date. Group by Created by. In 20 minutes you will know who makes manual entries, how many entries were recorded after month-end, and whether any entries hit customers or the bank without a source document. Write down every entry you cannot explain and follow it up. The same review belongs in your [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]].' },
+    { p: 'This report is one of the 22 reports in SEG. It reads Odoo with read-only access, and every finding carries its evidence. You can start today with a [[https://app.seg-audit.com/en/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-ledger-integrity|free check of your company’s trial balance]].' }
+  ],
+  faq: [
+    { q: 'If the trial balance balances, why test journal entries?', a: 'A balanced trial balance shows that the totals agree, not that every entry reached the ledger by the proper route. A manual entry on receivables, an entry posted after the close or a gap in the numbering can all sit inside a balanced trial balance.' },
+    { q: 'When does the report treat an entry as posted after the close?', a: 'When the entry is dated in one month and was recorded in the system more than 5 days after that month ended; that is rated high. An entry back-dated by more than 5 days within the same month is rated medium.' },
+    { q: 'Is every manual journal entry a problem?', a: 'No. Manual entries are a normal tool for adjustments, and the report treats them as questions to test, not accusations. They become findings when they hit receivables, payables, cash or revenue, when nobody but the author touched them, or when manual entries exceed 20% of the period’s entries.' },
+    { q: 'Does the report change anything in Odoo?', a: 'No. SEG reads Odoo with read-only access. The report lists each finding with its severity and the entry numbers read as evidence, and any correction is a decision your team makes in Odoo.' }
+  ],
+  imageHook: ['The trial balance balances', 'But no one has read the ledger beneath']
 } };

@@ -6,8 +6,17 @@ module.exports = { ar: {
   reviewer: 'practice',
   date: '2026-11-02',
   title: 'تقرير التسوية البنكية والبنود المفتوحة: 6 حاجات بتستخبى في البنك',
+  metaTitle: 'التسوية البنكية في {lat}Odoo{/lat}: 6 حاجات بتستخبى في البنك',
   dek: 'التسوية البنكية «خلصانة» على الشاشة، بس الدفاتر ممكن تكون بتقول حاجة تانية.',
   description: 'تقرير التسوية البنكية والبنود المفتوحة في SEG بيفحص الأرصدة السالبة والبنود القديمة والمسودات والسطور المكررة في كشوف البنك على Odoo، ولكل ملاحظة دليلها.',
+  keywords: [
+    'التسوية البنكية في أودو',
+    'مراجعة التسوية البنكية',
+    'بنود معلقة في التسوية البنكية',
+    'رصيد الخزينة بالسالب',
+    'كشف البنك مش مطابق للدفاتر'
+  ],
+  about: ['{lat}Odoo{/lat}', 'التسوية البنكية', 'كشف الحساب البنكي', 'النقدية والخزينة', 'المراجعة الداخلية'],
   answer: 'تقرير التسوية البنكية والبنود المفتوحة بيقرا حسابات البنك والخزينة وكشوف البنك المسجّلة في {lat}Odoo{/lat}، ويطلّعلك اللي مش متسوّي، واللي قديم، واللي متسجّل مرتين، واللي اتعمل يدوي. هو مش بيقرا كشف البنك الخارجي نفسه، وبيقول كده في أول التقرير.',
   takeaways: [
     'الحكم على رصيد آخر المدة، مش على صافي حركة الشهر.',
@@ -43,5 +52,75 @@ module.exports = { ar: {
     { h2: 'الخطوة العملية (نفّذها النهاردة)' },
     { p: 'افتح دفتر البنك في {lat}Odoo{/lat} واعرض سطور الكشف اللي لسه متطابقتش، ورتّبها بالتاريخ من الأقدم. أي بند أقدم من 90 يوم اكتبه في إكسل جنب سببه. بعدها فلتر القيود اليومية على حسابات البنك بحالة مسودة. في نص ساعة هيبقى عندك قائمة واضحة باللي محتاج قرار.' },
     { p: 'التقرير ده واحد من 22 تقرير في {lat}SEG{/lat}، بيقرا {lat}Odoo{/lat} بصلاحية قراءة بس، ولكل ملاحظة دليلها. وتقدر تبدأ من النهاردة بـ[[https://app.seg-audit.com/ar/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-bank-reconciliation|فحص مجاني لميزان شركتك]].' }
+  ],
+  faq: [
+    { q: 'هل التقرير بيقارن دفاتري بكشف البنك الأصلي؟', a: 'لأ، وبيقول كده في أوله. التقرير بيقرا حسابات البنك والخزينة وسطور كشوف البنك المسجّلة في {lat}Odoo{/lat}، يعني بيفحص اللي موجود في دفاترك. المقارنة بكشف البنك اللي جاي من البنك نفسه لسه شغلك.' },
+    { q: 'إمتى البند المفتوح يبقى مشكلة؟', a: 'البند المفتوح العادي شدّته «متوسط»، سواء سطر كشف مش متطابق أو دفعة متسجّلة ولسه مظهرتش على كشف. لو عدّى عليه أكتر من 90 يوم بيبقى «عالي»، لأنه مبقاش «في الطريق» وسببه مش ظاهر في الدفاتر.' },
+    { q: 'إزاي التقرير بيعرف إن سطر الكشف متكرر؟', a: 'لازم السطرين يكونوا في نفس الدفتر بنفس التاريخ والمبلغ والبيان ونفس رقم المستند المرجعي. تحويلين بنفس المبلغ لوحدهم مش تكرار، والسطر اللي من غير رقم مرجعي مش بيتقارن.' },
+    { q: 'ليه التسوية على قيد مسودة خطر؟', a: 'لأن المسودة مبتدخلش الأرصدة. لو سطر في كشف البنك مربوط بقيد لسه مسودة، التسوية تبان خلصانة على الشاشة والدفاتر نفسها مش متأثرة، وعشان كده شدّتها «عالي».' }
   ]
+},
+en: {
+  slug: 'academy-bank-reconciliation',
+  topic: 'audit',
+  author: 'ahmed',
+  reviewer: 'practice',
+  date: '2026-11-02',
+  title: 'The bank reconciliation and open items report: 6 things that hide in the bank',
+  metaTitle: 'Bank Reconciliation Review in Odoo: 6 Hidden Issues',
+  dek: 'The bank reconciliation looks finished on screen, while the books may be telling a different story.',
+  description: 'SEG’s bank reconciliation report tests Odoo for negative balances, items open over 90 days, drafts, duplicate statement lines and statements that do not tie.',
+  keywords: [
+    'bank reconciliation review',
+    'bank reconciliation in Odoo',
+    'outstanding items bank reconciliation',
+    'duplicate bank statement lines',
+    'bank statement does not match general ledger'
+  ],
+  about: ['Odoo', 'Bank reconciliation', 'Bank statement', 'Cash management', 'Internal audit'],
+  answer: 'The bank reconciliation and open items report reads the bank and cash accounts in Odoo and the bank statement lines recorded there. It flags negative closing balances, items open for more than 90 days, drafts on bank accounts, statement lines recorded twice, statements that do not chain or tie to the ledger, and manual bank entries. It does not read the bank’s own statement, and says so.',
+  takeaways: [
+    'The test is on the closing balance, not on the month’s net movement.',
+    'An item open for more than 90 days is no longer in transit, and it is rated high.',
+    'A statement line matched to an entry still in draft means the reconciliation on screen never reached the books.',
+    'A flag is a question worth testing, not an accusation.'
+  ],
+  body: [
+    { p: 'The bank reconciliation looks finished on screen, while the books may be telling a different story.' },
+    { p: 'The bank reconciliation and open items report in Standard Enterprise Governance (SEG), from MFT, reads the bank and cash accounts in Odoo and the bank statement lines recorded against them. One point matters from the start: the report does not read the original statement issued by the bank, and it states this at the top. What it does is test everything that exists in your books. These are the six things it tests first.' },
+    { h2: 'What does the bank reconciliation report flag?' },
+    { h3: '1. A negative bank or cash balance at period-end' },
+    { p: 'The report computes the closing balance of each account, not just the month’s movement. A bank or cash account in negative is rated high. Either it is an overdraft that should be presented as a liability, or entries are missing or posted to the wrong account.' },
+    { p: 'The question: did more really leave this cash box than ever went into it?' },
+    { h3: '2. Items open for more than 90 days' },
+    { p: 'The report lists statement lines recorded but not yet matched, and payments and receipts recorded but not yet seen on a statement. Both are medium. An item older than 90 days is rated high, because it is no longer in transit and its cause is not visible in the books.' },
+    { p: 'The question: is this cheque really still in transit, or was it cancelled and never recorded?' },
+    { h3: '3. Drafts on the bank, and reconciliation against a draft' },
+    { p: 'The report looks for draft entries on bank and cash accounts in every period, not just this one. Drafts in a prior period, or entries posted and then reset to draft, are rated high. A bank statement line matched to an entry still in draft is also high: drafts do not enter balances, so the reconciliation shown on screen has not reached the books.' },
+    { p: 'The question: if you posted these drafts today, which month’s balance would change?' },
+    { h3: '4. A statement line recorded twice' },
+    { p: 'Two lines in the same journal with the same date, amount, label and reference number are rated high. The report does not treat any two transfers of the same amount as a duplicate: the reference must repeat, and a line without a reference is not compared.' },
+    { p: 'The question: did this movement happen once at the bank, or twice?' },
+    { h3: '5. Statements that do not chain or do not tie to the books' },
+    { p: 'If a statement opens with a balance that is not the closing balance of the previous statement, a statement is missing or a balance was edited by hand; severity is medium. If the last statement in the period does not tie to the bank account balance in the books on the same date, severity is high.' },
+    { p: 'The question: is the balance on my last statement the same as the bank balance in the trial balance?' },
+    { h3: '6. Manual entries posted directly to the bank' },
+    { p: 'A manual entry on a bank or cash account, a customer collection recorded as a manual entry instead of a receipt, and a bank movement with no partner are all medium. Money came in or went out without the document that ties it to someone.' },
+    { p: 'The question: for every pound or riyal that left the bank, do I know who received it?' },
+    { h2: 'Why bank reconciliation controls matter' },
+    { p: 'Cash is the most watched balance and the one carrying the most risk. An old unreconciled item, or a movement recorded twice, means the cash figure in the statements is not the cash in the bank, and it delays the discovery of any money that left without support. The wider set of [[blog/bank-reconciliation-controls/|bank reconciliation controls]] starts from exactly these exceptions.' },
+    { quote: 'A reconciliation that ends on a draft is finished on screen, not in the books.' },
+    { h2: 'How to read the report' },
+    { p: 'Each finding carries its severity and its evidence: the entry numbers and statement lines read. Start with high. If something is not available on your system, such as the bank statements themselves, the report says the check was not performed and does not treat it as clean. And a flag is a question, not an accusation.' },
+    { h2: 'The practical step (do it today)' },
+    { p: 'Open the bank journal in Odoo, show the statement lines not yet matched, and sort them by date, oldest first. Copy every item older than 90 days into a spreadsheet next to its reason. Then filter journal entries on the bank accounts with status Draft. In half an hour you will have a clear list of what needs a decision. Do it before the bank step in your [[blog/month-end-close-checklist-odoo/|month-end close checklist]], not after.' },
+    { p: 'This report is one of the 22 reports in SEG. It reads Odoo with read-only access, and every finding carries its evidence. You can start today with a [[https://app.seg-audit.com/en/signup?utm_source=blog&utm_medium=academy&utm_campaign=academy-nov-2026&utm_content=academy-bank-reconciliation|free check of your company’s trial balance]].' }
+  ],
+  faq: [
+    { q: 'Does the report compare my books with the original bank statement?', a: 'No, and it says so at the top. It reads the bank and cash accounts and the statement lines recorded in Odoo, so it tests what exists in your books. Comparing them with the statement issued by the bank remains your team’s step.' },
+    { q: 'When does an open reconciling item become a problem?', a: 'An ordinary open item is rated medium, whether it is an unmatched statement line or a payment not yet seen on a statement. Once it is more than 90 days old it is rated high, because it is no longer in transit and its cause is not visible in the books.' },
+    { q: 'How does the report decide a statement line is a duplicate?', a: 'Both lines must be in the same journal with the same date, amount, label and reference number. Two transfers of the same amount are not enough on their own, and lines without a reference are not compared.' },
+    { q: 'Why is reconciling against a draft entry a risk?', a: 'Drafts do not enter account balances. If a statement line is matched to an entry still in draft, the reconciliation looks complete on screen while the books are unaffected, which is why it is rated high.' }
+  ],
+  imageHook: ['Reconciled on screen', 'While the books tell another story']
 } };
