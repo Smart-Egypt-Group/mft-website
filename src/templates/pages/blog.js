@@ -7,7 +7,9 @@ const WORDS_PER_MIN = { en: 220, ar: 180 };
 // In-text links inside body copy: [[href|label]], href as in url() ('blog/slug/', 'intelligence/').
 const LINK = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 const unlink = (s) => String(s == null ? '' : s).replace(LINK, '$2');
-const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href))}">${label}</a>`);
+// t() has already escaped the text, so the href is unescaped once before esc() (else & in a query
+// string reaches the page as &amp;amp; and every UTM after the first is lost).
+const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>`);
 
 // Plain text of one body block (for word count and llms-full.txt).
 function blockText(b) {
