@@ -961,3 +961,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .wa-float-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media print { .wa-float { display: none; } }
+
+/* Practical guides block on service, location and industry pages (templates/guides.js). */
+.guide-links { list-style: none; padding: 0; margin: 0; gap: 12px 28px; }
+.guide-links li { border-top: 1px solid var(--line); padding-top: 12px; }
+.guide-links a { color: var(--ink); font-weight: 600; text-decoration: none; line-height: 1.5; }
+.guide-links a:hover { color: var(--accent); text-decoration: underline; }

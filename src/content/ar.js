@@ -31,6 +31,7 @@ module.exports = {
   ui: {
     skip: 'انتقل إلى المحتوى',
     waFloat: 'تواصل على واتساب',
+    guidesTitle: 'أدلة عملية في هذا الموضوع',
     waFloatText: 'مرحبًا، أستفسر من موقع MFT عن: ',
     menu: 'القائمة',
     close: 'إغلاق',

@@ -1,3 +1,4 @@
+const { guidesBlock } = require('../guides');
 const { t, esc, plain, url, btn } = require("../html");
 const { ctaBand } = require('../layout');
 const { pageHeader, faqBlock, faqSchema, seeAlso } = require('./services');
@@ -39,6 +40,7 @@ module.exports = function industries(ctx) {
 <div class="container"><ul class="chip-row jump-row" aria-label="${esc(plain(I.page.eyebrow))}">${jump}</ul></div>
 ${sections}
 ${faqBlock(ctx, ctx.c.ui.faqTitle, ctx.c.industriesFaq)}
+${guidesBlock(ctx, 'industries')}
 ${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` })), { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }])}
 ${ctaBand(ctx)}`;
   return { title: I.title, description: I.description, body, bodyClass: 'page-industries', jsonld: [faqSchema(ctx.c.industriesFaq)] };

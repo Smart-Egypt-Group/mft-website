@@ -172,8 +172,11 @@ function build() {
   const other = config.languages.filter((l) => l !== d);
   write(
     'index.html',
-    `<!DOCTYPE html><html lang="${d}"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="1; url=/${d}/"><title>Modern Financial Technology</title>
+    `<!DOCTYPE html><html lang="${d}"><head><meta charset="utf-8">
+<link rel="canonical" href="${config.siteUrl}/${d}/">
+${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${config.siteUrl}/${l}/">`).join('\n')}
+<link rel="alternate" hreflang="x-default" href="${config.siteUrl}/${d}/">
+<meta http-equiv="refresh" content="0; url=/${d}/"><title>Modern Financial Technology</title>
 <script>(function(){var l=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});var langs=${JSON.stringify(config.languages)};for(var i=0;i<l.length;i++){if(langs.indexOf(l[i])>-1){location.replace('/'+l[i]+'/');return}}location.replace('/${d}/')})();</script>
 </head><body style="font-family:Inter,Cairo,system-ui,sans-serif;padding:40px;color:#101B3A">
 <p><a href="/${d}/">${contents[d].meta.siteName}</a>${other.map((l) => ` · <a href="/${l}/" lang="${l}">${contents[l].switchLabel === contents[d].switchLabel ? l : contents[d].switchLabel}</a>`).join('')}</p>

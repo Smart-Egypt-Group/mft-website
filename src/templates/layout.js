@@ -75,7 +75,13 @@ function siteGraph(ctx, page) {
   const crumbs = [{ name: c.ui.breadcrumbHome, item: `${config.siteUrl}/${ctx.lang}/` }];
   const parts = ctx.path.replace(/\/$/, '').split('/').filter(Boolean);
   let acc = '';
-  for (const part of parts) { acc += part + '/'; crumbs.push({ name: part, item: `${config.siteUrl}/${ctx.lang}/${acc}` }); }
+  const pageName = plain(page.title || c.meta.siteName).split(' | ')[0];
+  parts.forEach((part, i) => {
+    acc += part + '/';
+    const section = c[part] && c[part].page && c[part].page.eyebrow; // services, blog, intelligence, industries…
+    const name = i === parts.length - 1 ? pageName : plain(section || part);
+    crumbs.push({ name, item: `${config.siteUrl}/${ctx.lang}/${acc}` });
+  });
   return {
     '@context': 'https://schema.org',
     '@graph': [

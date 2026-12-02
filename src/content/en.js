@@ -30,6 +30,7 @@ module.exports = {
   ui: {
     skip: 'Skip to content',
     waFloat: 'Chat on WhatsApp',
+    guidesTitle: 'Practical guides on this topic',
     waFloatText: 'Hello, I am asking from the MFT website about: ',
     menu: 'Menu',
     close: 'Close',

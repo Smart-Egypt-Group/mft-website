@@ -1,3 +1,4 @@
+const { guidesBlock } = require('../guides');
 const { t, esc, plain, url, btn, pad2 } = require('../html');
 const { ctaBand } = require('../layout');
 const { pageHeader, faqBlock, faqSchema, seeAlso } = require('./services');
@@ -47,6 +48,7 @@ module.exports = function locationPage(ctx, item) {
 </section>
 
 ${faqBlock(ctx, L.faq, item.faq)}
+${guidesBlock(ctx, item.slug)}
 ${seeAlso(ctx, [
     { label: ctx.c.services.page.eyebrow, href: 'services/' },
     { label: ctx.c.industries.page.eyebrow, href: 'industries/' },

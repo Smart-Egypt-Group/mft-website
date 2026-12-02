@@ -9,7 +9,7 @@
   (function () {
     var lang = document.documentElement.lang === 'en' ? 'en' : 'ar';
     var href = '/' + lang + '/training/';
-    var label = lang === 'en' ? 'Training' : 'التدريب';
+    var label = lang === 'en' ? 'Graduate program' : 'برنامج الخريجين'; // not client training (Odoo / Claude training live on the service pages)
     var footLabel = lang === 'en' ? 'Graduate Program' : 'برنامج التدريب';
     var here = location.pathname.indexOf(href) === 0;
     var has = function (root) { return root && root.querySelector('a[href="' + href + '"]'); };
