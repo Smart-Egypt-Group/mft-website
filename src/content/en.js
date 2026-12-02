@@ -169,7 +169,7 @@ module.exports = {
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
       risk: {
-        title: 'Illustrative sample of a check result. You will see this same screen on your data.',
+        title: 'Illustrative sample of a full check with Odoo connected. A trial-balance file alone gives part of these checks.',
         badge: 'Illustrative example',
         scanning: 'Scanning',
         done: 'Check complete',
@@ -262,7 +262,7 @@ module.exports = {
         {
           when: 'Within minutes',
           title: 'The free trial-balance check',
-          body: 'A free check of your company’s trial balance that flags its risk points in minutes. From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report.'
+          body: 'A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report.'
         },
         {
           when: 'Week 1',
@@ -323,7 +323,7 @@ module.exports = {
     cta: {
       title: 'Start with a free trial-balance check.',
       body:
-        'A free check of your company’s trial balance that flags its risk points in minutes. From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report. Upload your trial balance or connect Odoo read-only, with no commitment.',
+        'A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. Upload your trial balance or connect Odoo read-only, with no commitment.',
       button: { label: 'Check your trial balance free', href: SIGNUP },
       alt: 'Or call us directly:'
     }
@@ -340,7 +340,7 @@ module.exports = {
   ctaBand: {
     title: 'Talk to a CPA, not a sales rep.',
     body: 'A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.',
-    button: { label: 'Book a call', href: 'contact/' }
+    button: { label: 'Request a call', href: 'contact/' }
   },
 
   services: {
@@ -497,7 +497,7 @@ module.exports = {
         faq: [
           { q: 'How many hours a month do we get?', a: 'It is scoped by deliverables, not hours: the monthly pack, the forecast and the review meeting are fixed; ad-hoc questions are answered within the engagement.' },
           { q: 'Do we need Odoo?', a: 'No. A monthly trial balance and sub-ledger export from any system is enough to start; Odoo makes it faster.' },
-          { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
+          { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
           { q: 'I am a CFO. What do I get after the trial-balance check?', a: 'The service does not end at a PDF. Every month you receive a new pack compared with the one before, you sit with your MFT accountant in a decision review, and audit findings stay on record from one month to the next instead of starting from zero each time.' },
           { q: 'I own a small company. What happens after the free trial-balance check?', a: 'A 30-minute diagnosis call with a licensed accountant that ends with one concrete next step, then, if you want it, a monthly pack with a defined scope. Nothing to install and no change to your system.' },
         ]
@@ -890,7 +890,7 @@ module.exports = {
       steps: [
         { title: 'Sign up', body: 'Create your company account at app.seg-audit.com and start the free check. Founding Member applications closed on {closeDay} {closeMonth}; the free check stays open to every company.' },
         { title: 'Upload your trial balance', body: 'Upload the trial balance of your last closed month, or connect Odoo read-only.' },
-        { title: 'Get your trial-balance check', body: 'From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report.' }
+        { title: 'Get your trial-balance check', body: 'Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report.' }
       ]
     },
     faq: [
@@ -1210,7 +1210,7 @@ module.exports = {
     sections: [
       {
         title: 'What we collect',
-        body: 'When you submit the contact form we receive the name, company, email, phone number, country, service of interest and message you enter, plus the page you sent it from and the language you used. When you apply for a Founding seat we receive the contact details you enter (name, company, work e-mail, optional phone), your answers about the company and its system (size bands, ERP, modules, sector, markets, auditor, your role, the main problem) and the participation choices you tick.'
+        body: 'When you submit the contact form we receive the name, company, email, phone number, country, service of interest and message you enter, plus the page you sent it from, the language you used, the visit source (utm), the first page of your visit and the site that referred you. When you apply for a Founding seat we receive the contact details you enter (name, company, work e-mail, optional phone), your answers about the company and its system (size bands, ERP, modules, sector, markets, auditor, your role, the main problem) and the participation choices you tick.'
       },
       {
         title: 'Cookies and visits',
@@ -1218,9 +1218,9 @@ module.exports = {
         items: [
           { k: 'Essential', v: 'your browser keeps the visit source (utm) for the session, which is passed to the sign-up link on SEG so we know which ad or post brought you. It is not sent to a third party.' },
           { k: 'Advertising', v: 'the Meta Pixel from Meta Platforms loads when the page opens, for three purposes: advertising, conversion measurement and retargeting (showing our ads to people who visited the site).' },
-          { k: 'What is sent to Meta', v: 'the page address and the previous page, the time of the visit, browser and device type, your IP address, clicks on the free-check button and on WhatsApp buttons (the click only, not the number or any message), the fact that a Founding seat application was sent (not its contents), and a cookie identifier. It sets the _fbp cookie (up to 90 days), and _fbc when you arrive from an ad. We do not send what you type into forms.' },
+          { k: 'What is sent to Meta', v: 'the page address and the previous page, the time of the visit, browser and device type, your IP address, clicks on the free-check button and on WhatsApp buttons (the click only, not the number or any message), the fact that a contact, quote or partner form or a Founding seat application was sent (not its contents), and a cookie identifier. It sets the _fbp cookie (up to 90 days), and _fbc when you arrive from an ad. We do not send what you type into forms.' },
           { k: 'Advertising (LinkedIn)', v: 'the LinkedIn Insight Tag from LinkedIn loads when the page opens, for the same three purposes: advertising, conversion measurement and retargeting.' },
-          { k: 'What is sent to LinkedIn', v: 'the page address and the previous page, the time of the visit, browser and device type, your IP address, the fact that a Founding seat application was sent (not its contents), and a cookie identifier. It sets LinkedIn’s own cookies. We do not send what you type into forms.' },
+          { k: 'What is sent to LinkedIn', v: 'the page address and the previous page, the time of the visit, browser and device type, your IP address, the fact that a contact, quote or partner form or a Founding seat application was sent (not its contents), and a cookie identifier. It sets LinkedIn’s own cookies. We do not send what you type into forms.' },
           { k: 'Later', v: 'we may add the TikTok Pixel for the same purposes and under the same rules, after this notice is updated.' },
           { k: 'Your right to object and withdraw consent', v: 'you may object to this processing or withdraw your consent at any time, under Egypt’s Personal Data Protection Law No. 151 of 2020 and Saudi Arabia’s Personal Data Protection Law, by writing to privacy@seg-audit.com. You can also block third-party cookies in your browser, or manage what reached Meta or LinkedIn in your account’s ad settings.' }
         ]
@@ -1468,7 +1468,7 @@ module.exports = {
 
   homeFaq: [
     { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and acts as Virtual CFO for growing companies, with the SEG (Standard Enterprise Governance) platform, its continuous audit product SEG Audit and the MFT Intelligence agents doing the coverage and licensed accountants signing the results.' },
-    { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. From an uploaded trial balance: balance and imbalance checks and key indicators. Connect Odoo read-only and it also checks suspense balances, accounts on the wrong side, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
+    { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
     { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Virtual CFO and Odoo work for US companies, in Arabic or English.' }
   ],
   industriesFaq: [
@@ -1488,7 +1488,7 @@ module.exports = {
   ],
 
   locations: {
-    labels: { obligations: 'What compliance looks like here', services: 'What MFT delivers in this market', how: 'How engagements run', faq: 'Questions from this market', cta: 'Book a call', quote: 'Request a quote', related: 'Related pages' },
+    labels: { obligations: 'What compliance looks like here', services: 'What MFT delivers in this market', how: 'How engagements run', faq: 'Questions from this market', cta: 'Request a call', quote: 'Request a quote', related: 'Related pages' },
     items: [
       {
         slug: 'egypt',
