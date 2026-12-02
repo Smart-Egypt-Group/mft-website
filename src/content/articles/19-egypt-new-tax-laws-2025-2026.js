@@ -7,6 +7,7 @@ module.exports = {
     reviewer: 'practice',
     image: { alt: 'Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a fanned stack of official gazette sheets with a seal, with one amended line on the front sheet highlighted in cyan.' },
     date: '2026-11-30',
+    updated: '2026-12-02',
     title: 'New tax laws in Egypt 2025 and 2026: what changed and what companies should do now',
     metaTitle: 'New Tax Laws in Egypt 2025 and 2026: What Changed',
     dek: 'Two tax facilitation packages, a VAT amendment law, renewed dispute settlement and new procedures: each verified change, its effective date, who it affects and the action to take, as of 30 November 2026.',
@@ -44,9 +45,10 @@ module.exports = {
           ['Ministerial Decrees No. 417 and 418 of 2025: VAT executive regulation amendments', 'October 2025', 'Construction contracts moved to the standard rate', 'Apply the input tax and transitional rules to existing contracts'],
           ['Law No. 149 of 2026: VAT amendments', '29 July 2026', 'Landlords and tenants of commercial and administrative units; medical device users; gas, gypsum and detergent supply chains', 'Update lease invoicing and tax codes; check exceptions'],
           ['Law No. 150 of 2026: amendments to Law No. 206 of 2020', '29 July 2026', 'All taxpayers (bookkeeping); new businesses (temporary tax card)', 'Confirm books meet the requirement; plan incorporation timelines'],
-          ['Law No. 151 of 2026: income tax amendments', '29 July 2026', 'Lenders and businesses with bad debts; all companies (health contribution)', 'Revisit the bad-debt write-off process and deductions'],
+          ['Law No. 151 of 2026: income tax amendments', '29 July 2026', 'Lenders and businesses with bad debts', 'Revisit the bad-debt write-off process'],
+          ['Law No. 155 of 2026: comprehensive health insurance amendments', '3 August 2026', 'All companies paying the 0.25% contribution', 'Treat the contribution as a deductible cost in the tax computation'],
           ['Law No. 152 of 2026: renewal of the dispute settlement law', '29 July 2026, applications until 31 December 2026', 'Companies with disputes before appeal committees or courts', 'Decide on each open dispute before 31 December 2026'],
-          ['Law No. 153 of 2026: stamp tax amendments', '29 July 2026', 'Buyers and sellers of listed shares on the Egyptian Exchange', 'Update investment cost and tax modelling']
+          ['Law No. 153 of 2026: stamp tax amendments', '29 July 2026', 'Buyers and sellers of securities listed on the Egyptian Exchange', 'Update investment cost and tax modelling']
         ]
       } },
       { h2: 'What did the first tax facilitation package of 2025 change?' },
@@ -65,7 +67,8 @@ module.exports = {
       { ul: [
         'VAT (Law No. 149 of 2026): the leasing of buildings and units used for business activities becomes subject to VAT at the standard rate, with specified exceptions; medical devices used to produce goods or services move to a reduced 5% rate; natural gas loses its exemption, and gypsum and household soap and detergents move to the standard rate, according to PwC. SIS reported, when parliament approved the amendments in June 2026, faster VAT refunds for small enterprises.',
         'Procedures (Law No. 150 of 2026): bookkeeping is required regardless of turnover, and the ETA may issue a temporary tax card valid for eight months to complete establishment and licensing; it cannot be used to issue e-invoices or e-receipts, according to PwC.',
-        'Income tax (Law No. 151 of 2026): the period of legal recovery procedures required to deduct a bad debt falls from 18 to 12 months from maturity, and the comprehensive health insurance contribution of 0.25% of annual revenues is deductible, according to EY.',
+        'Income tax (Law No. 151 of 2026): the period of legal recovery procedures required to deduct a bad debt falls from 18 to 12 months from maturity, according to EY and PwC.',
+        'Comprehensive health insurance (Law No. 155 of 2026, which amends the Comprehensive Health Insurance Law No. 2 of 2018, effective 3 August 2026): the contribution of 0.25% of annual revenues becomes a deductible cost, according to KPMG and PwC.',
         'Disputes (Law No. 152 of 2026): the dispute settlement law (Law No. 79 of 2016) is renewed, with new applications accepted until 31 December 2026.',
         'Stamp tax (Law No. 153 of 2026): transactions in listed securities are subject to stamp tax of 0.5 per thousand on each of the buyer and the seller, according to PwC.'
       ] },
@@ -107,6 +110,7 @@ module.exports = {
     reviewer: 'practice',
     image: { alt: 'رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر رزمة متتالية من صفحات الجريدة الرسمية يعلوها ختم، مع سطر مُعدَّل في الصفحة الأمامية مميز باللون السماوي.' },
     date: '2026-11-30',
+    updated: '2026-12-02',
     title: 'التعديلات الضريبية الجديدة في مصر {lat}2025{/lat} و{lat}2026{/lat}: ما الذي تغيّر وماذا تفعل شركتك الآن',
     metaTitle: 'التعديلات الضريبية الجديدة في مصر {lat}2025{/lat} و{lat}2026{/lat}',
     dek: 'حزمتا تسهيلات ضريبية، وقانون لتعديل القيمة المضافة، وتجديد لإنهاء المنازعات، وإجراءات جديدة: كل تغيير ثبت لدينا، وتاريخ سريانه، ومن يتأثر به، وما ينبغي فعله، حتى {lat}30{/lat} نوفمبر {lat}2026{/lat}.',
@@ -125,7 +129,7 @@ module.exports = {
       'القانون رقم {lat}7{/lat} لسنة {lat}2025{/lat} وضع حدًا أقصى لمقابل التأخير والضريبة الإضافية قدره {lat}100%{/lat} من أصل الضريبة، وفتح طرقًا للتصالح في الجرائم الضريبية.',
       'القانون رقم {lat}6{/lat} لسنة {lat}2025{/lat} أنشأ نظامًا مبسطًا اختياريًا للمشروعات التي يقل حجم أعمالها عن حد معين، بضريبة نسبتها صغيرة من حجم الأعمال.',
       'القانون رقم {lat}157{/lat} لسنة {lat}2025{/lat} نقل أعمال المقاولات من ضريبة الجدول بسعر {lat}5%{/lat} إلى السعر العام للقيمة المضافة اعتبارًا من {lat}18{/lat} يوليو {lat}2025{/lat}.',
-      'الحزمة الثانية (يوليو {lat}2026{/lat}) جاءت بإخضاع الإيجارات التجارية للقيمة المضافة، والبطاقة الضريبية المؤقتة، وإلزام الجميع بإمساك الدفاتر، وتيسير الديون المعدومة، وضريبة دمغة جديدة على تداول الأسهم المقيدة.',
+      'الحزمة الثانية (يوليو {lat}2026{/lat}) جاءت بإخضاع الإيجارات التجارية للقيمة المضافة، والبطاقة الضريبية المؤقتة، وإلزام الجميع بإمساك الدفاتر، وتيسير الديون المعدومة، وضريبة دمغة جديدة على تداول الأوراق المالية المقيدة.',
       'نافذة إنهاء المنازعات بموجب القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat} تُغلق في {lat}31{/lat} ديسمبر {lat}2026{/lat}: راجع منازعاتك القائمة الآن.'
     ],
     body: [
@@ -144,9 +148,10 @@ module.exports = {
           ['القراران الوزاريان رقما {lat}417{/lat} و{lat}418{/lat} لسنة {lat}2025{/lat}: تعديل اللائحة التنفيذية للقيمة المضافة', 'أكتوبر {lat}2025{/lat}', 'عقود المقاولات المنقولة إلى السعر العام', 'طبّق قواعد ضريبة المدخلات والأحكام الانتقالية على العقود القائمة'],
           ['القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat}: تعديل قانون القيمة المضافة', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'مؤجرو ومستأجرو الوحدات التجارية والإدارية، ومستخدمو الأجهزة الطبية، وسلاسل توريد الغاز والجبس والمنظفات', 'حدّث فوترة الإيجارات وأكواد الضريبة، وراجع الاستثناءات'],
           ['القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat}: تعديل القانون رقم {lat}206{/lat} لسنة {lat}2020{/lat}', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'جميع الممولين (الدفاتر)، والمشروعات الجديدة (البطاقة الضريبية المؤقتة)', 'تأكد أن دفاترك تفي بالالتزام، وخطط لمواعيد التأسيس'],
-          ['القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat}: تعديل قانون الضريبة على الدخل', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'المُقرضون ومن لديهم ديون معدومة، وكل الشركات (مساهمة التأمين الصحي)', 'راجع إجراءات إعدام الديون والتكاليف واجبة الخصم'],
+          ['القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat}: تعديل قانون الضريبة على الدخل', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'المُقرضون ومن لديهم ديون معدومة', 'راجع إجراءات إعدام الديون'],
+          ['القانون رقم {lat}155{/lat} لسنة {lat}2026{/lat}: تعديل قانون التأمين الصحي الشامل', '{lat}3{/lat} أغسطس {lat}2026{/lat}', 'كل الشركات التي تسدد مساهمة {lat}0.25%{/lat}', 'عامل المساهمة كتكلفة واجبة الخصم في الحساب الضريبي'],
           ['القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat}: تجديد العمل بقانون إنهاء المنازعات الضريبية', '{lat}29{/lat} يوليو {lat}2026{/lat}، والطلبات حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}', 'الشركات التي لها منازعات أمام لجان الطعن أو المحاكم', 'اتخذ قرارًا في كل نزاع قائم قبل {lat}31{/lat} ديسمبر {lat}2026{/lat}'],
-          ['القانون رقم {lat}153{/lat} لسنة {lat}2026{/lat}: تعديل قانون ضريبة الدمغة', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'بائعو ومشترو الأسهم المقيدة في البورصة المصرية', 'حدّث نماذج تكلفة الاستثمار والضريبة']
+          ['القانون رقم {lat}153{/lat} لسنة {lat}2026{/lat}: تعديل قانون ضريبة الدمغة', '{lat}29{/lat} يوليو {lat}2026{/lat}', 'بائعو ومشترو الأوراق المالية المقيدة في البورصة المصرية', 'حدّث نماذج تكلفة الاستثمار والضريبة']
         ]
       } },
       { h2: 'ما الذي غيّرته حزمة التسهيلات الضريبية الأولى في {lat}2025{/lat}؟' },
@@ -165,7 +170,8 @@ module.exports = {
       { ul: [
         'القيمة المضافة (القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat}): يخضع تأجير المباني والوحدات المستخدمة في ممارسة نشاط تجاري للضريبة بالسعر العام، مع استثناءات محددة؛ وتنتقل الأجهزة الطبية المستخدمة في إنتاج سلع أو أداء خدمات إلى سعر مخفض قدره {lat}5%{/lat}؛ ويُلغى إعفاء الغاز الطبيعي، وينتقل الجبس والصابون والمنظفات المنزلية إلى السعر العام، وفق {lat}PwC{/lat}. وأشارت الهيئة العامة للاستعلامات، عند موافقة البرلمان على التعديلات في يونيو {lat}2026{/lat}، إلى تسريع رد الضريبة للمشروعات الصغيرة.',
         'الإجراءات (القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat}): إمساك الدفاتر واجب أيًا كان حجم الأعمال، ويجوز للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر لاستكمال التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق {lat}PwC{/lat}.',
-        'الضريبة على الدخل (القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat}): تنخفض مدة إجراءات التحصيل القانونية اللازمة لخصم الدين المعدوم من {lat}18{/lat} إلى {lat}12{/lat} شهرًا من تاريخ الاستحقاق، وتصبح مساهمة التأمين الصحي الشامل بنسبة {lat}0.25%{/lat} من الإيرادات السنوية تكلفة واجبة الخصم، وفق {lat}EY{/lat}.',
+        'الضريبة على الدخل (القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat}): تنخفض مدة إجراءات التحصيل القانونية اللازمة لخصم الدين المعدوم من {lat}18{/lat} إلى {lat}12{/lat} شهرًا من تاريخ الاستحقاق، وفق {lat}EY{/lat} و{lat}PwC{/lat}.',
+        'التأمين الصحي الشامل (القانون رقم {lat}155{/lat} لسنة {lat}2026{/lat} بتعديل قانون التأمين الصحي الشامل رقم {lat}2{/lat} لسنة {lat}2018{/lat}، ساري من {lat}3{/lat} أغسطس {lat}2026{/lat}): تصبح المساهمة بنسبة {lat}0.25%{/lat} من الإيرادات السنوية تكلفة واجبة الخصم، وفق {lat}KPMG{/lat} و{lat}PwC{/lat}.',
         'المنازعات (القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat}): تجديد العمل بقانون إنهاء المنازعات الضريبية رقم {lat}79{/lat} لسنة {lat}2016{/lat}، مع قبول الطلبات الجديدة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}.',
         'الدمغة (القانون رقم {lat}153{/lat} لسنة {lat}2026{/lat}): تخضع معاملات الأوراق المالية المقيدة لضريبة دمغة قدرها {lat}0.5{/lat} في الألف على كل من المشتري والبائع، وفق {lat}PwC{/lat}.'
       ] },

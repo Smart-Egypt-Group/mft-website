@@ -9,7 +9,7 @@ module.exports = {
       author: 'ahmed',
       reviewer: 'practice',
       date: '2026-09-18',
-      updated: '2026-11-30',
+      updated: '2026-12-02',
       title: 'Egypt VAT return from Odoo: a monthly method without the spreadsheet',
       metaTitle: 'Egypt VAT Return from Odoo: Monthly Method',
       dek: 'The return should come out of the ledger, and the ledger should agree with what the Egyptian Tax Authority already holds from your e-invoices and e-receipts.',
@@ -26,7 +26,7 @@ module.exports = {
       answer: 'Prepare the Egypt VAT return from Odoo’s tax report, not a spreadsheet. Map every tax in use to the correct tax grid, reconcile output and input VAT on the report to the VAT accounts in the general ledger, match sales and purchases to the documents accepted on the ETA portal, file within the month after the tax period, then lock the period in Odoo.',
       takeaways: [
         'The monthly return is due within the month following the end of the tax period, under Law No. 206 of 2020.',
-        'Every tax in use must map to the right tax grid, for invoices and for refunds.',
+        'Every tax in use must map to the right tax grid, for invoices and for refunds, including the new codes needed since Law No. 149 of 2026 (business leases, 5% medical devices).',
         'The tax report and the VAT account movements must agree before you file.',
         'Output and input tax should match what the ETA already holds from e-invoices and e-receipts.',
         'Lock the declared period in Odoo once the return is filed.'
@@ -39,6 +39,19 @@ module.exports = {
         { h2: 'When is the Egypt VAT return due?' },
         { p: 'The monthly VAT return is due within the month following the end of the tax period. Law No. 206 of 2020 shortened the previous two-month window to one month, and a return is still required for a month with no taxable activity. Payment of the net tax follows the same timetable.' },
         { p: 'Two practical cautions. First, if a deadline falls on an official holiday, confirm the treatment for that month with the ETA rather than assuming. Second, the VAT law was amended by Law No. 157 of 2025, effective 18 July 2025, which changed the treatment of several goods and services, including moving construction and contracting work from the 5% schedule rate to the general rate. If your company supplies anything named in that amendment, review your tax setup and contracts against the current text with your tax adviser. Businesses registered under a simplified regime for small enterprises should also confirm their own filing cycle.' },
+        { h2: 'What did Law No. 149 of 2026 change for the VAT return?' },
+        { p: 'Since 29 July 2026, Law No. 149 of 2026 has changed several VAT treatments that reach the monthly return. It was published in the Official Gazette on 28 July 2026 as part of Egypt’s second tax facilitation package, summarised in [[blog/egypt-new-tax-laws-2025-2026/|our overview of the new tax laws in Egypt]]. The changes below are as reported by PwC and Deloitte as of 2 December 2026; several depend on executive regulations still being amended, so confirm each code with your tax adviser before you change it.' },
+        { table: {
+          caption: 'Law No. 149 of 2026: VAT changes that affect the return and the Odoo tax setup (in force since 29 July 2026)',
+          head: ['Change', 'What it means on the return', 'What to do in Odoo'],
+          rows: [
+            ['Leasing of buildings and units used for a business activity becomes taxable, with specified exceptions (PwC: at the standard rate)', 'Rent invoiced by a landlord on such premises now carries output tax; tenants may have input tax to support', 'Create a separate tax for taxable business leases, keep exempt residential rent on its own exempt tax, and review every lease contract for the treatment that applies'],
+            ['Medical devices used to produce goods or provide services move to a reduced 5% rate', 'Output tax at 5% on those supplies, on its own line', 'Add a dedicated 5% tax with its own grids; never edit the 14% tax'],
+            ['Natural gas loses its exemption; gypsum and household soap and detergents move to the standard rate', 'Supplies previously reported as exempt or at another rate now carry output tax', 'Re-map the tax on the affected products and check open sales orders and price lists'],
+            ['Excess input credit refunds: the waiting period falls from more than six to more than four consecutive tax periods, and to more than three months for small enterprises covered by Law No. 6 of 2025', 'A credit carried forward can become refundable sooner', 'Track the credit balance per period so the refund request can be filed as soon as it qualifies']
+          ]
+        } },
+        { p: 'The procedures side changed too. Law No. 150 of 2026 lets the ETA issue a temporary tax card valid for eight months to a new business completing its establishment, and that card cannot be used to issue e-invoices or e-receipts, according to PwC. A newly established supplier may therefore not yet be able to give you an e-invoice; check its registration status before you rely on its documents to support input tax.' },
         { h2: 'Which taxes must be configured in Odoo before the month starts?' },
         { p: 'Every tax in Odoo carries tax grids that tell the system which line of the tax report the base and the tax belong to. The Egyptian localization (the l10n_eg module) provides a starting set. The real work is checking that every tax actually in use, including any created by hand during the first year, maps to the correct grid for both the base and the tax amount, and for both invoices and refunds.' },
         { table: {
@@ -49,6 +62,8 @@ module.exports = {
             ['Exports', 'Generally zero-rated, reported separately', 'A dedicated 0% export tax and a fiscal position for foreign customers'],
             ['Exempt supplies', 'Reported as exempt, no output tax', 'A distinct exempt tax, never a generic 0% tax'],
             ['Schedule (table) goods and services', 'Schedule tax under its own rules', 'Separate taxes per schedule item, reviewed after each amendment'],
+            ['Reduced-rate supplies (5% for medical devices used in production since 29 July 2026)', 'Output tax at the reduced rate, reported separately', 'A distinct 5% tax with its own grids, never a renamed 14% tax'],
+            ['Leases of premises used for a business activity (since 29 July 2026)', 'Taxable under Law No. 149 of 2026 unless an exception applies; residential rent stays exempt', 'A dedicated lease tax on the rent product, separate from the exempt rent tax'],
             ['Local purchases', 'Deductible input tax if conditions are met', 'A purchase tax mapped to the input grid, with the supplier’s tax number required'],
             ['Imports', 'VAT paid at customs, deductible with customs documents', 'Import VAT recorded against the customs declaration, not the supplier invoice']
           ]
@@ -95,7 +110,8 @@ module.exports = {
         { p: 'Once the return is filed, set the tax return lock date in Odoo so that nothing can be posted into a declared period without a deliberate, logged change. When MFT runs an [[services/odoo-erp/|Odoo implementation]] for Egyptian companies, tax grid mapping and this reconciliation are acceptance tests, not later improvements, and our [[services/tax-solutions/|tax team]] reviews the first returns produced from the new system.' }
       ],
       faq: [
-        { q: 'What is the standard VAT rate in Egypt?', a: 'The general rate under Value Added Tax Law No. 67 of 2016 is 14%. Some supplies are exempt, exports are generally zero-rated, and items in the law’s schedule carry schedule tax under their own rules, so each treatment needs its own tax in Odoo.' },
+        { q: 'What is the standard VAT rate in Egypt?', a: 'The general rate under Value Added Tax Law No. 67 of 2016 is 14%. Some supplies are exempt, exports are generally zero-rated, and items in the law’s schedule carry schedule tax under their own rules. Since 29 July 2026, Law No. 149 of 2026 has also applied a reduced 5% rate to medical devices used in production, so each treatment needs its own tax in Odoo.' },
+        { q: 'Is commercial rent subject to VAT in Egypt?', a: 'Since 29 July 2026, Law No. 149 of 2026 has made the leasing of buildings and units used for a business activity taxable, with specified exceptions; PwC reports the standard rate. Residential rent remains exempt. Because the executive regulations were still being amended, confirm the treatment of each lease with your tax adviser before you invoice.' },
         { q: 'Do I have to file a VAT return in a month with no sales?', a: 'Yes. A registered person files the monthly return even when there was no taxable activity in the period. Filing a nil return on time avoids late filing exposure and keeps the return history complete.' },
         { q: 'Can Odoo produce the Egyptian VAT return automatically?', a: 'Odoo produces a tax report from the tax grids configured in the Egyptian localization. It is only as accurate as the tax mapping and the postings behind it, so reconcile it to the ledger and to the ETA portal before you file.' },
         { q: 'Why does my VAT report not match the general ledger?', a: 'Usually a manual journal entry was posted to a VAT account without a tax, or a tax posts to the wrong account. Trace the difference to individual journal items and fix the configuration as well as the entry, or it will recur.' },
@@ -106,6 +122,8 @@ module.exports = {
         { label: 'Egyptian Tax Authority, Executive Regulations of the VAT Law (English translation)', url: 'https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf' },
         { label: 'PwC Worldwide Tax Summaries, Egypt: tax administration (monthly VAT return deadline)', url: 'https://taxsummaries.pwc.com/egypt/corporate/tax-administration' },
         { label: 'EY Global Tax News, "Egypt introduces significant VAT updates on certain goods and services" (Law No. 157 of 2025, 22 July 2025)', url: 'https://taxnews.ey.com/news/2025-1554-egypt-introduces-significant-vat-updates-on-certain-goods-and-services' },
+        { label: 'PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert)', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
+        { label: 'Deloitte Middle East, "Key changes to Egypt’s VAT law" (Law No. 149 of 2026, Big Four alert)', url: 'https://www.deloitte.com/middle-east/en/services/tax/perspectives/key-changes-to-egypts-vat-law.html' },
         { label: 'Odoo 18.0 documentation, Egypt fiscal localization', url: 'https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html' },
         { label: 'Odoo 19.0 documentation, Tax return (VAT report)', url: 'https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/tax_returns.html' }
       ]
@@ -117,7 +135,7 @@ module.exports = {
       author: 'ahmed',
       reviewer: 'practice',
       date: '2026-09-21',
-      updated: '2026-11-30',
+      updated: '2026-12-02',
       title: 'Egypt e-receipt system: what retailers must do and what Odoo POS needs',
       metaTitle: 'Egypt E-Receipt System: Retail and Odoo POS Guide',
       dek: 'E-invoicing covered sales between businesses. The e-receipt covers sales to consumers, at the till, as they happen, and it is a different project.',
@@ -134,7 +152,7 @@ module.exports = {
       takeaways: [
         'E-receipts cover B2C sales at the point of sale; e-invoices cover B2B sales.',
         'The ETA has phased the system in since 2022 through resolutions that name the obliged taxpayers.',
-        'Each POS device is part of the compliance setup and must be registered.',
+        'Each POS device is part of the compliance setup and must be registered; since 29 July 2026, a temporary tax card cannot be used to issue e-receipts.',
         'Returns must reference the original receipt, never be typed as a negative sale.',
         'Reconcile POS sessions, accepted receipts and bank deposits every day.'
       ],
@@ -146,6 +164,13 @@ module.exports = {
         { h2: 'Who must issue e-receipts, and from when?' },
         { p: 'The obligation applies to taxpayers named in ETA obligation resolutions, phase by phase. The Ministry of Finance ran a trial from April 2022, and the first mandatory group of large retailers started in July 2022. Further groups followed: KPMG reported a phase effective 15 January 2025 and a further phase under ETA Resolution No. 281 of 2025, effective 15 September 2025, and the ETA has continued to issue resolutions after that.' },
         { p: 'Do not rely on a date heard from a peer or a supplier. Each resolution attaches a list of named taxpayers, and the ETA provides an inquiry service on its website to check whether your registration number is included and from which date. Record the resolution number and effective date in your compliance file.' },
+        { h2: 'What changed for B2C sellers in July 2026?' },
+        { p: 'Since 29 July 2026, three changes in Egypt’s second tax facilitation package affect businesses that sell to consumers. They come from Laws No. 149 and 150 of 2026, published in the Official Gazette on 28 July 2026 and summarised in [[blog/egypt-new-tax-laws-2025-2026/|our overview of the new tax laws in Egypt]]. The points below are as reported by PwC as of 2 December 2026.' },
+        { ul: [
+          'Temporary tax card: under Law No. 150 of 2026, the ETA may issue a temporary tax card valid for eight months so a new business can complete its establishment and licensing. The card cannot be used to issue e-invoices or e-receipts, so a new store or brand cannot start issuing e-receipts on it. Plan the opening date around the permanent registration, not the temporary card.',
+          'Bookkeeping for all: Law No. 150 of 2026 requires books and records regardless of turnover, taking into account the facilitations for small projects under Law No. 6 of 2025. A small retailer that relied on the till slip alone now needs books that reconcile to its accepted receipts.',
+          'Tax per item at the till: under Law No. 149 of 2026, household soap and detergents moved to the standard VAT rate. Supermarkets, grocers and other retailers of these products should check the tax on every affected item in the POS master data, because a wrong tax at the till is repeated on every receipt. The reduced 5% rate for medical devices applies to devices used to produce goods or provide services, so do not apply it to consumer sales without your adviser’s confirmation.'
+        ] },
         { h2: 'What is the difference between an e-receipt and an e-invoice in Egypt?' },
         { table: {
           caption: 'Egypt e-invoice and e-receipt compared on the points that change the project',
@@ -207,6 +232,7 @@ module.exports = {
         { q: 'Does the e-receipt replace the e-invoice for sales to companies?', a: 'No. Sales to registered businesses remain on the e-invoicing system. The e-receipt covers sales to final consumers, so a business that sells to both runs the two systems side by side and must classify each sale correctly.' },
         { q: 'Does Odoo support the Egyptian e-receipt?', a: 'Odoo’s official Egyptian localization documents e-invoicing with the ETA. E-receipt support for point of sale depends on your version, your edition and the connector you use, so confirm the connector and test every receipt type, including returns, in pre-production before go-live.' },
         { q: 'How do I know if my company is required to issue e-receipts?', a: 'Check the ETA obligation resolutions and the inquiry service on the ETA website using your tax registration number. Each resolution names the obliged taxpayers and the date from which they must issue e-receipts.' },
+        { q: 'Can a new business issue e-receipts with a temporary tax card?', a: 'No. Under Law No. 150 of 2026, in force since 29 July 2026, the temporary tax card is valid for eight months to complete establishment and licensing, and it cannot be used to issue e-invoices or e-receipts, according to PwC. Plan the start of B2C sales around the permanent registration.' },
         { q: 'How should returns be handled under the e-receipt system?', a: 'Issue a return receipt that references the original receipt, through the POS. A negative sale typed by hand breaks the link to the original and leaves the Authority’s record and your ledger out of step.' },
         { q: 'What should we do when the internet connection drops at a branch?', a: 'Follow a tested offline procedure: receipts are queued and numbered locally, then transmitted once the connection returns, within the limits the ETA specification allows. Check the queue every day as part of the reconciliation.' }
       ],
@@ -216,6 +242,8 @@ module.exports = {
         { label: 'Egyptian Tax Authority, POS requirements v3.2', url: 'https://www.eta.gov.eg/sites/default/files/2023-02/POS-requirements_v3.2.pdf' },
         { label: 'KPMG TaxNewsFlash, "Egypt: Taxpayers required to comply with mandate to issue electronic receipts for B2C transactions" (January 2025)', url: 'https://kpmg.com/us/en/taxnewsflash/news/2025/01/tnf-egypt-taxpayers-required-comply-mandate-electronic-receipts-b2c-transactions.html' },
         { label: 'KPMG TaxNewsFlash, "Egypt: New taxpayers required to comply with mandate to issue electronic receipts for B2C transactions" (July 2025)', url: 'https://kpmg.com/us/en/taxnewsflash/news/2025/07/tnf-egypt-new-taxpayers-required-to-comply-with-mandate-to-issue-electronic-receipts-for-b2c-transactions.html' },
+        { label: 'Egyptian Tax Authority, text of Law No. 150 of 2026 amending the Unified Tax Procedures Law (Arabic)', url: 'https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf' },
+        { label: 'PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert)', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
         { label: 'Odoo 18.0 documentation, Egypt fiscal localization', url: 'https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html' }
       ]
     },
@@ -682,7 +710,7 @@ module.exports = {
       author: 'ahmed',
       reviewer: 'practice',
       date: '2026-09-18',
-      updated: '2026-11-30',
+      updated: '2026-12-02',
       title: 'إقرار ضريبة القيمة المضافة الشهري في مصر من {lat}Odoo{/lat}: طريقة عملية بلا جداول بيانات',
       metaTitle: 'إقرار ضريبة القيمة المضافة الشهري من {lat}Odoo{/lat}',
       dek: 'الإقرار يجب أن يخرج من دفتر الأستاذ، ودفتر الأستاذ يجب أن يتفق مع ما تملكه مصلحة الضرائب المصرية بالفعل من فواتيرك وإيصالاتك الإلكترونية.',
@@ -699,7 +727,7 @@ module.exports = {
       answer: 'أعدّ إقرار ضريبة القيمة المضافة من تقرير الضرائب في {lat}Odoo{/lat} لا من جدول بيانات: اربط كل ضريبة مستخدمة بالشبكة الضريبية الصحيحة، وطابق ضريبة المخرجات والمدخلات في التقرير مع حسابات الضريبة في دفتر الأستاذ، وقارن المبيعات والمشتريات بالمستندات المقبولة على منظومة المصلحة، ثم قدّم الإقرار خلال الشهر التالي لانتهاء الفترة الضريبية واقفل الفترة في النظام.',
       takeaways: [
         'الإقرار الشهري يُقدَّم خلال الشهر التالي لانتهاء الفترة الضريبية وفق القانون رقم {lat}206{/lat} لسنة {lat}2020{/lat}.',
-        'كل ضريبة مستخدمة يجب أن ترتبط بالشبكة الضريبية الصحيحة، للفواتير وللمرتجعات.',
+        'كل ضريبة مستخدمة يجب أن ترتبط بالشبكة الضريبية الصحيحة، للفواتير وللمرتجعات، بما فيها الأكواد الجديدة اللازمة منذ القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} (إيجار المقار التجارية، والأجهزة الطبية بسعر {lat}5%{/lat}).',
         'تقرير الضرائب وحركة حسابات الضريبة يجب أن يتفقا قبل التقديم.',
         'ضريبة المخرجات والمدخلات يجب أن تطابق ما لدى المصلحة من فواتير وإيصالات إلكترونية.',
         'اقفل الفترة المُقرّ عنها في {lat}Odoo{/lat} فور تقديم الإقرار.'
@@ -712,6 +740,19 @@ module.exports = {
         { h2: 'ما موعد تقديم إقرار القيمة المضافة الشهري؟' },
         { p: 'يُقدَّم إقرار القيمة المضافة الشهري خلال الشهر التالي لانتهاء الفترة الضريبية. فقد قلّص القانون رقم {lat}206{/lat} لسنة {lat}2020{/lat} المهلة السابقة من شهرين إلى شهر واحد، ويظل تقديم الإقرار واجبًا حتى عن شهر لم يشهد أي نشاط خاضع. ويُسدَّد صافي الضريبة وفق الجدول الزمني نفسه.' },
         { p: 'وهناك تنبيهان عمليان. الأول: إذا وافق الموعد عطلة رسمية فتأكد من المعاملة المطبقة في ذلك الشهر مع المصلحة ولا تفترضها. والثاني: عُدّل قانون القيمة المضافة بالقانون رقم {lat}157{/lat} لسنة {lat}2025{/lat}، الساري من {lat}18{/lat} يوليو {lat}2025{/lat}، فتغيّرت معاملة عدد من السلع والخدمات، ومنها نقل أعمال المقاولات والإنشاءات من سعر الجدول {lat}5%{/lat} إلى السعر العام. فإن كانت شركتك تورّد شيئًا مما ورد في التعديل، فراجع إعداد الضرائب والعقود مقابل النص الحالي مع مستشارك الضريبي. وعلى المنشآت المسجلة في نظام مبسّط للمشروعات الصغيرة أن تتأكد من دورة التقديم الخاصة بها.' },
+        { h2: 'ما الذي غيّره القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} في إقرار القيمة المضافة؟' },
+        { p: 'منذ {lat}29{/lat} يوليو {lat}2026{/lat} غيّر القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} عدة معاملات في القيمة المضافة تصل مباشرة إلى الإقرار الشهري. وقد نُشر في الجريدة الرسمية في {lat}28{/lat} يوليو {lat}2026{/lat} ضمن حزمة التسهيلات الضريبية الثانية التي لخّصناها في [[blog/egypt-new-tax-laws-2025-2026/|مقالنا عن التعديلات الضريبية الجديدة في مصر]]. والتغييرات التالية وفق ما نشرته {lat}PwC{/lat} و{lat}Deloitte{/lat} حتى {lat}2{/lat} ديسمبر {lat}2026{/lat}؛ وبعضها يتوقف على تعديلات في اللائحة التنفيذية ما زالت تصدر، فتأكد من كل كود مع مستشارك الضريبي قبل تغييره.' },
+        { table: {
+          caption: 'القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat}: تغييرات القيمة المضافة المؤثرة في الإقرار وإعداد الضرائب في {lat}Odoo{/lat} (سارية منذ {lat}29{/lat} يوليو {lat}2026{/lat})',
+          head: ['التغيير', 'أثره في الإقرار', 'ما تفعله في {lat}Odoo{/lat}'],
+          rows: [
+            ['خضوع تأجير المباني والوحدات المستخدمة في ممارسة نشاط للضريبة، مع استثناءات محددة (وفق {lat}PwC{/lat}: بالسعر العام)', 'الإيجار الذي يفوتره المؤجر عن هذه المقار صار يحمل ضريبة مخرجات، وقد تكون لدى المستأجر ضريبة مدخلات تحتاج إلى مستند', 'أنشئ ضريبة مستقلة لإيجار المقار الخاضع، وأبقِ إيجار السكن المعفى على ضريبة إعفاء مستقلة، وراجع كل عقد إيجار لمعرفة المعاملة المنطبقة'],
+            ['انتقال الأجهزة الطبية المستخدمة في إنتاج سلع أو أداء خدمات إلى سعر مخفض قدره {lat}5%{/lat}', 'ضريبة مخرجات بسعر {lat}5%{/lat} على هذه التوريدات في سطرها', 'أضف ضريبة {lat}5%{/lat} مستقلة بشبكاتها، ولا تعدّل ضريبة {lat}14%{/lat}'],
+            ['إلغاء إعفاء الغاز الطبيعي، وانتقال الجبس والصابون والمنظفات المنزلية إلى السعر العام', 'توريدات كانت تُعرض معفاة أو بسعر آخر صارت تحمل ضريبة مخرجات', 'أعد ربط الضريبة على الأصناف المتأثرة وراجع أوامر البيع وقوائم الأسعار المفتوحة'],
+            ['رد الرصيد الدائن: تنخفض مدة الانتظار من أكثر من ست فترات ضريبية متتالية إلى أكثر من أربع، وإلى أكثر من ثلاثة أشهر للمشروعات الصغيرة المشمولة بالقانون رقم {lat}6{/lat} لسنة {lat}2025{/lat}', 'الرصيد المرحّل قد يصبح قابلًا للرد في وقت أقرب', 'تابع الرصيد الدائن لكل فترة حتى تقدّم طلب الرد فور استيفاء شرطه']
+          ]
+        } },
+        { p: 'وتغيّر جانب الإجراءات أيضًا. فالقانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} يجيز للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر للمشروع الجديد حتى يستكمل التأسيس، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق {lat}PwC{/lat}. لذلك قد لا يستطيع مورد حديث التأسيس أن يصدر لك فاتورة إلكترونية بعد؛ فتحقق من حالة تسجيله قبل أن تعتمد على مستنداته في خصم ضريبة المدخلات.' },
         { h2: 'ما الضرائب التي يجب إعدادها في {lat}Odoo{/lat} قبل بداية الشهر؟' },
         { p: 'كل ضريبة في {lat}Odoo{/lat} تحمل شبكات ضريبية تخبر النظام بأي سطر في تقرير الضرائب ينتمي إليه الوعاء والضريبة. وتوفّر الحزمة المحلية المصرية (وحدة {lat}l10n_eg{/lat}) مجموعة للبداية. والعمل الحقيقي هو التأكد من أن كل ضريبة مستخدمة فعلًا، بما فيها ما أُنشئ يدويًا في السنة الأولى، مربوطة بالشبكة الصحيحة للوعاء وللضريبة معًا، وللفواتير وللمرتجعات معًا.' },
         { table: {
@@ -722,6 +763,8 @@ module.exports = {
             ['الصادرات', 'سعر صفر عمومًا، وتُعرض منفصلة', 'ضريبة صفرية مخصصة للتصدير ووضع مالي للعملاء في الخارج'],
             ['التوريدات المعفاة', 'تُعرض كمعفاة بلا ضريبة مخرجات', 'ضريبة إعفاء مستقلة، لا ضريبة صفرية عامة'],
             ['سلع وخدمات الجدول', 'ضريبة الجدول بقواعدها الخاصة', 'ضرائب مستقلة لكل بند، تُراجع بعد كل تعديل تشريعي'],
+            ['التوريدات بالسعر المخفض ({lat}5%{/lat} للأجهزة الطبية المستخدمة في الإنتاج منذ {lat}29{/lat} يوليو {lat}2026{/lat})', 'ضريبة مخرجات بالسعر المخفض، تُعرض منفصلة', 'ضريبة {lat}5%{/lat} مستقلة بشبكاتها، لا ضريبة {lat}14%{/lat} أُعيدت تسميتها'],
+            ['تأجير المقار المستخدمة في ممارسة نشاط (منذ {lat}29{/lat} يوليو {lat}2026{/lat})', 'خاضع وفق القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} ما لم ينطبق استثناء، ويبقى إيجار السكن معفى', 'ضريبة إيجار مستقلة على صنف الإيجار، منفصلة عن ضريبة الإيجار المعفى'],
             ['المشتريات المحلية', 'ضريبة مدخلات قابلة للخصم إذا تحققت الشروط', 'ضريبة مشتريات على شبكة المدخلات، مع اشتراط الرقم الضريبي للمورد'],
             ['الواردات', 'ضريبة تُسدَّد في الجمارك وتُخصم بالمستندات الجمركية', 'تسجيل ضريبة الواردات على البيان الجمركي لا على فاتورة المورد']
           ]
@@ -768,7 +811,8 @@ module.exports = {
         { p: 'وبعد التقديم اضبط تاريخ قفل الإقرار الضريبي في {lat}Odoo{/lat} حتى لا يُرحّل شيء في فترة مُقرّ عنها إلا بتغيير متعمد ومسجّل. وعندما تنفّذ {lat}MFT{/lat} مشروع [[services/odoo-erp/|تطبيق {lat}Odoo{/lat}]] لشركة مصرية، يكون ربط الشبكات الضريبية وهذه المطابقة جزءًا من اختبارات القبول لا تحسينًا لاحقًا، ويراجع [[services/tax-solutions/|فريق الحلول الضريبية]] لدينا أول إقرارات تخرج من النظام الجديد.' }
       ],
       faq: [
-        { q: 'ما السعر العام لضريبة القيمة المضافة في مصر؟', a: 'السعر العام وفق قانون الضريبة على القيمة المضافة رقم {lat}67{/lat} لسنة {lat}2016{/lat} هو {lat}14%{/lat}. وبعض التوريدات معفاة، والصادرات عمومًا بسعر صفر، وبنود الجدول تخضع لضريبة الجدول بقواعدها، لذا يحتاج كل منها ضريبة مستقلة في {lat}Odoo{/lat}.' },
+        { q: 'ما السعر العام لضريبة القيمة المضافة في مصر؟', a: 'السعر العام وفق قانون الضريبة على القيمة المضافة رقم {lat}67{/lat} لسنة {lat}2016{/lat} هو {lat}14%{/lat}. وبعض التوريدات معفاة، والصادرات عمومًا بسعر صفر، وبنود الجدول تخضع لضريبة الجدول بقواعدها. ومنذ {lat}29{/lat} يوليو {lat}2026{/lat} طبّق القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} سعرًا مخفضًا قدره {lat}5%{/lat} على الأجهزة الطبية المستخدمة في الإنتاج، لذا يحتاج كل منها ضريبة مستقلة في {lat}Odoo{/lat}.' },
+        { q: 'هل يخضع الإيجار التجاري لضريبة القيمة المضافة في مصر؟', a: 'منذ {lat}29{/lat} يوليو {lat}2026{/lat} أخضع القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} تأجير المباني والوحدات المستخدمة في ممارسة نشاط للضريبة، مع استثناءات محددة، وتذكر {lat}PwC{/lat} أنه بالسعر العام. ويبقى إيجار السكن معفى. ولأن اللائحة التنفيذية كانت ما زالت تُعدَّل، فتأكد من معاملة كل عقد إيجار مع مستشارك الضريبي قبل الفوترة.' },
         { q: 'هل يجب تقديم إقرار القيمة المضافة عن شهر بلا مبيعات؟', a: 'نعم. يقدّم المسجّل الإقرار الشهري حتى إن لم يكن هناك نشاط خاضع في الفترة. وتقديم الإقرار الصفري في موعده يجنّب الشركة مخاطر التأخير ويحفظ سجل الإقرارات كاملًا.' },
         { q: 'هل يُخرج {lat}Odoo{/lat} إقرار القيمة المضافة المصري تلقائيًا؟', a: 'يُخرج {lat}Odoo{/lat} تقرير ضرائب من الشبكات المعدّة في الحزمة المحلية المصرية، ودقته بقدر دقة ربط الضرائب والترحيلات التي خلفه. لذا طابقه مع دفتر الأستاذ ومع بوابة المصلحة قبل التقديم.' },
         { q: 'لماذا لا يطابق تقرير الضرائب دفتر الأستاذ العام؟', a: 'غالبًا لأن قيدًا يدويًا رُحّل إلى حساب ضريبة دون ضريبة، أو لأن ضريبة معدّة لترحّل إلى الحساب الخطأ. تتبّع الفرق إلى البنود وأصلح الإعداد مع القيد، وإلا تكرر الفرق.' },
@@ -779,6 +823,8 @@ module.exports = {
         { label: 'مصلحة الضرائب المصرية، اللائحة التنفيذية لقانون الضريبة على القيمة المضافة (ترجمة إنجليزية)', url: 'https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf' },
         { label: '{lat}PwC Worldwide Tax Summaries{/lat}، مصر: الإدارة الضريبية (موعد الإقرار الشهري)', url: 'https://taxsummaries.pwc.com/egypt/corporate/tax-administration' },
         { label: '{lat}EY Global Tax News{/lat}، تعديلات ضريبة القيمة المضافة بالقانون رقم {lat}157{/lat} لسنة {lat}2025{/lat} ({lat}22{/lat} يوليو {lat}2025{/lat})', url: 'https://taxnews.ey.com/news/2025-1554-egypt-introduces-significant-vat-updates-on-certain-goods-and-services' },
+        { label: '{lat}PwC{/lat} الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر: القوانين من {lat}148{/lat} إلى {lat}155{/lat} لسنة {lat}2026{/lat} (تنبيه من إحدى شركات {lat}Big Four{/lat})', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
+        { label: '{lat}Deloitte{/lat} الشرق الأوسط، أهم تعديلات قانون القيمة المضافة المصري (القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat}، تنبيه من إحدى شركات {lat}Big Four{/lat})', url: 'https://www.deloitte.com/middle-east/en/services/tax/perspectives/key-changes-to-egypts-vat-law.html' },
         { label: 'توثيق {lat}Odoo 18.0{/lat}، الحزمة المحلية المصرية', url: 'https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html' },
         { label: 'توثيق {lat}Odoo 19.0{/lat}، الإقرار الضريبي (تقرير القيمة المضافة)', url: 'https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/tax_returns.html' }
       ]
@@ -790,7 +836,7 @@ module.exports = {
       author: 'ahmed',
       reviewer: 'practice',
       date: '2026-09-21',
-      updated: '2026-11-30',
+      updated: '2026-12-02',
       title: 'منظومة الإيصال الإلكتروني في مصر: ما المطلوب من تجار التجزئة وما الذي تحتاجه نقاط البيع في {lat}Odoo{/lat}',
       metaTitle: 'منظومة الإيصال الإلكتروني: دليل التجزئة ونقاط البيع',
       dek: 'غطّت الفاتورة الإلكترونية المبيعات بين الشركات. أما الإيصال الإلكتروني فيغطي المبيعات للمستهلك، عند الكاشير، لحظة حدوثها، وهو مشروع مختلف.',
@@ -807,7 +853,7 @@ module.exports = {
       takeaways: [
         'الإيصال الإلكتروني يغطي البيع للمستهلك عند نقطة البيع، والفاتورة الإلكترونية تغطي البيع بين الشركات.',
         'طبّقت المصلحة المنظومة على مراحل منذ {lat}2022{/lat} بقرارات تسمّي الممولين الملزمين.',
-        'كل جهاز نقطة بيع جزء من إعداد الامتثال ويجب تسجيله.',
+        'كل جهاز نقطة بيع جزء من إعداد الامتثال ويجب تسجيله؛ ومنذ {lat}29{/lat} يوليو {lat}2026{/lat} لا يجوز إصدار الإيصالات الإلكترونية بالبطاقة الضريبية المؤقتة.',
         'المرتجع يجب أن يشير إلى الإيصال الأصلي، لا أن يُكتب بيعًا سالبًا.',
         'طابق جلسات نقاط البيع والإيصالات المقبولة والإيداعات البنكية كل يوم.'
       ],
@@ -819,6 +865,13 @@ module.exports = {
         { h2: 'من الملزم بإصدار الإيصال الإلكتروني ومنذ متى؟' },
         { p: 'ينطبق الالتزام على الممولين الواردة أسماؤهم في قرارات الإلزام الصادرة عن المصلحة، مرحلة بعد مرحلة. فقد بدأت وزارة المالية فترة تجريبية في أبريل {lat}2022{/lat}، والتزمت أول مجموعة من كبار تجار التجزئة في يوليو {lat}2022{/lat}. ثم توالت المجموعات: فقد رصدت {lat}KPMG{/lat} مرحلة سارية من {lat}15{/lat} يناير {lat}2025{/lat}، ومرحلة أخرى بموجب قرار المصلحة رقم {lat}281{/lat} لسنة {lat}2025{/lat} سارية من {lat}15{/lat} سبتمبر {lat}2025{/lat}، وواصلت المصلحة إصدار قرارات بعدها.' },
         { p: 'لا تعتمد على موعد سمعته من زميل أو مورّد. فكل قرار تُرفق به قائمة بأسماء الممولين، وتتيح المصلحة على موقعها خدمة استعلام لمعرفة هل رقم تسجيلك مدرج ومن أي تاريخ. سجّل رقم القرار وتاريخ سريانه في ملف الامتثال لديك.' },
+        { h2: 'ما الذي تغيّر على البائعين للمستهلك في يوليو {lat}2026{/lat}؟' },
+        { p: 'منذ {lat}29{/lat} يوليو {lat}2026{/lat} تؤثر ثلاثة تغييرات من حزمة التسهيلات الضريبية الثانية في المنشآت التي تبيع للمستهلك. وهي من القانونين رقمي {lat}149{/lat} و{lat}150{/lat} لسنة {lat}2026{/lat}، المنشورين في الجريدة الرسمية في {lat}28{/lat} يوليو {lat}2026{/lat}، وقد لخّصناها في [[blog/egypt-new-tax-laws-2025-2026/|مقالنا عن التعديلات الضريبية الجديدة في مصر]]. والنقاط التالية وفق ما نشرته {lat}PwC{/lat} حتى {lat}2{/lat} ديسمبر {lat}2026{/lat}.' },
+        { ul: [
+          'البطاقة الضريبية المؤقتة: يجيز القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر ليستكمل المشروع الجديد التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية. فالمتجر أو العلامة الجديدة لا تستطيع بدء إصدار الإيصالات بها؛ اربط موعد الافتتاح بالتسجيل الدائم لا بالبطاقة المؤقتة.',
+          'الدفاتر للجميع: يوجب القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} إمساك الدفاتر والسجلات أيًا كان حجم الأعمال، مع مراعاة تيسيرات المشروعات الصغيرة في القانون رقم {lat}6{/lat} لسنة {lat}2025{/lat}. فتاجر التجزئة الصغير الذي اكتفى بإيصال الماكينة يحتاج الآن دفاتر تتطابق مع إيصالاته المقبولة.',
+          'الضريبة على كل صنف عند الكاشير: بموجب القانون رقم {lat}149{/lat} لسنة {lat}2026{/lat} انتقل الصابون والمنظفات المنزلية إلى السعر العام للقيمة المضافة. فعلى المتاجر الكبرى ومحلات البقالة وغيرها ممن يبيع هذه المنتجات مراجعة الضريبة على كل صنف متأثر في بيانات نقاط البيع، لأن الضريبة الخاطئة عند الكاشير تتكرر في كل إيصال. أما السعر المخفض {lat}5%{/lat} للأجهزة الطبية فيخص الأجهزة المستخدمة في إنتاج سلع أو أداء خدمات، فلا تطبقه على البيع للمستهلك دون تأكيد مستشارك.'
+        ] },
         { h2: 'ما الفرق بين الإيصال الإلكتروني والفاتورة الإلكترونية؟' },
         { table: {
           caption: 'الفاتورة الإلكترونية والإيصال الإلكتروني في مصر، على النقاط التي تغيّر المشروع',
@@ -880,6 +933,7 @@ module.exports = {
         { q: 'هل يحل الإيصال الإلكتروني محل الفاتورة الإلكترونية في البيع للشركات؟', a: 'لا. المبيعات للمنشآت المسجلة تبقى على منظومة الفاتورة الإلكترونية، والإيصال يغطي البيع للمستهلك النهائي. والمنشأة التي تبيع للطرفين تشغّل المنظومتين معًا، ويجب أن تصنّف كل عملية بيع تصنيفًا صحيحًا.' },
         { q: 'هل يدعم {lat}Odoo{/lat} الإيصال الإلكتروني المصري؟', a: 'توثّق الحزمة المحلية المصرية الرسمية في {lat}Odoo{/lat} الربط مع الفاتورة الإلكترونية. أما دعم الإيصال في نقاط البيع فيعتمد على الإصدار والنسخة والموصل المستخدم، فتأكد من الموصل واختبر كل نوع إيصال، بما فيه المرتجعات، في بيئة ما قبل التشغيل قبل الإطلاق.' },
         { q: 'كيف أعرف أن شركتي ملزمة بإصدار الإيصال الإلكتروني؟', a: 'راجع قرارات الإلزام وخدمة الاستعلام على موقع مصلحة الضرائب برقم التسجيل الضريبي. فكل قرار يسمّي الممولين الملزمين والتاريخ الذي يبدأ منه التزامهم.' },
+        { q: 'هل يستطيع مشروع جديد إصدار إيصالات إلكترونية بالبطاقة الضريبية المؤقتة؟', a: 'لا. بموجب القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat}، الساري منذ {lat}29{/lat} يوليو {lat}2026{/lat}، تصلح البطاقة المؤقتة ثمانية أشهر لاستكمال التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق {lat}PwC{/lat}. فخطط لبدء البيع للمستهلك على أساس التسجيل الدائم.' },
         { q: 'كيف تُعالج المرتجعات في منظومة الإيصال الإلكتروني؟', a: 'أصدر إيصال مرتجع يشير إلى الإيصال الأصلي من خلال نقطة البيع. أما البيع السالب المكتوب يدويًا فيقطع الصلة بالأصل ويترك سجل المصلحة ودفاترك غير متطابقين.' },
         { q: 'ماذا نفعل عند انقطاع الإنترنت في أحد الفروع؟', a: 'اتبع إجراءً مختبرًا للعمل دون اتصال: تُحفظ الإيصالات وتُرقّم محليًا ثم تُرسل عند عودة الاتصال، في الحدود التي تسمح بها مواصفات المصلحة. وراجع الطابور يوميًا ضمن المطابقة.' }
       ],
@@ -889,6 +943,8 @@ module.exports = {
         { label: 'مصلحة الضرائب المصرية، متطلبات نقاط البيع {lat}v3.2{/lat}', url: 'https://www.eta.gov.eg/sites/default/files/2023-02/POS-requirements_v3.2.pdf' },
         { label: '{lat}KPMG TaxNewsFlash{/lat}، إلزام ممولين بإصدار الإيصالات الإلكترونية ليناير {lat}2025{/lat}', url: 'https://kpmg.com/us/en/taxnewsflash/news/2025/01/tnf-egypt-taxpayers-required-comply-mandate-electronic-receipts-b2c-transactions.html' },
         { label: '{lat}KPMG TaxNewsFlash{/lat}، إلزام ممولين جدد بإصدار الإيصالات الإلكترونية (يوليو {lat}2025{/lat})', url: 'https://kpmg.com/us/en/taxnewsflash/news/2025/07/tnf-egypt-new-taxpayers-required-to-comply-with-mandate-to-issue-electronic-receipts-for-b2c-transactions.html' },
+        { label: 'مصلحة الضرائب المصرية، نص القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} بتعديل قانون الإجراءات الضريبية الموحد', url: 'https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf' },
+        { label: '{lat}PwC{/lat} الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر: القوانين من {lat}148{/lat} إلى {lat}155{/lat} لسنة {lat}2026{/lat} (تنبيه من إحدى شركات {lat}Big Four{/lat})', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
         { label: 'توثيق {lat}Odoo 18.0{/lat}، الحزمة المحلية المصرية', url: 'https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html' }
       ]
     },
