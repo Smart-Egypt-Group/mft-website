@@ -7,7 +7,9 @@ const WORDS_PER_MIN = { en: 220, ar: 180 };
 // In-text links inside body copy: [[href|label]], href as in url() ('blog/slug/', 'intelligence/').
 const LINK = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 const unlink = (s) => String(s == null ? '' : s).replace(LINK, '$2');
-const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href))}">${label}</a>`);
+// t() has already escaped the text, so the href is unescaped once before esc() (else & in a query
+// string reaches the page as &amp;amp; and every UTM after the first is lost).
+const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>`);
 
 // Plain text of one body block (for word count and llms-full.txt).
 function blockText(b) {
@@ -87,7 +89,7 @@ function renderBody(ctx, blocks) {
 
 // Article artwork (scripts/article-images.js): 16:9 hero as WebP (800/1600) with a JPEG fallback,
 // and a 1200x630 JPEG for og:image / twitter:image. One file set per slug serves both languages.
-const imgBase = (post) => `/assets/img/blog/${post.slug}`;
+const imgBase = (post) => `/assets/img/blog/${post.imageSlug || post.slug}`;
 function heroFigure(post) {
   if (!post.image) return '';
   const b = imgBase(post);

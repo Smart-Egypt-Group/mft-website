@@ -2,6 +2,47 @@
 (function () {
   'use strict';
 
+  /* ---------- Training (graduate program) and Careers links in the header menu and footer ----------
+     The training/ and careers/ pages live on gh-pages only (not built from src), so the build cannot link
+     them without failing the internal-link check; this adds the links in the browser instead. Ported from
+     the live main.js (gh-pages, Nov 2026) so full deploys from main keep them. */
+  (function () {
+    var lang = document.documentElement.lang === 'en' ? 'en' : 'ar';
+    var href = '/' + lang + '/training/';
+    var label = lang === 'en' ? 'Training' : 'التدريب';
+    var footLabel = lang === 'en' ? 'Graduate Program' : 'برنامج التدريب';
+    var here = location.pathname.indexOf(href) === 0;
+    var has = function (root) { return root && root.querySelector('a[href="' + href + '"]'); };
+    var make = function (text) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = href; a.textContent = text; if (here) a.setAttribute('aria-current', 'page');
+      li.appendChild(a); return li;
+    };
+    var menu = document.querySelector('#site-nav > ul');
+    if (menu && !has(menu)) {
+      var contact = menu.querySelector('a[href="/' + lang + '/contact/"]');
+      menu.insertBefore(make(label), contact ? contact.parentNode : null);
+    }
+    var foot = document.querySelector('.site-footer');
+    if (foot && !has(foot)) {
+      var after = foot.querySelector('a[href="/' + lang + '/intelligence/"]');
+      if (after && after.parentNode.parentNode) after.parentNode.parentNode.insertBefore(make(footLabel), after.parentNode.nextSibling);
+    }
+    // Careers: same bridge, placed before Training in the menu and the footer.
+    var cHref = '/' + lang + '/careers/';
+    var cLabel = lang === 'en' ? 'Careers' : 'الوظائف';
+    var cHas = function (root) { return root && root.querySelector('a[href="' + cHref + '"]'); };
+    var cMake = function () {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = cHref; a.textContent = cLabel; if (location.pathname.indexOf(cHref) === 0) a.setAttribute('aria-current', 'page');
+      li.appendChild(a); return li;
+    };
+    [menu, foot && foot.querySelector('a[href="' + href + '"]') && foot.querySelector('a[href="' + href + '"]').parentNode.parentNode].forEach(function (ul) {
+      if (!ul || cHas(ul)) return;
+      var tr = ul.querySelector('a[href="' + href + '"]');
+      ul.insertBefore(cMake(), tr ? tr.parentNode : null);
+    });
+  })();
   /* ---------- Mobile navigation ---------- */
   var header = document.querySelector('.site-header');
   var toggle = document.querySelector('.nav-toggle');
