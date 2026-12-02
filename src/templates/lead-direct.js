@@ -19,7 +19,9 @@ const leadDirect = (ctx) => {
         </div>
       </div>`;
   const msg = plain(ctx.c.contact.form.unverified).replace('{wa}', '\u2066' + waDisplay + '\u2069').replace('{email}', email);
-  return { block, attr: ` data-unverified="${esc(msg)}"` };
+  const F = ctx.c.contact.form;
+  const extra = ` data-wa="${esc(waDigits)}" data-email="${esc(email)}" data-send-wa="${esc(plain(F.sendWhatsapp))}" data-send-email="${esc(plain(F.sendEmail))}" data-prefill="${esc(plain(F.prefill))}"`;
+  return { block, attr: ` data-unverified="${esc(msg)}"${extra}` };
 };
 
 module.exports = { leadDirect };

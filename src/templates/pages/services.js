@@ -4,7 +4,7 @@ const { ctaBand } = require('../layout');
 function pageHeader(ctx, o, crumbs) {
   const trail = crumbs
     ? `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${crumbs
-        .map((cr) => (cr.href ? `<li><a href="${url(ctx, cr.href)}">${t(cr.label)}</a></li>` : `<li aria-current="page">${t(cr.label)}</li>`))
+        .map((cr) => (cr.href != null ? `<li><a href="${url(ctx, cr.href)}">${t(cr.label)}</a></li>` : `<li aria-current="page">${t(cr.label)}</li>`))
         .join('')}</ol></nav>`
     : '';
   return `<section class="page-header">

@@ -268,6 +268,13 @@
       .then(function () { clearTimeout(abort); });
   })();
 
+  /* ---------- Landing page and referrer, once per tab session (added to a lead's description) ---------- */
+  try {
+    if (!window.sessionStorage.getItem('mft-landing')) {
+      window.sessionStorage.setItem('mft-landing', JSON.stringify({ page: location.pathname + location.search, ref: document.referrer ? document.referrer.slice(0, 200) : '' }));
+    }
+  } catch (err) { /* storage blocked */ }
+
   /* ---------- Lead form ---------- */
   var form = document.getElementById('lead-form');
   if (!form) return;
@@ -361,6 +368,15 @@
       data[el.name] = el.type === 'checkbox' ? el.checked : el.value.trim();
     });
     data.page = location.pathname;
+    // Attribution: this visit's UTMs (an ad's, carried by the UTM block above), landing page and referrer.
+    var visit = [];
+    try {
+      var utmS = JSON.parse(window.sessionStorage.getItem('mft-utm') || 'null');
+      if (utmS) visit.push('UTM: ' + ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].filter(function (k) { return utmS[k]; }).map(function (k) { return k + '=' + utmS[k]; }).join('&'));
+      var land = JSON.parse(window.sessionStorage.getItem('mft-landing') || 'null');
+      if (land) { visit.push('Landing: ' + land.page); if (land.ref) visit.push('Referrer: ' + land.ref); }
+    } catch (err) { /* storage blocked */ }
+    data.visit = visit.join('\n');
 
     submitBtn.disabled = true;
     setStatus('info', status.getAttribute('data-sending'));
@@ -378,7 +394,7 @@
       params.set('phone', data.phone || '');
       var extra = [];
       ['agents', 'erp', 'entities', 'volume', 'cadence', 'partner_type', 'odoo_clients'].forEach(function (k) { if (data[k]) extra.push(k.charAt(0).toUpperCase() + k.slice(1) + ': ' + data[k]); });
-      params.set('description', [data.message, ''].concat(extra, ['Service: ' + service, 'Country: ' + data.country, 'Language: ' + data.lang, 'Page: ' + data.page]).join('\n'));
+      params.set('description', [data.message, ''].concat(extra, ['Service: ' + service, 'Country: ' + data.country, 'Language: ' + data.lang, 'Page: ' + data.page], visit).join('\n'));
       // Odoo sends no CORS header: the response is opaque, so a resolved fetch means the
       // request was delivered; a network failure rejects and shows the error message.
       request = fetch(endpoint, { method: 'POST', mode: 'no-cors', credentials: 'omit', body: params })
@@ -391,12 +407,49 @@
       }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json().catch(function () { return {}; }); });
     }
 
+    // The same request as text, for the one-tap WhatsApp / email copy shown after sending.
+    function requestText() {
+      var lines = [status.getAttribute('data-prefill') || 'Website request'];
+      [['name', data.name], ['company', data.company], ['email', data.email], ['phone', data.phone], ['service', SERVICE_LABELS[data.service] || data.service], ['country', data.country]]
+        .forEach(function (p) { if (p[1]) lines.push(p[0] + ': ' + p[1]); });
+      if (data.message) lines.push('', data.message);
+      lines.push('', location.href);
+      return lines.join('\n').slice(0, 1500);
+    }
+    function showDirectCopy() {
+      var wa = status.getAttribute('data-wa'), email = status.getAttribute('data-email');
+      if (!wa && !email) return;
+      var box = document.createElement('span');
+      box.className = 'form-direct-links form-status-actions';
+      var text = requestText();
+      if (wa) {
+        var a = document.createElement('a');
+        a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(text);
+        a.target = '_blank'; a.rel = 'noopener'; a.className = 'btn btn-navy btn-sm';
+        a.textContent = status.getAttribute('data-send-wa') || 'WhatsApp';
+        box.appendChild(a);
+      }
+      if (email) {
+        var m = document.createElement('a');
+        m.href = 'mailto:' + email + '?subject=' + encodeURIComponent(status.getAttribute('data-prefill') || 'Website request') + '&body=' + encodeURIComponent(text);
+        m.className = 'btn btn-ghost btn-sm';
+        m.textContent = status.getAttribute('data-send-email') || 'Email';
+        box.appendChild(m);
+      }
+      status.appendChild(document.createTextNode(' '));
+      status.appendChild(box);
+    }
+    function leadEvent() {
+      try { document.dispatchEvent(new CustomEvent('mft:lead', { detail: { name: (form.getAttribute('data-kind') || 'contact').toLowerCase().split(' ').join('-') + '-form', category: data.service || 'unsure' } })); } catch (err) { /* old browser */ }
+    }
+
     request
       .then(function () {
-        // Delivery not verified (opaque Odoo route): never claim "received"; point to the direct
-        // channels and keep what the visitor typed, so they can copy it into WhatsApp or email.
+        leadEvent();
+        // Delivery not verified (opaque Odoo route): never claim "received"; offer the same request
+        // as a one-tap WhatsApp message or email, built from what the visitor typed.
         var unverified = status.getAttribute('data-unverified');
-        if (unverified) { setStatus('info', unverified); status.setAttribute('tabindex', '-1'); status.focus(); return; }
+        if (unverified) { setStatus('info', unverified); showDirectCopy(); status.setAttribute('tabindex', '-1'); status.focus(); return; }
         setStatus('ok', status.getAttribute('data-success'));
         form.reset();
         status.focus && status.setAttribute('tabindex', '-1');
@@ -404,6 +457,7 @@
       })
       .catch(function () {
         setStatus('err', status.getAttribute('data-error'));
+        showDirectCopy();
       })
       .then(function () { submitBtn.disabled = false; });
   });

@@ -29,6 +29,8 @@ module.exports = {
 
   ui: {
     skip: 'Skip to content',
+    waFloat: 'Chat on WhatsApp',
+    waFloatText: 'Hello, I am asking from the MFT website about: ',
     menu: 'Menu',
     close: 'Close',
     home: 'Home',
@@ -799,7 +801,10 @@ module.exports = {
         whatsapp: 'WhatsApp',
         email: 'Email'
       },
-      unverified: 'We have noted your details. To make sure your request reaches us, contact us directly on WhatsApp {wa} or at {email}.'
+      unverified: 'We sent your request. To make sure it reaches us right away, send the same details in one tap on WhatsApp {wa} or by email {email}:',
+      sendWhatsapp: 'Send it on WhatsApp',
+      sendEmail: 'Send it by email',
+      prefill: 'Request from the MFT website'
     },
     details: {
       title: 'Direct contact',

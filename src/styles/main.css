@@ -750,7 +750,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 64px); align-items: start; }
-@media (max-width: 899px) { .contact-grid { grid-template-columns: 1fr; } }
+@media (max-width: 899px) { .contact-grid { grid-template-columns: minmax(0, 1fr); } }
 .lead-form { padding: clamp(24px, 4vw, 40px); }
 .lead-form h2 { margin-bottom: 20px; font-size: 1.5rem; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
@@ -942,3 +942,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .cert-meta a { text-decoration: underline; text-underline-offset: 3px; }
 .cert-card .lat { white-space: normal; }
 @media (max-width: 599px) { .cert-meta .deflist-row { grid-template-columns: 1fr; gap: 4px; } }
+
+/* WhatsApp, one tap away on every page (layout.js → waFloat). Bottom corner on the reading side's end;
+   a round button on phones, a labelled pill from tablet up. */
+.wa-float {
+  position: fixed; bottom: 16px; inset-inline-end: 16px; z-index: 60;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 52px; min-width: 52px; padding: 0 14px; justify-content: center;
+  background: #0E7A40; color: #fff; border-radius: 26px; font-weight: 700; text-decoration: none;
+  box-shadow: 0 6px 18px rgba(13, 27, 62, 0.28);
+}
+.wa-float:hover { background: #0B6634; color: #fff; }
+.wa-float:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.wa-float-label { font-size: 15px; }
+@media (max-width: 700px) {
+  .wa-float { padding: 0; width: 56px; height: 56px; border-radius: 50%; }
+  .wa-float-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media print { .wa-float { display: none; } }

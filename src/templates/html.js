@@ -32,6 +32,7 @@ function plain(s) {
 //   'industries/#x'     → /en/industries/#x
 //   'https://…', '#…', 'mailto:', 'tel:' → unchanged
 function url(ctx, href) {
+  if (href === '') return `/${ctx.lang}/`; // the language home (breadcrumbs, 404 link)
   if (!href) return '#';
   if (/^(https?:|mailto:|tel:|#|\/)/.test(href)) return href;
   return `/${ctx.lang}/${href}`;
@@ -45,8 +46,16 @@ function attrs(obj) {
 }
 
 // Elements
+// A link to the platform sign-up (the free trial-balance check) gets this site's UTM tags, the
+// placement (page path) as utm_content, and data-track="lead" so pixel.js reports the click.
+// main.js still overrides the tags with an ad's own UTMs when the visit came from one.
+const SIGNUP_RE = /^https:\/\/app\.seg-audit\.com\/(ar|en)\/signup\/?$/;
+const signupLink = (ctx, href) =>
+  `${href}?utm_source=website&utm_medium=owned&utm_campaign=free-check&utm_content=${encodeURIComponent(ctx.path || 'home')}`;
 const link = (ctx, href, label, cls, extra = {}) =>
-  `<a${attrs({ class: cls, href: url(ctx, href), ...extra })}>${t(label)}</a>`;
+  SIGNUP_RE.test(href || '')
+    ? `<a${attrs({ class: cls, href: signupLink(ctx, href), 'data-track': 'lead', ...extra })}>${t(label)}</a>`
+    : `<a${attrs({ class: cls, href: url(ctx, href), ...extra })}>${t(label)}</a>`;
 
 const btn = (ctx, item, cls = 'btn btn-primary') => link(ctx, item.href, item.label, cls);
 
