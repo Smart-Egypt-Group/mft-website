@@ -692,6 +692,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .answer-box .check-list { margin: 0; }
 .answer-box .check-list li { margin-bottom: 6px; }
 .article-cta { margin-top: 36px; }
+.article-freecheck { margin-top: 16px; color: var(--ink-2); font-size: 0.95rem; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .article-body h3 { font-size: 1.1875rem; margin: 28px 0 10px; color: var(--ink); }
 .article-body .steps-list { margin: 0 0 24px; padding-inline-start: 1.5em; }
 .article-body .steps-list li { font-size: 1.0625rem; color: var(--ink-2); margin-bottom: 12px; padding-inline-start: 4px; }

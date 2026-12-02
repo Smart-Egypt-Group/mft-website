@@ -290,6 +290,12 @@
     'claude-team': 'Claude Team implementation & training'
   };
   var submitBtn = form.querySelector('button[type="submit"]');
+  // ?service=<slug> (article and service buttons) preselects the service, when the form offers it.
+  try {
+    var pre = new URLSearchParams(location.search).get('service');
+    var sel = form.querySelector('select[name="service"]');
+    if (pre && sel && sel.querySelector('option[value="' + pre.replace(/[^a-z0-9-]/g, '') + '"]')) sel.value = pre;
+  } catch (err) { /* old browser */ }
 
   function setStatus(kind, text) {
     status.className = 'form-status' + (kind ? ' ' + kind : '');
