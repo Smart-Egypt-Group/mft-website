@@ -54,7 +54,8 @@ module.exports = {
         { q: 'What is the difference between GS1 and EGS codes?', a: 'GS1 codes are global barcodes used for goods. EGS codes are internal codes a company registers with the ETA for goods or services. Each sellable product in Odoo needs one of them, plus an ETA item code where it differs from the barcode.' },
         { q: 'What rules apply to ETA credit notes?', a: 'Under the ETA SDK, a credit note references the UUIDs of the invoices it corrects, cannot exceed their totals, cannot add new lines, and must relate to invoices issued earlier by the same issuer to the same recipient.' },
         { q: 'Can Odoo prevent ETA e-invoice errors?', a: 'Yes. Odoo can enforce validation rules at entry, such as refusing to save a sellable product without an item code or to confirm an invoice with an unmapped unit. MFT configures these rules during implementation.' },
-        { q: 'Does the e-receipt mandate apply alongside e-invoicing?', a: 'For businesses that sell to consumers and have been brought into it by an ETA decision, yes. The e-receipt system has been rolled out in phases since 2022, runs on its own API with point-of-sale device registration, and is tested separately from invoices.' }
+        { q: 'Does the e-receipt mandate apply alongside e-invoicing?', a: 'For businesses that sell to consumers and have been brought into it by an ETA decision, yes. The e-receipt system has been rolled out in phases since 2022, runs on its own API with point-of-sale device registration, and is tested separately from invoices.' },
+        { q: 'Can a new company issue e-invoices with a temporary tax card?', a: 'No. Since 29 July 2026, Law No. 150 of 2026 lets the ETA issue a temporary tax card valid for eight months to complete establishment and licensing, and according to PwC it cannot be used to issue e-invoices or e-receipts. Plan the switch to production around the permanent registration.' }
       ]
     },
     'continuous-audit-eleven-months': {
@@ -142,7 +143,8 @@ module.exports = {
         { q: 'ما الفرق بين كود {lat}GS1{/lat} وكود {lat}EGS{/lat}؟', a: 'كود {lat}GS1{/lat} باركود عالمي للسلع، وكود {lat}EGS{/lat} كود داخلي تسجّله الشركة لدى المصلحة للسلع أو الخدمات. ويحتاج كل منتج قابل للبيع في {lat}Odoo{/lat} أحدهما، مع كود الصنف لدى المصلحة إن اختلف عن الباركود.' },
         { q: 'ما قواعد إشعار الدائن في الفاتورة الإلكترونية المصرية؟', a: 'وفق حزمة تطوير المصلحة، يشير إشعار الدائن إلى المعرّفات الفريدة للفواتير التي يصححها، ولا يتجاوز إجمالياتها، ولا يضيف بنودًا جديدة، ويجب أن يتعلق بفواتير صادرة قبله من المُصدِر نفسه للمستلم نفسه.' },
         { q: 'هل يستطيع {lat}Odoo{/lat} منع أخطاء الفاتورة الإلكترونية؟', a: 'نعم. يستطيع {lat}Odoo{/lat} فرض قواعد تحقق عند الإدخال، كرفض حفظ منتج قابل للبيع بلا كود صنف أو اعتماد فاتورة بوحدة غير مربوطة. وتضبط {lat}MFT{/lat} هذه القواعد أثناء التنفيذ.' },
-        { q: 'هل ينطبق إلزام الإيصال الإلكتروني إلى جانب الفاتورة الإلكترونية؟', a: 'نعم على المنشآت التي تبيع للمستهلك وشملها قرار من المصلحة. فمنظومة الإيصال الإلكتروني تُطبَّق على مراحل منذ {lat}2022{/lat}، وتعمل بواجهة مستقلة مع تسجيل أجهزة نقاط البيع، وتُختبر منفصلة عن الفواتير.' }
+        { q: 'هل ينطبق إلزام الإيصال الإلكتروني إلى جانب الفاتورة الإلكترونية؟', a: 'نعم على المنشآت التي تبيع للمستهلك وشملها قرار من المصلحة. فمنظومة الإيصال الإلكتروني تُطبَّق على مراحل منذ {lat}2022{/lat}، وتعمل بواجهة مستقلة مع تسجيل أجهزة نقاط البيع، وتُختبر منفصلة عن الفواتير.' },
+        { q: 'هل تستطيع شركة جديدة إصدار فواتير إلكترونية بالبطاقة الضريبية المؤقتة؟', a: 'لا. منذ {lat}29{/lat} يوليو {lat}2026{/lat} يجيز القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر لاستكمال التأسيس والترخيص، ووفق {lat}PwC{/lat} لا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية. فاربط الانتقال إلى الإنتاج بالتسجيل الدائم.' }
       ]
     },
     'continuous-audit-eleven-months': {

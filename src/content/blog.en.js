@@ -12,7 +12,7 @@ module.exports = {
     title: 'Notes from the ledger.',
     intro: 'Short, practical articles from MFT’s accountants on audit, compliance in Egypt and Saudi Arabia, and Odoo, written for owners and finance teams, not for other consultants.'
   },
-  labels: { readingTime: 'min read', readingTimeOne: '{lat}1{/lat} min read', readingTimeTwo: '{lat}2{/lat} min read', by: 'By', published: 'Published', updated: 'Updated', topic: 'Topic', related: 'Related articles', all: 'All articles', author: 'About the author', latest: 'Latest insights', rss: 'RSS feed', answer: 'Short answer', takeaways: 'Key takeaways', faq: 'Questions people ask', cta: 'Talk to MFT about this', sources: 'Sources', reviewedBy: 'Reviewed by', lastReviewed: 'last reviewed' },
+  labels: { readingTime: 'min read', readingTimeOne: '{lat}1{/lat} min read', readingTimeTwo: '{lat}2{/lat} min read', by: 'By', published: 'Published', updated: 'Updated', topic: 'Topic', related: 'Related articles', all: 'All articles', author: 'About the author', latest: 'Latest insights', rss: 'RSS feed', answer: 'Short answer', takeaways: 'Key takeaways', faq: 'Questions people ask', cta: 'Talk to MFT about this', sources: 'Sources', reviewedBy: 'Reviewed by', lastReviewed: 'last reviewed', freeCheckNote: 'Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file).', freeCheck: 'Check your trial balance free' },
   topics: { audit: 'Internal audit', compliance: 'Compliance', odoo: 'Odoo', intelligence: 'MFT Intelligence', ai: 'AI in accounting', tax: 'Tax and legislation' },
   reviewers: {
     practice: { name: 'MFT audit and Odoo practice', role: 'Audit and Odoo implementation team, Modern Financial Technology' }
@@ -220,7 +220,7 @@ module.exports = {
       author: 'ahmed',
       reviewer: 'practice',
       date: '2026-09-16',
-      updated: '2026-11-30',
+      updated: '2026-12-02',
       title: 'ETA e-invoice rejected in Odoo? Seven configuration mistakes and how to fix them',
       metaTitle: 'ETA E-Invoice Rejected in Odoo: 7 Mistakes to Fix',
       dek: 'Many Egyptian Tax Authority rejections are not tax problems. They are master-data problems that were visible in Odoo weeks earlier, and each one can be blocked at the point of entry.',
@@ -254,6 +254,7 @@ module.exports = {
           ]
         } },
         { p: 'Tax codes deserve a line of their own. Odoo ships most ETA tax codes preconfigured on each tax, and its documentation advises checking that they match your company’s taxes. A tax created later by copying an old one, without its ETA code, is a quiet source of rejections months after go-live.' },
+        { p: 'This matters more since 29 July 2026. Law No. 149 of 2026 made the leasing of premises used for a business activity taxable (with specified exceptions), applied a reduced 5% rate to medical devices used in production, and moved gypsum and household soap and detergents to the standard rate, according to PwC. Each new or changed tax in Odoo needs its ETA tax type and subtype checked against the current ETA code list before the first invoice, not after the first rejection. The full list of changes is in [[blog/egypt-new-tax-laws-2025-2026/|our overview of the new tax laws in Egypt]].' },
         { h2: 'What rules apply to ETA credit notes?' },
         { p: 'An ETA credit note must reference the invoices it corrects and stay inside them. The ETA SDK’s credit note specification sets the rules, and each one maps to a control in Odoo.' },
         { ul: [
@@ -275,6 +276,7 @@ module.exports = {
           'Submit each document type in pre-production: local and export invoices, credit and debit notes, foreign-currency and exempt lines. Fix every rejection at its source.',
           'Switch to production, submit a first live document of each type, and confirm each returns as valid.'
         ] },
+        { p: 'For a new company, check which registration you are configuring. Since 29 July 2026, Law No. 150 of 2026 lets the ETA issue a temporary tax card, valid for eight months, so a new business can complete establishment and licensing, and that card cannot be used to issue e-invoices or e-receipts, according to PwC. Plan the production switch around the permanent registration, and do not schedule the first customer invoice for a date when only the temporary card exists.' },
         { h2: 'How do you stop errors at the point of entry?' },
         { p: 'Each of the seven mistakes is a validation rule that Odoo can enforce at the point of entry: a product cannot be saved without an item code, a customer cannot be set to B2B without a tax number, an invoice cannot be confirmed with an unmapped unit. We configure those rules during implementation. That is what we mean when we say the implementation is led by accountants: the system refuses the error instead of recording it.' },
         { p: 'Ownership matters as much as the rule. Product codes belong to whoever creates products, customer identification to whoever opens accounts, and tax mapping to the finance team. When a rejection appears, the fix goes back to the record’s owner, so the same error does not return next week.' },
@@ -298,6 +300,8 @@ module.exports = {
         { label: 'Egyptian Tax Authority SDK, Credit Note v1.0 document specification', url: 'https://sdk.invoicing.eta.gov.eg/documents/credit-note-v1-0/' },
         { label: 'Egyptian Tax Authority SDK, Reject Document (e-invoicing API)', url: 'https://sdk.invoicing.eta.gov.eg/einvoicingapi/03-reject-document/' },
         { label: 'Egyptian Tax Authority SDK, Receipt Issuance FAQ', url: 'https://sdk.invoicing.eta.gov.eg/receiptissuancefaq/' },
+        { label: 'Egyptian Tax Authority, text of Law No. 150 of 2026 amending the Unified Tax Procedures Law (Arabic)', url: 'https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf' },
+        { label: 'PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert)', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
         { label: 'Odoo 19.0 documentation, Egypt fiscal localisation (ETA e-invoicing)', url: 'https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/egypt.html' }
       ]
     },
