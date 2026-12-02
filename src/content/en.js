@@ -377,6 +377,8 @@ module.exports = {
     items: [
       {
         slug: 'odoo-erp',
+        h1: 'Odoo ERP implementation in Egypt and Saudi Arabia, led by accountants',
+        metaDescription: 'Odoo ERP implementation in Egypt and Saudi Arabia: setup, integrations, training and support from an accountant-led team, with e-invoicing and controls from day one.',
         name: 'Odoo ERP Solutions',
         short: 'Implementation, integrations, training and support for Odoo from one accountant-led team, plus custom module development with internal controls and governance built in.',
         tagline: 'An ERP that mirrors the business, closes the books, and governs itself.',
@@ -413,6 +415,8 @@ module.exports = {
       },
       {
         slug: 'tax-solutions',
+        h1: 'Tax and e-invoicing services in Egypt and Saudi Arabia',
+        metaDescription: 'Tax services in Egypt and Saudi Arabia: ETA e-invoicing and e-receipts, ZATCA integration, VAT and zakat returns reconciled to your books and filed under your mandate.',
         name: 'Innovative Tax Solutions',
         short: 'Tax compliance checked on every invoice and entry in your system, not a sample, through to filing the returns for you under your authorisation: e-invoicing and e-receipts, VAT, withholding tax and zakat.',
         tagline: 'Your return matches your books before the inspector asks.',
@@ -450,6 +454,8 @@ module.exports = {
       },
       {
         slug: 'internal-audit',
+        h1: 'Internal audit services in Egypt and Saudi Arabia',
+        metaDescription: 'Internal audit firm for Egypt and Saudi Arabia: control testing and risk reviews inside your ERP by a team led by a registered chartered accountant, reported to the board.',
         name: 'Internal Audit',
         short: 'Control testing and risk reviews by a team led by a registered chartered accountant, reported for the board.',
         tagline: 'Find the gap before the auditor, the bank or the tax authority does.',
@@ -478,6 +484,8 @@ module.exports = {
       },
       {
         slug: 'virtual-cfo',
+        h1: 'Virtual CFO services for companies in Egypt and Saudi Arabia',
+        metaDescription: 'Virtual CFO for companies in Egypt and Saudi Arabia: a monthly management pack, a 13-week cash forecast and a monthly decision review, without a full-time hire.',
         name: 'Virtual CFO',
         short: 'Monthly reporting, cash forecasting and decisions: a CFO on your calendar, not your payroll.',
         tagline: 'The reports a CFO would build. The questions a CFO would ask.',

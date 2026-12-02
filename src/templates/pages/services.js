@@ -141,7 +141,7 @@ function detail(ctx, item) {
     .join('');
   const body = `${pageHeader(
     ctx,
-    { eyebrow: S.page.eyebrow, title: item.name, intro: item.tagline },
+    { eyebrow: S.page.eyebrow, title: item.h1 || item.name, intro: item.tagline },
     [{ label: ctx.c.ui.breadcrumbHome, href: '' }, { label: S.page.eyebrow, href: 'services/' }, { label: item.name }]
   )}
 <section class="section">
@@ -186,7 +186,7 @@ ${ctaBand(ctx)}`;
   if (item.faq) jsonld.push(faqSchema(item.faq));
   return {
     title: `${plain(item.name)} ${plain(ctx.c.services.titleSuffix)}`,
-    description: item.short,
+    description: item.metaDescription || item.short,
     body,
     bodyClass: 'page-service-detail',
     jsonld: jsonld.filter(Boolean)
