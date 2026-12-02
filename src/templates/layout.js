@@ -72,6 +72,7 @@ function siteGraph(ctx, page) {
   const { c, config } = ctx;
   const org = orgSchema(ctx);
   org['@id'] = `${config.siteUrl}/#organization`;
+  org.brand = [{ '@type': 'Brand', name: 'Standard Enterprise Governance (SEG)' }, { '@type': 'Brand', name: 'SEG Audit' }];
   const crumbs = [{ name: c.ui.breadcrumbHome, item: `${config.siteUrl}/${ctx.lang}/` }];
   const parts = ctx.path.replace(/\/$/, '').split('/').filter(Boolean);
   let acc = '';
@@ -88,6 +89,9 @@ function siteGraph(ctx, page) {
       org,
       { '@type': 'WebSite', '@id': `${config.siteUrl}/#website`, url: config.siteUrl, name: c.meta.siteName, inLanguage: ['ar', 'en'], publisher: { '@id': org['@id'] } },
       { '@type': 'WebPage', url: `${config.siteUrl}/${ctx.lang}/${ctx.path}`, name: plain(page.title || c.meta.siteName), description: plain(page.description || c.meta.description), inLanguage: ctx.lang, isPartOf: { '@id': `${config.siteUrl}/#website` } },
+      // The platform as its own entity, published by MFT, so answer engines can tie SEG / SEG Audit
+      // (and the product-named domain) to the company. Home and trust pages only. No price, no rating.
+      ...(ctx.path === '' || ctx.path === 'trust/' ? [{ '@type': 'SoftwareApplication', '@id': `${config.siteUrl}/#seg-audit`, name: 'SEG Audit', alternateName: 'Standard Enterprise Governance (SEG)', url: 'https://app.seg-audit.com', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: ['ar', 'en'], publisher: { '@id': org['@id'] } }] : []),
       ...(crumbs.length > 1 ? [{ '@type': 'BreadcrumbList', itemListElement: crumbs.map((cr, i) => ({ '@type': 'ListItem', position: i + 1, name: cr.name, item: cr.item })) }] : [])
     ]
   };

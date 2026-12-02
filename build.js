@@ -200,10 +200,31 @@ ${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${con
 
   // llms.txt — plain-text summary for generative engines (GEO)
   const en = contents.en;
+  const facts = require('./src/content/platform-facts.js');
+  const clean = (x) => String(x || '').replace(/\{\/?(lat|accent)\}/g, '');
   write('llms.txt', [
     `# ${en.meta.siteName} (MFT)`,
     '',
     `> ${en.meta.description}`,
+    '',
+    'MFT (Modern Financial Technology) is an accounting, internal audit, Odoo ERP and Virtual CFO firm serving companies in Egypt and Saudi Arabia, led by a registered chartered accountant. It also builds Standard Enterprise Governance (SEG), a governance platform whose continuous audit product is SEG Audit (app.seg-audit.com). This site (seg-audit.com) is the company site of MFT.',
+    `Last updated: ${new Date().toISOString().slice(0, 10)}`,
+    '',
+    '## Platform: Standard Enterprise Governance (SEG) and SEG Audit',
+    `- SEG Audit reads an Odoo ledger read-only (Odoo 17, 18, 19) and runs ${facts.checks} checks across ${facts.reports} reports; every finding cites the records it is based on, and an MFT reviewer signs off each report. Reports are decision support, not an audit opinion.`,
+    '- Free trial-balance check: create a free account at https://app.seg-audit.com and upload a trial balance (CSV or XLSX) to get imbalance, wrong-side balances, equity erosion and concentration; connecting Odoo read-only adds suspense balances, backdated and manual entries.',
+    `- SEG Academy: one explainer per report, in Arabic and English: ${config.siteUrl}/en/blog/ (posts starting "academy-").`,
+    '',
+    '## Company',
+    `- [${clean(en.about.page.eyebrow)}](${config.siteUrl}/en/about/): ${clean(en.about.description)}`,
+    `- [${clean(en.trustCenter.page.eyebrow)}](${config.siteUrl}/en/trust/): ${clean(en.trustCenter.description)}`,
+    `- [${clean(en.partners.page.eyebrow)}](${config.siteUrl}/en/partners/): ${clean(en.partners.description)}`,
+    `- [${clean(en.industries.page.eyebrow)}](${config.siteUrl}/en/industries/): ${clean(en.industries.description)}`,
+    '',
+    '## Arabic pages (primary market)',
+    `- ${config.siteUrl}/ar/ (home) · ${config.siteUrl}/ar/services/ · ${config.siteUrl}/ar/blog/ · ${config.siteUrl}/ar/contact/`,
+    ...contents.ar.services.items.map((sv) => `- ${clean(sv.name)}: ${config.siteUrl}/ar/services/${sv.slug}/`),
+    ...contents.ar.locations.items.map((l) => `- ${clean(l.name)}: ${config.siteUrl}/ar/${l.slug}/`),
     '',
     '## Services',
     ...en.services.items.map((sv) => `- [${sv.name}](${config.siteUrl}/en/services/${sv.slug}/): ${sv.definition || sv.short}`),
