@@ -141,7 +141,7 @@ ${bar}
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/${ctx.lang}/" aria-label="${esc(c.meta.siteName)}: ${esc(c.ui.home)}">
-      <img src="/assets/logo/mft-lockup-white.png" alt="${esc(c.meta.siteName)}" width="2000" height="682" decoding="async" fetchpriority="high">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="${esc(c.meta.siteName)}" width="360" height="123" decoding="async" fetchpriority="high"></picture>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">${t(c.ui.menu)}</span>
@@ -193,7 +193,7 @@ function footer(ctx) {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="/assets/logo/mft-lockup-white.png" alt="${esc(c.meta.siteName)}" width="2000" height="683" loading="lazy" decoding="async">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="${esc(c.meta.siteName)}" width="360" height="123" loading="lazy" decoding="async"></picture>
         <p>${t(c.footer.blurb)}</p>
       </div>
       ${cols}
