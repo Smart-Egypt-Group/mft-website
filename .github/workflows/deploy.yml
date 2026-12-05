@@ -1,0 +1,73 @@
+# بناء الموقع ونشره على gh-pages من main، بدل النشر اليدوي من فروع متفرقة.
+#
+# اللي حصل قبل كده: آخر نشر اتعمل من فرع (PR #32)، فصفحات التدريب والوظائف
+# بقت حيّة من غير ما يكون مصدرها في main. أي نشر من main ساعتها كان هيمسحها،
+# ومعاها /ar/training/test/ اللي عليه اختبارات التوظيف. الخطوة "تحقق" تحت
+# بترفض النشر لو أي صفحة منهم مش في الناتج.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - run: npm ci
+
+      - name: Build
+        run: SITE_URL=https://www.seg-audit.com npm run build
+
+      - name: Check
+        run: npm run check
+
+      - name: Verify the build has every published section
+        run: |
+          set -e
+          for p in index.html ar/index.html en/index.html \
+                   ar/training/index.html ar/training/test/index.html \
+                   ar/careers/index.html ar/support/index.html \
+                   en/training/test/index.html en/careers/index.html en/support/index.html; do
+            test -f "dist/$p" || { echo "missing: $p"; exit 1; }
+          done
+          echo "all sections present"
+
+      - name: Publish to gh-pages
+        run: |
+          set -e
+          git worktree add live origin/gh-pages
+          # CNAME و assets/ad-media مش بينتجهم البناء وموجودين على gh-pages بس.
+          # مستثنيين من --delete عشان ما يتمسحوش.
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude 'CNAME' \
+            --exclude 'assets/ad-media' \
+            dist/ live/
+          test -f live/CNAME
+          cd live
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to publish"
+            exit 0
+          fi
+          git commit -qm "Deploy ${GITHUB_SHA:0:8} from main"
+          git push origin HEAD:gh-pages
