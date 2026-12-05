@@ -408,3 +408,107 @@
       .then(function () { submitBtn.disabled = false; });
   });
 })();
+
+/* ---------- Support form (contracted Odoo clients) ---------- */
+/* Separate from the lead form: this endpoint answers with CORS headers and JSON,
+   so the ticket number comes back and delivery is verified rather than assumed.
+   The client code comes from the link (?client=epcw) and decides which support
+   team the ticket lands on. */
+(function () {
+  var form = document.getElementById('support-form');
+  if (!form) return;
+
+  var status = form.querySelector('.form-status');
+  var endpoint = form.getAttribute('data-endpoint') || '';
+  var submitBtn = form.querySelector('button[type="submit"]');
+  var SUPPORT_EMAIL = 'technical-support@seg-audit.com';
+
+  function setStatus(kind, text) {
+    status.className = 'form-status' + (kind ? ' ' + kind : '');
+    status.textContent = text || '';
+  }
+  function announce() {
+    status.setAttribute('tabindex', '-1');
+    if (status.focus) status.focus();
+  }
+  function wrapOf(input) { return input.closest ? input.closest('.field') : null; }
+  function clearError(input) {
+    var w = wrapOf(input);
+    if (!w) return;
+    w.classList.remove('invalid');
+    var e = w.querySelector('.field-error');
+    if (e) e.remove();
+  }
+  function showError(input, msg) {
+    var w = wrapOf(input);
+    if (!w) return;
+    w.classList.add('invalid');
+    var e = w.querySelector('.field-error');
+    if (!e) {
+      e = document.createElement('span');
+      e.className = 'field-error';
+      w.appendChild(e);
+    }
+    e.textContent = msg;
+  }
+  function clientCode() {
+    try {
+      return new URLSearchParams(location.search).get('client') || '';
+    } catch (err) {
+      return '';
+    }
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!endpoint) { setStatus('err', status.getAttribute('data-error')); return; }
+
+    var subject = form.querySelector('#s-subject');
+    var email = form.querySelector('#s-email');
+    var bad = null;
+
+    [subject, email].forEach(function (el) { clearError(el); });
+    if (!subject.value.trim()) { showError(subject, subject.getAttribute('data-required')); bad = bad || subject; }
+    if (!email.value.trim()) { showError(email, email.getAttribute('data-required')); bad = bad || email; }
+    else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) {
+      showError(email, email.getAttribute('data-invalid')); bad = bad || email;
+    }
+    if (bad) { bad.focus(); return; }
+
+    var data = {};
+    Array.prototype.forEach.call(form.querySelectorAll('input, select, textarea'), function (el) {
+      if (!el.name) return;
+      data[el.name] = el.value.trim();
+    });
+    data.client = clientCode();
+    data.source = location.pathname + location.search;
+
+    submitBtn.disabled = true;
+    setStatus('info', status.getAttribute('data-sending'));
+
+    fetch(endpoint, {
+      method: 'POST',
+      credentials: 'omit',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (out) {
+        if (out && out.ok) {
+          var ref = out.ref || out.id || '';
+          setStatus('ok', (status.getAttribute('data-success') || '').replace('{ref}', ref));
+          form.reset();
+          announce();
+          return;
+        }
+        var key = out && out.error === 'busy' ? 'data-busy' : 'data-error';
+        setStatus('err', (status.getAttribute(key) || '').replace('{email}', SUPPORT_EMAIL));
+        announce();
+      })
+      .catch(function () {
+        setStatus('err', (status.getAttribute('data-error') || '').replace('{email}', SUPPORT_EMAIL));
+        announce();
+      })
+      .then(function () { submitBtn.disabled = false; });
+  });
+})();

@@ -36,6 +36,11 @@ module.exports = {
   leadForm: { deliveryVerified: false },
   formEndpoint: '/.netlify/functions/lead', // used only when formMode === 'function'
   odooFormUrl: 'https://erp.seg-audit.com/website/form/crm.lead',
+  // Support tickets. Unlike the lead route this one answers with CORS headers and a JSON
+  // body, so the browser gets the real ticket number back and delivery is verified.
+  supportEndpoint: 'https://erp.seg-audit.com/mft/form/support',
+  supportEmail: 'technical-support@seg-audit.com',
+  portalUrl: 'https://erp.seg-audit.com/my/tickets',
 
   // Contact details — taken from the official contact page
   // https://fin-tech.odoo.com/contactus (31 Aug 2026), same source the September

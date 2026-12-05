@@ -38,6 +38,7 @@ const services = require('./src/templates/pages/services');
 const industries = require('./src/templates/pages/industries');
 const about = require('./src/templates/pages/about');
 const contact = require('./src/templates/pages/contact');
+const support = require('./src/templates/pages/support');
 const notFound = require('./src/templates/pages/notfound');
 const privacy = require('./src/templates/pages/privacy');
 const trust = require('./src/templates/pages/trust');
@@ -98,6 +99,8 @@ function pageList(c) {
     ...c.locations.items.map((l) => ({ path: `${l.slug}/`, render: (ctx) => locationPage(ctx, ctx.c.locations.items.find((x) => x.slug === l.slug)) })),
     { path: 'about/', render: (ctx) => about(ctx) },
     { path: 'contact/', render: (ctx) => contact(ctx) },
+    // Support portal for contracted Odoo clients: reached by a per-client link, not from the nav.
+    { path: 'support/', render: (ctx) => support(ctx), noindex: true },
     { path: 'privacy/', render: (ctx) => privacy(ctx) },
     { path: 'trust/', render: (ctx) => trust(ctx) },
     { path: 'partners/', render: (ctx) => partners(ctx) },
