@@ -34,7 +34,7 @@
 .qz-top{background:#101B3A;color:#fff}
 .qz-top-inner{max-width:60rem;margin:0 auto;padding:.85rem 1rem;display:flex;align-items:center;gap:1rem}
 .qz-brand img{height:34px;width:auto;display:block}
-.qz-title{font-weight:700}
+.qz-title{font-weight:700;font-size:inherit;line-height:inherit;margin:0}
 .qz-total{margin-inline-start:auto;color:#cfd8ea;font-size:.95rem;white-space:nowrap}
 .qz-total b{color:#fff;font-size:1.1rem;margin-inline-start:.35rem}
 .qz-total.is-low b{color:#ffb4a8}

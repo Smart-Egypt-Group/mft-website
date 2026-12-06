@@ -511,6 +511,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/partners/"/>
   </url>
   <url>
+    <loc>https://www.seg-audit.com/ar/careers/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/careers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/careers/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/training/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/training/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/training/"/>
+  </url>
+  <url>
     <loc>https://www.seg-audit.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/"/>
@@ -1019,5 +1029,15 @@
     <loc>https://www.seg-audit.com/en/partners/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/partners/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/partners/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/careers/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/careers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/careers/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/training/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/training/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/training/"/>
   </url>
 </urlset>
