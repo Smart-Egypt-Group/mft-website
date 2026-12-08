@@ -94,7 +94,7 @@ function simplified(ctx) {
   const S = L(ctx).tools['egypt-simplified-regime-checker'];
   const F = S.fields;
   const yn = [['yes', F.yes], ['no', F.no], ['unsure', F.unsure]];
-  const inner = `<form class="tool-form card" data-tool="simplified" data-cap="20000000" novalidate
+  const inner = `<form class="tool-form card" data-tool="simplified" data-cap="20000000" data-bands="500000:0.004,2000000:0.005,3000000:0.0075,10000000:0.01,20000000:0.015" data-r-estimate="${esc(plain(S.results.estimate))}" novalidate
     data-r-over="${esc(plain(S.results.over))}" data-r-excluded="${esc(plain(S.results.excluded))}" data-r-eligible="${esc(plain(S.results.eligible))}" data-r-conditions="${esc(plain(S.results.conditions))}" data-r-empty="${esc(plain(S.results.empty))}">
     ${num('turnover', F.turnover)}
     ${radios('einvoice', F.einvoice, yn)}
@@ -124,6 +124,38 @@ function odoo(ctx) {
     <script type="application/json" data-odoo-text>${JSON.stringify(out).replace(/</g, '\\u003c')}</script>
   </form>`;
   return shell(ctx, 'odoo-scope-estimator', inner);
+}
+
+function payroll(ctx) {
+  const P = L(ctx).tools['egypt-payroll-tax-calculator'];
+  const F = P.fields, O = P.out;
+  const inner = `<form class="tool-form card" data-tool="payroll" novalidate data-lang="${ctx.lang}"
+    data-exemption="20000" data-si-rate="0.11" data-si-min="2700" data-si-max="16700"
+    data-o-si="${esc(plain(O.si))}" data-o-taxable="${esc(plain(O.taxable))}" data-o-annual="${esc(plain(O.annualTax))}" data-o-monthly="${esc(plain(O.monthlyTax))}" data-o-net="${esc(plain(O.net))}" data-o-rule="${esc(plain(O.rule))}" data-o-empty="${esc(plain(O.empty))}">
+    ${num('gross', F.gross)}
+    ${num('insured', F.insured, F.insuredHint)}
+    ${num('other', F.other)}
+    ${buttons(ctx)}
+    <div class="tool-result" role="status" aria-live="polite" hidden><p class="eyebrow">${t(L(ctx).ui.result)}</p><div class="tool-result-text"></div><p class="muted small">${t(L(ctx).ui.disclaimer)}</p></div>
+  </form>
+  <h2>${t(P.table.title)}</h2>
+  <div class="table-wrap"><table><thead><tr>${P.table.head.map((h) => `<th scope="col">${t(h)}</th>`).join('')}</tr></thead><tbody>${P.table.rows.map((r) => `<tr><th scope="row">${t(r[0])}</th><td>${t(r[1])}</td></tr>`).join('')}</tbody></table></div>`;
+  return shell(ctx, 'egypt-payroll-tax-calculator', inner);
+}
+
+function zakat(ctx) {
+  const Z = L(ctx).tools['zakat-base-worksheet'];
+  const F = Z.fields, O = Z.out;
+  const inner = `<form class="tool-form card" data-tool="zakat" novalidate
+    data-o-base="${esc(plain(O.base))}" data-o-rate="${esc(plain(O.rate))}" data-o-zakat="${esc(plain(O.zakat))}" data-o-flat="${esc(plain(O.flat))}" data-o-min="${esc(plain(O.min))}" data-o-max="${esc(plain(O.max))}" data-o-empty="${esc(plain(O.empty))}">
+    ${num('z-equity', F.equity)}
+    <div class="field-row">${num('z-additions', F.additions)}${num('z-deductions', F.deductions)}</div>
+    <div class="field-row">${num('z-adjnp', F.adjnp)}${num('z-booknp', F.booknp)}</div>
+    <div class="field-row">${num('z-nondeducted', F.nondeducted)}${num('z-days', F.days, F.daysHint)}</div>
+    ${buttons(ctx)}
+    <div class="tool-result" role="status" aria-live="polite" hidden><p class="eyebrow">${t(L(ctx).ui.result)}</p><div class="tool-result-text"></div><p class="muted small">${t(L(ctx).ui.disclaimer)}</p></div>
+  </form>`;
+  return shell(ctx, 'zakat-base-worksheet', inner);
 }
 
 // Expand calendar rules into dated events for 2027.
@@ -201,7 +233,7 @@ function glossary(ctx) {
   return shell(ctx, 'glossary', inner, { script: false, jsonld });
 }
 
-const SLUGS = ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'odoo-scope-estimator', 'tax-calendar-2027', 'templates', 'glossary'];
-const RENDER = { 'zatca-wave-checker': wave, 'egypt-simplified-regime-checker': simplified, 'odoo-scope-estimator': odoo, 'tax-calendar-2027': calendar, templates, glossary };
+const SLUGS = ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'odoo-scope-estimator', 'tax-calendar-2027', 'templates', 'glossary'];
+const RENDER = { 'zatca-wave-checker': wave, 'egypt-simplified-regime-checker': simplified, 'egypt-payroll-tax-calculator': payroll, 'zakat-base-worksheet': zakat, 'odoo-scope-estimator': odoo, 'tax-calendar-2027': calendar, templates, glossary };
 
 module.exports = { index, SLUGS, RENDER, ics, calendarEvents };

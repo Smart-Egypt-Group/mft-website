@@ -32,6 +32,14 @@ const SOURCES = {
   'eg-mof': { label: 'Ministry of Finance, Egypt, Ministry of Finance statements on the tax facilitation packages', url: 'https://mof.gov.eg/ar' },
   'eg-simplified': { label: 'Official Gazette, via FRA, Law No. 6 of 2025 on incentives for projects with turnover not exceeding EGP 20 million (Official Gazette)', url: 'https://fra.gov.eg/wp-content/uploads/2025/05/alamiria_2025_6.pdf' },
   'eg-simplified-ey': { label: 'EY, Egypt introduces tax incentives and benefits for small enterprises', url: 'https://www.ey.com/en_gl/technical/tax-alerts/egypt-introduces-tax-incentives-and-benefits-for-small-enterprises' },
+  'eg-pit-deloitte': { label: 'Deloitte, Amendment to tax brackets and annual personal exemption (Law 7 of 2024)', url: 'https://www.deloitte.com/middle-east/en/services/tax/perspectives/amendment-to-tax-brackets-and-annual-personal-exemption.html' },
+  'eg-pit-pwc': { label: 'PwC Worldwide Tax Summaries, Egypt: taxes on personal income', url: 'https://taxsummaries.pwc.com/egypt/individual/taxes-on-personal-income' },
+  'eg-pit-npi': { label: 'NPI Egypt, Personal income tax brackets in Egypt (worked example)', url: 'https://npiegypt.com/articles/tax-alerts/personal-income-tax-brackets-egypt' },
+  'eg-si-pwc': { label: 'PwC Worldwide Tax Summaries, Egypt: other taxes (social insurance 2026)', url: 'https://taxsummaries.pwc.com/egypt/individual/other-taxes' },
+  'eg-simplified-andersen': { label: 'Andersen Egypt, English translation of Law No. 6 of 2025', url: 'https://eg.andersen.com/translation-of-law-no-6-of-2025/' },
+  'sa-zakat-regs': { label: 'ZATCA, Zakat general guideline 1445H (Implementing Regulations for Zakat Collection, Ministerial Resolution 1007)', url: 'https://zatca.gov.sa/en/HelpCenter/guidelines/Pages/default.aspx' },
+  'sa-zakat-faq': { label: 'ZATCA, Zakat FAQs (rate for a Gregorian year)', url: 'https://zatca.gov.sa/en/HelpCenter/FAQ/Pages/default.aspx' },
+  'sa-zakat-ey': { label: 'EY, Saudi Arabia issues new Zakat Implementing Regulations', url: 'https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-issues-new-zakat-implementing-regulations' },
   'sa-wave25': { label: 'ZATCA, ZATCA announces the criteria for Wave 25 of e-invoicing integration', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx' },
   'sa-wave25-ey': { label: 'EY, Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration', url: 'https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration' },
   'sa-vat': { label: 'ZATCA, VAT Implementing Regulations (tax periods and filing)', url: 'https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx' },
@@ -47,7 +55,7 @@ const ar = {
     description: 'أدوات مجانية: فاحص الموجة 25 من الفوترة الإلكترونية، فاحص النظام الضريبي المبسط، مُقدّر نطاق مشروع أودو، تقويم ضريبي 2027، قوالب قابلة للتنزيل ومسرد مصطلحات.',
     page: { eyebrow: 'الأدوات', title: 'أدوات وقوالب مجانية', intro: 'أدوات قصيرة تجيب عن سؤال محدد، ومصادرها الرسمية مذكورة تحت كل أداة. النتيجة إرشادية وليست رأيًا ضريبيًا أو مهنيًا، ونراجع كل حالة قبل أي قرار.' },
     groups: [
-      { title: 'فحوص سريعة', items: ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'odoo-scope-estimator'] },
+      { title: 'فحوص سريعة', items: ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'odoo-scope-estimator'] },
       { title: 'مراجع', items: ['tax-calendar-2027', 'templates', 'glossary'] }
     ]
   },
@@ -94,13 +102,39 @@ const ar = {
       results: {
         over: 'رقم الأعمال المدخل يتجاوز 20 مليون جنيه، فالمنشأة خارج نطاق النظام المبسط وتخضع للنظام العام. الأهم لها دفاتر منتظمة وتسويات ضريبية سليمة.',
         excluded: 'قد تكون المنشأة من الحالات المستثناة. راجع نص القانون واللائحة التنفيذية، أو أرسل لنا تفاصيل الهيكل لنراجعها.',
+        estimate: 'الضريبة التقديرية في النظام المبسط: {rate} من رقم الأعمال، أي نحو {tax} جنيه سنويًا.',
         eligible: 'تبدو المنشأة مستوفية للشروط العامة للنظام المبسط. القرار يحتاج مقارنة الضريبة على رقم الأعمال بالضريبة على صافي الربح في حالتك، وتذكّر أن البقاء إلزامي خمس سنوات.',
         conditions: 'المنشأة في حدود رقم الأعمال، لكن الانضمام مشروط بالالتزام بالفاتورة والإيصال الإلكتروني وبالبقاء خمس سنوات. جهّز ذلك أولًا.',
         empty: 'أدخل رقم الأعمال السنوي.'
       },
       keep: { title: 'ما تظل ملزمًا به حتى في النظام المبسط', items: ['إصدار الفاتورة الإلكترونية للشركات والإيصال الإلكتروني للأفراد.', 'سجلات منتظمة للإيرادات والمشتريات تثبت رقم الأعمال.', 'الإقرارات المقررة في المواعيد، ومنها ضريبة القيمة المضافة إن كنت مسجلًا.', 'التزامات ضريبة المرتبات والتأمينات للعاملين.'] },
-      sources: ['eg-simplified', 'eg-simplified-ey'],
+      sources: ['eg-simplified', 'eg-simplified-andersen', 'eg-simplified-ey'],
       related: ['egypt-simplified-tax-regime-law-6-2025', 'egypt-law-151-2026-end-of-estimated-assessment', 'outsourced-accounting-egypt'],
+      service: 'tax-solutions'
+    },
+    'egypt-payroll-tax-calculator': {
+      name: 'حاسبة ضريبة المرتبات في مصر 2026',
+      short: 'من الراتب الإجمالي إلى الصافي: التأمينات وضريبة كسب العمل الشهرية بالشرائح السارية.',
+      metaTitle: 'حاسبة ضريبة المرتبات 2026 في مصر: من الإجمالي إلى الصافي',
+      description: 'احسب ضريبة كسب العمل والتأمينات وصافي الراتب الشهري في مصر لعام 2026: الإعفاء الشخصي 20 ألف جنيه، الشرائح حتى 27.5%، وقاعدة سقوط الشرائح للدخول المرتفعة.',
+      intro: 'الحاسبة تطبق الشرائح المقررة بالقانون 7 لسنة 2024 كما تلخصها Deloitte وPwC: إعفاء شخصي 20,000 جنيه سنويًا، وشرائح من صفر إلى 27.5%، مع سقوط الشرائح الدنيا عندما يتجاوز الدخل الخاضع 600,000 جنيه. لم نعثر على تعديل للشرائح حتى 8 ديسمبر 2026. النتيجة تقديرية لموظف بدوام كامل طوال السنة، ويجب أن يراجعها محاسب قبل استخدامها في كشف الرواتب.',
+      fields: { gross: 'الراتب الإجمالي الشهري (جنيه)', insured: 'أجر الاشتراك التأميني الشهري (اختياري)', insuredHint: 'إن تركته فارغًا نستخدم الراتب الإجمالي في حدود الحد الأدنى 2,700 والأقصى 16,700 جنيه لعام 2026.', other: 'إعفاءات أو خصومات سنوية أخرى مسموح بها (اختياري)' },
+      out: { si: 'حصة الموظف في التأمينات (11%)', taxable: 'الدخل السنوي الخاضع للضريبة', annualTax: 'الضريبة السنوية', monthlyTax: 'الضريبة الشهرية', net: 'صافي الراتب الشهري', rule: 'تنبيه: الدخل الخاضع يتجاوز 600,000 جنيه، فطُبقت قاعدة سقوط الشرائح. المصادر تختلف في هل يُقاس الحد قبل الإعفاء الشخصي أم بعده؛ الحاسبة تقيسه بعد الإعفاء.', empty: 'أدخل الراتب الإجمالي الشهري.' },
+      table: { title: 'الشرائح المطبقة (دخل سنوي خاضع)', head: ['الشريحة', 'السعر'], rows: [['حتى 40,000', '0%'], ['40,000 إلى 55,000', '10%'], ['55,000 إلى 70,000', '15%'], ['70,000 إلى 200,000', '20%'], ['200,000 إلى 400,000', '22.5%'], ['400,000 إلى 1,200,000', '25%'], ['أكثر من 1,200,000', '27.5%']] },
+      sources: ['eg-pit-deloitte', 'eg-pit-pwc', 'eg-pit-npi', 'eg-si-pwc'],
+      related: ['egypt-payroll-tax-2026', 'outsourced-accounting-egypt', 'egypt-new-tax-laws-2025-2026'],
+      service: 'tax-solutions'
+    },
+    'zakat-base-worksheet': {
+      name: 'ورقة احتساب الوعاء الزكوي (الأنشطة العامة)',
+      short: 'من حقوق الملكية والإضافات والحسميات إلى الوعاء والزكاة، مع الحد الأدنى والحد الأعلى.',
+      metaTitle: 'ورقة احتساب الوعاء الزكوي للشركات: الحد الأدنى والأعلى',
+      description: 'ورقة مجانية لتقدير الوعاء الزكوي للمنشأة وفق لائحة جباية الزكاة 1445هـ: الإضافات والحسميات، الحد الأدنى (صافي الربح المعدل) والحد الأعلى، ونسبة السنة الميلادية.',
+      intro: 'الورقة تطبق المبادئ العامة للائحة جباية الزكاة الصادرة بالقرار الوزاري 1007 بتاريخ 19/8/1445هـ، للسنوات المالية التي تبدأ من 1 يناير 2024، كما تلخصها أدلة الهيئة وEY: الوعاء = الإضافات ناقص الحسميات المسموح بها مضافًا إليها الفرق بين صافي الربح المعدل والدفتري، مع حد أدنى وحد أعلى. لا تنطبق على أنشطة التمويل ولا على المنشآت المختلطة (زكاة وضريبة دخل). التفاصيل، ومنها شروط كل حسم، في اللائحة وأدلة الهيئة، والنتيجة تقدير يراجعه محاسب.',
+      fields: { equity: 'حقوق الملكية في نهاية السنة، شاملة ربح السنة (ريال)', additions: 'إضافات أخرى للوعاء: التمويل والمخصصات والمصادر الأخرى وفق اللائحة (ريال)', deductions: 'الحسميات المسموح بها: صافي الأصول الثابتة والاستثمارات المؤهلة (ريال)', adjnp: 'صافي الربح المعدل لأغراض الزكاة (ريال)', booknp: 'صافي الربح الدفتري (ريال)', nondeducted: 'الأصول غير المحسومة (اختياري، لتطبيق الحد الأدنى)', days: 'عدد أيام السنة المالية', daysHint: '365 لسنة ميلادية كاملة؛ 354 لسنة هجرية.' },
+      out: { base: 'الوعاء الزكوي', rate: 'نسبة الزكاة (2.5% × الأيام ÷ 354)', zakat: 'الزكاة التقديرية', flat: 'للمقارنة: الزكاة بنسبة 2.5% ثابتة', min: 'طُبق الحد الأدنى: الوعاء أقل من صافي الربح المعدل، فأصبح الأقل من (الأصول غير المحسومة + فرق الربح) وصافي الربح المعدل.', max: 'طُبق الحد الأعلى: لا يتجاوز الوعاء حقوق الملكية مضافًا إليها فرق الربح المعدل عن الدفتري.', empty: 'أدخل حقوق الملكية أو صافي الربح المعدل على الأقل.' },
+      sources: ['sa-zakat-regs', 'sa-zakat-faq', 'sa-zakat-ey'],
+      related: ['saudi-zakat-base-calculation-example', 'saudi-zakat-return-fy2026-checklist', 'zakat-vs-corporate-income-tax-saudi'],
       service: 'tax-solutions'
     },
     'odoo-scope-estimator': {
@@ -182,7 +216,7 @@ const en = {
     description: 'Free tools: ZATCA Wave 25 checker, Egypt simplified tax regime checker, Odoo project scope estimator, 2027 tax calendar, downloadable templates and a glossary.',
     page: { eyebrow: 'Tools', title: 'Free tools and templates', intro: 'Short tools that answer one question each, with their official sources under every tool. Results are guidance, not tax or professional advice, and we review each case before any decision.' },
     groups: [
-      { title: 'Quick checks', items: ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'odoo-scope-estimator'] },
+      { title: 'Quick checks', items: ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'odoo-scope-estimator'] },
       { title: 'References', items: ['tax-calendar-2027', 'templates', 'glossary'] }
     ]
   },
@@ -229,13 +263,39 @@ const en = {
       results: {
         over: 'The turnover entered exceeds EGP 20 million, so the business is outside the simplified regime and stays in the general regime. What matters most then is proper books and sound tax adjustments.',
         excluded: 'The business may fall in an excluded category. Check the law and its executive regulations, or send us the structure to review.',
+        estimate: 'Estimated tax in the simplified regime: {rate} of turnover, about EGP {tax} a year.',
         eligible: 'The business appears to meet the general conditions. The decision needs a comparison of tax on turnover with tax on net profit in your case, and remember the stay is five years.',
         conditions: 'The business is within the turnover cap, but joining depends on e-invoice and e-receipt compliance and a five-year stay. Get those ready first.',
         empty: 'Enter the annual turnover.'
       },
       keep: { title: 'What you still must do inside the simplified regime', items: ['Issue e-invoices to businesses and e-receipts to consumers.', 'Keep regular records of sales and purchases that support the turnover.', 'File the required returns on time, including VAT if registered.', 'Meet payroll tax and social insurance obligations for employees.'] },
-      sources: ['eg-simplified', 'eg-simplified-ey'],
+      sources: ['eg-simplified', 'eg-simplified-andersen', 'eg-simplified-ey'],
       related: ['egypt-simplified-tax-regime-law-6-2025', 'egypt-law-151-2026-end-of-estimated-assessment', 'outsourced-accounting-egypt'],
+      service: 'tax-solutions'
+    },
+    'egypt-payroll-tax-calculator': {
+      name: 'Egypt payroll tax calculator 2026',
+      short: 'From gross to net pay: social insurance and monthly salary tax on the brackets in force.',
+      metaTitle: 'Egypt Payroll Tax Calculator 2026: Gross to Net Salary',
+      description: 'Calculate Egyptian salary tax, social insurance and monthly net pay for 2026: the EGP 20,000 personal exemption, brackets up to 27.5% and the falling-bracket rule.',
+      intro: 'The calculator applies the brackets set by Law 7 of 2024 as summarised by Deloitte and PwC: an annual personal exemption of EGP 20,000, brackets from 0% to 27.5%, and the loss of the lower brackets once taxable income exceeds EGP 600,000. We found no later amendment to the brackets as of 8 December 2026. The result is an estimate for a full-time employee for the whole year and must be reviewed by an accountant before it is used in payroll.',
+      fields: { gross: 'Monthly gross salary (EGP)', insured: 'Monthly insurable wage (optional)', insuredHint: 'If left blank we use the gross salary within the 2026 minimum of EGP 2,700 and maximum of EGP 16,700.', other: 'Other allowed annual exemptions or deductions (optional)' },
+      out: { si: 'Employee social insurance (11%)', taxable: 'Annual taxable income', annualTax: 'Annual tax', monthlyTax: 'Monthly tax', net: 'Monthly net salary', rule: 'Note: taxable income exceeds EGP 600,000, so the falling-bracket rule was applied. Sources differ on whether the threshold is tested before or after the personal exemption; the calculator tests it after.', empty: 'Enter the monthly gross salary.' },
+      table: { title: 'Brackets applied (annual taxable income)', head: ['Bracket', 'Rate'], rows: [['Up to 40,000', '0%'], ['40,000 to 55,000', '10%'], ['55,000 to 70,000', '15%'], ['70,000 to 200,000', '20%'], ['200,000 to 400,000', '22.5%'], ['400,000 to 1,200,000', '25%'], ['Above 1,200,000', '27.5%']] },
+      sources: ['eg-pit-deloitte', 'eg-pit-pwc', 'eg-pit-npi', 'eg-si-pwc'],
+      related: ['egypt-payroll-tax-2026', 'outsourced-accounting-egypt', 'egypt-new-tax-laws-2025-2026'],
+      service: 'tax-solutions'
+    },
+    'zakat-base-worksheet': {
+      name: 'Zakat base worksheet (general activities)',
+      short: 'From equity, additions and deductions to the zakat base and zakat, with the minimum and maximum.',
+      metaTitle: 'Saudi Zakat Base Worksheet: Minimum and Maximum Rules',
+      description: 'A free worksheet to estimate a Saudi company’s zakat base under the 1445H zakat regulations: additions and deductions, the minimum (adjusted net profit), the maximum and the Gregorian rate.',
+      intro: 'The worksheet applies the general principles of the Implementing Regulations for Zakat Collection issued by Ministerial Resolution 1007 dated 19/8/1445H, for financial years starting on or after 1 January 2024, as summarised in ZATCA guidelines and by EY: the base is additions less allowed deductions, plus the difference between adjusted and book net profit, with a minimum and a maximum. It does not apply to financing activities or to mixed zakat and income tax entities. The detail, including the conditions for each deduction, is in the regulations and ZATCA guidelines, and the result is an estimate for an accountant to review.',
+      fields: { equity: 'Equity at year end, including the year’s profit (SAR)', additions: 'Other additions: financing, provisions and other sources per the regulations (SAR)', deductions: 'Allowed deductions: net fixed assets and qualifying investments (SAR)', adjnp: 'Adjusted net profit for zakat (SAR)', booknp: 'Book net profit (SAR)', nondeducted: 'Non-deducted assets (optional, for the minimum rule)', days: 'Days in the financial year', daysHint: '365 for a full Gregorian year; 354 for a Hijri year.' },
+      out: { base: 'Zakat base', rate: 'Zakat rate (2.5% × days ÷ 354)', zakat: 'Estimated zakat', flat: 'For comparison: zakat at a flat 2.5%', min: 'Minimum applied: the base was below adjusted net profit, so it became the lower of (non-deducted assets + profit difference) and adjusted net profit.', max: 'Maximum applied: the base cannot exceed equity plus the difference between adjusted and book net profit.', empty: 'Enter at least equity or adjusted net profit.' },
+      sources: ['sa-zakat-regs', 'sa-zakat-faq', 'sa-zakat-ey'],
+      related: ['saudi-zakat-base-calculation-example', 'saudi-zakat-return-fy2026-checklist', 'zakat-vs-corporate-income-tax-saudi'],
       service: 'tax-solutions'
     },
     'odoo-scope-estimator': {

@@ -989,3 +989,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .glossary-item dt { font-weight: 800; color: var(--navy); }
 .glossary-item dt .muted { font-weight: 500; margin-inline-start: 8px; }
 .glossary-item dd { margin: 6px 0 0; }
+.result-table { width: 100%; border-collapse: collapse; margin: 4px 0 10px; }
+.result-table th, .result-table td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: start; }
+.result-table td { text-align: end; font-weight: 800; color: var(--navy); font-variant-numeric: tabular-nums; }

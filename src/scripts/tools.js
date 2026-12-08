@@ -53,9 +53,79 @@
       if (isNaN(x)) return show(simp, d.rEmpty);
       if (x > Number(d.cap)) return show(simp, d.rOver);
       if (val(simp, 'group') !== 'no') return show(simp, d.rExcluded);
-      if (val(simp, 'einvoice') === 'yes' && val(simp, 'lockin') === 'yes') show(simp, d.rEligible);
-      else show(simp, d.rConditions);
+      var rate = 0;
+      d.bands.split(',').some(function (b) { var p = b.split(':'); if (x < Number(p[0]) || Number(p[0]) === Number(d.cap)) { rate = Number(p[1]); return true; } return false; });
+      var est = d.rEstimate.replace('{rate}', (rate * 100).toLocaleString('en', { maximumFractionDigits: 2 }) + '%').replace('{tax}', Math.round(x * rate).toLocaleString('en'));
+      show(simp, ((val(simp, 'einvoice') === 'yes' && val(simp, 'lockin') === 'yes') ? d.rEligible : d.rConditions) + ' ' + est);
       track('simplified');
+    });
+  }
+
+  // Egypt salary tax (Law 7 of 2024 brackets, falling-bracket rule above EGP 600,000 taxable).
+  var BANDS = [[40000, 0], [55000, 0.10], [70000, 0.15], [200000, 0.20], [400000, 0.225], [1200000, 0.25], [Infinity, 0.275]];
+  function bandTax(T, start) { // start: index of the first band kept; it is taxed from zero up to its ceiling
+    var tax = 0, lo = 0;
+    for (var i = start; i < BANDS.length; i++) {
+      var hi = BANDS[i][0];
+      if (T > lo) tax += (Math.min(T, hi) - lo) * BANDS[i][1];
+      lo = hi;
+    }
+    return tax;
+  }
+  function egyptSalaryTax(T) {
+    if (T <= 0) return { tax: 0, falling: false };
+    if (T <= 600000) return { tax: bandTax(T, 0), falling: false };
+    var start = T <= 700000 ? 1 : T <= 800000 ? 2 : T <= 900000 ? 3 : T <= 1200000 ? 4 : 5;
+    return { tax: bandTax(T, start), falling: true };
+  }
+  var pay = document.querySelector('form[data-tool="payroll"]');
+  if (pay) {
+    reset(pay);
+    pay.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = pay.dataset;
+      var gross = n(pay.querySelector('#gross').value);
+      if (isNaN(gross) || gross <= 0) return show(pay, d.oEmpty);
+      var ins = n(pay.querySelector('#insured').value);
+      if (isNaN(ins)) ins = gross;
+      ins = Math.min(Math.max(ins, Number(d.siMin)), Number(d.siMax));
+      var si = ins * Number(d.siRate);
+      var other = n(pay.querySelector('#other').value); if (isNaN(other)) other = 0;
+      var taxable = Math.max(0, (gross - si) * 12 - Number(d.exemption) - other);
+      var r = egyptSalaryTax(taxable);
+      var fmt = function (v) { return Math.round(v).toLocaleString('en'); };
+      var rows = [[d.oSi, si], [d.oTaxable, taxable], [d.oAnnual, r.tax], [d.oMonthly, r.tax / 12], [d.oNet, gross - si - r.tax / 12]];
+      var html = '<table class="result-table"><tbody>' + rows.map(function (x) { return '<tr><th scope="row">' + x[0] + '</th><td class="lat" dir="ltr">' + fmt(x[1]) + '</td></tr>'; }).join('') + '</tbody></table>' + (r.falling ? '<p class="small">' + d.oRule + '</p>' : '');
+      show(pay, html, true);
+      track('payroll');
+    });
+  }
+
+  // Saudi zakat base worksheet (general activities; regulation of 1445H, years from 1 Jan 2024).
+  var zk = document.querySelector('form[data-tool="zakat"]');
+  if (zk) {
+    reset(zk);
+    zk.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = zk.dataset;
+      var g = function (id) { var v = n(zk.querySelector('#' + id).value); return isNaN(v) ? 0 : v; };
+      var equity = g('z-equity'), otherAdd = g('z-additions'), deduct = g('z-deductions'), adjNP = g('z-adjnp'), bookNP = g('z-booknp');
+      var days = g('z-days') || 365;
+      var nonDed = zk.querySelector('#z-nondeducted').value.trim() === '' ? null : g('z-nondeducted');
+      if (!equity && !adjNP) return show(zk, d.oEmpty);
+      var diff = adjNP - bookNP;
+      var base = equity + otherAdd - deduct + diff; // equity at year end includes the year's book profit
+      var note = [];
+      if (base < adjNP) { var minBase = nonDed == null ? adjNP : Math.min(nonDed + diff, adjNP); note.push(d.oMin); base = minBase; }
+      var cap = equity + diff;
+      if (base > cap) { base = cap; note.push(d.oMax); }
+      base = Math.max(0, base);
+      var rate = 0.025 * days / 354;
+      var fmt = function (v) { return Math.round(v).toLocaleString('en'); };
+      var rows = [[d.oBase, fmt(base)], [d.oRate, (rate * 100).toFixed(4) + '%'], [d.oZakat, fmt(base * rate)], [d.oFlat, fmt(base * 0.025)]];
+      var html = '<table class="result-table"><tbody>' + rows.map(function (x) { return '<tr><th scope="row">' + x[0] + '</th><td class="lat" dir="ltr">' + x[1] + '</td></tr>'; }).join('') + '</tbody></table>' + note.map(function (x) { return '<p class="small">' + x + '</p>'; }).join('');
+      show(zk, html, true);
+      track('zakat');
     });
   }
 
