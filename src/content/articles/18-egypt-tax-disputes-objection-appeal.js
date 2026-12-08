@@ -75,6 +75,21 @@ module.exports = {
         'What to prepare: the dispute file, the amounts by year and tax, and a view on the likely outcome on the merits.',
         'What to confirm with your adviser: eligibility, the settlement terms, and the effect on penalties and delay charges for your case.'
       ] },
+      { h2: 'Is the dispute settlement deadline 31 December 2026 or 2 April 2027?' },
+      { p: 'Two dates are circulating, and as of 8 December 2026 they appear to belong to different schemes. The 31 December 2026 date is the deadline for new applications under Law No. 79 of 2016 as renewed by Law No. 152 of 2026, which covers disputes with the Egyptian Tax Authority pending before the tax appeal committees and the courts. That is the scheme described above.' },
+      { p: 'The 2 April 2027 date comes from an announcement by the Minister of Finance on 29 September 2026, reported by Egyptian press including Banker and Amwal Al Ghad, extending by six months, to 2 April 2027, the period for settlement applications in tax disputes together with a waiver of late-payment charges. The same announcement extended real estate tax returns to the end of December 2026, and press reports quote the Real Estate Tax Authority urging taxpayers to file settlement requests at its offices before 2 April 2027. On that evidence, the April date relates to real estate tax disputes, not to the Law No. 79 of 2016 window for income tax and VAT disputes.' },
+      { p: 'We could not read the ministerial decision itself. Until you have confirmed the text in the Official Gazette or with the authority concerned, treat 31 December 2026 as the deadline for disputes with the Egyptian Tax Authority, and do not rely on the April 2027 date for an income tax or VAT dispute.' },
+      { table: {
+        caption: 'Two settlement dates compared (as reported; confirm in the Official Gazette)',
+        head: ['Point', 'Dispute settlement law (Law No. 79 of 2016)', 'Announcement of 29 September 2026'],
+        rows: [
+          ['Legal basis', 'Renewed by Law No. 152 of 2026, published 28 July 2026', 'Minister of Finance announcement; decision text not seen by us'],
+          ['Authority', 'Egyptian Tax Authority', 'Real Estate Tax Authority, according to press reports'],
+          ['Disputes covered', 'Disputes pending before tax appeal committees and courts', 'Real estate tax disputes before the courts and appeal committees, with a late-payment charge waiver under set conditions'],
+          ['Deadline', '31 December 2026 for new applications', '2 April 2027'],
+          ['What to do', 'Decide on each open dispute in December 2026', 'If you have a property tax dispute, confirm the conditions with the Real Estate Tax Authority']
+        ]
+      } },
       { h2: 'What procedural mistakes lose tax disputes?' },
       { p: 'Tax disputes are lost on procedure more often than on the merits. These are the patterns we see most:' },
       { ol: [
