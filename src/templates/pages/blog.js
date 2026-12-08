@@ -15,7 +15,9 @@ const postService = (post) => post.service || (CFO_SLUG.test(post.slug) ? 'virtu
 const unlink = (s) => String(s == null ? '' : s).replace(LINK, '$2');
 // t() has already escaped the text, so the href is unescaped once before esc() (else & in a query
 // string reaches the page as &amp;amp; and every UTM after the first is lost).
-const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>`);
+// A link to a blog post that is not live yet (scheduled, or missing in this language) renders as plain text.
+const liveTarget = (ctx, href) => { const m = href.match(/^blog\/([^/#?]+)\//); return !m || ctx.c.blog.posts.some((p) => p.slug === m[1]); };
+const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => (liveTarget(ctx, href.replace(/&amp;/g, '&')) ? `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>` : label));
 
 // Plain text of one body block (for word count and llms-full.txt).
 function blockText(b) {

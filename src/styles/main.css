@@ -967,3 +967,25 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .guide-links li { border-top: 1px solid var(--line); padding-top: 12px; }
 .guide-links a { color: var(--ink); font-weight: 600; text-decoration: none; line-height: 1.5; }
 .guide-links a:hover { color: var(--accent); text-decoration: underline; }
+
+/* Tools, templates and glossary (/tools/) */
+.tool-form { margin: 8px 0 32px; }
+.tool-form .field-group legend { font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.radio-row, .check-grid { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.check-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); }
+.radio { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; cursor: pointer; }
+.tool-result { margin-top: 20px; padding: 18px 20px; border-radius: 8px; background: var(--mist); border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); }
+.tool-result-text { font-weight: 600; color: var(--ink); }
+.tool-result ul { margin: 6px 0 12px; }
+.tool-verified { margin: 0 0 16px; }
+.tool-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); list-style: none; padding: 0; margin: 12px 0 40px; }
+.tool-cards .card h3, .tool-cards .card .h3 { font-size: 1.125rem; margin: 0 0 8px; }
+.tool-cards .cta-row { flex-wrap: wrap; }
+.tool-related { margin-top: 32px; }
+.cal-table th[scope="rowgroup"] { vertical-align: top; white-space: nowrap; }
+.cal-table td:first-of-type { white-space: nowrap; }
+.glossary { margin: 0; }
+.glossary-item { padding: 16px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 96px; }
+.glossary-item dt { font-weight: 800; color: var(--navy); }
+.glossary-item dt .muted { font-weight: 500; margin-inline-start: 8px; }
+.glossary-item dd { margin: 6px 0 0; }

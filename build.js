@@ -49,6 +49,7 @@ const agentPage = require('./src/templates/pages/agent');
 const quote = require('./src/templates/pages/quote');
 const locationPage = require('./src/templates/pages/locations');
 const blog = require('./src/templates/pages/blog');
+const tools = require('./src/templates/pages/tools');
 // Blog = base file + extra post batches + AEO fields (short answer, takeaways, FAQ) for the original posts.
 function loadBlog(lang) {
   const b = require(`./src/content/blog.${lang}.js`);
@@ -96,6 +97,8 @@ function pageList(c) {
     { path: 'blog/', render: (ctx) => blog.index(ctx) },
     ...c.blog.posts.map((post) => ({ path: `blog/${post.slug}/`, render: (ctx) => blog.article(ctx, ctx.c.blog.posts.find((x) => x.slug === post.slug)) })),
     ...c.locations.items.map((l) => ({ path: `${l.slug}/`, render: (ctx) => locationPage(ctx, ctx.c.locations.items.find((x) => x.slug === l.slug)) })),
+    { path: 'tools/', render: (ctx) => tools.index(ctx) },
+    ...tools.SLUGS.map((slug) => ({ path: `tools/${slug}/`, render: (ctx) => tools.RENDER[slug](ctx) })),
     { path: 'about/', render: (ctx) => about(ctx) },
     { path: 'contact/', render: (ctx) => contact(ctx) },
     { path: 'privacy/', render: (ctx) => privacy(ctx) },
@@ -158,6 +161,9 @@ function build() {
       if (!page.noindex) urls.push(`${config.siteUrl}/${lang}/${page.path}`);
     }
   }
+
+  // Tax calendar 2027 as .ics, per country and language (tools/tax-calendar-2027/).
+  for (const lang of config.languages) for (const country of ['egypt', 'saudi']) write(`assets/files/tax-calendar-2027-${country}-${lang}.ics`, tools.ics(lang, country));
 
   // RSS feed per language
   for (const lang of config.languages) {

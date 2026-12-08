@@ -98,6 +98,7 @@ module.exports = {
           { label: 'عن {lat}MFT{/lat}', href: 'about/' },
           { label: 'وكلاء {lat}MFT Intelligence{/lat}', href: 'intelligence/' },
           { label: 'اطلب عرض سعر', href: 'request-quote/' },
+          { label: 'أدوات وقوالب مجانية', href: 'tools/' },
           { label: 'المقالات', href: 'blog/' },
           { label: 'تواصل معنا', href: 'contact/' },
           { label: 'الخصوصية', href: 'privacy/' },
