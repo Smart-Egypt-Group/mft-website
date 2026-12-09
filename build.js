@@ -50,6 +50,7 @@ const agentPage = require('./src/templates/pages/agent');
 const quote = require('./src/templates/pages/quote');
 const locationPage = require('./src/templates/pages/locations');
 const blog = require('./src/templates/pages/blog');
+const tools = require('./src/templates/pages/tools');
 const training = require('./src/templates/pages/training');
 const careers = require('./src/templates/pages/careers');
 // Blog = base file + extra post batches + AEO fields (short answer, takeaways, FAQ) for the original posts.
@@ -99,6 +100,8 @@ function pageList(c) {
     { path: 'blog/', render: (ctx) => blog.index(ctx) },
     ...c.blog.posts.map((post) => ({ path: `blog/${post.slug}/`, render: (ctx) => blog.article(ctx, ctx.c.blog.posts.find((x) => x.slug === post.slug)) })),
     ...c.locations.items.map((l) => ({ path: `${l.slug}/`, render: (ctx) => locationPage(ctx, ctx.c.locations.items.find((x) => x.slug === l.slug)) })),
+    { path: 'tools/', render: (ctx) => tools.index(ctx) },
+    ...tools.SLUGS.map((slug) => ({ path: `tools/${slug}/`, render: (ctx) => tools.RENDER[slug](ctx) })),
     { path: 'about/', render: (ctx) => about(ctx) },
     { path: 'contact/', render: (ctx) => contact(ctx) },
     // Support portal for contracted Odoo clients: reached by a per-client link, not from the nav.
@@ -168,6 +171,9 @@ function build() {
       if (!page.noindex) urls.push(`${config.siteUrl}/${lang}/${page.path}`);
     }
   }
+
+  // Tax calendar 2027 as .ics, per country and language (tools/tax-calendar-2027/).
+  for (const lang of config.languages) for (const country of ['egypt', 'saudi']) write(`assets/files/tax-calendar-2027-${country}-${lang}.ics`, tools.ics(lang, country));
 
   // RSS feed per language
   for (const lang of config.languages) {
@@ -246,6 +252,9 @@ ${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${con
     '',
     '## Where we work',
     ...en.locations.items.map((l) => `- [${l.name}](${config.siteUrl}/en/${l.slug}/): ${l.definition}`),
+    '',
+    '## Free tools and templates',
+    ...(() => { const T = require('./src/content/tools.js'); return Object.entries(T.en.tools).map(([k, v]) => `- [${clean(v.name)}](${config.siteUrl}/en/tools/${k}/): ${clean(v.short)} (Arabic: ${config.siteUrl}/ar/tools/${k}/)`); })(),
     '',
     '## Insights (blog)',
     ...en.blog.posts.map((p) => `- [${p.title}](${config.siteUrl}/en/blog/${p.slug}/): ${p.answer || p.description}`),

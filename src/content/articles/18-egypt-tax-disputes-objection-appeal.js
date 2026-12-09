@@ -6,7 +6,8 @@ module.exports = {
     author: 'ahmed',
     reviewer: 'practice',
     image: { alt: 'Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stepped path of dispute stages, from the assessment notice down to the court, with the objection stage highlighted in cyan.' },
-    date: '2026-11-30',
+    date: '2026-10-27',
+    updated: '2026-12-08',
     title: 'Tax disputes in Egypt: objection, appeal committees and courts under Law 206 of 2020',
     metaTitle: 'Tax Disputes in Egypt: Objection and Appeal Guide',
     dek: 'An assessment notice starts a clock. This guide walks the path from the notice to the objection, the internal committee, the appeal committee and the court, with the dispute settlement window open until 31 December 2026.',
@@ -26,7 +27,8 @@ module.exports = {
       'The objection must list every point of dispute with its reasons; points you leave out are, in practice, lost.',
       'The internal committee settles what it can; the rest is referred to an appeal committee, and either side can challenge the appeal committee’s decision in court within a short deadline.',
       'Law No. 152 of 2026 renewed the dispute settlement law (Law No. 79 of 2016): new applications can be filed until 31 December 2026.',
-      'Most cases are lost on procedure, not on the merits: late filing, incomplete objections, missing documents and unmonitored notices.'
+      'Most cases are lost on procedure, not on the merits: late filing, incomplete objections, missing documents and unmonitored notices.',
+      'The 2 April 2027 date announced on 29 September 2026 appears to concern real estate tax disputes; it does not extend the 31 December 2026 deadline under Law No. 79 of 2016, unless the Official Gazette says otherwise.'
     ],
     body: [
       { p: 'Most finance managers meet the Egyptian tax dispute process only a few times in a career, and usually under pressure: an assessment has arrived, the figure is large, and the deadline is already running. This guide sets out the path of tax disputes in Egypt step by step, the documents to prepare at each stage, the dispute settlement law in force as of 30 November 2026, and the procedural mistakes that lose cases that should have been won.' },
@@ -75,6 +77,21 @@ module.exports = {
         'What to prepare: the dispute file, the amounts by year and tax, and a view on the likely outcome on the merits.',
         'What to confirm with your adviser: eligibility, the settlement terms, and the effect on penalties and delay charges for your case.'
       ] },
+      { h2: 'Is the dispute settlement deadline 31 December 2026 or 2 April 2027?' },
+      { p: 'Two dates are circulating, and as of 8 December 2026 they appear to belong to different schemes. The 31 December 2026 date is the deadline for new applications under Law No. 79 of 2016 as renewed by Law No. 152 of 2026, which covers disputes with the Egyptian Tax Authority pending before the tax appeal committees and the courts. That is the scheme described above.' },
+      { p: 'The 2 April 2027 date comes from an announcement by the Minister of Finance on 29 September 2026, reported by Egyptian press including Banker and Amwal Al Ghad, extending by six months, to 2 April 2027, the period for settlement applications in tax disputes together with a waiver of late-payment charges. The same announcement extended real estate tax returns to the end of December 2026, and press reports quote the Real Estate Tax Authority urging taxpayers to file settlement requests at its offices before 2 April 2027. On that evidence, the April date relates to real estate tax disputes, not to the Law No. 79 of 2016 window for income tax and VAT disputes.' },
+      { p: 'We could not read the ministerial decision itself. Until you have confirmed the text in the Official Gazette or with the authority concerned, treat 31 December 2026 as the deadline for disputes with the Egyptian Tax Authority, and do not rely on the April 2027 date for an income tax or VAT dispute.' },
+      { table: {
+        caption: 'Two settlement dates compared (as reported; confirm in the Official Gazette)',
+        head: ['Point', 'Dispute settlement law (Law No. 79 of 2016)', 'Announcement of 29 September 2026'],
+        rows: [
+          ['Legal basis', 'Renewed by Law No. 152 of 2026, published 28 July 2026', 'Minister of Finance announcement; decision text not seen by us'],
+          ['Authority', 'Egyptian Tax Authority', 'Real Estate Tax Authority, according to press reports'],
+          ['Disputes covered', 'Disputes pending before tax appeal committees and courts', 'Real estate tax disputes before the courts and appeal committees, with a late-payment charge waiver under set conditions'],
+          ['Deadline', '31 December 2026 for new applications', '2 April 2027'],
+          ['What to do', 'Decide on each open dispute in December 2026', 'If you have a property tax dispute, confirm the conditions with the Real Estate Tax Authority']
+        ]
+      } },
       { h2: 'What procedural mistakes lose tax disputes?' },
       { p: 'Tax disputes are lost on procedure more often than on the merits. These are the patterns we see most:' },
       { ol: [
@@ -85,7 +102,7 @@ module.exports = {
         'Accepting a finding in one year and disputing the same issue in another, which weakens both.',
         'Letting an open dispute miss the settlement window when settlement was the better commercial outcome.'
       ] },
-      { p: 'The best defence is built before the dispute: a clean reconciliation file prepared for every year, as described in our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]]. For VAT points, the monthly reconciliation in [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]] is usually the core exhibit, and the 2025 and 2026 changes are summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt]].' },
+      { p: 'The best defence is built before the dispute: a clean reconciliation file prepared for every year, as described in our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]]. For VAT points, the monthly reconciliation in [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]] is usually the core exhibit, and the 2025 and 2026 changes are summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt]]. Many disputed points start as book-tax adjustments, explained in [[blog/egypt-book-tax-adjustments/|from accounting profit to taxable profit in Egypt]].' },
       { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] prepares objection files and committee exhibits with our clients’ lawyers. This guide is general information as of 30 November 2026, not legal or tax advice for a specific case; deadlines run from your own notice, so confirm them with your tax adviser or lawyer the day it arrives.' }
     ],
     faq: [
@@ -93,7 +110,8 @@ module.exports = {
       { q: 'Do I need a lawyer to object to a tax assessment?', a: 'The objection and committee stages are usually handled by the company with its tax adviser, because they turn on figures and evidence. Court proceedings require a lawyer. Many companies involve counsel from the appeal committee stage so the record is built for court if needed.' },
       { q: 'Can the internal committee reduce the assessment?', a: 'Yes. The internal committee can settle disputed points, and what is settled becomes final. Points it cannot settle are referred to the appeal committee. A well-documented memo per point is what makes settlement at this stage possible.' },
       { q: 'Who can use the tax dispute settlement law in 2026?', a: 'Taxpayers with disputes pending before the tax appeal committees or the courts, within the conditions of Law No. 79 of 2016 as renewed. Law No. 152 of 2026 keeps new applications open until 31 December 2026. Confirm eligibility for your specific dispute with your adviser.' },
-      { q: 'Is an objection an admission of wrongdoing?', a: 'No. An objection is the legal procedure for disagreeing with the Authority’s figures. It is a normal part of tax administration and says nothing about the company’s good faith.' }
+      { q: 'Is an objection an admission of wrongdoing?', a: 'No. An objection is the legal procedure for disagreeing with the Authority’s figures. It is a normal part of tax administration and says nothing about the company’s good faith.' },
+      { q: 'Was the tax dispute settlement deadline extended to 2 April 2027?', a: 'Not for the Law No. 79 of 2016 scheme, as far as we could verify by 8 December 2026. The 2 April 2027 date announced by the Minister of Finance on 29 September 2026 appears, from press reports, to concern real estate tax disputes. Confirm in the Official Gazette before relying on either date.' }
     ],
     sources: [
       { label: 'Andersen in Egypt, "Effective Tax Appeals Under the Unified Tax Procedure Law in Egypt"', url: 'https://eg.andersen.com/unified-tax/' },
@@ -101,7 +119,9 @@ module.exports = {
       { label: 'PwC Worldwide Tax Summaries, Egypt: corporate tax administration (appeal committee and court)', url: 'https://taxsummaries.pwc.com/egypt/corporate/tax-administration' },
       { label: 'Egyptian Tax Authority, Law No. 173 of 2020 renewing the tax dispute settlement law (PDF)', url: 'https://portal.eta.gov.eg/sites/default/files/2024-03/law_no.173-2020.pdf' },
       { label: 'Maspero (Egyptian state media), House of Representatives approves renewal of the tax dispute settlement law until end of 2026 (23 June 2026)', url: 'https://www.maspero.eg/economy/2026/06/23/965555/%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D9%8B%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9' },
-      { label: 'PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Law No. 152 of 2026)', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' }
+      { label: 'PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Law No. 152 of 2026)', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
+      { label: 'Banker, Minister of Finance extends real estate tax returns and settlement applications with late-payment waiver to 2 April 2027 (29 September 2026)', url: 'https://banker.news/154303' },
+      { label: 'Amwal Al Ghad, Minister of Finance: settlement applications in tax disputes and late-payment waiver extended six months to 2 April 2027 (29 September 2026)', url: 'https://amwalalghad.com/6irj' }
     ]
   },
   ar: {
@@ -110,11 +130,12 @@ module.exports = {
     author: 'ahmed',
     reviewer: 'practice',
     image: { alt: 'رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مسارًا متدرجًا لمراحل النزاع الضريبي من نموذج الربط حتى المحكمة، مع مرحلة الطعن مميزة باللون السماوي.' },
-    date: '2026-11-30',
+    date: '2026-10-27',
+    updated: '2026-12-08',
     title: 'الطعن الضريبي في مصر: من نموذج الربط إلى اللجنة الداخلية ولجان الطعن والمحكمة',
     metaTitle: 'الطعن الضريبي في مصر: لجان الطعن وإنهاء المنازعات',
     dek: 'نموذج الربط يبدأ عدًّا تنازليًا. يشرح هذا الدليل المسار من الإخطار إلى صحيفة الطعن واللجنة الداخلية ولجنة الطعن والمحكمة، مع نافذة إنهاء المنازعات الضريبية المفتوحة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}.',
-    description: 'الطعن الضريبي في مصر وفق قانون الإجراءات الضريبية الموحد {lat}206{/lat} لسنة {lat}2020{/lat}: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وقانون إنهاء المنازعات الضريبية، والأخطاء الإجرائية التي تُضيّع القضايا.',
+    description: 'الطعن الضريبي في مصر وفق قانون الإجراءات الضريبية الموحد {lat}206{/lat} لسنة {lat}2020{/lat}: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وإنهاء المنازعات، والأخطاء الإجرائية التي تُضيّع القضايا.',
     keywords: [
       'الطعن الضريبي في مصر',
       'ميعاد الطعن على نموذج الربط',
@@ -130,7 +151,8 @@ module.exports = {
       'يجب أن تتضمن صحيفة الطعن كل أوجه الخلاف وأسبابها؛ وما تغفله منها يضيع عمليًا.',
       'اللجنة الداخلية تسوّي ما تستطيع، ويُحال الباقي إلى لجنة الطعن، ولكل من الطرفين الطعن على قرارها أمام المحكمة في ميعاد قصير.',
       'جدّد القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat} العمل بقانون إنهاء المنازعات الضريبية رقم {lat}79{/lat} لسنة {lat}2016{/lat}: تُقبل الطلبات الجديدة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}.',
-      'معظم القضايا تضيع بالإجراءات لا بالموضوع: التأخر، والطعن الناقص، وغياب المستندات، والإخطارات التي لا يتابعها أحد.'
+      'معظم القضايا تضيع بالإجراءات لا بالموضوع: التأخر، والطعن الناقص، وغياب المستندات، والإخطارات التي لا يتابعها أحد.',
+      'يبدو أن تاريخ {lat}2{/lat} أبريل {lat}2027{/lat} المعلن في {lat}29{/lat} سبتمبر {lat}2026{/lat} يخص منازعات الضريبة العقارية، ولا يمد ميعاد {lat}31{/lat} ديسمبر {lat}2026{/lat} وفق القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat}، ما لم تقل الجريدة الرسمية غير ذلك.'
     ],
     body: [
       { p: 'يقابل معظم المديرين الماليين إجراءات الطعن الضريبي في مصر مرات قليلة في مسيرتهم، وتحت ضغط في الغالب: وصل نموذج الربط، والرقم كبير، والميعاد بدأ يجري بالفعل. يشرح هذا الدليل مسار الطعن الضريبي في مصر خطوة بخطوة، والمستندات اللازمة في كل مرحلة، وقانون إنهاء المنازعات الساري حتى {lat}30{/lat} نوفمبر {lat}2026{/lat}، والأخطاء الإجرائية التي تُضيّع قضايا كان يمكن كسبها.' },
@@ -179,6 +201,21 @@ module.exports = {
         'ما تعدّه: ملف النزاع، والمبالغ موزعة على السنوات والضرائب، وتقديرك للنتيجة المرجحة في الموضوع.',
         'ما تؤكده مع مستشارك: انطباق الشروط، وشروط التسوية، وأثرها على الغرامات ومقابل التأخير في حالتك.'
       ] },
+      { h2: 'هل ميعاد إنهاء المنازعات {lat}31{/lat} ديسمبر {lat}2026{/lat} أم {lat}2{/lat} أبريل {lat}2027{/lat}؟' },
+      { p: 'يتداول الناس تاريخين، ويبدو حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} أنهما يخصان نظامين مختلفين. فتاريخ {lat}31{/lat} ديسمبر {lat}2026{/lat} هو آخر موعد لتقديم الطلبات الجديدة وفق القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat} كما جدّده القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat}، وهو يشمل المنازعات مع مصلحة الضرائب المصرية المنظورة أمام لجان الطعن الضريبي والمحاكم. وهذا هو النظام المشروح أعلاه.' },
+      { p: 'أما تاريخ {lat}2{/lat} أبريل {lat}2027{/lat} فمصدره إعلان وزير المالية في {lat}29{/lat} سبتمبر {lat}2026{/lat}، كما نشرت الصحافة المصرية ومنها البنكر وأموال الغد، بمد فترة تقديم طلبات التصالح في المنازعات الضريبية مع الإعفاء من مقابل التأخير ستة أشهر حتى {lat}2{/lat} أبريل {lat}2027{/lat}. وقد مد الإعلان نفسه فترة تقديم إقرارات الضرائب العقارية حتى نهاية ديسمبر {lat}2026{/lat}، وتنقل التقارير الصحفية دعوة مصلحة الضرائب العقارية للممولين إلى تقديم طلبات التسوية بمقار مأمورياتها قبل {lat}2{/lat} أبريل {lat}2027{/lat}. وبناءً على هذه الأدلة، يخص تاريخ أبريل منازعات الضريبة العقارية، لا نافذة القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat} لمنازعات ضريبة الدخل والقيمة المضافة.' },
+      { p: 'لم نتمكن من الاطلاع على نص القرار الوزاري نفسه. وإلى أن تتأكد من النص في الجريدة الرسمية أو لدى الجهة المختصة، اعتبر {lat}31{/lat} ديسمبر {lat}2026{/lat} هو الميعاد بالنسبة للمنازعات مع مصلحة الضرائب المصرية، ولا تعتمد على تاريخ أبريل {lat}2027{/lat} في نزاع ضريبة دخل أو قيمة مضافة.' },
+      { table: {
+        caption: 'مقارنة بين تاريخي التسوية (كما نُشرا؛ تأكد من الجريدة الرسمية)',
+        head: ['البند', 'قانون إنهاء المنازعات (القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat})', 'إعلان {lat}29{/lat} سبتمبر {lat}2026{/lat}'],
+        rows: [
+          ['السند القانوني', 'جدّده القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat} المنشور في {lat}28{/lat} يوليو {lat}2026{/lat}', 'إعلان وزير المالية؛ لم نطلع على نص القرار'],
+          ['الجهة', 'مصلحة الضرائب المصرية', 'مصلحة الضرائب العقارية، وفق التقارير الصحفية'],
+          ['المنازعات المشمولة', 'المنازعات المنظورة أمام لجان الطعن الضريبي والمحاكم', 'منازعات الضريبة العقارية أمام المحاكم ولجان الطعن، مع الإعفاء من مقابل التأخير وفق الضوابط المقررة'],
+          ['الميعاد', '{lat}31{/lat} ديسمبر {lat}2026{/lat} للطلبات الجديدة', '{lat}2{/lat} أبريل {lat}2027{/lat}'],
+          ['ما تفعله', 'اتخذ قرارًا في كل نزاع قائم خلال ديسمبر {lat}2026{/lat}', 'إن كان لديك نزاع ضريبة عقارية، فتأكد من الشروط لدى مصلحة الضرائب العقارية']
+        ]
+      } },
       { h2: 'ما الأخطاء الإجرائية التي تُضيّع المنازعات الضريبية؟' },
       { p: 'تضيع المنازعات الضريبية بالإجراءات أكثر مما تضيع بالموضوع. هذه أكثر الأنماط التي نراها:' },
       { ol: [
@@ -189,7 +226,7 @@ module.exports = {
         'قبول ملاحظة في سنة والمنازعة في المسألة نفسها في سنة أخرى، فيضعف الموقفان.',
         'ترك نزاع قائم يفوته ميعاد إنهاء المنازعات حين كانت التسوية هي النتيجة التجارية الأفضل.'
       ] },
-      { p: 'أفضل دفاع يُبنى قبل النزاع: ملف مطابقات نظيف لكل سنة، كما في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]]. وفي أوجه القيمة المضافة تكون المطابقة الشهرية في مقال [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]] هي المستند الأساسي عادةً، وتلخّص تغييرات {lat}2025{/lat} و{lat}2026{/lat} في مقال [[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة في مصر]].' },
+      { p: 'أفضل دفاع يُبنى قبل النزاع: ملف مطابقات نظيف لكل سنة، كما في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]]. وفي أوجه القيمة المضافة تكون المطابقة الشهرية في مقال [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]] هي المستند الأساسي عادةً، وتلخّص تغييرات {lat}2025{/lat} و{lat}2026{/lat} في مقال [[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة في مصر]]. وكثير من أوجه الخلاف يبدأ تسويةً ضريبية، كما نشرح في [[blog/egypt-book-tax-adjustments/|التسويات الضريبية: من الربح المحاسبي إلى الوعاء الضريبي]].' },
       { p: 'يعدّ [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] ملفات الطعن وحوافظ مستندات اللجان بالتعاون مع محامي عملائنا. هذا الدليل معلومات عامة حتى {lat}30{/lat} نوفمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لحالة بعينها؛ فالمواعيد تجري من الإخطار الخاص بك، فأكّدها مع مستشارك الضريبي أو محاميك يوم وروده.' }
     ],
     faq: [
@@ -197,7 +234,8 @@ module.exports = {
       { q: 'هل أحتاج إلى محامٍ للطعن على الربط الضريبي؟', a: 'مرحلتا الطعن واللجان تتولاهما الشركة مع مستشارها الضريبي عادةً، لأنهما تدوران حول الأرقام والأدلة. أما الدعوى أمام المحكمة فتستلزم محاميًا. وكثير من الشركات تُشرك المحامي من مرحلة لجنة الطعن ليُبنى الملف صالحًا للمحكمة عند الحاجة.' },
       { q: 'هل تستطيع اللجنة الداخلية تخفيض الربط؟', a: 'نعم. تستطيع اللجنة الداخلية تسوية أوجه الخلاف، وما يُسوَّى يصبح نهائيًا، وما لا يُسوَّى يُحال إلى لجنة الطعن. والمذكرة الموثقة لكل وجه هي ما يجعل التسوية ممكنة في هذه المرحلة.' },
       { q: 'من يستفيد من قانون إنهاء المنازعات الضريبية في {lat}2026{/lat}؟', a: 'الممولون الذين لهم منازعات منظورة أمام لجان الطعن الضريبي أو المحاكم، في حدود شروط القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat} كما جُدِّد. والقانون رقم {lat}152{/lat} لسنة {lat}2026{/lat} يُبقي باب الطلبات الجديدة مفتوحًا حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}. تأكد من انطباق الشروط على نزاعك مع مستشارك.' },
-      { q: 'هل الطعن اعتراف بخطأ؟', a: 'لا. الطعن هو الإجراء القانوني للاختلاف مع أرقام المصلحة، وهو جزء طبيعي من الإدارة الضريبية، ولا يقول شيئًا عن حسن نية الشركة.' }
+      { q: 'هل الطعن اعتراف بخطأ؟', a: 'لا. الطعن هو الإجراء القانوني للاختلاف مع أرقام المصلحة، وهو جزء طبيعي من الإدارة الضريبية، ولا يقول شيئًا عن حسن نية الشركة.' },
+      { q: 'هل مُدّ ميعاد إنهاء المنازعات الضريبية حتى {lat}2{/lat} أبريل {lat}2027{/lat}؟', a: 'ليس بالنسبة لنظام القانون رقم {lat}79{/lat} لسنة {lat}2016{/lat}، في حدود ما تحققنا منه حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. فتاريخ {lat}2{/lat} أبريل {lat}2027{/lat} الذي أعلنه وزير المالية في {lat}29{/lat} سبتمبر {lat}2026{/lat} يبدو من التقارير الصحفية أنه يخص منازعات الضريبة العقارية. تأكد من الجريدة الرسمية قبل الاعتماد على أي من التاريخين.' }
     ],
     sources: [
       { label: '{lat}Andersen{/lat} في مصر، الطعن الضريبي الفعّال وفق قانون الإجراءات الضريبية الموحد', url: 'https://eg.andersen.com/unified-tax/' },
@@ -205,7 +243,9 @@ module.exports = {
       { label: '{lat}PwC Worldwide Tax Summaries{/lat}، مصر: الإدارة الضريبية للشركات (لجنة الطعن والمحكمة)', url: 'https://taxsummaries.pwc.com/egypt/corporate/tax-administration' },
       { label: 'مصلحة الضرائب المصرية، القانون رقم {lat}173{/lat} لسنة {lat}2020{/lat} بتجديد العمل بقانون إنهاء المنازعات الضريبية ({lat}PDF{/lat})', url: 'https://portal.eta.gov.eg/sites/default/files/2024-03/law_no.173-2020.pdf' },
       { label: 'ماسبيرو، مجلس النواب يوافق نهائيًا على مد العمل بقانون إنهاء المنازعات الضريبية ({lat}23{/lat} يونيو {lat}2026{/lat})', url: 'https://www.maspero.eg/economy/2026/06/23/965555/%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D9%8B%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9' },
-      { label: '{lat}PwC{/lat} الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر (القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat})', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' }
+      { label: '{lat}PwC{/lat} الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر (القانون رقم {lat}152{/lat} لسنة {lat}2026{/lat})', url: 'https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html' },
+      { label: 'البنكر، وزير المالية يمد إقرارات الضرائب العقارية وطلبات التصالح مع الإعفاء من مقابل التأخير حتى {lat}2{/lat} أبريل {lat}2027{/lat} ({lat}29{/lat} سبتمبر {lat}2026{/lat})', url: 'https://banker.news/154303' },
+      { label: 'أموال الغد، وزير المالية: مد طلبات التصالح في المنازعات الضريبية والإعفاء من مقابل التأخير {lat}6{/lat} أشهر حتى {lat}2{/lat} أبريل {lat}2027{/lat} ({lat}29{/lat} سبتمبر {lat}2026{/lat})', url: 'https://amwalalghad.com/6irj' }
     ]
   }
 };

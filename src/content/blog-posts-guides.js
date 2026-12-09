@@ -9,4 +9,9 @@ const dir = path.join(__dirname, 'articles');
 const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.js')).sort() : [];
 const pairs = files.map((f) => require(path.join(dir, f)));
 
-module.exports = { en: pairs.map((x) => x.en), ar: pairs.map((x) => x.ar) };
+// Scheduling: a post dated after today (Cairo) is not built, like the Academy posts. The site is static,
+// so a post goes live on the first deploy on or after its date. GUIDES_ALL=1 builds them all (preview only).
+const today = new Date(Date.now() + 2 * 3600 * 1000).toISOString().slice(0, 10);
+const live = (list) => (process.env.GUIDES_ALL === '1' ? list : list.filter((p) => p.date <= today));
+
+module.exports = { en: live(pairs.map((x) => x.en)), ar: live(pairs.map((x) => x.ar)) };

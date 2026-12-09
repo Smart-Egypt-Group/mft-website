@@ -5,6 +5,16 @@ const { pageHeader, seeAlso, faqSchema, faqBlock } = require('./services');
 const WORDS_PER_MIN = { en: 220, ar: 180 };
 
 // In-text links inside body copy: [[href|label]], href as in url() ('blog/slug/', 'intelligence/').
+// Callout to the free tool that matches this article (tools.js: related + PROMOTE).
+function toolCallout(ctx, post) {
+  const T = require('../../content/tools');
+  const L = T[ctx.lang];
+  const key = T.TOOL_ORDER.find((k) => L.tools[k] && [...(L.tools[k].related || []), ...(T.PROMOTE[k] || [])].includes(post.slug));
+  if (!key) return '';
+  const tool = L.tools[key];
+  return `<aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">${t(L.ui.tryTool)}</p><p class="tool-callout-name">${t(tool.name)}</p><p>${t(tool.short)}</p><p class="cta-row">${btn(ctx, { label: L.ui.open, href: `tools/${key}/` }, 'btn btn-ghost btn-sm')}</p></aside>`;
+}
+
 const LINK = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 // The service a post sells: its own `service` field, else CFO / cash posts → Virtual CFO, else by topic
 // (tax and compliance → tax solutions, Odoo → Odoo ERP, audit → internal audit). AI and Intelligence
@@ -15,7 +25,9 @@ const postService = (post) => post.service || (CFO_SLUG.test(post.slug) ? 'virtu
 const unlink = (s) => String(s == null ? '' : s).replace(LINK, '$2');
 // t() has already escaped the text, so the href is unescaped once before esc() (else & in a query
 // string reaches the page as &amp;amp; and every UTM after the first is lost).
-const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>`);
+// A link to a blog post that is not live yet (scheduled, or missing in this language) renders as plain text.
+const liveTarget = (ctx, href) => { const m = href.match(/^blog\/([^/#?]+)\//); return !m || ctx.c.blog.posts.some((p) => p.slug === m[1]); };
+const rich = (ctx, s) => t(s).replace(LINK, (m, href, label) => (liveTarget(ctx, href.replace(/&amp;/g, '&')) ? `<a href="${esc(url(ctx, href.replace(/&amp;/g, '&')))}">${label}</a>` : label));
 
 // Plain text of one body block (for word count and llms-full.txt).
 function blockText(b) {
@@ -133,6 +145,7 @@ function article(ctx, post) {
     <div class="container narrow prose article-body">
       ${post.answer ? `<aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">${t(B.labels.answer)}</p><p class="answer-text">${t(post.answer)}</p>${post.takeaways && post.takeaways.length ? `<p class="takeaways-title">${t(B.labels.takeaways)}</p><ul class="check-list">${post.takeaways.map((k) => `<li>${t(k)}</li>`).join('')}</ul>` : ''}</aside>` : ''}
       ${renderBody(ctx, post.body)}
+      ${toolCallout(ctx, post)}
       ${sourcesBlock(ctx, post)}
       <p class="cta-row article-cta">${btn(ctx, { label: B.labels.cta, href: postService(post) ? `contact/?service=${postService(post)}#lead-form` : 'contact/#lead-form' }, 'btn btn-primary')}</p>
       ${/^academy-/.test(post.slug) || !B.labels.freeCheck ? '' : `<p class="article-freecheck">${t(B.labels.freeCheckNote)} ${btn(ctx, { label: B.labels.freeCheck, href: ctx.config.founding.signup[ctx.lang] }, 'btn btn-ghost btn-sm')}</p>`}

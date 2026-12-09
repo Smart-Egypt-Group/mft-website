@@ -102,6 +102,7 @@ module.exports = {
           { label: 'الوظائف', href: 'careers/' },
           { label: 'برنامج التدريب', href: 'training/' },
           { label: 'اطلب عرض سعر', href: 'request-quote/' },
+          { label: 'أدوات وقوالب مجانية', href: 'tools/' },
           { label: 'المقالات', href: 'blog/' },
           { label: 'تواصل معنا', href: 'contact/' },
           { label: 'الخصوصية', href: 'privacy/' },

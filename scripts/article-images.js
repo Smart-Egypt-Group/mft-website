@@ -608,6 +608,31 @@ if (fs.existsSync(MOTIF_DIR)) {
   }
 }
 
+// Content-plan articles (Dec 2026): each reuses the motif of the closest existing article; the scatter
+// on the navy field is seeded by the slug, so every image is still unique.
+const ALIASES = {
+  'saudi-zatca-wave-25-e-invoicing': 'zatca-phase-two-odoo-checklist', 'odoo-implementation-cost-egypt': 'odoo-accounting-implementation-steps',
+  'odoo-zatca-phase-2-integration-cost': 'odoo-20-upgrade-plan-17-18-19', 'how-to-choose-odoo-partner-egypt': 'odoo-20-whats-new-for-finance-teams',
+  'saudi-transfer-pricing-zakat-payers-2027': 'saudi-new-laws-2025-2026-companies', 'egypt-law-151-2026-end-of-estimated-assessment': 'egypt-new-tax-laws-2025-2026',
+  'outsourced-accounting-egypt': 'month-end-close-checklist-odoo', 'egypt-simplified-tax-regime-law-6-2025': 'egypt-e-receipt-b2c',
+  'egypt-payroll-tax-2026': 'egypt-tax-problems-legal-solutions', 'saudi-withholding-tax-guide': 'saudi-zakat-tax-problems-legal-solutions',
+  'isa-240-revised-fraud-standard': 'ai-financial-fraud-detection', 'egypt-new-auditing-standards-2027': 'materiality-isa-320-threshold',
+  'journal-entry-testing-checklist': 'full-population-testing-ai-vs-sampling', 'odoo-vs-qoyod-daftra-wafeq-zoho': 'odoo-20-ai-features-accounting',
+  'ifrs-18-saudi-companies-odoo': 'ai-month-end-close-financial-reporting', 'egypt-book-tax-adjustments': 'year-end-adjusting-entries-audit-ready',
+  'saudi-zakat-base-calculation-example': 'zakat-vs-corporate-income-tax-saudi', 'egypt-corporate-tax-return-2026': 'egypt-vat-return-odoo',
+  'saudi-zakat-return-fy2026-checklist': 'saudi-zatca-objection-appeal-gstc', 'saudi-qawaem-financial-statements-filing': 'ai-audit-trail-zero-hallucination',
+  'internal-audit-in-house-outsourced-cosourced': 'what-is-internal-audit', 'signs-company-accounts-unreliable': 'bank-reconciliation-controls',
+  'family-business-governance-egypt': 'agents-draft-people-approve', 'financing-readiness-bank-kafalah': 'thirteen-week-cash-flow-forecast',
+  'external-audit-fees-readiness': 'internal-audit-vs-external-audit', 'audit-committee-charter-template': 'why-internal-audit-matters',
+  'saudi-cma-internal-audit-plan-report': 'ai-internal-audit-risk-assessment-planning', 'continuous-controls-monitoring-vs-continuous-auditing-odoo': 'continuous-auditing-ai-vs-traditional-audit',
+  'odoo-chart-of-accounts-egypt-saudi': 'odoo-20-ai-accounting-step-by-step', 'egypt-withholding-tax-form-41': 'egypt-tax-inspection-readiness',
+  'odoo-zatca-invoice-rejected-errors': 'egypt-eta-einvoicing-odoo-mistakes', 'egypt-transfer-pricing-documentation': 'egypt-tax-disputes-objection-appeal',
+  'saudi-nomu-listing-readiness': 'virtual-cfo-vs-full-time-cfo', 'odoo-community-vs-enterprise-egypt': 'odoo-20-purchase-approvals-automation',
+  'uae-e-invoicing-2027-vs-fatoora': 'ai-tax-compliance-vat-einvoicing-review', 'vat-journal-entries-egypt-saudi': 'three-way-match-purchase-controls',
+  'inventory-count-audit-program': 'odoo-inventory-valuation-fifo-avco', 'iia-topical-requirements-cybersecurity-third-party': 'auditing-ai-systems-governance-frameworks'
+};
+for (const [slug, base] of Object.entries(ALIASES)) { if (!MOTIFS[base]) throw new Error(`motif alias ${slug} -> missing ${base}`); if (!MOTIFS[slug]) MOTIFS[slug] = MOTIFS[base]; }
+
 // ---- Shared frame ----
 const R = 'filterUnits="userSpaceOnUse" x="-400" y="-400" width="2400" height="1700"';
 const DEFS = `

@@ -6,7 +6,8 @@ module.exports = {
     author: 'ahmed',
     reviewer: 'practice',
     image: { alt: 'Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing three documents, the VAT return, the e-invoice record and the ledger, joined under a magnifying glass, with the point where they reconcile marked by a cyan check on the golden line.' },
-    date: '2026-11-30',
+    date: '2026-07-03',
+    updated: '2026-12-08',
     title: 'ZATCA penalties and audit readiness: how to stay ready for a review',
     metaTitle: 'ZATCA Penalties and Audit Readiness Checklist',
     dek: 'Most ZATCA penalties are not about tax rates; they are about dates, documents and reconciliations. Here are the main penalty types for VAT, zakat and e-invoicing, how a ZATCA review works, and the readiness checklist we use.',
@@ -26,7 +27,7 @@ module.exports = {
       'Many e-invoicing violations start with a warning and escalate to fines on repetition under ZATCA’s violations framework.',
       'ZATCA’s invoicing and records guideline sets a general VAT record retention period of six years, with longer periods for some assets; zakat and income tax assessments can reach back five years, and longer in specified cases.',
       'The single most useful readiness control is a monthly three-way reconciliation: VAT return, FATOORA and the general ledger.',
-      'As of 30 November 2026, eligible fines can still be waived under the initiative that ends on 31 December 2026, except fines on returns due after 30 June 2026.'
+      'As of 8 December 2026, eligible fines can still be waived under the initiative that ends on 31 December 2026; no extension has been announced, and ZATCA says any later extension will not cover returns due after 30 June 2026.'
     ],
     body: [
       { p: 'Finance teams in Saudi Arabia often treat ZATCA penalties as bad luck. In our experience they are mostly predictable: a return filed a day late, an e-invoice that was rejected and never reissued, a withholding tax payment nobody owned, a ledger that cannot explain the VAT return. This article sets out the main ZATCA penalty types for VAT, zakat, withholding tax and e-invoicing, how a ZATCA review works, which records and reconciliations to keep, how voluntary correction works, and a readiness checklist, as of 30 November 2026.' },
@@ -85,6 +86,29 @@ module.exports = {
       { h2: 'How does voluntary correction work, and does it reduce penalties?' },
       { p: 'Voluntary correction is the mechanism in the VAT Implementing Regulations by which a registrant that discovers an error in a filed return notifies ZATCA and corrects it; ZATCA’s guideline on examination and correction describes it as a notification by the taxable person of an error in a filed return. The regulations set when an error must be notified and when it can be corrected in a later return, so read the current text before choosing a route.' },
       { p: 'Correcting an error yourself is generally better than waiting for ZATCA to find it, because the error is then on your terms and your evidence. A correction can still carry a fine under the rules; under the fines exemption initiative, VAT return correction fines are among the categories covered for eligible periods, according to ZATCA and KPMG. As of 30 November 2026 the initiative runs to 31 December 2026, excludes fines on returns due after 30 June 2026, and requires principal tax to be paid. Recent changes are summarised in [[blog/saudi-new-laws-2025-2026-companies/|what changed for companies in 2025 and 2026]].' },
+      { h2: 'Before 31 December 2026 and after: what happens to the fines cancellation initiative?' },
+      { p: 'As of 8 December 2026, the fines cancellation initiative runs until 31 December 2026. ZATCA announced on 29 June 2026 the Minister of Finance’s decision to extend it for six months, from 1 July to 31 December 2026, for taxpayers under the tax laws ZATCA administers. No further extension had been announced as of 8 December 2026, and ZATCA has stated that if the initiative is extended beyond 31 December 2026, any later extension will not cover fines associated with any return due for submission after 30 June 2026.' },
+      { table: {
+        caption: 'Fines cancellation initiative: terms as published (as of 8 December 2026)',
+        head: ['Point', 'What ZATCA and the Big Four report'],
+        rows: [
+          ['Period', '1 July to 31 December 2026 (latest extension, announced 29 June 2026)'],
+          ['Fines covered', 'Late registration, late payment and late filing fines across the tax laws, and VAT return correction fines'],
+          ['Fines excluded', 'Fines for tax evasion, fines under Article 45 of the VAT Law, and fines already paid before the initiative'],
+          ['Returns covered', 'KPMG reads the current round as excluding fines on returns due after 30 June 2026; ZATCA states this exclusion for any extension after 31 December 2026'],
+          ['Conditions', 'Be registered, file every outstanding return and pay the principal tax by 31 December 2026; an instalment plan can be requested, and KPMG notes late payment fines on instalments due after 31 December 2026 under an approved plan can also be waived'],
+          ['E-invoicing fines', 'An earlier round named e-invoicing field inspection fines; the latest announcement as reported does not, so confirm with ZATCA before relying on a waiver for them']
+        ]
+      } },
+      { p: 'Before 31 December 2026, a company with old fines should:' },
+      { ol: [
+        'Pull the list of fines and unpaid balances from the ZATCA portal for every tax, and match each fine to its return and period.',
+        'File every return that is still outstanding, including nil returns, and correct known VAT errors through the voluntary correction route.',
+        'Pay the principal tax, or request an instalment plan while the initiative is still open, and keep the request and approval.',
+        'Check that the waiver has been applied on the portal after payment, and keep evidence for each period.',
+        'Do not wait for an extension: even if there is one, ZATCA has said it will not cover returns due after 30 June 2026.'
+      ] },
+      { p: 'After 31 December 2026, unless ZATCA announces otherwise, fines apply in full under the laws, and the only protection is the discipline described in this article: file and pay on time, reconcile monthly and correct errors yourself. If the initiative is extended again, it will help only with fines on returns that fell due by 30 June 2026. Confirm the final position on ZATCA’s news page or through its call centre before deciding.' },
       { quote: 'ZATCA rarely asks a question your reconciliations cannot answer. The risk is the question nobody reconciled for.' },
       { h2: 'What is a ZATCA audit readiness checklist?' },
       { p: 'A ZATCA audit readiness checklist is a short list of controls that, if evidenced every period, lets a company answer a ZATCA review within days instead of weeks. This is the one we use.' },
@@ -115,7 +139,11 @@ module.exports = {
       { label: 'ZATCA, Zakat Declaration and Tax Returns Calendar', url: 'https://zatca.gov.sa/en/MediaCenter/Publications/Documents/Zakat%20Declaration%20and%20Tax%20Returns%20Calendar%20(EN).pdf' },
       { label: 'ZATCA, Guideline for Tax Invoicing and Records under VAT Provisions', url: 'https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-for-Tax-Invoicing-and-Records-under-VAT-Provisions.pdf' },
       { label: 'ZATCA, Guideline: Examination, Assessment, Correction and Objection on VAT Decisions', url: 'https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-Examination-Assessment-Correction-Objection-on-VAT-Decision.pdf' },
-      { label: 'ZATCA, news: the Minister of Finance extends the Exemption of Fines Initiative (June 2026)', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Fines-Exemption-June-2026.aspx' }
+      { label: 'ZATCA, news: the Minister of Finance extends the Exemption of Fines Initiative (June 2026)', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Fines-Exemption-June-2026.aspx' },
+      { label: 'ZATCA, news: cancellation of fines initiative, December 2026', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Cancellation-of-fines-Dec-2026.aspx' },
+      { label: 'KPMG, Extension of the tax amnesty scheme until 31 December 2026', url: 'https://kpmg.com/sa/en/insights/tax-insights/extension-of-the-tax-amnesty-scheme-until-31-december-2026.html' },
+      { label: 'PwC, Extension in the timelines of tax amnesty until 31 December 2026', url: 'https://www.pwc.com/m1/en/tax/documents/2026/extension-in-the-timelines-of-tax-amnesty-until-31-december-2026.pdf' },
+      { label: 'Deloitte Middle East, ZATCA tax amnesty initiative', url: 'https://www.deloitte.com/middle-east/en/services/tax/perspectives/zatca-tax-amnesty-initiative.html' }
     ]
   },
   ar: {
@@ -124,7 +152,8 @@ module.exports = {
     author: 'ahmed',
     reviewer: 'practice',
     image: { alt: 'رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر ثلاث وثائق، إقرار القيمة المضافة وسجل الفواتير الإلكترونية والدفتر العام، مجتمعة تحت عدسة مكبرة، ونقطة تطابقها مميزة بعلامة صح سماوية على الخط الذهبي.' },
-    date: '2026-11-30',
+    date: '2026-07-03',
+    updated: '2026-12-08',
     title: 'غرامات هيئة الزكاة والضريبة والجمارك وكيف تستعد للفحص الضريبي',
     metaTitle: 'غرامات هيئة الزكاة والضريبة والاستعداد للفحص',
     dek: 'معظم غرامات الهيئة لا علاقة لها بنسب الضريبة، بل بالمواعيد والمستندات والمطابقات. إليك أنواع الغرامات الرئيسية في القيمة المضافة والزكاة والفوترة الإلكترونية، وكيف يجري الفحص، وقائمة الجاهزية التي نستخدمها.',
@@ -144,7 +173,7 @@ module.exports = {
       'كثير من مخالفات الفوترة الإلكترونية يبدأ بالتنبيه ثم يتدرج إلى الغرامة عند التكرار وفق إطار المخالفات لدى الهيئة.',
       'يحدد دليل الهيئة للفواتير والسجلات مدة عامة للاحتفاظ بسجلات القيمة المضافة قدرها ست سنوات، ومددًا أطول لبعض الأصول؛ ويمتد الربط الزكوي والضريبي إلى خمس سنوات وأكثر في حالات محددة.',
       'أنفع ضابط للجاهزية مطابقة ثلاثية شهرية: إقرار القيمة المضافة ومنصة فاتورة والدفتر العام.',
-      'حتى {lat}30{/lat} نوفمبر {lat}2026{/lat} ما زال إلغاء الغرامات المؤهلة ممكنًا ضمن المبادرة التي تنتهي في {lat}31{/lat} ديسمبر {lat}2026{/lat}، عدا غرامات الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
+      'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} ما زال إلغاء الغرامات المؤهلة ممكنًا ضمن المبادرة التي تنتهي في {lat}31{/lat} ديسمبر {lat}2026{/lat}؛ ولم يُعلن تمديد، وتذكر الهيئة أن أي تمديد لاحق لن يشمل الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
     ],
     body: [
       { p: 'كثيرًا ما تتعامل الإدارات المالية في السعودية مع غرامات الهيئة كأنها سوء حظ. وتجربتنا أنها في معظمها متوقعة: إقرار قُدم متأخرًا يومًا، وفاتورة إلكترونية رُفضت ولم يُعد إصدارها، ودفعة استقطاع لم يتولها أحد، ودفاتر لا تفسر إقرار القيمة المضافة. يعرض هذا المقال أنواع غرامات الهيئة الرئيسية في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص، وأي السجلات والمطابقات يجب الاحتفاظ بها، وكيف يعمل التصحيح الطوعي، مع قائمة جاهزية، كما في {lat}30{/lat} نوفمبر {lat}2026{/lat}.' },
@@ -203,6 +232,29 @@ module.exports = {
       { h2: 'كيف يعمل التصحيح الطوعي، وهل يخفف الغرامات؟' },
       { p: 'التصحيح الطوعي آلية في اللائحة التنفيذية لنظام ضريبة القيمة المضافة يبلغ بها المسجل الهيئة عن خطأ اكتشفه في إقرار مقدم ويصححه؛ ويصفه دليل الهيئة للفحص والتصحيح بأنه إشعار من الخاضع للضريبة بخطأ في إقرار مقدم. وتحدد اللائحة متى يجب الإبلاغ عن الخطأ ومتى يجوز تصحيحه في إقرار لاحق، فاقرأ النص الساري قبل اختيار الطريق.' },
       { p: 'تصحيح الخطأ بنفسك أفضل عمومًا من انتظار أن تكتشفه الهيئة، لأن الخطأ يكون حينها بشروطك وأدلتك. وقد يظل التصحيح محلًا لغرامة وفق القواعد؛ وضمن مبادرة إلغاء الغرامات تدخل غرامات تصحيح إقرارات القيمة المضافة في الفئات المشمولة للفترات المؤهلة، بحسب الهيئة و{lat}KPMG{/lat}. وحتى {lat}30{/lat} نوفمبر {lat}2026{/lat} تمتد المبادرة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}، ولا تشمل غرامات الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}، وتشترط سداد أصل الضريبة. وتجد ملخص التغييرات الأخيرة في [[blog/saudi-new-laws-2025-2026-companies/|ما الذي تغير على الشركات في {lat}2025{/lat} و{lat}2026{/lat}]].' },
+      { h2: 'قبل 31 ديسمبر 2026 وبعده: ماذا يحدث لمبادرة إلغاء الغرامات؟' },
+      { p: 'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} تستمر مبادرة إلغاء الغرامات إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}. فقد أعلنت الهيئة في {lat}29{/lat} يونيو {lat}2026{/lat} قرار وزير المالية بتمديدها ستة أشهر، من {lat}1{/lat} يوليو إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}، للمكلفين وفق الأنظمة الضريبية التي تطبقها الهيئة. ولم يُعلن أي تمديد آخر حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وذكرت الهيئة أنه إذا دعت الحاجة إلى تمديد المبادرة بعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، فلن يشمل أي تمديد لاحق الغرامات المرتبطة بأي إقرار واجب التقديم بعد {lat}30{/lat} يونيو {lat}2026{/lat}.' },
+      { table: {
+        caption: 'مبادرة إلغاء الغرامات: الشروط كما نُشرت (كما في {lat}8{/lat} ديسمبر {lat}2026{/lat})',
+        head: ['البند', 'ما تذكره الهيئة ومكاتب المحاسبة الكبرى'],
+        rows: [
+          ['المدة', 'من {lat}1{/lat} يوليو إلى {lat}31{/lat} ديسمبر {lat}2026{/lat} (آخر تمديد، أُعلن في {lat}29{/lat} يونيو {lat}2026{/lat})'],
+          ['الغرامات المشمولة', 'غرامات التأخر في التسجيل والسداد وتقديم الإقرارات في الأنظمة الضريبية، وغرامات تصحيح إقرارات القيمة المضافة'],
+          ['الغرامات المستثناة', 'غرامات التهرب الضريبي، والغرامات المفروضة بموجب المادة {lat}45{/lat} من نظام ضريبة القيمة المضافة، والغرامات المسددة قبل المبادرة'],
+          ['الإقرارات المشمولة', 'تقرأ {lat}KPMG{/lat} الجولة الحالية بأنها تستثني غرامات الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}؛ وتنص الهيئة على هذا الاستثناء لأي تمديد بعد {lat}31{/lat} ديسمبر {lat}2026{/lat}'],
+          ['الشروط', 'التسجيل، وتقديم كل الإقرارات المتأخرة، وسداد أصل الضريبة قبل {lat}31{/lat} ديسمبر {lat}2026{/lat}؛ ويجوز طلب التقسيط، وتذكر {lat}KPMG{/lat} إمكان إلغاء غرامات التأخر عن الأقساط المستحقة بعد {lat}31{/lat} ديسمبر {lat}2026{/lat} وفق خطة تقسيط معتمدة'],
+          ['غرامات الفوترة الإلكترونية', 'ذكرت جولة سابقة غرامات الضبط الميداني للفوترة الإلكترونية، ولا يذكرها الإعلان الأخير كما نُقل، فتحقق من الهيئة قبل الاعتماد على إلغائها']
+        ]
+      } },
+      { p: 'وقبل {lat}31{/lat} ديسمبر {lat}2026{/lat} ينبغي للمنشأة التي عليها غرامات سابقة أن:' },
+      { ol: [
+        'تستخرج قائمة الغرامات والأرصدة غير المسددة من بوابة الهيئة لكل ضريبة، وتربط كل غرامة بإقرارها وفترتها.',
+        'تقدم كل إقرار ما زال متأخرًا، ومنها الإقرارات الصفرية، وتصحح أخطاء القيمة المضافة المعروفة عبر التصحيح الطوعي.',
+        'تسدد أصل الضريبة، أو تطلب خطة تقسيط ما دامت المبادرة مفتوحة، وتحتفظ بالطلب والموافقة.',
+        'تتحقق بعد السداد من تطبيق الإلغاء على البوابة، وتحتفظ بالدليل لكل فترة.',
+        'لا تنتظر التمديد: فحتى لو حدث، ذكرت الهيئة أنه لن يشمل الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
+      ] },
+      { p: 'وبعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، ما لم تعلن الهيئة غير ذلك، تُطبق الغرامات كاملة وفق الأنظمة، والحماية الوحيدة هي الانضباط الذي يصفه هذا المقال: التقديم والسداد في الموعد، والمطابقة الشهرية، وتصحيح الأخطاء بنفسك. وإن مُددت المبادرة مرة أخرى فلن تفيد إلا في غرامات الإقرارات التي استحقت حتى {lat}30{/lat} يونيو {lat}2026{/lat}. فتحقق من الوضع النهائي على صفحة أخبار الهيئة أو عبر مركز الاتصال قبل أن تقرر.' },
       { quote: 'نادرًا ما تسأل الهيئة سؤالًا لا تجيب عنه مطابقاتك. الخطر في السؤال الذي لم يطابقه أحد.' },
       { h2: 'ما قائمة الاستعداد للفحص الضريبي؟' },
       { p: 'قائمة الاستعداد للفحص الضريبي مجموعة قصيرة من الضوابط، إذا وُثّقت كل فترة استطاعت الشركة أن ترد على فحص الهيئة في أيام لا أسابيع. وهذه القائمة التي نستخدمها.' },
@@ -233,7 +285,11 @@ module.exports = {
       { label: 'هيئة الزكاة والضريبة والجمارك، تقويم الإقرارات الزكوية والضريبية {lat}(Zakat Declaration and Tax Returns Calendar){/lat}', url: 'https://zatca.gov.sa/en/MediaCenter/Publications/Documents/Zakat%20Declaration%20and%20Tax%20Returns%20Calendar%20(EN).pdf' },
       { label: 'هيئة الزكاة والضريبة والجمارك، دليل الفواتير الضريبية والسجلات وفق أحكام ضريبة القيمة المضافة', url: 'https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-for-Tax-Invoicing-and-Records-under-VAT-Provisions.pdf' },
       { label: 'هيئة الزكاة والضريبة والجمارك، دليل الفحص والربط والتصحيح والاعتراض على قرارات القيمة المضافة', url: 'https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Guideline-Examination-Assessment-Correction-Objection-on-VAT-Decision.pdf' },
-      { label: 'هيئة الزكاة والضريبة والجمارك، خبر: وزير المالية يمدد مبادرة إلغاء الغرامات (يونيو {lat}2026{/lat})', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Fines-Exemption-June-2026.aspx' }
+      { label: 'هيئة الزكاة والضريبة والجمارك، خبر: وزير المالية يمدد مبادرة إلغاء الغرامات (يونيو {lat}2026{/lat})', url: 'https://zatca.gov.sa/en/MediaCenter/News/Pages/Fines-Exemption-June-2026.aspx' },
+      { label: 'هيئة الزكاة والضريبة والجمارك، خبر: مبادرة إلغاء الغرامات، ديسمبر {lat}2026{/lat}', url: 'https://zatca.gov.sa/ar/MediaCenter/News/Pages/Cancellation-of-fines-Dec-2026.aspx' },
+      { label: '{lat}KPMG{/lat}، {lat}Extension of the tax amnesty scheme until 31 December 2026{/lat}', url: 'https://kpmg.com/sa/en/insights/tax-insights/extension-of-the-tax-amnesty-scheme-until-31-december-2026.html' },
+      { label: '{lat}PwC{/lat}، {lat}Extension in the timelines of tax amnesty until 31 December 2026{/lat}', url: 'https://www.pwc.com/m1/en/tax/documents/2026/extension-in-the-timelines-of-tax-amnesty-until-31-december-2026.pdf' },
+      { label: '{lat}Deloitte{/lat} الشرق الأوسط، {lat}ZATCA tax amnesty initiative{/lat}', url: 'https://www.deloitte.com/middle-east/en/services/tax/perspectives/zatca-tax-amnesty-initiative.html' }
     ]
   }
 };

@@ -101,6 +101,7 @@ module.exports = {
           { label: 'Careers', href: 'careers/' },
           { label: 'Graduate Program', href: 'training/' },
           { label: 'Request a quote', href: 'request-quote/' },
+          { label: 'Free tools and templates', href: 'tools/' },
           { label: 'Insights (blog)', href: 'blog/' },
           { label: 'Contact', href: 'contact/' },
           { label: 'Privacy', href: 'privacy/' },
