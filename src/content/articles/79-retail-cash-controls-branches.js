@@ -31,7 +31,7 @@ module.exports = {
     ],
     body: [
       { p: 'Many shops, restaurants and pharmacies in Egypt and Saudi Arabia still take cash alongside cards and digital wallets. In a chain, it moves through cashiers, supervisors, branch managers, cash-in-transit and the bank before it is reconciled, often days later at head office. Every hand-off is a point where errors and losses can occur and go unnoticed. This guide sets out a practical control set from the opening float to the bank statement, written for finance managers and internal auditors, as of 9 December 2026.' },
-      { h2: 'What are the essential cash handling procedures for retail stores?' },
+      { h2: 'What are the essential retail cash controls and cash handling procedures?' },
       { p: 'Good cash control rests on four principles that apply in any retail format: each amount of cash has one accountable person at any moment; every hand-off is counted and signed by both parties; the people who handle cash do not record or reconcile it; and differences are reported, not absorbed. The procedures below put those principles into the daily routine.' },
       { table: {
         caption: 'The daily cash cycle in a branch and the control at each step',
@@ -145,7 +145,7 @@ module.exports = {
     ],
     body: [
       { p: 'ما زالت محلات ومطاعم وصيدليات كثيرة في مصر والسعودية تتحصل نقدًا إلى جانب البطاقات والمحافظ الرقمية. وفي السلاسل تمر النقدية بالكاشير والمشرف ومدير الفرع وشركة نقل الأموال والبنك قبل أن تُطابق، وكثيرًا ما يحدث ذلك بعد أيام في المركز الرئيسي. وكل عملية تسليم نقطة قد يقع فيها خطأ أو فقد دون أن يلاحظه أحد. يعرض هذا الدليل مجموعة ضوابط عملية من عهدة الافتتاح إلى كشف الحساب البنكي، موجهة للمديرين الماليين والمراجعين الداخليين، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
-      { h2: 'ما الإجراءات الأساسية للتعامل مع النقدية في محلات التجزئة؟' },
+      { h2: 'ما الإجراءات الأساسية للرقابة على النقدية في الفروع ومحلات التجزئة؟' },
       { p: 'تقوم الرقابة الجيدة على النقدية على أربعة مبادئ تنطبق على أي نوع من التجزئة: لكل مبلغ نقدي شخص واحد مسؤول عنه في كل لحظة، وكل تسليم يُعد ويوقعه الطرفان، ومن يتعامل مع النقدية لا يسجلها ولا يطابقها، والفروق يُبلغ عنها ولا تُستوعب. والإجراءات التالية تحوّل هذه المبادئ إلى روتين يومي.' },
       { table: {
         caption: 'دورة النقدية اليومية في الفرع والضابط في كل خطوة',

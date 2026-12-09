@@ -31,7 +31,7 @@ module.exports = {
     ],
     body: [
       { p: 'Manufacturers in Egypt and Saudi Arabia often set a product cost once, when the bill of materials is first built, and then leave it. Raw material prices move with the exchange rate, recipes change, machines slow down, and the cost on the system drifts away from reality. Standard costing done properly turns that drift into information: every month, the gap between standard and actual is split into variances that point to a specific cause and a specific owner. This guide explains the method, the formulas, a worked example and the accounting rules that apply, as of 9 December 2026.' },
-      { h2: 'What is standard costing?' },
+      { h2: 'What is standard costing and variance analysis?' },
       { p: 'A standard cost is the expected cost of one unit of product under normal conditions. It is built from the bill of materials and the routing: the standard quantity of each material multiplied by its standard price, the standard hours of labour or machine time multiplied by a standard rate, and an overhead absorption rate. The standard cost card for a product lists each of these lines.' },
       { p: 'Standard costing has three uses. It values inventory and cost of sales quickly, without waiting for every actual cost to arrive. It gives sales and pricing a stable reference. And it creates the basis for variance analysis, which is where most of the management value lies.' },
       { table: {
@@ -159,7 +159,7 @@ module.exports = {
     ],
     body: [
       { p: 'كثير من المصانع في مصر والسعودية تحدد تكلفة المنتج مرة واحدة عند بناء قائمة المواد أول مرة، ثم تتركها. تتحرك أسعار الخامات مع سعر الصرف، وتتغير التركيبات، وتبطؤ الماكينات، فتبتعد التكلفة المسجلة في النظام عن الواقع. والتكاليف المعيارية المطبقة جيدًا تحوّل هذا الابتعاد إلى معلومة: كل شهر يُقسم الفرق بين المعياري والفعلي إلى انحرافات تشير إلى سبب محدد ومسؤول محدد. يشرح هذا الدليل الطريقة والمعادلات ومثالًا محسوبًا والقواعد المحاسبية المنطبقة، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
-      { h2: 'ما هي التكاليف المعيارية؟' },
+      { h2: 'ما هي التكاليف المعيارية وتحليل الانحرافات؟' },
       { p: 'التكلفة المعيارية هي التكلفة المتوقعة لوحدة واحدة من المنتج في الظروف العادية. وتُبنى من قائمة المواد ومسار التشغيل: الكمية المعيارية لكل خامة مضروبة في سعرها المعياري، والساعات المعيارية للعمل أو الماكينة مضروبة في معدل معياري، ثم معدل تحميل للتكاليف الصناعية غير المباشرة. وبطاقة التكلفة المعيارية تعرض هذه البنود لكل منتج.' },
       { p: 'وللتكاليف المعيارية ثلاثة استخدامات: تقييم المخزون وتكلفة المبيعات بسرعة دون انتظار وصول كل تكلفة فعلية، وإعطاء المبيعات والتسعير مرجعًا ثابتًا، وتوفير أساس تحليل الانحرافات، وهو مصدر معظم القيمة الإدارية.' },
       { table: {

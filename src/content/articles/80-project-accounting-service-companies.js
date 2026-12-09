@@ -10,7 +10,7 @@ module.exports = {
     title: 'Project accounting for service companies: timesheets, unbilled revenue and project profitability',
     metaTitle: 'Project Accounting for Service Companies',
     dek: 'Consulting firms, engineering offices, IT integrators and agencies sell time and expertise, so their numbers live in timesheets and contracts, not in a warehouse. Here is how project accounting works: costing time, measuring progress under IFRS 15, unbilled revenue and deferred revenue, project profitability, and how to run it in Odoo.',
-    description: 'Project accounting for service companies: timesheets, cost rates, revenue over time under IFRS 15, unbilled revenue, contract liabilities and profitability in Odoo.',
+    description: 'Project accounting for service companies: timesheets, cost rates, revenue over time under IFRS 15, unbilled revenue and project profitability in Odoo.',
     keywords: [
       'project accounting',
       'project accounting for service companies',
