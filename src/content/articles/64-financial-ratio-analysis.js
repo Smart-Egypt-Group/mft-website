@@ -94,7 +94,7 @@ module.exports = {
         'Cash conversion cycle = 61 plus 76 minus 61 = about 76 days.',
         'Asset turnover = revenue divided by total assets. Example: 12,000 divided by 8,000 = 1.5 times.'
       ] },
-      { p: 'Reading: cash is tied up for about 76 days between paying suppliers and collecting from customers, driven mainly by inventory. The questions for management: is slow-moving stock building up, and are credit terms being enforced? An [[blog/academy-aging-analysis/|ageing analysis]] and an inventory ageing report answer both.' },
+      { p: 'Reading: cash is tied up for about 76 days between paying suppliers and collecting from customers, driven mainly by inventory. The questions for management: is slow-moving stock building up, and are credit terms being enforced? An [[blog/academy-aging-analysis/|ageing analysis]] and an inventory ageing report answer both, and [[blog/working-capital-cash-conversion-cycle/|the cash conversion cycle guide]] covers how to release the cash.' },
       { h2: 'Which leverage ratios show financial risk?' },
       { ul: [
         'Debt to equity = total borrowings divided by equity. Example: (800 plus 1,500) divided by 4,000 = about 0.58.',
@@ -227,7 +227,7 @@ module.exports = {
         'دورة التحويل النقدي = {lat}61{/lat} زائد {lat}76{/lat} ناقص {lat}61{/lat} = نحو {lat}76{/lat} يومًا.',
         'معدل دوران الأصول = الإيرادات ÷ إجمالي الأصول. في المثال: {lat}12,000 ÷ 8,000 = 1.5{/lat} مرة.'
       ] },
-      { p: 'القراءة: النقدية محتجزة نحو {lat}76{/lat} يومًا بين السداد للموردين والتحصيل من العملاء، ومصدر ذلك أساسًا المخزون. وأسئلة الإدارة: هل يتراكم مخزون بطيء الحركة؟ وهل تُطبَّق شروط الائتمان؟ ويجيب عن السؤالين [[blog/academy-aging-analysis/|تحليل أعمار الذمم]] وتقرير أعمار المخزون.' },
+      { p: 'القراءة: النقدية محتجزة نحو {lat}76{/lat} يومًا بين السداد للموردين والتحصيل من العملاء، ومصدر ذلك أساسًا المخزون. وأسئلة الإدارة: هل يتراكم مخزون بطيء الحركة؟ وهل تُطبَّق شروط الائتمان؟ ويجيب عن السؤالين [[blog/academy-aging-analysis/|تحليل أعمار الذمم]] وتقرير أعمار المخزون، ويشرح [[blog/working-capital-cash-conversion-cycle/|دليل دورة التحويل النقدي]] كيف تحرر النقدية.' },
       { h2: 'أي نسب المديونية تكشف المخاطر المالية؟' },
       { ul: [
         'نسبة الدين إلى حقوق الملكية = إجمالي القروض ÷ حقوق الملكية. في المثال: ({lat}800{/lat} زائد {lat}1,500{/lat}) ÷ {lat}4,000{/lat} = نحو {lat}0.58{/lat}.',

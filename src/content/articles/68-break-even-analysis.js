@@ -66,7 +66,7 @@ module.exports = {
         'Break-even revenue = 180,000 divided by 30% = 600,000 a month.',
         'Break-even bundles = 180,000 divided by 60 = 3,000, that is 3,000 units of A and 6,000 units of B.'
       ] },
-      { p: 'If customers shift towards B, the low-contribution product, the weighted ratio falls and break-even revenue rises, even if total sales are on plan. This is why management reports should show sales mix, not only total revenue; see [[blog/monthly-management-report/|the monthly management report]].' },
+      { p: 'If customers shift towards B, the low-contribution product, the weighted ratio falls and break-even revenue rises, even if total sales are on plan. This is why management reports should show sales mix, not only total revenue; see [[blog/monthly-management-report/|the monthly management report]] and [[blog/customer-product-profitability-analysis/|customer and product profitability analysis]].' },
       { h2: 'How do you use break-even analysis for pricing decisions?' },
       { p: 'Break-even analysis is most valuable before a pricing decision. Take the single-product example and suppose the sales team proposes a 10% discount to win volume.' },
       { ul: [
@@ -175,7 +175,7 @@ module.exports = {
         'نقطة التعادل بالقيمة = {lat}180,000 ÷ 30% = 600,000{/lat} شهريًا.',
         'عدد الحزم عند التعادل = {lat}180,000 ÷ 60 = 3,000{/lat}، أي {lat}3,000{/lat} وحدة من (أ) و{lat}6,000{/lat} وحدة من (ب).'
       ] },
-      { p: 'وإذا تحول العملاء نحو (ب)، المنتج الأقل هامشًا، تنخفض النسبة المرجحة وترتفع نقطة التعادل بالقيمة، حتى لو جاءت المبيعات الإجمالية وفق الخطة. ولهذا يجب أن تعرض التقارير الإدارية مزيج المبيعات لا إجمالي الإيرادات وحده؛ راجع [[blog/monthly-management-report/|التقرير المالي الشهري]].' },
+      { p: 'وإذا تحول العملاء نحو (ب)، المنتج الأقل هامشًا، تنخفض النسبة المرجحة وترتفع نقطة التعادل بالقيمة، حتى لو جاءت المبيعات الإجمالية وفق الخطة. ولهذا يجب أن تعرض التقارير الإدارية مزيج المبيعات لا إجمالي الإيرادات وحده؛ راجع [[blog/monthly-management-report/|التقرير المالي الشهري]] و[[blog/customer-product-profitability-analysis/|تحليل ربحية العملاء والمنتجات]].' },
       { h2: 'كيف تستخدم تحليل نقطة التعادل في قرارات التسعير؟' },
       { p: 'أكبر قيمة لتحليل نقطة التعادل تظهر قبل قرار التسعير. خذ مثال المنتج الواحد، وافترض أن فريق المبيعات يقترح خصمًا بنسبة {lat}10%{/lat} لزيادة الحجم.' },
       { ul: [

@@ -72,7 +72,7 @@ module.exports = {
         'Decide the level of control first: by account for the company total, by analytic account for branches, departments or projects.',
         'Load the budget by month, not as an annual total spread evenly, so seasonality is visible in variance reports.',
         'Align the budget lines with the chart of accounts and analytic plans; our guide to [[blog/odoo-chart-of-accounts-egypt-saudi/|the chart of accounts in Odoo]] explains the structure.',
-        'Use purchase approvals together with committed amounts so budget holders see their remaining budget before they commit, not after.'
+        'Use purchase approvals together with committed amounts so budget holders see their remaining budget before they commit, not after. The set-up is covered in [[blog/odoo-analytic-accounting-budgets/|Odoo analytic accounting and budgets]].'
       ] },
       { h2: 'What is a rolling forecast and when should you use one?' },
       { p: 'A rolling forecast is updated at a regular interval, usually monthly or quarterly, and always looks the same distance ahead, for example the next twelve months. ACCA describes rolling budgets as being updated more often than annually, with a new period added as each period expires. Their drawback is extra workload and, if they replace the budget as the performance target, “moving goalposts”.' },
@@ -178,7 +178,7 @@ module.exports = {
         'حدد مستوى الرقابة أولًا: حسب الحساب لإجمالي الشركة، وحسب الحساب التحليلي للفروع أو الإدارات أو المشروعات.',
         'حمّل الموازنة شهريًا لا كإجمالي سنوي موزع بالتساوي، لتظهر الموسمية في تقارير الانحرافات.',
         'وافق بين بنود الموازنة ودليل الحسابات والخطط التحليلية؛ ويشرح دليلنا عن [[blog/odoo-chart-of-accounts-egypt-saudi/|دليل الحسابات في أودو]] الهيكل.',
-        'استخدم موافقات الشراء مع المبالغ الملتزم بها ليرى مسؤولو البنود المتبقي من موازنتهم قبل الالتزام لا بعده.'
+        'استخدم موافقات الشراء مع المبالغ الملتزم بها ليرى مسؤولو البنود المتبقي من موازنتهم قبل الالتزام لا بعده. والإعداد مشروح في [[blog/odoo-analytic-accounting-budgets/|المحاسبة التحليلية والموازنات في أودو]].'
       ] },
       { h2: 'ما التوقع المتجدد ومتى تستخدمه؟' },
       { p: 'التوقع المتجدد يُحدّث على فترات منتظمة، عادة شهريًا أو ربعيًا، وينظر دائمًا إلى المدة نفسها للأمام، مثل الاثني عشر شهرًا التالية. وتصف {lat}ACCA{/lat} الموازنات المتجددة بأنها تُحدّث أكثر من مرة في السنة، وتضاف فترة جديدة كلما انقضت فترة. وعيبها عبء العمل الإضافي، و«الأهداف المتحركة» إذا حلت محل الموازنة كمقياس للأداء.' },

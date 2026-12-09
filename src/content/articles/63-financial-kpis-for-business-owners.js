@@ -67,7 +67,7 @@ module.exports = {
         'Store the result each month so the twelve-month trend builds automatically.'
       ] },
       { h2: 'How should an owner read profit KPIs against cash KPIs?' },
-      { p: 'The most common surprise for owners is a profitable month with less cash at the end of it. The working capital KPIs explain why. If receivable days rise from 45 to 60, a quarter more of each month’s sales is sitting with customers. If inventory days rise, cash is sitting in the warehouse. If payable days fall, the company is paying suppliers faster. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days, and notes that the longer the cycle, the more resources are tied up in working capital.' },
+      { p: 'The most common surprise for owners is a profitable month with less cash at the end of it. The working capital KPIs explain why. If receivable days rise from 45 to 60, a quarter more of each month’s sales is sitting with customers. If inventory days rise, cash is sitting in the warehouse. If payable days fall, the company is paying suppliers faster. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days, and notes that the longer the cycle, the more resources are tied up in working capital. Our guide to [[blog/working-capital-cash-conversion-cycle/|the cash conversion cycle]] shows how to shorten it.' },
       { p: 'Read the KPIs in pairs rather than one by one:' },
       { ul: [
         'Revenue growth with gross margin: growth bought with discounts shows as rising revenue and falling margin.',
@@ -185,7 +185,7 @@ module.exports = {
         'احفظ النتيجة كل شهر ليتكوّن اتجاه الاثني عشر شهرًا تلقائيًا.'
       ] },
       { h2: 'كيف يقرأ صاحب الشركة مؤشرات الربح مقابل مؤشرات النقدية؟' },
-      { p: 'أكثر ما يفاجئ أصحاب الشركات شهر رابح ينتهي بنقدية أقل. ومؤشرات رأس المال العامل تفسر السبب. فإذا ارتفعت أيام التحصيل من {lat}45{/lat} إلى {lat}60{/lat} يومًا، فهذا يعني أن ربعًا إضافيًا من مبيعات كل شهر ما زال لدى العملاء. وإذا ارتفعت أيام المخزون فالنقدية جالسة في المستودع. وإذا انخفضت أيام السداد فالشركة تسدد لمورديها أسرع. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد، وتشير إلى أنه كلما طالت الدورة زادت الموارد المحتجزة في رأس المال العامل.' },
+      { p: 'أكثر ما يفاجئ أصحاب الشركات شهر رابح ينتهي بنقدية أقل. ومؤشرات رأس المال العامل تفسر السبب. فإذا ارتفعت أيام التحصيل من {lat}45{/lat} إلى {lat}60{/lat} يومًا، فهذا يعني أن ربعًا إضافيًا من مبيعات كل شهر ما زال لدى العملاء. وإذا ارتفعت أيام المخزون فالنقدية جالسة في المستودع. وإذا انخفضت أيام السداد فالشركة تسدد لمورديها أسرع. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد، وتشير إلى أنه كلما طالت الدورة زادت الموارد المحتجزة في رأس المال العامل. ويبين دليلنا عن [[blog/working-capital-cash-conversion-cycle/|دورة التحويل النقدي]] كيف تختصرها.' },
       { p: 'اقرأ المؤشرات أزواجًا لا فرادى:' },
       { ul: [
         'نمو الإيرادات مع هامش الربح الإجمالي: النمو المشترى بالخصومات يظهر إيرادات ترتفع وهامشًا ينخفض.',
