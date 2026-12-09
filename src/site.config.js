@@ -1,12 +1,9 @@
 // Site-wide configuration. Everything marked TODO is a decision that belongs to
 // Ahmed / Session 2 and must be confirmed before production deploy.
 module.exports = {
-  // ┌──────────────────────────────────────────────────────────────────────┐
-  // │ PENDING (Ahmed): production domain — buying mftfintech.com vs fixing  │
-  // │ the certificate on mft-eg.com. Replace this ONE value before deploy.  │
-  // │ Drives canonical URLs, hreflang, sitemap.xml, robots.txt, OG tags.    │
-  // └──────────────────────────────────────────────────────────────────────┘
-  siteUrl: 'https://PENDING-DOMAIN.example',
+  // Production domain (decided 9 Dec 2026): the site is live on www.seg-audit.com (CNAME on gh-pages).
+  // Drives canonical URLs, hreflang, sitemap.xml, robots.txt, llms.txt and OG tags. SITE_URL overrides it for previews.
+  siteUrl: 'https://www.seg-audit.com',
 
   // Default language for the root redirect (/). 'ar' per brief (Arabic default).
   defaultLang: 'ar',
