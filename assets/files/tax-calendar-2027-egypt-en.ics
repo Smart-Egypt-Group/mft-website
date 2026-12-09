@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MFT//Tax calendar 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2027 tax calendar for Egypt and Saudi Arabia · Egypt
+BEGIN:VEVENT
+UID:eg-vat-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Form 41 (withholding on account of tax)
+DESCRIPTION:For the previous quarter\, in January\, April\, July and Octob
+ er.\nEgyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Unified T
+ ax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/income-ta
+ x-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Form 41 (withholding on account of tax)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270228@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-ind-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Individual income tax return for 2026 due
+DESCRIPTION:Egyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Uni
+ fied Tax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/inc
+ ome-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Individual income tax return for 2026 due
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-waiver-20270402@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Announced end of the late-payment charge waiver (confirm the publi
+ shed text)
+DESCRIPTION:Announced by the Minister of Finance on 29 September 2026\; ch
+ eck the conditions in the Official Gazette before relying on it.\nMinistr
+ y of Finance\, Egypt\, Ministry of Finance statements on the tax facilita
+ tion packages https://mof.gov.eg/ar
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Announced end of the late-payment charge waiver (confirm the p
+ ublished text)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Form 41 (withholding on account of tax)
+DESCRIPTION:For the previous quarter\, in January\, April\, July and Octob
+ er.\nEgyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Unified T
+ ax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/income-ta
+ x-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Form 41 (withholding on account of tax)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-corp-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Corporate income tax return for 2026 due (31 December year end)
+DESCRIPTION:Egyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Uni
+ fied Tax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/inc
+ ome-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Corporate income tax return for 2026 due (31 December year end
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270531@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Form 41 (withholding on account of tax)
+DESCRIPTION:For the previous quarter\, in January\, April\, July and Octob
+ er.\nEgyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Unified T
+ ax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/income-ta
+ x-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Form 41 (withholding on account of tax)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270831@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270930@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Form 41 (withholding on account of tax)
+DESCRIPTION:For the previous quarter\, in January\, April\, July and Octob
+ er.\nEgyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Unified T
+ ax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/income-ta
+ x-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Form 41 (withholding on account of tax)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271130@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271231@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Monthly VAT return and payment
+DESCRIPTION:For the previous month\, within the month after the tax period
+  ends.\nEgyptian Tax Authority\, Value Added Tax Law No. 67 of 2016 and i
+ ts Executive Regulations https://www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return and payment
+END:VALARM
+END:VEVENT
+END:VCALENDAR

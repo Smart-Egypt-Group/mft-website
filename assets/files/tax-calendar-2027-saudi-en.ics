@@ -1,0 +1,522 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MFT//Tax calendar 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2027 tax calendar for Egypt and Saudi Arabia · Saudi Arabia
+BEGIN:VEVENT
+UID:sa-wht-20270110@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Quarterly VAT return
+DESCRIPTION:For the previous quarter\, by the last day of the month after 
+ the quarter ends.\nZATCA\, VAT Implementing Regulations (tax periods and 
+ filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Quarterly VAT return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wave25-20270201@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ZATCA e-invoicing Wave 25 integration deadline (Phase 2)
+DESCRIPTION:For businesses whose taxable revenue exceeded SAR 187\,500 in 
+ any year from 2022 to 2025 and were notified by ZATCA.\nZATCA\, ZATCA ann
+ ounces the criteria for Wave 25 of e-invoicing integration https://zatca.
+ gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:ZATCA e-invoicing Wave 25 integration deadline (Phase 2)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270210@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270228@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270310@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270410@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Quarterly VAT return
+DESCRIPTION:For the previous quarter\, by the last day of the month after 
+ the quarter ends.\nZATCA\, VAT Implementing Regulations (tax periods and 
+ filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Quarterly VAT return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-zakat-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Zakat and income tax return for 2026 due (31 December year end)
+DESCRIPTION:Within 120 days of the financial year end.\nZATCA\, Implementi
+ ng Regulations for Zakat Collection (filing within 120 days) https://zatc
+ a.gov.sa/en/RulesRegulations/Zakat/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Zakat and income tax return for 2026 due (31 December year end
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270510@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270531@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270610@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-qawaem-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:File 2026 financial statements on Qawaem (31 December year end)
+DESCRIPTION:Within six months of the financial year end.\nMinistry of Comm
+ erce\, Ministry of Commerce: filing financial statements within six month
+ s on Qawaem https://mc.gov.sa/ar/mediacenter/News/Pages/15-05-26-01.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:File 2026 financial statements on Qawaem (31 December year end
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270710@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Quarterly VAT return
+DESCRIPTION:For the previous quarter\, by the last day of the month after 
+ the quarter ends.\nZATCA\, VAT Implementing Regulations (tax periods and 
+ filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Quarterly VAT return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270810@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270831@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270910@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270930@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271010@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Quarterly VAT return
+DESCRIPTION:For the previous quarter\, by the last day of the month after 
+ the quarter ends.\nZATCA\, VAT Implementing Regulations (tax periods and 
+ filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Quarterly VAT return
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271110@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271130@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271210@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Withholding tax return and payment
+DESCRIPTION:For payments to non-residents in the previous month\, within t
+ he first ten days of the following month.\nZATCA\, General Guideline for 
+ Withholding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCent
+ er/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordan
+ ce-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulat
+ ions.pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Withholding tax return and payment
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271231@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Monthly VAT return (businesses with supplies above SAR 40 million)
+DESCRIPTION:For the previous month\, by the last day of the following mont
+ h.\nZATCA\, VAT Implementing Regulations (tax periods and filing) https:/
+ /zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:Monthly VAT return (businesses with supplies above SAR 40 mill
+ ion)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

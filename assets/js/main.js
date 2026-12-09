@@ -295,6 +295,10 @@
     var pre = new URLSearchParams(location.search).get('service');
     var sel = form.querySelector('select[name="service"]');
     if (pre && sel && sel.querySelector('option[value="' + pre.replace(/[^a-z0-9-]/g, '') + '"]')) sel.value = pre;
+    // ?scope=<text> (Odoo scope estimator) prefills the message, as plain text.
+    var scope = new URLSearchParams(location.search).get('scope');
+    var msg = form.querySelector('textarea[name="message"]');
+    if (scope && msg && !msg.value) msg.value = scope.slice(0, 900);
   } catch (err) { /* old browser */ }
 
   function setStatus(kind, text) {

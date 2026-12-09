@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZATCA Wave 25 E-invoicing: Scope and Integration Plan | MFT</title>
+  <meta name="description" content="ZATCA Wave 25 e-invoicing: who is in scope (SAR 187,500 in any of 2022 to 2025), the 1 February 2027 deadline, an eight-week integration plan and Odoo steps.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-zatca-wave-25-e-invoicing/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/saudi-zatca-wave-25-e-invoicing/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="ZATCA Wave 25 E-invoicing: Scope and Integration Plan | MFT">
+  <meta property="og:description" content="ZATCA Wave 25 e-invoicing: who is in scope (SAR 187,500 in any of 2022 to 2025), the 1 February 2027 deadline, an eight-week integration plan and Odoo steps.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/saudi-zatca-wave-25-e-invoicing-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice with a QR block and a compliance checklist, one item being cleared in cyan.">
+  <meta property="article:published_time" content="2026-07-25">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZATCA Wave 25 E-invoicing: Scope and Integration Plan | MFT">
+  <meta name="twitter:description" content="ZATCA Wave 25 e-invoicing: who is in scope (SAR 187,500 in any of 2022 to 2025), the 1 February 2027 deadline, an eight-week integration plan and Odoo steps.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/saudi-zatca-wave-25-e-invoicing-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice with a QR block and a compliance checklist, one item being cleared in cyan.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxglwzqg">
+  
+  <script src="/assets/js/pre.js?v=mxglwzqg"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxglwzqg" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/","name":"ZATCA Wave 25 E-invoicing: Scope and Integration Plan | MFT","description":"ZATCA Wave 25 e-invoicing: who is in scope (SAR 187,500 in any of 2022 to 2025), the 1 February 2027 deadline, an eight-week integration plan and Odoo steps.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"ZATCA Wave 25 E-invoicing: Scope and Integration Plan","item":"https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ZATCA Wave 25: are you in scope, and a plan to integrate before 1 February 2027","description":"ZATCA Wave 25 e-invoicing: who is in scope (SAR 187,500 in any of 2022 to 2025), the 1 February 2027 deadline, an eight-week integration plan and Odoo steps.","inLanguage":"en","datePublished":"2026-07-25","dateModified":"2026-12-08","wordCount":1331,"articleSection":"Tax and legislation","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/saudi-zatca-wave-25-e-invoicing-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice with a QR block and a compliance checklist, one item being cleared in cyan."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/saudi-zatca-wave-25-e-invoicing-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice with a QR block and a compliance checklist, one item being cleared in cyan."}],"abstract":"You are in Wave 25 if your revenue subject to VAT exceeded SAR 187,500 in any of the calendar years 2022, 2023, 2024 or 2025, according to ZATCA’s announcement of 24 July 2026 as reported by EY, KPMG and Grant Thornton. In-scope businesses must integrate their e-invoicing solution with ZATCA’s FATOORA platform by 1 February 2027. ZATCA notifies targeted taxpayers directly.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"ZATCA wave 25, e-invoicing wave 25 Saudi Arabia, FATOORA integration deadline 1 February 2027, ZATCA phase 2 SAR 187,500 threshold, Odoo ZATCA integration, e-invoicing integration plan Saudi Arabia","about":[{"@type":"Thing","name":"Zakat, Tax and Customs Authority (ZATCA)"},{"@type":"Thing","name":"FATOORA e-invoicing platform"},{"@type":"Thing","name":"E-invoicing Phase 2 (Integration Phase)"},{"@type":"Thing","name":"Saudi VAT Law"},{"@type":"Thing","name":"Odoo Saudi e-invoicing localization"}],"citation":[{"@type":"CreativeWork","name":"ZATCA, news: Wave 25 of e-invoicing integration","url":"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"},{"@type":"CreativeWork","name":"EY, Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration","url":"https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration"},{"@type":"CreativeWork","name":"KPMG, Saudi Arabia: e-invoicing mandatory for taxpayers with revenue above SAR 187,500","url":"https://kpmg.com/us/en/taxnewsflash/news/2026/07/saudi-arabia-e-invoicing-mandatory-for-taxpayers-with-revenue-above-sar-187500.html"},{"@type":"CreativeWork","name":"Grant Thornton Saudi Arabia, ZATCA announces Wave 25 of e-invoicing","url":"https://www.grantthornton.sa/insights/articles-and-publications/ZATCA_announces_wave_25_of_e-Invoicing_in_saudi_arabia/"},{"@type":"CreativeWork","name":"EY, Saudi Arabia announces 24th wave of Phase 2 e-invoicing integration","url":"https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration"},{"@type":"CreativeWork","name":"Odoo, Saudi Arabia fiscal localization (Odoo 19.0 documentation)","url":"https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html"},{"@type":"CreativeWork","name":"ZATCA, news: e-invoicing violations and fines","url":"https://zatca.gov.sa/en/MediaCenter/News/Pages/E-invoicing-Violations-Fines.aspx"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/","url":"https://www.seg-audit.com/en/blog/saudi-zatca-wave-25-e-invoicing/","name":"ZATCA Wave 25: are you in scope, and a plan to integrate before 1 February 2027","inLanguage":"en","lastReviewed":"2026-12-08","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Our revenue was below SAR 187,500 in 2022 to 2024 but above it in 2025. Are we in Wave 25?","acceptedAnswer":{"@type":"Answer","text":"Based on ZATCA’s announcement as summarised by EY, KPMG and Grant Thornton, yes: exceeding the threshold in any one of 2022, 2023, 2024 or 2025 is enough. Wave 25 is the first wave to include 2025 revenue. Confirm with ZATCA if you have not received a notification."}},{"@type":"Question","name":"Is the threshold based on total revenue or VAT revenue?","acceptedAnswer":{"@type":"Answer","text":"It is based on revenue subject to VAT. Start from your VAT returns for each year and reconcile them to the financial statements. Revenue that is outside the scope of VAT may not count, so ask your adviser if a large part of your income is exempt or out of scope."}},{"@type":"Question","name":"We did not receive a notification from ZATCA. Can we ignore Wave 25?","acceptedAnswer":{"@type":"Answer","text":"No. ZATCA has said it notifies targeted taxpayers, but the obligation follows the criteria. If your figures cross the threshold, plan to integrate by 1 February 2027 and contact ZATCA to confirm your status."}},{"@type":"Question","name":"Does Odoo support ZATCA Phase 2?","acceptedAnswer":{"@type":"Answer","text":"Odoo’s official documentation describes a native Saudi e-invoicing localization with journal onboarding through an OTP, a simulation mode for testing and a production mode. Configuration quality decides whether invoices clear, so test in simulation before moving to production."}},{"@type":"Question","name":"Will there be a Wave 26?","acceptedAnswer":{"@type":"Answer","text":"ZATCA has not announced one as of 8 December 2026. It has said it informs following waves at least six months before their integration date, and earlier statements that Wave 24 would be the last proved wrong. Monitor ZATCA’s announcements."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/saudi-zatca-wave-25-e-invoicing/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Tax and legislation</li></ol></nav>
+      <p class="eyebrow">Tax and legislation</p>
+      <h1>ZATCA Wave 25: are you in scope, and a plan to integrate before 1 February 2027</h1>
+      <p class="lead">Wave 25 halves the threshold to SAR 187,500 and, for the first time, counts 2025 revenue. If your business, a new branch or a group entity crosses the line in any year from 2022 to 2025, it must be integrated with FATOORA by 1 February 2027. Here is the scope test and an eight-week plan.</p>
+      <p class="post-meta"><span class="topic-tag">Tax and legislation</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-07-25"><span class="lat">25 July 2026</span></time><span><span class="lat">6</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-08"><span class="lat">8 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/saudi-zatca-wave-25-e-invoicing-800.webp 800w, /assets/img/blog/saudi-zatca-wave-25-e-invoicing-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/saudi-zatca-wave-25-e-invoicing-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice with a QR block and a compliance checklist, one item being cleared in cyan." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">You are in Wave 25 if your revenue subject to VAT exceeded SAR 187,500 in any of the calendar years 2022, 2023, 2024 or 2025, according to ZATCA’s announcement of 24 July 2026 as reported by EY, KPMG and Grant Thornton. In-scope businesses must integrate their e-invoicing solution with ZATCA’s FATOORA platform by 1 February 2027. ZATCA notifies targeted taxpayers directly.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>The Wave 25 threshold is VAT-subject revenue above SAR 187,500, half the SAR 375,000 used for Wave 24.</li><li>For the first time, calendar year 2025 counts: a business that crossed the line only in 2025, including one set up in 2025, can be caught.</li><li>The integration deadline is 1 February 2027; ZATCA has said it notifies each following wave at least six months before its integration date.</li><li>Some vendor pages described Wave 24 as the last wave. It was not, so plan on further waves rather than assume the rollout is over.</li><li>Integration is more than software: it touches the company profile, every invoicing point, credit notes, POS and the monthly VAT reconciliation.</li><li>Odoo has a native Saudi e-invoicing module; the key steps are onboarding each sales journal, testing in simulation and then moving to production, which cannot be reversed.</li></ul></aside>
+      <p>ZATCA’s e-invoicing rollout has moved in waves since 2023, each with a lower revenue threshold. Wave 25 is the one most small businesses in Saudi Arabia will meet: the threshold falls to SAR 187,500 and the deadline is 1 February 2027, eight weeks from the date of this article. This guide explains the scope test, what integration means in practice, a step plan you can still complete, and what to watch if you run Odoo. It reflects published information as of 8 December 2026.</p>
+<p>One warning first. Some software vendors wrote in mid 2026 that Wave 24 would be the final wave. ZATCA then announced Wave 25 on 24 July 2026 and repeated that it informs later waves directly. Treat the rollout as continuing until ZATCA says otherwise.</p>
+<h2>Who is in scope of Wave 25?</h2>
+<p>A resident taxpayer is in scope of Wave 25 if its revenue subject to VAT exceeded SAR 187,500 in any one of the calendar years 2022, 2023, 2024 or 2025. This is how EY, KPMG and Grant Thornton summarise ZATCA’s announcement of 24 July 2026. The test is &quot;any one year&quot;, not an average: a single year above the line is enough.</p>
+<div class="table-wrap" role="region" aria-label="Recent e-invoicing integration waves (as reported by EY and ZATCA, as of 8 December 2026)" tabindex="0"><table class="data-table">
+  <caption>Recent e-invoicing integration waves (as reported by EY and ZATCA, as of 8 December 2026)</caption>
+  <thead><tr><th scope="col">Wave</th><th scope="col">Revenue threshold (VAT-subject)</th><th scope="col">Integration deadline</th></tr></thead>
+  <tbody><tr><th scope="row">Wave 23</th><td>Above SAR 750,000</td><td>31 March 2026</td></tr><tr><th scope="row">Wave 24</th><td>Above SAR 375,000</td><td>30 June 2026</td></tr><tr><th scope="row">Wave 25</th><td>Above SAR 187,500 in any of 2022 to 2025</td><td>1 February 2027</td></tr></tbody>
+</table></div>
+<p>Three points cause most of the confusion we see:</p>
+<ul class="check-list"><li>Revenue means revenue subject to VAT as reported to ZATCA, so start from the VAT returns for each year, not from the audited income statement, and reconcile the two if they differ.</li><li>Adding 2025 changes the population. A business that was small in 2022 to 2024 but grew in 2025, or that was incorporated in 2025, can now be in scope.</li><li>The test applies to the taxpayer, that is, the VAT registration. In a group, check each VAT-registered entity separately; a group VAT registration needs its own review with your adviser.</li></ul>
+<p>ZATCA states that it notifies targeted taxpayers. Do not wait for the message: if your own figures put you above the line, start now and confirm with ZATCA through its portal or call centre. The full eligibility wording, including any exclusions, should be read in ZATCA’s own announcement.</p>
+<h2>What does integration with FATOORA actually require?</h2>
+<p>Integration, the second phase of e-invoicing, means your invoicing system connects to ZATCA’s FATOORA platform and exchanges each invoice electronically in the prescribed format. Standard tax invoices (business to business) are cleared by ZATCA before they are shared with the buyer; simplified tax invoices (business to consumer) are reported to ZATCA after issue, within the period the rules set. Each invoicing unit is onboarded with a cryptographic identity, and invoices carry the required fields, a QR code and a digital stamp.</p>
+<p>In practice this touches more than the accounting system. Every point that issues invoices or credit notes must be covered: the ERP, the point of sale, a branch that still uses a separate app, and any manual process for adjustments. A credit note that does not reference the original invoice, or a branch left on a spreadsheet, is the kind of gap that produces rejected invoices and, later, a violation notice.</p>
+<h2>What is a realistic plan to meet 1 February 2027?</h2>
+<p>Eight weeks is enough for a single entity with a capable system, but only if the work starts this week. This is the plan we use for readiness reviews, compressed to the time left.</p>
+<ol class="steps-list"><li>Week 1, scope: pull the VAT returns for 2022 to 2025 for each VAT registration, confirm which entities cross SAR 187,500, and list every invoicing point (ERP, POS, branches, manual credit notes).</li><li>Week 1, master data: correct the company profile (legal name in Arabic, VAT number, commercial registration, national address) and clean customer master data for B2B buyers, including their VAT numbers and addresses.</li><li>Week 2, solution: confirm that your system or provider supports Phase 2 integration, and decide on the approach for each invoicing point. If you are changing systems, do it now or postpone the change until after go-live; do not do both at the last minute.</li><li>Weeks 3 to 4, configuration and onboarding: configure invoice types, tax codes and credit note flows, then onboard each invoicing unit in ZATCA’s simulation environment.</li><li>Weeks 4 to 5, testing: issue test standard and simplified invoices, credit notes and debit notes; resolve every rejection and warning; test POS separately.</li><li>Week 6, cut-over: move to production on a planned date, before the deadline, with a person who reviews FATOORA responses every day.</li><li>Weeks 7 to 8, stabilisation: clear rejected and warning invoices daily, reconcile issued invoices to the ledger, and document the process for your next VAT return.</li><li>From the first VAT return after go-live: run the monthly three-way reconciliation of the VAT return, FATOORA records and the general ledger.</li></ol>
+<p>If you are a group adding a newly in-scope branch or subsidiary, the risk is different: the parent’s integration usually works, but the new entity is configured in a hurry and inherits settings that do not fit it. Review it as a separate project.</p>
+<h2>What should Odoo users check?</h2>
+<p>Odoo provides a native Saudi e-invoicing localization. Its official documentation describes onboarding each sales journal separately with a one-time password (OTP) generated in the FATOORA portal, testing first, and then switching to production. The points that matter most:</p>
+<ul class="check-list"><li>Each sales journal is onboarded separately; revoke unused journals in the FATOORA portal so they do not remain active.</li><li>OTPs expire quickly (Odoo’s documentation says 60 minutes), so generate them when the person configuring Odoo is ready.</li><li>Odoo 19 documents three modes: sandbox, simulation (pre-production) and production. Invoices sent in simulation are not legally valid; invoices sent in production are.</li><li>Moving the API mode to production is irreversible once an invoice has been submitted, so complete testing first. Odoo recommends testing simulation on a duplicate of the production database.</li><li>Complete all company fields before onboarding; Odoo warns that missing information leads to rejection, and its Saudi documentation notes a 63-character limit on the company name used.</li><li>Point of sale is a separate flow from back-office invoicing; test simplified invoices from POS before go-live.</li></ul>
+<p>Our <a href="/en/blog/zatca-phase-two-odoo-checklist/">ZATCA Phase 2 checklist for Odoo</a> lists the configuration steps in detail. Third-party Odoo modules also exist; if you use one, confirm who supports it and test it in simulation like any other solution.</p>
+<h2>What happens if you miss the deadline?</h2>
+<p>Missing the integration deadline exposes the business to e-invoicing violations. Under ZATCA’s violations framework, many e-invoicing violations start with a warning and a period to correct, and fines apply and rise if the violation is repeated. The penalty types and how to stay ready for a review are covered in <a href="/en/blog/saudi-zatca-penalties-audit-readiness/">ZATCA penalties and audit readiness</a>. Fines are only part of the cost: a buyer that cannot receive a cleared invoice may delay payment, and rejected invoices create VAT reconciliation work every month.</p>
+<blockquote class="pull"><p>The deadline is about integration, but the real test comes a month later, when the first VAT return must agree with what FATOORA already knows.</p></blockquote>
+<h2>How does Wave 25 fit with the rest of the compliance calendar?</h2>
+<p>For calendar-year companies, Wave 25 lands in the busiest quarter. The fines cancellation initiative ends on 31 December 2026, transfer pricing documentation rules for zakat payers change for years starting 1 January 2027, and the FY2026 zakat return is due by 30 April 2027. Our own guides to both follow this month and in early 2027. Build one calendar with an owner for each date rather than handling each deadline as it arrives.</p>
+<p>MFT supports companies in Saudi Arabia with e-invoicing readiness reviews and <a href="/en/services/odoo-erp/">Odoo implementation and ZATCA configuration</a>, and the <a href="/en/services/tax-solutions/">tax solutions team</a> reviews the VAT reconciliation after go-live.</p>
+<p>This article is general information as of 8 December 2026, not legal or tax advice. Wave criteria, deadlines and technical requirements are set by ZATCA and can change; confirm your status and the current rules on ZATCA’s portal.</p>
+      <aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">A free tool for this topic</p><p class="tool-callout-name">ZATCA e-invoicing Wave 25 checker</p><p>Must your business integrate with FATOORA before 1 February 2027?</p><p class="cta-row"><a class="btn btn-ghost btn-sm" href="/en/tools/zatca-wave-checker/">Open the tool</a></p></aside>
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx" rel="noopener" target="_blank">ZATCA, news: Wave 25 of e-invoicing integration</a></li><li><a href="https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration" rel="noopener" target="_blank">EY, Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration</a></li><li><a href="https://kpmg.com/us/en/taxnewsflash/news/2026/07/saudi-arabia-e-invoicing-mandatory-for-taxpayers-with-revenue-above-sar-187500.html" rel="noopener" target="_blank">KPMG, Saudi Arabia: e-invoicing mandatory for taxpayers with revenue above SAR 187,500</a></li><li><a href="https://www.grantthornton.sa/insights/articles-and-publications/ZATCA_announces_wave_25_of_e-Invoicing_in_saudi_arabia/" rel="noopener" target="_blank">Grant Thornton Saudi Arabia, ZATCA announces Wave 25 of e-invoicing</a></li><li><a href="https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration" rel="noopener" target="_blank">EY, Saudi Arabia announces 24th wave of Phase 2 e-invoicing integration</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html" rel="noopener" target="_blank">Odoo, Saudi Arabia fiscal localization (Odoo 19.0 documentation)</a></li><li><a href="https://zatca.gov.sa/en/MediaCenter/News/Pages/E-invoicing-Violations-Fines.aspx" rel="noopener" target="_blank">ZATCA, news: e-invoicing violations and fines</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=tax-solutions#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fsaudi-zatca-wave-25-e-invoicing%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>Our revenue was below SAR 187,500 in 2022 to 2024 but above it in 2025. Are we in Wave 25?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Based on ZATCA’s announcement as summarised by EY, KPMG and Grant Thornton, yes: exceeding the threshold in any one of 2022, 2023, 2024 or 2025 is enough. Wave 25 is the first wave to include 2025 revenue. Confirm with ZATCA if you have not received a notification.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Is the threshold based on total revenue or VAT revenue?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>It is based on revenue subject to VAT. Start from your VAT returns for each year and reconcile them to the financial statements. Revenue that is outside the scope of VAT may not count, so ask your adviser if a large part of your income is exempt or out of scope.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>We did not receive a notification from ZATCA. Can we ignore Wave 25?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. ZATCA has said it notifies targeted taxpayers, but the obligation follows the criteria. If your figures cross the threshold, plan to integrate by 1 February 2027 and contact ZATCA to confirm your status.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Does Odoo support ZATCA Phase 2?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Odoo’s official documentation describes a native Saudi e-invoicing localization with journal onboarding through an OTP, a simulation mode for testing and a production mode. Configuration quality decides whether invoices clear, so test in simulation before moving to production.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>Will there be a Wave 26?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>ZATCA has not announced one as of 8 December 2026. It has said it informs following waves at least six months before their integration date, and earlier statements that Wave 24 would be the last proved wrong. Monitor ZATCA’s announcements.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Tax and legislation</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-08-06"><span class="lat">6 August 2026</span></time><span><span class="lat">9</span> min read</span></p>
+    <h2><a href="/en/blog/egypt-tax-problems-legal-solutions/">Tax problems in Egypt: the ten most common company issues and their legal solutions</a></h2>
+    <p>Estimated assessments, disallowed input VAT, e-invoice gaps, withholding, payroll, penalties, stamp duty, transfer pricing, repeated findings and dormant files: for each, the legal basis, the risk, the remedy and the control that prevents it.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Tax and legislation</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-10-27"><span class="lat">27 October 2026</span></time><span><span class="lat">8</span> min read</span></p>
+    <h2><a href="/en/blog/egypt-tax-disputes-objection-appeal/">Tax disputes in Egypt: objection, appeal committees and courts under Law 206 of 2020</a></h2>
+    <p>An assessment notice starts a clock. This guide walks the path from the notice to the objection, the internal committee, the appeal committee and the court, with the dispute settlement window open until 31 December 2026.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Tax and legislation</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-10-31"><span class="lat">31 October 2026</span></time><span><span class="lat">9</span> min read</span></p>
+    <h2><a href="/en/blog/egypt-new-tax-laws-2025-2026/">New tax laws in Egypt 2025 and 2026: what changed and what companies should do now</a></h2>
+    <p>Two tax facilitation packages, a VAT amendment law, renewed dispute settlement and new procedures: each verified change, its effective date, who it affects and the action to take, as of 30 November 2026.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/tax-solutions/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20ZATCA%20Wave%2025%20E-invoicing%3A%20Scope%20and%20Integration%20Plan" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxglwzqg" defer></script>
+<script src="/assets/js/main.js?v=mxglwzqg" defer></script>
+
+</body>
+</html>

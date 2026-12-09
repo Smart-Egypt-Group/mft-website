@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قائمة فحص اختبار القيود اليومية من Odoo | MFT</title>
+  <meta name="description" content="قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/journal-entry-testing-checklist/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="قائمة فحص اختبار القيود اليومية من Odoo | MFT">
+  <meta property="og:description" content="قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/journal-entry-testing-checklist-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر شبكة كاملة من البنود المختبرة مع حلقات عينة قليلة، واستثناء واحد مكتشف باللون السماوي.">
+  <meta property="article:published_time" content="2026-03-06">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="قائمة فحص اختبار القيود اليومية من Odoo | MFT">
+  <meta name="twitter:description" content="قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/journal-entry-testing-checklist-og.jpg">
+  <meta name="twitter:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر شبكة كاملة من البنود المختبرة مع حلقات عينة قليلة، واستثناء واحد مكتشف باللون السماوي.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxglwzqg">
+  
+  <script src="/assets/js/pre.js?v=mxglwzqg"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxglwzqg" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/","name":"قائمة فحص اختبار القيود اليومية من Odoo | MFT","description":"قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"قائمة فحص اختبار القيود اليومية من Odoo","item":"https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"اختبار القيود اليومية: المعايير وقائمة الفحص واختبار المجتمع كاملًا من Odoo","description":"قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.","inLanguage":"ar","datePublished":"2026-03-06","dateModified":"2026-12-08","wordCount":1266,"articleSection":"المراجعة الداخلية","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/journal-entry-testing-checklist-og.jpg","width":1200,"height":630,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر شبكة كاملة من البنود المختبرة مع حلقات عينة قليلة، واستثناء واحد مكتشف باللون السماوي."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/journal-entry-testing-checklist-1600.jpg","width":1600,"height":900,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر شبكة كاملة من البنود المختبرة مع حلقات عينة قليلة، واستثناء واحد مكتشف باللون السماوي."}],"abstract":"اختبار القيود اليومية استجابة إلزامية من المراجع لخطر تجاوز الإدارة للضوابط. فوفق ISA 240 يختبر المراجع القيود المسجلة في نهاية الفترة وينظر في القيود على مدار الفترة، ويختارها بمعايير مثل المستخدم غير المعتاد والتوقيت والحسابات والوصف والمبالغ المقربة. ودور الشركة أن تقدم ملفًا كاملًا مطابقًا لميزان المراجعة، يتضمن المستخدم والتاريخ والمصدر والاعتماد.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"اختبار القيود اليومية, قائمة فحص القيود اليومية, تجاوز الإدارة للضوابط, معيار المراجعة 240 القيود, اختبار المجتمع كاملا, تصدير قيود اليومية من أودو","about":[{"@type":"Thing","name":"اختبار القيود اليومية"},{"@type":"Thing","name":"معيار المراجعة ISA 240 (المعدل)"},{"@type":"Thing","name":"تجاوز الإدارة للضوابط"},{"@type":"Thing","name":"محاسبة Odoo"},{"@type":"Thing","name":"اختبار المجتمع كاملًا"}],"citation":[{"@type":"CreativeWork","name":"مجلس معايير المراجعة والتأكيد الدولية، معيار ISA 240 المعدل","url":"https://www.iaasb.org/publications/isa-240-revised-auditor-s-responsibilities-relating-fraud-audit-financial-statements"},{"@type":"CreativeWork","name":"ICAEW، اختبار القيود: الوفاء بمتطلبات ISA 240 ودور الأدوات الآلية","url":"https://www.icaew.com/technical/audit-and-assurance/audit/risk-assessment-internal-control-and-response/journals-testing-meeting-isa-240-and-the-role-of-automated-software-tools"},{"@type":"CreativeWork","name":"ICAEW، تجاوز الإدارة للضوابط (تطبيق المعايير الدولية للمراجعة)","url":"https://www.icaew.com/technical/audit-and-assurance/faculty-resources/implementing-isas/management-override"},{"@type":"CreativeWork","name":"CPA Canada، أداة تطبيق للمراجعين: اختبار القيود اليومية والاستجابة لخطر تجاوز الإدارة للضوابط","url":"https://www.cpacanada.ca/business-and-accounting-resources/audit-and-assurance/canadian-auditing-standards-cas/publications/journal-entry-testing-management-override-fraud"},{"@type":"CreativeWork","name":"AUASB، اعتبارات إضافية عند اختيار القيود اليومية والتسويات الأخرى للاختبار","url":"https://standards.auasb.gov.au/node/2059"},{"@type":"CreativeWork","name":"Odoo، إقفال نهاية السنة (وثائق الإصدار 19.0)","url":"https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/year_end.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/","url":"https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/","name":"اختبار القيود اليومية: المعايير وقائمة الفحص واختبار المجتمع كاملًا من Odoo","inLanguage":"ar","lastReviewed":"2026-12-08","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل اختبار القيود اليومية مطلوب في كل مراجعة؟","acceptedAnswer":{"@type":"Answer","text":"نعم. يشترط ISA 240 أن يختبر المراجع ملاءمة القيود اليومية والتسويات الأخرى في كل مراجعة، لأن الإدارة تستطيع تجاوز الضوابط. ويتوقف المدى والمعايير على تقييم المراجع للمخاطر."}},{"@type":"Question","name":"ما القيد غير النمطي؟","acceptedAnswer":{"@type":"Answer","text":"قيد يدوي أو آلي يُستخدم لتسجيل معاملات أو تسويات غير متكررة أو غير معتادة، بخلاف القيود الروتينية التي تولدها الدفاتر المساعدة. وقد لا تخضع القيود غير النمطية للضوابط نفسها التي تخضع لها الروتينية، ولذلك يركز عليها المراجعون."}},{"@type":"Question","name":"هل نسلم المراجع ملف PDF لدفتر الأستاذ العام؟","acceptedAnswer":{"@type":"Answer","text":"الأفضل ألا تفعل. يحتاج المراجع إلى بيانات يستطيع ترشيحها ومطابقتها، بحقول المستخدم والتاريخ. قدم ملفًا منظمًا مثل CSV أو XLSX مع مطابقة لميزان المراجعة."}},{"@type":"Question","name":"هل يعني انطباق معيار على قيد أن فيه خطأ؟","acceptedAnswer":{"@type":"Answer","text":"لا. المعايير تحدد القيود التي تستحق النظر، ومعظمها له تفسيرات عادية كالمستحقات أو إعادة التبويب. وثق التفسير، ولا ترفع إلا ما لا يمكن تفسيره، وصفه بأنه مؤشر يحتاج إلى تفسير."}},{"@type":"Question","name":"كيف يؤثر المعيار ISA 240 المعدل في اختبار القيود؟","acceptedAnswer":{"@type":"Answer","text":"يضع اختبار القيود في قسم مستقل لتجاوز الإدارة، مع مراجعة التقديرات بحثًا عن التحيز وعدم التوقع في الإجراءات، ويشير المعلقون إلى تركيزه على اكتمال المجتمع. ويسري على مراجعة الفترات التي تبدأ في 15 ديسمبر 2026 أو بعده."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">التدريب</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/journal-entry-testing-checklist/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page">المراجعة الداخلية</li></ol></nav>
+      <p class="eyebrow">المراجعة الداخلية</p>
+      <h1>اختبار القيود اليومية: المعايير وقائمة الفحص واختبار المجتمع كاملًا من <span class="lat">Odoo</span></h1>
+      <p class="lead">اختبار القيود اليومية هو استجابة المراجع لخطر تجاوز الإدارة للضوابط. إليك معايير الاختيار التي يستخدمها المراجعون، وقائمة فحص لتجهيز ملف كامل من <span class="lat">Odoo</span>، وكيف تختبر المجتمع كاملًا بدل العينة.</p>
+      <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-03-06">6 مارس 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-12-08">8 ديسمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/journal-entry-testing-checklist-800.webp 800w, /assets/img/blog/journal-entry-testing-checklist-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/journal-entry-testing-checklist-1600.jpg" width="1600" height="900" alt="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر شبكة كاملة من البنود المختبرة مع حلقات عينة قليلة، واستثناء واحد مكتشف باللون السماوي." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">اختبار القيود اليومية استجابة إلزامية من المراجع لخطر تجاوز الإدارة للضوابط. فوفق <span class="lat">ISA 240</span> يختبر المراجع القيود المسجلة في نهاية الفترة وينظر في القيود على مدار الفترة، ويختارها بمعايير مثل المستخدم غير المعتاد والتوقيت والحسابات والوصف والمبالغ المقربة. ودور الشركة أن تقدم ملفًا كاملًا مطابقًا لميزان المراجعة، يتضمن المستخدم والتاريخ والمصدر والاعتماد.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>يشترط <span class="lat">ISA 240</span> اختبار القيود اليومية أيًا كان تقييم المراجع للضوابط، لأن الإدارة تستطيع تجاوزها.</li><li>يخصص المعيار المعدل قسمًا مستقلًا لتجاوز الإدارة للضوابط، ويبرز المعلقون أدلة اكتمال مجتمع القيود.</li><li>الاختبار الأول ليس معيار اختيار بل مطابقة: يجب أن يتطابق الملف مع ميزان المراجعة من الافتتاحي إلى الختامي قبل أن يكون لأي اختيار معنى.</li><li>من المعايير الشائعة: قيود نهاية الفترة وما بعد الإقفال، والمستخدمون غير المعتادين، والترحيل في العطلات أو آخر الليل، والحسابات نادرة الاستخدام، والمبالغ المقربة، وغياب الوصف، وتجاوز الاعتماد المعتاد.</li><li>يحتفظ <span class="lat">Odoo</span> بالحقول اللازمة للاختبار؛ ومع ملف كامل يمكن تشغيل كل معيار على المجتمع كله، فلا يحتاج إلى تفسير إلا الاستثناءات.</li></ul></aside>
+      <p>كل عام يطلب المراجعون من الإدارات المالية «كشف القيود اليومية»، وكل عام تكتشف شركات أن ملفها لا يطابق ميزان المراجعة، أو يخلو من اسم المستخدم الذي رحّل كل قيد، أو يستبعد قيود بعض اليوميات. يشرح هذا المقال سبب وجود اختبار القيود اليومية، والمعايير التي يطبقها المراجعون عادة، وقائمة فحص عملية لتجهيز الملف من <span class="lat">Odoo</span>، وكيف تشغل الاختبارات نفسها على المجتمع كاملًا بنفسك، كما في <span class="lat">8</span> ديسمبر <span class="lat">2026</span>.</p>
+<p>الغرض هو الاستعداد، لا التشكيك في عمل مراجعك. فالشركة التي تختبر قيودها قبل المراجع تكون تفسيراتها جاهزة، وتصلح ضوابطها الضعيفة مبكرًا، وتقضي وقتًا أقل في العمل الميداني. وسبب ضغط المراجعين الأكبر اعتبارًا من <span class="lat">2027</span> تجده في <a href="/ar/blog/isa-240-revised-fraud-standard/">ما الذي يغيره المعيار <span class="lat">ISA 240</span> المعدل</a>.</p>
+<h2>لماذا يختبر المراجعون القيود اليومية؟</h2>
+<p>لأن الإدارة في موقع يسمح لها بتجاوز ضوابط تبدو فعالة، وأقصر طريق لذلك هو تسجيل قيد يومية. لذلك يشترط <span class="lat">ISA 240</span> أن يصمم المراجع إجراءات لاختبار ملاءمة القيود اليومية والتسويات الأخرى أيًا كان الخطر المقدر. ويصف إرشاد معهد المحاسبين القانونيين في إنجلترا وويلز <span class="lat">(ICAEW)</span> هذا الاختبار بأنه إلزامي بصرف النظر عن تقدير خطر تجاوز الإدارة. ويجمع المعيار المعدل، الساري على الفترات التي تبدأ في <span class="lat">15</span> ديسمبر <span class="lat">2026</span> أو بعده، هذا العمل في قسم مستقل لتجاوز الإدارة، مع مراجعة التقديرات بحثًا عن التحيز وعنصر عدم التوقع في الإجراءات.</p>
+<p>وللإجراء عمليًا ثلاثة أجزاء: الاستفسار من العاملين في إعداد التقارير المالية عن أي نشاط غير ملائم أو غير معتاد يتعلق بالقيود، واختيار القيود المسجلة في نهاية الفترة، والنظر فيما إذا كانت القيود على مدار الفترة تحتاج أيضًا إلى اختبار. ويُوجَّه الاختيار بمعايير، وهذه المعايير هي ما تستطيع الشركة الاستعداد له.</p>
+<h2>ما المعايير التي يختار بها المراجعون القيود؟</h2>
+<p>تصف أدلة المراجعين، مثل أداة التطبيق الصادرة عن <span class="lat">CPA Canada</span> والمواد التطبيقية للمعيار، خصائص تتسم بها القيود المغشوشة غالبًا. ولا تعني أي من هذه الخصائص أن القيد خاطئ؛ إنها أسباب للنظر، ومعظم القيود المختارة لها تفسيرات عادية.</p>
+<div class="table-wrap" role="region" aria-label="معايير شائعة لاختيار القيود اليومية وما تبحث عنه" tabindex="0"><table class="data-table">
+  <caption>معايير شائعة لاختيار القيود اليومية وما تبحث عنه</caption>
+  <thead><tr><th scope="col">المعيار</th><th scope="col">ما يبحث عنه</th><th scope="col">التفسير العادي المعتاد</th></tr></thead>
+  <tbody><tr><th scope="row">قيود نهاية الفترة وما بعد الإقفال</th><td>قيود مؤرخة في نهاية الفترة أو بعدها، أو مرحّلة بعد الإقفال</td><td>مستحقات، ومخصصات، وتسويات المراجعة</td></tr><tr><th scope="row">مستخدمون غير معتادين</th><td>قيود رحّلها أشخاص لا يرحّلون قيودًا عادة، ومنهم الإدارة العليا أو تقنية المعلومات</td><td>تغطية إجازة، أو إدارة النظام</td></tr><tr><th scope="row">توقيت غير معتاد</th><td>قيود مرحّلة في عطلات نهاية الأسبوع أو العطلات الرسمية أو آخر الليل</td><td>ضغط الإقفال الشهري، ومهام مجدولة</td></tr><tr><th scope="row">حسابات نادرة الاستخدام أو غير مترابطة</th><td>قيود على حسابات قليلة الحركة، أو تركيبات حسابات غير معتادة</td><td>قيود سنوية، وإعادة تبويب</td></tr><tr><th scope="row">مبالغ مقربة أو نهايات متكررة</th><td>مبالغ مثل <span class="lat">100,000.00</span> أو نمط متكرر في آخر رقم</td><td>تقديرات، وأتعاب ثابتة، وموازنات</td></tr><tr><th scope="row">وصف غائب أو غامض</th><td>لا مرجع ولا شرح، أو عبارة مثل «تسوية»</td><td>ضعف ممارسة لا قصد</td></tr><tr><th scope="row">قيود يدوية على حسابات آلية</th><td>قيود يدوية على الإيرادات أو العملاء أو المخزون أو البنك أو الضرائب التي تغذيها الدفاتر المساعدة عادة</td><td>تصحيحات، أو ترحيل بيانات</td></tr><tr><th scope="row">تجاوز الاعتماد</th><td>قيود رُحّلت دون المراجعة المعتادة، أو أنشأها ورحّلها الشخص نفسه</td><td>منشآت صغيرة بعدد موظفين محدود</td></tr><tr><th scope="row">عكس القيود وإعادة ترحيلها</th><td>قيود عُكست بعد نهاية الفترة بقليل</td><td>عكس المستحقات، وتصحيح الأخطاء</td></tr></tbody>
+</table></div>
+<p>ويجمع المراجع بين هذه المعايير وفهمه للمنشأة: أين مخاطر الغش، وأي الحسابات تخضع للتقدير، وأي الدورات يدوية. فلن يحصل تاجر تجزئة وشركة مقاولات على الاختيار نفسه.</p>
+<h2>ما الذي يجعل الملف كاملًا؟</h2>
+<p>الاكتمال أولًا. فالملف الذي لا يطابق ميزان المراجعة لا يقدم أي تأكيد مهما كانت المعايير جيدة. وقبل اختبار أي شيء سيريد المراجع أن يثبت اكتمال المجتمع، وهي نقطة يبرزها المعلقون على المعيار المعدل. جهز المطابقة بنفسك.</p>
+<ol class="steps-list"><li>الأرصدة الافتتاحية لكل حساب في الملف تساوي ميزان المراجعة الختامي للسنة السابقة.</li><li>الرصيد الافتتاحي مضافًا إليه حركة الملف يساوي ميزان المراجعة الختامي، حسابًا بحساب.</li><li>يغطي الملف كل اليوميات: المبيعات والمشتريات والبنك والنقدية والمتنوعة وتقييم المخزون والرواتب وقيود الافتتاح والإقفال.</li><li>يتضمن الملف القيود بكل الحالات المهمة: المرحّلة للأرصدة، وقائمة مستقلة بالمسودات والملغاة للمراجعة.</li><li>يُوثق عدد السجلات وإجمالي المدين والدائن، حتى يتحقق المراجع من أن الملف الذي تسلمه هو الملف الذي أُنتج.</li></ol>
+<h2>كيف تجهز الملف من <span class="lat">Odoo</span>؟</h2>
+<p>يحفظ <span class="lat">Odoo</span> كل سطر من كل قيد بوصفه بند يومية، ومعه الحقول اللازمة للاختبار. وتختلف أسماء القوائم بحسب الإصدار والتطبيقات المثبتة، لكن المنهج واحد: اعمل من قائمة بنود اليومية، وأزل المرشحات الافتراضية، ورشّح بتاريخ الفترة، وصدّر الحقول أدناه. وفي المجتمعات الكبيرة يكون التصدير عبر واجهة البرمجة أو اتصال قراءة فقط بقاعدة البيانات أوثق من المتصفح.</p>
+<div class="table-wrap" role="region" aria-label="بنود اليومية في Odoo: الحقول الواجب تضمينها في ملف المراجعة" tabindex="0"><table class="data-table">
+  <caption>بنود اليومية في <span class="lat">Odoo</span>: الحقول الواجب تضمينها في ملف المراجعة</caption>
+  <thead><tr><th scope="col">الحقل</th><th scope="col">لماذا يهم</th></tr></thead>
+  <tbody><tr><th scope="row">رقم القيد واليومية</th><td>يحدد القيد ومصدره (مبيعات، مشتريات، بنك، متنوعة)</td></tr><tr><th scope="row">التاريخ المحاسبي</th><td>التاريخ الذي يحدد الفترة؛ يُستخدم في القطع واختيار قيود نهاية الفترة</td></tr><tr><th scope="row">تاريخ الإنشاء ومنشئ القيد</th><td>متى أُنشئ القيد ومن أنشأه؛ يُستخدم في معياري التوقيت والمستخدم</td></tr><tr><th scope="row">آخر تعديل وتاريخه</th><td>يُظهر التغييرات بعد الإنشاء</td></tr><tr><th scope="row">الحالة</th><td>مرحّل أو مسودة أو ملغى</td></tr><tr><th scope="row">الحساب والشريك والحساب التحليلي</th><td>لمعايير تركيبة الحسابات والأطراف ذات العلاقة</td></tr><tr><th scope="row">المدين والدائن والعملة</th><td>لمعايير المبالغ وللمطابقة</td></tr><tr><th scope="row">المرجع والبيان</th><td>لمعايير الوصف</td></tr><tr><th scope="row">المستند الأصلي</th><td>هل جاء القيد من فاتورة أو دفعة أو حركة مخزون أم كان يدويًا</td></tr></tbody>
+</table></div>
+<p>وهناك إعدادان في <span class="lat">Odoo</span> يقويان الدليل. الأول تواريخ الإقفال في قائمة المحاسبة، وهي تمنع التعديل في الفترات المقفلة؛ وتوصي وثائق <span class="lat">Odoo</span> لإقفال نهاية السنة بقفل السنة السابقة حتى يراجع المراجعون دون أن تتغير القيود، وتُسجل الاستثناءات في سجل محادثة الشركة. والثاني صلاحيات الوصول التي تحدد من يرحّل القيود اليدوية أصلًا، وهو موضوع مقال <a href="/ar/blog/segregation-of-duties-odoo/">الفصل بين المهام في <span class="lat">Odoo</span></a>.</p>
+<h2>قائمة فحص اختبار القيود اليومية</h2>
+<p>استخدم هذه القائمة قبل وصول طلب المراجع، ويفضل في تاريخ مرحلي ثم في نهاية السنة.</p>
+<ul class="check-list"><li>استخرج كل بنود اليومية عن الفترة كاملة ومن كل اليوميات، بالحقول المذكورة أعلاه.</li><li>طابق الملف مع ميزان المراجعة الافتتاحي والختامي، ووثق عدد السجلات والإجماليات.</li><li>اعرض المسودات والقيود الملغاة في قائمة مستقلة وفسر سبب وجود كل منها.</li><li>حدد القيود اليدوية (بلا مستند أصلي) وتأكد أن لكل منها وصفًا ومستندًا مؤيدًا.</li><li>شغّل كل معيار اختيار على المجتمع كاملًا وسجل عدد النتائج.</li><li>أرفق لكل نتيجة تفسيرها ومستندها، أو ارفعها مؤشرًا يحتاج إلى تفسير.</li><li>افحص القيود التي أنشأها ورحّلها المستخدم نفسه، والقيود التي رحّلها مستخدمون من خارج المالية.</li><li>راجع القيود المرحّلة بعد نهاية الفترة والمؤرخة داخلها، والقيود المعكوسة في الأسابيع الأولى من الفترة الجديدة.</li><li>تأكد من ضبط تاريخ إقفال السنة السابقة وراجع أي استثناءات مسجلة.</li><li>لخص النتائج للمدير المالي، وللجنة المراجعة إن وجدت.</li></ul>
+<h2>لماذا تختبر المجتمع كاملًا بدل العينة؟</h2>
+<p>لأن تكلفة اختبار كل شيء حين تكون البيانات في نظام تخطيط موارد تقارب تكلفة اختبار عينة، والنتيجة أقوى. العينة تخبرك عن القيود التي اخترتها، أما تشغيل كل معيار على كل قيد فيخبرك بالضبط كم قيدًا ينطبق عليه كل معيار، فيتجه جهد التفسير إلى حيث يلزم. ويبقى للمراجع أن يحدد إجراءاته وقد يأخذ عينة من النتائج، لكن نتائجك على المجتمع كاملًا تسرّع عمله. ونقارن بين المنهجين في <a href="/ar/blog/full-population-testing-ai-vs-sampling/">اختبار المجتمع كاملًا مقابل العينات</a>.</p>
+<blockquote class="pull"><p>اختبار كل القيود لم يعد الخيار المكلف؛ المكلف هو تفسير القيود التي لم تنظر فيها أبدًا.</p></blockquote>
+<h2>ماذا تفعل بالاستثناءات؟</h2>
+<p>تعامل مع كل استثناء بوصفه سؤالًا لا استنتاجًا. يُغلق معظمها سريعًا بمستند: جدول مستحقات، أو ملف رواتب، أو إعادة تبويب اعتمدها المراقب المالي. وبعضها يكشف ممارسة ضعيفة، كقيود بلا وصف، فتصلحها مستقبلًا. وعدد قليل قد يحتاج إلى مراجعة أعمق؛ صفه بدقة بأنه مؤشر يحتاج إلى تفسير، وارفعه عبر المسار المعتاد، وتجنب أي وصف متسرع. والأنماط غالبًا أبلغ من القيود المفردة: ترحيل متكرر في عطلات نهاية الأسبوع من مستخدم واحد، أو تسوية يدوية متكررة على الإيرادات كل ربع، يستحقان إصلاح الضابط حتى لو فُسر كل قيد على حدة. ولكيف تساعد أدوات الذكاء الاصطناعي في تقييم الأنماط اقرأ <a href="/ar/blog/ai-financial-fraud-detection/">الذكاء الاصطناعي في كشف الاحتيال المالي</a>.</p>
+<h2>كم مرة تختبر الشركة قيودها بنفسها؟</h2>
+<p>شهريًا هو الهدف العملي للشركات التي تعمل على نظام تخطيط موارد، ضمن الإقفال. فالتشغيل الشهري القصير للمعايير يلتقط المشكلات بينما لا يزال من رحّل القيود يتذكر سببها، وهذا أرخص كثيرًا من إعادة بناء التفسيرات بعد اثني عشر شهرًا. وروتين الإقفال في <a href="/ar/blog/month-end-close-checklist-odoo/">قائمة الإقفال الشهري في <span class="lat">Odoo</span></a> هو المكان الطبيعي لإضافته.</p>
+<h2>أين تقف <span class="lat">MFT</span>؟</h2>
+<p>لا توقع <span class="lat">MFT</span> تقارير المراجعة القانونية. نجهز مجتمعات القيود ونختبرها للشركات قبل مراجعيها: ملفات كاملة مطابقة لميزان المراجعة، ومعايير تُشغَّل على كل قيد، واستثناءات موثقة بمستنداتها. وتقرأ منصة <span class="lat">SEG</span> نظام <span class="lat">Odoo</span> للقراءة فقط وتفحص المجتمع كاملًا لا عينة منه، وتُحفظ كل ملاحظة مع دليلها ويعتمدها مراجع مسمّى من <span class="lat">MFT</span> قبل إصدارها.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">المصادر</h2><ol><li><a href="https://www.iaasb.org/publications/isa-240-revised-auditor-s-responsibilities-relating-fraud-audit-financial-statements" rel="noopener" target="_blank">مجلس معايير المراجعة والتأكيد الدولية، معيار <span class="lat">ISA 240</span> المعدل</a></li><li><a href="https://www.icaew.com/technical/audit-and-assurance/audit/risk-assessment-internal-control-and-response/journals-testing-meeting-isa-240-and-the-role-of-automated-software-tools" rel="noopener" target="_blank"><span class="lat">ICAEW</span>، اختبار القيود: الوفاء بمتطلبات <span class="lat">ISA 240</span> ودور الأدوات الآلية</a></li><li><a href="https://www.icaew.com/technical/audit-and-assurance/faculty-resources/implementing-isas/management-override" rel="noopener" target="_blank"><span class="lat">ICAEW</span>، تجاوز الإدارة للضوابط (تطبيق المعايير الدولية للمراجعة)</a></li><li><a href="https://www.cpacanada.ca/business-and-accounting-resources/audit-and-assurance/canadian-auditing-standards-cas/publications/journal-entry-testing-management-override-fraud" rel="noopener" target="_blank"><span class="lat">CPA Canada</span>، أداة تطبيق للمراجعين: اختبار القيود اليومية والاستجابة لخطر تجاوز الإدارة للضوابط</a></li><li><a href="https://standards.auasb.gov.au/node/2059" rel="noopener" target="_blank"><span class="lat">AUASB</span>، اعتبارات إضافية عند اختيار القيود اليومية والتسويات الأخرى للاختبار</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/year_end.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، إقفال نهاية السنة (وثائق الإصدار <span class="lat">19.0</span>)</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/contact/?service=internal-audit#lead-form">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+      <p class="article-freecheck">أو ابدأ بنفسك: فحص مجاني لميزان المراجعة على منصة <span class="lat">SEG</span> (حساب مجاني، وترفع ملف <span class="lat">CSV</span> أو <span class="lat">XLSX</span>). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/ar/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fjournal-entry-testing-checklist%2F" data-track="lead">افحص ميزانك مجانًا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>هل اختبار القيود اليومية مطلوب في كل مراجعة؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>نعم. يشترط <span class="lat">ISA 240</span> أن يختبر المراجع ملاءمة القيود اليومية والتسويات الأخرى في كل مراجعة، لأن الإدارة تستطيع تجاوز الضوابط. ويتوقف المدى والمعايير على تقييم المراجع للمخاطر.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>ما القيد غير النمطي؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>قيد يدوي أو آلي يُستخدم لتسجيل معاملات أو تسويات غير متكررة أو غير معتادة، بخلاف القيود الروتينية التي تولدها الدفاتر المساعدة. وقد لا تخضع القيود غير النمطية للضوابط نفسها التي تخضع لها الروتينية، ولذلك يركز عليها المراجعون.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>هل نسلم المراجع ملف <span class="lat">PDF</span> لدفتر الأستاذ العام؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>الأفضل ألا تفعل. يحتاج المراجع إلى بيانات يستطيع ترشيحها ومطابقتها، بحقول المستخدم والتاريخ. قدم ملفًا منظمًا مثل <span class="lat">CSV</span> أو <span class="lat">XLSX</span> مع مطابقة لميزان المراجعة.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>هل يعني انطباق معيار على قيد أن فيه خطأ؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لا. المعايير تحدد القيود التي تستحق النظر، ومعظمها له تفسيرات عادية كالمستحقات أو إعادة التبويب. وثق التفسير، ولا ترفع إلا ما لا يمكن تفسيره، وصفه بأنه مؤشر يحتاج إلى تفسير.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>كيف يؤثر المعيار <span class="lat">ISA 240</span> المعدل في اختبار القيود؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>يضع اختبار القيود في قسم مستقل لتجاوز الإدارة، مع مراجعة التقديرات بحثًا عن التحيز وعدم التوقع في الإجراءات، ويشير المعلقون إلى تركيزه على اكتمال المجتمع. ويسري على مراجعة الفترات التي تبدأ في <span class="lat">15</span> ديسمبر <span class="lat">2026</span> أو بعده.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-01-04">4 يناير 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/materiality-isa-320-threshold/">الأهمية النسبية في المراجعة وفق <span class="lat">ISA 320</span>: منهج لا رقم مدوّر</a></h2>
+    <p>كيف يحوّل معيار <span class="lat">ISA 320</span> سؤال «ما الذي يهم» إلى حد يطبّقه فريقك كل يوم، ولماذا الرقم الثابت المدوّر إجابة خاطئة لكل الشركات في وقت واحد.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-05-20">20 مايو 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/continuous-audit-eleven-months/">المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية</a></h2>
+    <p>العينة مرة في السنة خيار تصميمي من عصر الورق. ما الذي تجده المراجعة الداخلية المستمرة، وكيف تبدأها في ربع سنة، وكيف تغيّر علاقتك بمراجعك الخارجي.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-04-25">25 أبريل 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/what-is-internal-audit/">ما هي المراجعة الداخلية؟ التعريف والمعايير وكيف تسير مهمة المراجعة</a></h2>
+    <p>المراجعة الداخلية ليست مراجعة خارجية مصغّرة. إنها تجيب عن سؤال مختلف، لقارئ مختلف، وفق جدول زمني مختلف. هنا تعريفها، والمعايير التي تحكمها، وما تُنتجه مهمة مراجعة حقيقية.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/services/internal-audit/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">اطلب مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">برنامج التدريب</a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/tools/">أدوات وقوالب مجانية</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20MFT%20%D8%B9%D9%86%3A%20%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D9%81%D8%AD%D8%B5%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9%20%D9%85%D9%86%20Odoo" target="_blank" rel="noopener" aria-label="تواصل على واتساب"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">تواصل على واتساب</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxglwzqg" defer></script>
+<script src="/assets/js/main.js?v=mxglwzqg" defer></script>
+
+</body>
+</html>

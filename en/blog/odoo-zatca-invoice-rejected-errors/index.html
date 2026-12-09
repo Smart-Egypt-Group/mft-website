@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZATCA Rejected Your Odoo Invoice? Causes and Fixes | MFT</title>
+  <meta name="description" content="Why ZATCA rejects or warns on Odoo e-invoices: response codes 202, 400 and 401, Odoo pre-submission checks, blocked invoice chains, and how to fix and resubmit.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="ZATCA Rejected Your Odoo Invoice? Causes and Fixes | MFT">
+  <meta property="og:description" content="Why ZATCA rejects or warns on Odoo e-invoices: response codes 202, 400 and 401, Odoo pre-submission checks, blocked invoice chains, and how to fix and resubmit.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice whose fields are being validated, one field flagged in cyan, with an electronic seal below.">
+  <meta property="article:published_time" content="2026-04-14">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZATCA Rejected Your Odoo Invoice? Causes and Fixes | MFT">
+  <meta name="twitter:description" content="Why ZATCA rejects or warns on Odoo e-invoices: response codes 202, 400 and 401, Odoo pre-submission checks, blocked invoice chains, and how to fix and resubmit.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice whose fields are being validated, one field flagged in cyan, with an electronic seal below.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxglwzqg">
+  
+  <script src="/assets/js/pre.js?v=mxglwzqg"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxglwzqg" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/","name":"ZATCA Rejected Your Odoo Invoice? Causes and Fixes | MFT","description":"Why ZATCA rejects or warns on Odoo e-invoices: response codes 202, 400 and 401, Odoo pre-submission checks, blocked invoice chains, and how to fix and resubmit.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"ZATCA Rejected Your Odoo Invoice? Causes and Fixes","item":"https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"ZATCA rejected your Odoo invoice? Common rejection and warning causes and how to fix them","description":"Why ZATCA rejects or warns on Odoo e-invoices: response codes 202, 400 and 401, Odoo pre-submission checks, blocked invoice chains, and how to fix and resubmit.","inLanguage":"en","datePublished":"2026-04-14","dateModified":"2026-12-08","wordCount":1316,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice whose fields are being validated, one field flagged in cyan, with an electronic seal below."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice whose fields are being validated, one field flagged in cyan, with an electronic seal below."}],"abstract":"ZATCA rejects an Odoo invoice (code 400) when the invoice fails a ZATCA business rule, and returns a warning (202) when it is accepted with a rule breach that should be corrected. Most causes are master data: incomplete seller or buyer addresses, invalid VAT or identification numbers, missing tax on a line, or credit notes without a ZATCA reason and original invoice reference. Fix the data, then use Retry in Odoo.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"ZATCA invoice rejected Odoo, Odoo ZATCA error, ZATCA 202 warning, ZATCA 400 rejected invoice, Odoo invoice blocked chain head ZATCA, BR-KSA error Odoo","about":[{"@type":"Thing","name":"Zakat, Tax and Customs Authority (ZATCA)"},{"@type":"Thing","name":"FATOORA e-invoicing Phase 2"},{"@type":"Thing","name":"Clearance and reporting"},{"@type":"Thing","name":"Odoo Saudi Arabia localization (l10n_sa_edi)"},{"@type":"Thing","name":"ZATCA business rules (BR-KSA)"}],"citation":[{"@type":"CreativeWork","name":"Odoo documentation 19.0, Saudi Arabia fiscal localization (invoice submission, response codes)","url":"https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html"},{"@type":"CreativeWork","name":"Odoo source code 19.0, l10n_sa_edi account_edi_format.py (pre-submission checks, chain)","url":"https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_edi_format.py"},{"@type":"CreativeWork","name":"Odoo source code 19.0, l10n_sa_edi account_journal.py (onboarding, certificate renewal)","url":"https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_journal.py"},{"@type":"CreativeWork","name":"ZATCA, Electronic Invoice XML Implementation Standard (business rules)","url":"https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf"},{"@type":"CreativeWork","name":"ZATCA, E-Invoicing Detailed Guideline","url":"https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf"},{"@type":"CreativeWork","name":"ZATCA, E-invoicing failure notifications","url":"https://zatca.gov.sa/en/E-Invoicing/FailureNotifications/Pages/VerifyTaxpayer.aspx"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/","url":"https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/","name":"ZATCA rejected your Odoo invoice? Common rejection and warning causes and how to fix them","inLanguage":"en","lastReviewed":"2026-12-08","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is an invoice accepted with warnings (202) legally valid?","acceptedAnswer":{"@type":"Answer","text":"Yes. Odoo’s documentation describes it as legally valid but accepted with a warning that should be corrected for future submissions. Warnings may become rejections in the future, and frequent warnings may attract ZATCA’s attention."}},{"@type":"Question","name":"Can I edit and resend a rejected invoice?","acceptedAnswer":{"@type":"Answer","text":"Correct the underlying issue in the invoice, customer or company settings, then click Retry in Odoo. Do not delete the rejected invoice. For an invoice already accepted in production, use a credit or debit note instead of editing it."}},{"@type":"Question","name":"Why does Odoo say my invoice is blocked by another invoice?","acceptedAnswer":{"@type":"Answer","text":"Because invoices in a journal are chained, and the previous invoice was not successfully submitted, often after a timeout. Open the invoice named in the message, resolve it, then process the blocked invoices in order."}},{"@type":"Question","name":"What does a 401 error mean?","acceptedAnswer":{"@type":"Answer","text":"ZATCA did not accept the credentials. Check the journal’s certificate and secret, renew the certificate if it has expired, or re-onboard the journal, then resubmit."}},{"@type":"Question","name":"Where can I find the meaning of a BR-KSA code?","acceptedAnswer":{"@type":"Answer","text":"In ZATCA’s Electronic Invoice XML Implementation Standard, which lists the business rules. Odoo shows the rule code and message in the chatter; compare it with the current version of the standard."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/odoo-zatca-invoice-rejected-errors/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Odoo</li></ol></nav>
+      <p class="eyebrow">Odoo</p>
+      <h1>ZATCA rejected your Odoo invoice? Common rejection and warning causes and how to fix them</h1>
+      <p class="lead">When ZATCA returns a red or yellow message in the invoice chatter, the cause is almost always data, not the integration. This guide explains how to read ZATCA’s responses in Odoo, the checks Odoo runs before sending, the most common rejection and warning causes, and how to fix and resubmit safely.</p>
+      <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-04-14"><span class="lat">14 April 2026</span></time><span><span class="lat">6</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-08"><span class="lat">8 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/odoo-zatca-invoice-rejected-errors-800.webp 800w, /assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing an e-invoice whose fields are being validated, one field flagged in cyan, with an electronic seal below." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">ZATCA rejects an Odoo invoice (code 400) when the invoice fails a ZATCA business rule, and returns a warning (202) when it is accepted with a rule breach that should be corrected. Most causes are master data: incomplete seller or buyer addresses, invalid VAT or identification numbers, missing tax on a line, or credit notes without a ZATCA reason and original invoice reference. Fix the data, then use Retry in Odoo.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>Odoo shows ZATCA’s response in the invoice chatter: green for accepted, yellow for accepted with warnings, red for rejected; rejected invoices stay in a Rejected state and are not legally valid.</li><li>Odoo’s documentation states that warnings are temporarily accepted but may become rejections, and frequent warnings may trigger investigation, education or auditing by ZATCA.</li><li>Odoo runs its own checks before sending (VAT number format, seller address, taxes on lines, credit note reason and reference, no future dates), so many errors appear before ZATCA sees the invoice.</li><li>An invoice can be blocked because an earlier invoice in the same journal’s chain was not submitted successfully; fix the earlier invoice first.</li><li>Codes 429, 500, 503 and 504 mean the invoice was not received: resend, do not edit.</li></ul></aside>
+      <p>Once an Odoo database is live with ZATCA Phase 2, the finance team meets a new kind of message: a coloured banner in the invoice chatter with a code and a rule reference. Most establishments resolve the first few by trial and error. This guide gives you a method instead: how to read the response, which layer produced the error, the common causes and their fixes, and what not to do. It builds on our <a href="/en/blog/zatca-phase-two-odoo-checklist/">ZATCA Phase 2 go-live checklist in Odoo</a>, which covers setup, and focuses on what happens after go-live. It reflects Odoo 19.0 documentation and source code as of 8 December 2026.</p>
+<h2>How does ZATCA respond to an invoice sent from Odoo?</h2>
+<p>ZATCA Phase 2 uses clearance for B2B tax invoices and reporting for B2C simplified tax invoices, according to Odoo’s Saudi documentation. After submission, ZATCA returns a structured response that Odoo posts in the invoice chatter. Odoo’s documentation lists the common codes and the action for each.</p>
+<div class="table-wrap" role="region" aria-label="ZATCA response codes in Odoo and the action for each (per Odoo documentation)" tabindex="0"><table class="data-table">
+  <caption>ZATCA response codes in Odoo and the action for each (per Odoo documentation)</caption>
+  <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead>
+  <tbody><tr><th scope="row">200</th><td>Action successful</td><td>Nothing.</td></tr><tr><th scope="row">202</th><td>Action successful with warnings</td><td>Correct the cause for future invoices as soon as possible; warnings may become rejections.</td></tr><tr><th scope="row">303</th><td>Clearance switched off</td><td>Submit through the reporting flow instead of clearance.</td></tr><tr><th scope="row">400</th><td>Action failed (rejected)</td><td>Read the detailed error, correct the issue and resubmit.</td></tr><tr><th scope="row">401</th><td>Unauthorised</td><td>Check the certificate and secret; correct the credentials and resubmit.</td></tr><tr><th scope="row">413</th><td>Payload too large (not received)</td><td>Reduce the invoice size and resend.</td></tr><tr><th scope="row">429, 500, 503, 504</th><td>Too many requests, server error, unavailable or timed out (not received)</td><td>Resend the invoice; do not change it.</td></tr></tbody>
+</table></div>
+<p>The chatter colour gives the same information at a glance: green means accepted and fully compliant, yellow means accepted with a warning and legally valid, and red means rejected and not legally valid until corrected and resubmitted with the Retry button.</p>
+<h2>Which layer produced the error: Odoo or ZATCA?</h2>
+<p>Errors come from two layers, and the fix starts with knowing which. Odoo runs configuration checks before it sends anything; if one fails, the invoice never reaches ZATCA. If the checks pass, ZATCA validates the XML against its business rules, published in its XML Implementation Standard, and returns a code with rule references such as BR-KSA-F-13. Odoo’s documentation gives this example of a warning: &quot;[202] BR-KSA-F-13: Please recheck Other Seller/Buyer ID (BT-29 or BT-46) as it contains an invalid value.&quot;</p>
+<h2>What does Odoo check before sending an invoice?</h2>
+<p>Odoo’s Saudi e-invoicing module (l10n_sa_edi) blocks submission when one of these conditions is found. The messages below are paraphrased from Odoo 19.0’s source code.</p>
+<ul class="check-list"><li>The supplier and the buyer are the same partner.</li><li>An invoice line has no tax.</li><li>The sales journal has not been onboarded.</li><li>The company VAT number does not contain 15 digits with the first and last digits being 3, which Odoo links to ZATCA rules BR-KSA-39 and BR-KSA-40.</li><li>No private key was generated for the company, so no certificate signing request can be produced.</li><li>The seller’s state or city is missing.</li><li>The buyer is set with the Tax Identification Number scheme but has no VAT number.</li><li>A line uses the healthcare or education exemption reason (VATEX-SA-HEA or VATEX-SA-EDU) but the buyer is not set with a National ID and number.</li><li>The invoice date is after today in the Asia/Riyadh time zone; ZATCA does not accept future-dated invoices.</li><li>A credit or debit note has no ZATCA reason, or no original invoice number in the Customer Reference field.</li></ul>
+<h2>What are the most common causes of rejections and warnings?</h2>
+<p>In practice most rejections and warnings trace back to a handful of causes. The table maps the symptom to the usual cause and the fix.</p>
+<div class="table-wrap" role="region" aria-label="Common ZATCA rejection and warning causes in Odoo and how to fix them" tabindex="0"><table class="data-table">
+  <caption>Common ZATCA rejection and warning causes in Odoo and how to fix them</caption>
+  <thead><tr><th scope="col">Symptom</th><th scope="col">Usual cause</th><th scope="col">Fix</th></tr></thead>
+  <tbody><tr><th scope="row">Rule on seller ID or address</th><td>Company record incomplete: district, building number, plot identification, identification scheme or commercial registration missing or badly formatted</td><td>Complete the company and branch records as listed in Odoo’s Saudi documentation, then Retry</td></tr><tr><th scope="row">Rule on buyer ID (for example BR-KSA-F-13)</th><td>Customer identification number has an invalid value for its scheme</td><td>Correct the customer’s identification scheme and number, then Retry</td></tr><tr><th scope="row">B2B invoice sent to the wrong flow</th><td>The invoice has a related contact (for example an invoicing address), which Odoo sends to clearance</td><td>Check the customer and address set up for B2B or B2C as intended</td></tr><tr><th scope="row">Credit note blocked or rejected</th><td>No ZATCA reason, or the original invoice number missing in Customer Reference</td><td>Select the ZATCA reason and enter the original invoice’s sequence number</td></tr><tr><th scope="row">Rejection on a discounted invoice</th><td>Global discount line without the 15% tax</td><td>Assign the 15% tax to the global discount line, as Odoo’s documentation requires</td></tr><tr><th scope="row">Retention invoice issues</th><td>Retention configured outside the documented tax position</td><td>Follow Odoo’s retention workflow; do not modify the preconfigured 0% Not Subject to VAT tax</td></tr><tr><th scope="row">401 Unauthorised</th><td>Certificate expired or journal credentials wrong</td><td>Renew or re-onboard the journal; Odoo allows renewal of the production certificate only after it expires</td></tr></tbody>
+</table></div>
+<h2>Why is an invoice &quot;blocked&quot; by another invoice?</h2>
+<p>ZATCA invoices are chained: each invoice in a journal carries a reference to the previous one. Odoo’s source code checks that the last invoice in the chain was actually posted to ZATCA; if it was not, for example after a timeout, the new invoice shows &quot;This invoice is blocked due to&quot; the earlier invoice. Odoo’s source code also notes that when a submission times out, the invoice has to be submitted again, and that ZATCA may contact the taxpayer if the same invoice is submitted more than once. The fix is to open the chain head, resolve it, and then process the blocked invoices in order. Odoo also refuses to re-onboard a journal while it has pending invoices (&quot;the journal is stuck&quot;); submit them first.</p>
+<h2>What should you never do with a rejected invoice?</h2>
+<ul class="check-list"><li>Do not delete it. In production, Odoo prevents changes to invoices linked to a rejected ZATCA document, and the record is part of your audit trail.</li><li>Do not reset a successfully submitted invoice to draft to &quot;correct&quot; it. Odoo allows that only in Sandbox or Simulation; in production, issue a credit or debit note with the correct ZATCA reason.</li><li>Do not edit an invoice that returned 429, 500, 503 or 504; it was not received, so resend it as it is.</li><li>Do not ignore yellow warnings because the invoice is valid. Fix the cause in master data so the next invoice is clean.</li></ul>
+<h2>What if ZATCA’s system or your connection is down?</h2>
+<p>Odoo’s documentation advises notifying ZATCA through its failure notification service in case of incidents, technical errors or emergencies that prevent generating e-invoices or e-receipts, and contacting ZATCA again through the same channel once resolved. ZATCA’s detailed e-invoicing guideline describes the steps for specific failure scenarios. Keep a dated record of the incident and the notification.</p>
+<h2>How do you keep rejections from coming back?</h2>
+<p>Rejections return when the data that caused them keeps being created. A monthly routine prevents most of them:</p>
+<ol class="steps-list"><li>List all invoices in Rejected or warning status for the month and group them by rule code.</li><li>Fix the master data behind each recurring code: customer identification, addresses, taxes on products.</li><li>Restrict who can create customers and change taxes, as in <a href="/en/blog/segregation-of-duties-odoo/">segregation of duties in Odoo</a>.</li><li>Reconcile the VAT return with the ZATCA-accepted invoices and the ledger, as part of <a href="/en/blog/saudi-zatca-penalties-audit-readiness/">ZATCA audit readiness</a>.</li><li>Track certificate expiry dates per journal so renewal is planned, not discovered.</li></ol>
+<p>If you are still scoping the integration, the work behind these checks is explained in <a href="/en/blog/odoo-zatca-phase-2-integration-cost/">what you pay for in Odoo ZATCA Phase 2 integration</a>.</p>
+<p>MFT supports Saudi establishments with Phase 2 readiness reviews of Odoo setups, Odoo configuration fixes, internal audit support and SEG Audit platform checks that flag invoices needing explanation across a full period. We do not provide bookkeeping in Saudi Arabia. Contact our <a href="/en/services/odoo-erp/">Odoo ERP team</a>. This guide is general information as of 8 December 2026; ZATCA rule texts and Odoo behaviour change with versions, so confirm against ZATCA’s current standard and your Odoo version.</p>
+      <aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">A free tool for this topic</p><p class="tool-callout-name">ZATCA e-invoicing Wave 25 checker</p><p>Must your business integrate with FATOORA before 1 February 2027?</p><p class="cta-row"><a class="btn btn-ghost btn-sm" href="/en/tools/zatca-wave-checker/">Open the tool</a></p></aside>
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html" rel="noopener" target="_blank">Odoo documentation 19.0, Saudi Arabia fiscal localization (invoice submission, response codes)</a></li><li><a href="https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_edi_format.py" rel="noopener" target="_blank">Odoo source code 19.0, l10n_sa_edi account_edi_format.py (pre-submission checks, chain)</a></li><li><a href="https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_journal.py" rel="noopener" target="_blank">Odoo source code 19.0, l10n_sa_edi account_journal.py (onboarding, certificate renewal)</a></li><li><a href="https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf" rel="noopener" target="_blank">ZATCA, Electronic Invoice XML Implementation Standard (business rules)</a></li><li><a href="https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf" rel="noopener" target="_blank">ZATCA, E-Invoicing Detailed Guideline</a></li><li><a href="https://zatca.gov.sa/en/E-Invoicing/FailureNotifications/Pages/VerifyTaxpayer.aspx" rel="noopener" target="_blank">ZATCA, E-invoicing failure notifications</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=odoo-erp#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fodoo-zatca-invoice-rejected-errors%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>Is an invoice accepted with warnings (202) legally valid?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. Odoo’s documentation describes it as legally valid but accepted with a warning that should be corrected for future submissions. Warnings may become rejections in the future, and frequent warnings may attract ZATCA’s attention.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Can I edit and resend a rejected invoice?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Correct the underlying issue in the invoice, customer or company settings, then click Retry in Odoo. Do not delete the rejected invoice. For an invoice already accepted in production, use a credit or debit note instead of editing it.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Why does Odoo say my invoice is blocked by another invoice?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Because invoices in a journal are chained, and the previous invoice was not successfully submitted, often after a timeout. Open the invoice named in the message, resolve it, then process the blocked invoices in order.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>What does a 401 error mean?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>ZATCA did not accept the credentials. Check the journal’s certificate and secret, renew the certificate if it has expired, or re-onboard the journal, then resubmit.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>Where can I find the meaning of a BR-KSA code?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>In ZATCA’s Electronic Invoice XML Implementation Standard, which lists the business rules. Odoo shows the rule code and message in the chatter; compare it with the current version of the standard.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-accounting-implementation-steps/">Odoo accounting implementation steps, and the mistakes that cost the most</a></h2>
+    <p>Installing Odoo takes an afternoon. An implementation an auditor will accept takes phases, and each one ends in a reconciliation.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-21"><span class="lat">21 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-inventory-valuation-fifo-avco/">FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</a></h2>
+    <p>The costing method decides the gross margin the board sees every month. It is easy to choose during setup and expensive to change later.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-01-18"><span class="lat">18 January 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/month-end-close-checklist-odoo/">Month-end close checklist for Odoo that a reviewer can sign</a></h2>
+    <p>Most of the tools are already in Odoo. What is usually missing is the order, the evidence and the sign-off.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20ZATCA%20Rejected%20Your%20Odoo%20Invoice%3F%20Causes%20and%20Fixes" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxglwzqg" defer></script>
+<script src="/assets/js/main.js?v=mxglwzqg" defer></script>
+
+</body>
+</html>

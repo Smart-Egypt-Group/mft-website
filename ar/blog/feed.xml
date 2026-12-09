@@ -6,198 +6,30 @@
     <atom:link href="https://www.seg-audit.com/ar/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>كتابات عملية من MFT عن المراجعة الداخلية والأهمية النسبية والامتثال لهيئة الزكاة والضريبة والجمارك السعودية والفوترة الإلكترونية المصرية وتشغيل Odoo كنظام مالي.</description>
     <language>ar</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:47:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:54:58 GMT</lastBuildDate>
     <item>
-      <title>قائمة إقفال السنة المالية في مصر والسعودية: من T-60 حتى تقديم الإقرارات</title>
-      <link>https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>قائمة عملية لإقفال السنة المالية في مصر والسعودية: جدول زمني من T-60 حتى التقديم، والمسؤوليات، وجرد المخزون والنقدية، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.</description>
+      <title>خطة المراجعة الداخلية (التدقيق الداخلي) وتقريرها وفق لائحة حوكمة الشركات: ما المطلوب من الشركات المدرجة في السعودية</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-cma-internal-audit-plan-report/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-cma-internal-audit-plan-report/</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+      <description>خطة المراجعة الداخلية (التدقيق الداخلي) وتقريرها وفق لائحة حوكمة الشركات: الإلزام منذ 2024، وترقيم المواد، وبناء خطة مبنية على المخاطر.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
-      <title>قيود التسوية الجردية في نهاية السنة: دليل عملي للاستعداد للمراجعة</title>
-      <link>https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>شرح قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري وصافي القيمة البيعية والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة PBC وخطوات Odoo.</description>
+      <title>نموذج لائحة عمل لجنة المراجعة: ما تشترطه الأنظمة السعودية والقواعد المصرية، ولائحة نموذجية قابلة للتعديل</title>
+      <link>https://www.seg-audit.com/ar/blog/audit-committee-charter-template/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/audit-committee-charter-template/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <description>نموذج لائحة عمل لجنة المراجعة: البنود المطلوبة وفق لائحة حوكمة الشركات السعودية وقواعد القيد المصرية، مع مخطط لائحة نموذجية كامل قابل للتعديل.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
-      <title>أهمية المراجعة الداخلية: ماذا تضيف فعلًا للمالك ومجلس الإدارة؟</title>
-      <link>https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>أهمية المراجعة الداخلية للمالك ومجلس الإدارة: حماية النقدية والأصول، واكتشاف ضعف الرقابة مبكرًا، وأرقام موثوقة للبنوك، ومتطلبات الحوكمة، والاستعداد للنمو والاستثمار.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>الفرق بين المراجعة الداخلية والمراجعة الخارجية: مقارنة شاملة</title>
-      <link>https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الفرق بين المراجعة الداخلية والمراجعة الخارجية: الهدف والتبعية والتعيين والاستقلال والمعايير والنطاق والمخرجات والمؤهلات، وكيف تعمل المراجعتان معًا وأيهما تحتاجه شركتك أولًا.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>الذكاء الاصطناعي في الحسابات الدائنة: أتمتة فواتير الموردين دون التفريط في الرقابة</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في الحسابات الدائنة: قراءة فواتير الموردين، والمطابقة مع أمر الشراء والاستلام، وكشف التكرار، والاعتمادات، والاستثناءات، والمؤشرات، وأثر الفاتورة الإلكترونية.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>الذكاء الاصطناعي في الذمم المدينة والتحصيل: بمن تتصل أولًا ولماذا</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في الذمم المدينة وتحصيل المديونيات: توقع السداد، وترتيب قائمة التحصيل، وتقييم خطر العملاء، ومطابقة التحصيلات، وخطابات المطالبة، والربط بالمعيار IFRS 9.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: كيف تبني تنبؤًا أدق وتختبره وتحكمه</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس MAPE والانحياز، والحوكمة، وخطة 30-60-90 يومًا.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: ضريبة القيمة المضافة والفاتورة الإلكترونية وضريبة الخصم</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: مطابقة إقرار ضريبة القيمة المضافة مع الدفاتر، والتحقق من بيانات الفاتورة الإلكترونية في مصر والسعودية، وفحوص ضريبة الخصم، ومسار التدقيق.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>تقييم المخاطر وإعداد خطة المراجعة الداخلية السنوية بالذكاء الاصطناعي</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>كيف تستخدم الذكاء الاصطناعي في تقييم المخاطر وإعداد خطة المراجعة الداخلية المبنية على المخاطر: مجتمع المراجعة، ومؤشرات الخطر من الدفاتر، وبرامج العمل، ومتطلبات معايير IIA، والضوابط.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: أطر الحوكمة وبرنامج المراجعة</title>
-      <link>https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار IIA لمراجعة الذكاء الاصطناعي، وNIST AI RMF، وISO/IEC 42001، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>الذكاء الاصطناعي والبيانات الشخصية في المالية: ماذا يشترط قانونا حماية البيانات في مصر والسعودية</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>استخدام الذكاء الاصطناعي مع البيانات المالية والشخصية وفق قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020 ونظام حماية البيانات الشخصية السعودي: بيانات الدفاتر، والنقل عبر الحدود، وقائمة فحص.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>التنقيب في العمليات للمراجعين: كيف ترى دورة الشراء والبيع كما حدثت فعلًا</title>
-      <link>https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>التنقيب في العمليات (Process mining) للمراجعين: بناء سجل الأحداث من نظام مثل Odoo، واكتشاف دورتي الشراء حتى السداد والبيع حتى التحصيل كما حدثتا، واختبار المطابقة وتعارض المهام.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>جاهزية بيانات ERP للذكاء الاصطناعي: نظّف البيانات الأساسية قبل النماذج</title>
-      <link>https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>جاهزية بيانات ERP للذكاء الاصطناعي: تصميم دليل الحسابات، وتنظيف بيانات الموردين والعملاء والأصناف، وأكواد الضريبة، ومراكز التكلفة، والمرفقات، وملكية البيانات، وبطاقة قياس الجودة.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>التنبؤ بالطلب على المخزون بالذكاء الاصطناعي في نظام ERP: دليل عملي</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-inventory-demand-forecasting-erp/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-inventory-demand-forecasting-erp/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>التنبؤ بالطلب على المخزون بالذكاء الاصطناعي: الطرق بلغة بسيطة، وحد إعادة الطلب ومخزون الأمان، والمخزون الراكد، وما يقدمه Odoo، والضوابط، وخطة تجربة.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>خارطة طريق الذكاء الاصطناعي للإدارة المالية: خطة المدير المالي في 90 يومًا</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة 30-60-90 يومًا، والأدوار والمهارات، والحوكمة، وقياس العائد بأمانة، ومنطق الموازنة، ورسالة مجلس الإدارة.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>أوامر الذكاء الاصطناعي للمحاسبين والمراجعين: 18 أمرًا جاهزًا وقواعد استخدامها</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>أوامر الذكاء الاصطناعي (البرومبت) للمحاسبين والمراجعين: بنية من خمسة أجزاء، و18 أمرًا جاهزًا للتسويات والانحرافات والسياسات وملاحظات المراجعة والبحث الضريبي، مع الضوابط.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>المشاكل الضريبية للشركات في مصر وحلولها القانونية: أكثر عشر مشكلات شيوعًا</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>المشاكل الضريبية للشركات في مصر وحلولها: الربط التقديري، ورفض خصم ضريبة المدخلات بلا فاتورة إلكترونية، والخصم والإضافة، والمرتبات، والغرامات، والدمغة، وتسعير المعاملات، مع السند القانوني والعلاج والوقاية.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>الطعن الضريبي في مصر: من نموذج الربط إلى اللجنة الداخلية ولجان الطعن والمحكمة</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الطعن الضريبي في مصر وفق قانون الإجراءات الضريبية الموحد 206 لسنة 2020: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وقانون إنهاء المنازعات الضريبية، والأخطاء الإجرائية التي تُضيّع القضايا.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>التعديلات الضريبية الجديدة في مصر 2025 و2026: ما الذي تغيّر وماذا تفعل شركتك الآن</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>التعديلات الضريبية الجديدة في مصر 2025 و2026: حزمتا التسهيلات الضريبية، والنظام المبسط للمشروعات الصغيرة، والقانون 7 لسنة 2025، وتعديلات القيمة المضافة 157 لسنة 2025 و149 لسنة 2026، وإنهاء المنازعات.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>الفحص الضريبي في مصر: كيف تستعد، وماذا تطابق، وكيف ترد على نتائج الفحص</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الاستعداد للفحص الضريبي في مصر: السنوات المفتوحة والتقادم، وإخطار الفحص، ومطابقة إقرارات القيمة المضافة بالفواتير الإلكترونية والدفاتر، والمرتبات بالتأمينات، ونماذج الخصم، والرد على نتائج الفحص، وقائمة مراجعة.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>مشاكل الزكاة والضرائب في السعودية وحلولها النظامية للشركات</title>
-      <link>https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>مشاكل الزكاة والضرائب الشائعة للشركات في السعودية: الوعاء الزكوي، والملكية المختلطة، وضريبة المدخلات، وفاتورة، وضريبة الاستقطاع، والتصرفات العقارية، وأسعار التحويل، وحلولها النظامية.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>الاعتراض على الربط الزكوي والضريبي والاستئناف أمام اللجان: الدليل الكامل</title>
-      <link>https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>كيف تعترض على الربط الزكوي أو الضريبي: مهلة 60 يومًا للاعتراض، وبتّ الهيئة خلال 90 يومًا، والتسوية، ودوائر الفصل، ولجنة الاستئناف، والمواعيد والمستندات المطلوبة.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>الأنظمة الجديدة للشركات في السعودية 2025 و2026: ما الذي تغير؟</title>
-      <link>https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الأنظمة الجديدة للشركات في السعودية 2025 و2026: لائحة الزكاة، وتعديلات القيمة المضافة، والتصرفات العقارية، وموجات الفوترة، ونظام الاستثمار، والسجل التجاري، ومبادرة الغرامات.</description>
-      <category>الضرائب والتشريعات</category>
-    </item>
-    <item>
-      <title>غرامات هيئة الزكاة والضريبة والجمارك وكيف تستعد للفحص الضريبي</title>
-      <link>https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
-      <description>غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص والزيارة الميدانية، والسجلات والمطابقات، والتصحيح الطوعي، وقائمة جاهزية.</description>
-      <category>الضرائب والتشريعات</category>
+      <title>الاستعداد للإدراج في السوق الموازية «نمو»: الجاهزية المالية والحوكمة قبل التعاقد مع المستشار المالي</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-nomu-listing-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-nomu-listing-readiness/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 GMT</pubDate>
+      <description>الاستعداد للإدراج في السوق الموازية «نمو»: المتطلبات الحالية، والجاهزية المالية والحوكمة قبل التعاقد مع المستشار المالي، والأحكام المقترحة.</description>
+      <category>الامتثال</category>
     </item>
     <item>
       <title>تقرير أفضل الممارسات حسب النشاط: هل أودو متفصّل على شغلك؟</title>
@@ -216,6 +48,14 @@
       <category>Odoo</category>
     </item>
     <item>
+      <title>معايير المراجعة المصرية الجديدة من يناير 2027: ماذا سيطلب منك مراقب الحسابات</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-new-auditing-standards-2027/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-new-auditing-standards-2027/</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+      <description>معايير المراجعة المصرية الجديدة بالقرار 3725 لسنة 2025: 46 معيارًا من أول يناير 2027، وما المؤكد، وما الذي سيطلبه مراقب الحسابات من الشركات.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
       <title>تقرير مراجعة إعدادات أودو: هل نظامك اتظبط صح من أول يوم تشغيل؟</title>
       <link>https://www.seg-audit.com/ar/blog/academy-odoo-configuration/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/academy-odoo-configuration/</guid>
@@ -230,6 +70,14 @@
       <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
       <description>تقرير جاهزية المحتوى المحلي للشركات السعودية بيقيس من أودو إنفاق المشتريات حسب بلد المورد، ويطلّع المورّدين بلا بلد واتساع النطاق قبل التقدّم للشهادة.</description>
       <category>الامتثال</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي والبيانات الشخصية في المالية: ماذا يشترط قانونا حماية البيانات في مصر والسعودية</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
+      <description>استخدام الذكاء الاصطناعي مع البيانات المالية والشخصية وفق قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020 ونظام حماية البيانات الشخصية السعودي: بيانات الدفاتر، والنقل عبر الحدود، وقائمة فحص.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
       <title>تقرير التصنيع والجودة: أمر الإنتاج بيقول إيه عن تكلفتك وجودتك؟</title>
@@ -256,6 +104,14 @@
       <category>الامتثال</category>
     </item>
     <item>
+      <title>قائمة إقفال السنة المالية في مصر والسعودية: من T-60 حتى تقديم الإقرارات</title>
+      <link>https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</guid>
+      <pubDate>Sat, 21 Nov 2026 09:00:00 GMT</pubDate>
+      <description>قائمة عملية لإقفال السنة المالية في مصر والسعودية: جدول زمني من T-60 حتى التقديم، والمسؤوليات، وجرد المخزون والنقدية، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
       <title>تقرير المعالجة المحاسبية والأصول الثابتة: 6 أسئلة قبل ما تعتمد الأرقام</title>
       <link>https://www.seg-audit.com/ar/blog/academy-accounting-treatment-fixed-assets/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/academy-accounting-treatment-fixed-assets/</guid>
@@ -270,6 +126,14 @@
       <pubDate>Thu, 19 Nov 2026 09:00:00 GMT</pubDate>
       <description>تقرير الأطراف ذات العلاقة بيقرا بيانات الشركاء في أودو: حساب بنكي مشترك، رقم ضريبي مكرر، تعاملات الشركات الشقيقة، وحسابات جاري الشركاء قبل الإفصاح.</description>
       <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>مميزات Odoo 20 لفرق المالية والمحاسبة: ما الذي تغيّر، وما الذي يمكن تأجيله، وما الذي يجب اختباره</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-20-whats-new-for-finance-teams/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-whats-new-for-finance-teams/</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <description>مميزات Odoo 20 لفرق المالية: قيود البنك، وسداد فواتير الموردين، وتحذيرات التكرار، وتقييم المخزون، ورصيد الذكاء الاصطناعي، وتغييرات ETA وZATCA، وما يجب اختباره أولًا.</description>
+      <category>Odoo</category>
     </item>
     <item>
       <title>تقرير جاهزية الملف الضريبي: 5 حاجات تقفلها قبل ما الفحص يبدأ</title>
@@ -296,6 +160,14 @@
       <category>الامتثال</category>
     </item>
     <item>
+      <title>هل ترقّي إلى Odoo 20؟ خطة للشركات على الإصدارات 17 و18 و19</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-20-upgrade-plan-17-18-19/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-upgrade-plan-17-18-19/</guid>
+      <pubDate>Sat, 14 Nov 2026 09:00:00 GMT</pubDate>
+      <description>متى تكون الترقية إلى Odoo 20 من الإصدار 17 أو 18 أو 19: مواعيد الدعم، وما الذي يتغير، وقائمة ترقية تبدأ بالمالية: مطابقة الأرصدة واختبار الفوترة الإلكترونية وإقفال موازٍ.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
       <title>تقرير المخزون: التقييم والحركة، 6 مؤشرات قبل ما تعتمد رقم المخزون</title>
       <link>https://www.seg-audit.com/ar/blog/academy-inventory-valuation/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/academy-inventory-valuation/</guid>
@@ -320,6 +192,14 @@
       <category>المراجعة الداخلية</category>
     </item>
     <item>
+      <title>الفوترة الإلكترونية في الإمارات 2027 مقارنةً بمنصة فاتورة السعودية: دليل للمجموعات الخليجية</title>
+      <link>https://www.seg-audit.com/ar/blog/uae-e-invoicing-2027-vs-fatoora/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/uae-e-invoicing-2027-vs-fatoora/</guid>
+      <pubDate>Tue, 10 Nov 2026 09:00:00 GMT</pubDate>
+      <description>مراحل الفوترة الإلكترونية في الإمارات من 2027 بنموذج Peppol الخماسي مقارنةً باعتماد فاتورة في السعودية: المواعيد والنموذج والنطاق وخطة للمجموعات الخليجية.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
       <title>تقرير مراجعة القوائم المالية: 6 أسئلة قبل ما توقّع على الأرقام</title>
       <link>https://www.seg-audit.com/ar/blog/academy-financial-statements-review/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/academy-financial-statements-review/</guid>
@@ -334,6 +214,14 @@
       <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
       <description>تقرير أعمار الذمم في SEG بيقرا أرصدة العملاء والموردين في Odoo حسب أيام التأخير، وبيكشف الأرصدة العكسية والدفعات غير المطبّقة والبيع لعميل متعثّر.</description>
       <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>الإقرار الزكوي عن عام 2026: التقويم وقائمة المستندات قبل 30 أبريل 2027</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zakat-return-fy2026-checklist/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zakat-return-fy2026-checklist/</guid>
+      <pubDate>Sat, 07 Nov 2026 09:00:00 GMT</pubDate>
+      <description>الإقرار الزكوي عن 2026 في السعودية: موعد 30 أبريل 2027 (120 يومًا)، والقوائم المراجعة، وإفصاح الأطراف ذات العلاقة، وتقويم، وقائمة مستندات.</description>
+      <category>الضرائب والتشريعات</category>
     </item>
     <item>
       <title>تقرير حدود الفترة: القطع (Cut-off) والأحداث اللاحقة في 6 فحوص</title>
@@ -360,6 +248,14 @@
       <category>المراجعة الداخلية</category>
     </item>
     <item>
+      <title>المتطلبات الموضوعية لمعهد المراجعين الداخليين: ماذا يعني متطلبا الأمن السيبراني والأطراف الخارجية للمراجعة الداخلية</title>
+      <link>https://www.seg-audit.com/ar/blog/iia-topical-requirements-cybersecurity-third-party/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/iia-topical-requirements-cybersecurity-third-party/</guid>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 GMT</pubDate>
+      <description>المتطلبات الموضوعية لمعهد المراجعين الداخليين: الأمن السيبراني (فبراير 2026) والأطراف الخارجية (سبتمبر 2026)، والانطباق، والتوثيق، وخطة عملية.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
       <title>تقرير التسوية البنكية والبنود المفتوحة: 6 حاجات بتستخبى في البنك</title>
       <link>https://www.seg-audit.com/ar/blog/academy-bank-reconciliation/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/academy-bank-reconciliation/</guid>
@@ -376,114 +272,186 @@
       <category>المراجعة الداخلية</category>
     </item>
     <item>
-      <title>الذكاء الاصطناعي في المحاسبة: دليل عملي لفرق المالية في 2026</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-in-accounting-guide-2026/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-in-accounting-guide-2026/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في المحاسبة 2026: دوره في القيود والتسوية البنكية والإقفال والمراجعة، والضوابط الرقابية اللازمة، ومن أين يبدأ الفريق المالي.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
+      <title>التعديلات الضريبية الجديدة في مصر 2025 و2026: ما الذي تغيّر وماذا تفعل شركتك الآن</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</guid>
+      <pubDate>Sat, 31 Oct 2026 09:00:00 GMT</pubDate>
+      <description>التعديلات الضريبية الجديدة في مصر 2025 و2026: حزمتا التسهيلات الضريبية، والنظام المبسط للمشروعات الصغيرة، والقانون 7 لسنة 2025، وتعديلات القيمة المضافة 157 لسنة 2025 و149 لسنة 2026، وإنهاء المنازعات.</description>
+      <category>الضرائب والتشريعات</category>
     </item>
     <item>
-      <title>أتمتة قيود اليومية والتسوية البنكية بالذكاء الاصطناعي دون فقدان الرقابة</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-journal-entries-bank-reconciliation/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-journal-entries-bank-reconciliation/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف يؤتمت الذكاء الاصطناعي قيود اليومية والتسوية البنكية: منطق المطابقة، وتغييرات Odoo 20، وما يصلح للأتمتة، والضوابط التي تحفظ مسار التدقيق.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
+      <title>الطعن الضريبي في مصر: من نموذج الربط إلى اللجنة الداخلية ولجان الطعن والمحكمة</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</guid>
+      <pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
+      <description>الطعن الضريبي في مصر وفق قانون الإجراءات الضريبية الموحد 206 لسنة 2020: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وإنهاء المنازعات، والأخطاء الإجرائية التي تُضيّع القضايا.</description>
+      <category>الضرائب والتشريعات</category>
     </item>
     <item>
-      <title>كشف الاحتيال المالي بالذكاء الاصطناعي: المؤشرات والنماذج والحدود</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-financial-fraud-detection/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-financial-fraud-detection/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف يعمل كشف الاحتيال المالي بالذكاء الاصطناعي في المحاسبة: المؤشرات التي تفحصها النماذج، والضوابط التي تقف خلفها، ولماذا التنبيه بداية فحص لا دليل إدانة.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
+      <title>نهاية المحاسبة التقديرية في مصر: ماذا يعني القانون 151 لسنة 2026 لدفاتر شركتك</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-law-151-2026-end-of-estimated-assessment/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-law-151-2026-end-of-estimated-assessment/</guid>
+      <pubDate>Sat, 24 Oct 2026 09:00:00 GMT</pubDate>
+      <description>إلغاء المادة 18 من قانون الضريبة على الدخل بالقانون 151 لسنة 2026: ما الذي ينتهي، ومتى (2027 أم 2028)، ومن يتأثر، وكيف تجهز دفاتر منتظمة في الوقت المناسب.</description>
+      <category>الضرائب والتشريعات</category>
     </item>
     <item>
-      <title>الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية: ماذا تؤتمت؟</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-month-end-close-financial-reporting/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-month-end-close-financial-reporting/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف تستخدم الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية: ما المهام التي تؤتمتها، وما الذي يبقى للمراجعة، وقواعد الاعتماد التي تحمي الأرقام.</description>
-      <category>الذكاء الاصطناعي في المحاسبة</category>
-    </item>
-    <item>
-      <title>المراجعة المستمرة بالذكاء الاصطناعي والمراجعة التقليدية: مقارنة جنبًا إلى جنب</title>
-      <link>https://www.seg-audit.com/ar/blog/continuous-auditing-ai-vs-traditional-audit/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/continuous-auditing-ai-vs-traditional-audit/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>مقارنة عملية بين المراجعة المستمرة بالذكاء الاصطناعي والمراجعة التقليدية: التوقيت والتغطية والأدلة والأدوار والمخاطر، وخطة بداية واقعية للإدارة المالية.</description>
+      <title>برنامج مراجعة الجرد الفعلي للمخزون: الحضور والقطع واختبارات العد وفق ISA 501</title>
+      <link>https://www.seg-audit.com/ar/blog/inventory-count-audit-program/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/inventory-count-audit-program/</guid>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 GMT</pubDate>
+      <description>برنامج مراجعة جرد المخزون وفق ISA 501: التخطيط والحضور واختبارات العد والقطع وفروق تاريخ الجرد وترحيل نتائج الجرد في Odoo.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
-      <title>من العينة إلى اختبار المجتمع الكامل بالذكاء الاصطناعي: دليل عملي للمراجعين</title>
-      <link>https://www.seg-audit.com/ar/blog/full-population-testing-ai-vs-sampling/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/full-population-testing-ai-vs-sampling/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>اختبار المجتمع الكامل بالذكاء الاصطناعي مقابل العينة وفق ISA 530: ما الذي يتغير، وما المخاطر الباقية، وإجراء عملي لاختبار كل فواتير المورّدين.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>الذكاء الاصطناعي والفصل بين المهام: الوكيل مستخدم داخل الضوابط الرقابية</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-segregation-of-duties-internal-controls/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-segregation-of-duties-internal-controls/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف يغيّر الذكاء الاصطناعي الفصل بين المهام والضوابط الرقابية: عامل كل وكيل كمستخدم، وارسم تعارضاته، واختبر الفصل على كل المعاملات لا على عينة منها.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>مسار التدقيق في الذكاء الاصطناعي: قاعدة الدليل أو الصمت</title>
-      <link>https://www.seg-audit.com/ar/blog/ai-audit-trail-zero-hallucination/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-audit-trail-zero-hallucination/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف تبني مسار تدقيق للذكاء الاصطناعي يعتمد عليه المراجع: ربط كل مخرج بمعرّفات السجلات، وقاعدة الدليل أو الصمت، واختبار إعادة أداء لكل ملاحظة.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>ميزات الذكاء الاصطناعي في Odoo 20 للمحاسبة: خريطة ميزة بميزة</title>
-      <link>https://www.seg-audit.com/ar/blog/odoo-20-ai-features-accounting/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-ai-features-accounting/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>خريطة لميزات الذكاء الاصطناعي في Odoo 20 للمحاسبة: ماذا تفعل كل ميزة، وأيها يستهلك رصيد IAP، وما الضوابط التي تتغير حين يبدأ الذكاء الاصطناعي بإعداد القيود.</description>
+      <title>المعيار IFRS 18 للمنشآت السعودية: ماذا يتغير في قائمة الدخل في 2027 وكيف تجهّز Odoo</title>
+      <link>https://www.seg-audit.com/ar/blog/ifrs-18-saudi-companies-odoo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ifrs-18-saudi-companies-odoo/</guid>
+      <pubDate>Fri, 16 Oct 2026 09:00:00 GMT</pubDate>
+      <description>المعيار IFRS 18 في السعودية: فئات قائمة الدخل ومجاميعها الجديدة، ومقاييس الأداء الإدارية، وتوقيت هيئة السوق المالية، وتعديل مقارنات 2026، وإعداد Odoo.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>ربط الذكاء الاصطناعي بـOdoo للمراجعة المستمرة: الوصول والدليل والاعتماد</title>
-      <link>https://www.seg-audit.com/ar/blog/connect-ai-to-odoo-continuous-audit/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/connect-ai-to-odoo-continuous-audit/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>كيف تربط الذكاء الاصطناعي بـ Odoo للمراجعة المستمرة: وصول عبر API أو MCP، ومستخدم للقراءة فقط، وموضع البيانات، ودليل يرجع إلى السجلات، ومعتمِد مسمّى.</description>
+      <title>خارطة طريق الذكاء الاصطناعي للإدارة المالية: خطة المدير المالي في 90 يومًا</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</guid>
+      <pubDate>Tue, 13 Oct 2026 09:00:00 GMT</pubDate>
+      <description>خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة 30-60-90 يومًا، والأدوار والمهارات، والحوكمة، وقياس العائد بأمانة، ومنطق الموازنة، ورسالة مجلس الإدارة.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>التنبؤ بالطلب على المخزون بالذكاء الاصطناعي في نظام ERP: دليل عملي</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-inventory-demand-forecasting-erp/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-inventory-demand-forecasting-erp/</guid>
+      <pubDate>Sat, 10 Oct 2026 09:00:00 GMT</pubDate>
+      <description>التنبؤ بالطلب على المخزون بالذكاء الاصطناعي: الطرق بلغة بسيطة، وحد إعادة الطلب ومخزون الأمان، والمخزون الراكد، وما يقدمه Odoo، والضوابط، وخطة تجربة.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>جاهزية بيانات ERP للذكاء الاصطناعي: نظّف البيانات الأساسية قبل النماذج</title>
+      <link>https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</guid>
+      <pubDate>Fri, 09 Oct 2026 09:00:00 GMT</pubDate>
+      <description>جاهزية بيانات ERP للذكاء الاصطناعي: تصميم دليل الحسابات، وتنظيف بيانات الموردين والعملاء والأصناف، وأكواد الضريبة، ومراكز التكلفة، والمرفقات، وملكية البيانات، وبطاقة قياس الجودة.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>التنقيب في العمليات للمراجعين: كيف ترى دورة الشراء والبيع كما حدثت فعلًا</title>
+      <link>https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</guid>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 GMT</pubDate>
+      <description>التنقيب في العمليات (Process mining) للمراجعين: بناء سجل الأحداث من نظام مثل Odoo، واكتشاف دورتي الشراء حتى السداد والبيع حتى التحصيل كما حدثتا، واختبار المطابقة وتعارض المهام.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: كيف تبني تنبؤًا أدق وتختبره وتحكمه</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</guid>
+      <pubDate>Wed, 07 Oct 2026 09:00:00 GMT</pubDate>
+      <description>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس MAPE والانحياز، والحوكمة، وخطة 30-60-90 يومًا.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي في الحسابات الدائنة: أتمتة فواتير الموردين دون التفريط في الرقابة</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</guid>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
+      <description>الذكاء الاصطناعي في الحسابات الدائنة: قراءة فواتير الموردين، والمطابقة مع أمر الشراء والاستلام، وكشف التكرار، والاعتمادات، والاستثناءات، والمؤشرات، وأثر الفاتورة الإلكترونية.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>قيود التسوية الجردية في نهاية السنة: دليل عملي للاستعداد للمراجعة</title>
+      <link>https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</guid>
+      <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
+      <description>شرح قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري وصافي القيمة البيعية والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة PBC وخطوات Odoo.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>المحاسبة بالذكاء الاصطناعي على Odoo 20 خطوة بخطوة: خطة 90 يومًا ببوابات</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-20-ai-accounting-step-by-step/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-ai-accounting-step-by-step/</guid>
+      <pubDate>Sun, 04 Oct 2026 09:00:00 GMT</pubDate>
+      <description>خطة عملية لتطبيق المحاسبة بالذكاء الاصطناعي على Odoo 20 في ثلاث مراحل من 30 يومًا، ببوابات قابلة للقياس ومعتمِدين مسمّين ودليل محفوظ قبل أن يعدّ الوكلاء القيود.</description>
       <category>Odoo</category>
     </item>
     <item>
       <title>اعتمادات المشتريات في Odoo 20: أتمتة المصفوفة دون التفريط في الرقابة</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-20-purchase-approvals-automation/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-purchase-approvals-automation/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
+      <pubDate>Sat, 03 Oct 2026 09:00:00 GMT</pubDate>
       <description>كيف تؤتمت اعتمادات المشتريات في Odoo 20 بمصفوفة اعتماد وحد لاعتماد أمر الشراء وتطبيق الموافقات وقواعد الأتمتة، مع قصر وكلاء الذكاء الاصطناعي على إعداد المسودات.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>المحاسبة بالذكاء الاصطناعي على Odoo 20 خطوة بخطوة: خطة 90 يومًا ببوابات</title>
-      <link>https://www.seg-audit.com/ar/blog/odoo-20-ai-accounting-step-by-step/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-ai-accounting-step-by-step/</guid>
-      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
-      <description>خطة عملية لتطبيق المحاسبة بالذكاء الاصطناعي على Odoo 20 في ثلاث مراحل من 30 يومًا، ببوابات قابلة للقياس ومعتمِدين مسمّين ودليل محفوظ قبل أن يعدّ الوكلاء القيود.</description>
+      <title>ربط الذكاء الاصطناعي بـOdoo للمراجعة المستمرة: الوصول والدليل والاعتماد</title>
+      <link>https://www.seg-audit.com/ar/blog/connect-ai-to-odoo-continuous-audit/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/connect-ai-to-odoo-continuous-audit/</guid>
+      <pubDate>Fri, 02 Oct 2026 09:00:00 GMT</pubDate>
+      <description>كيف تربط الذكاء الاصطناعي بـ Odoo للمراجعة المستمرة: وصول عبر API أو MCP، ومستخدم للقراءة فقط، وموضع البيانات، ودليل يرجع إلى السجلات، ومعتمِد مسمّى.</description>
       <category>Odoo</category>
     </item>
     <item>
-      <title>مميزات Odoo 20 لفرق المالية والمحاسبة: ما الذي تغيّر، وما الذي يمكن تأجيله، وما الذي يجب اختباره</title>
-      <link>https://www.seg-audit.com/ar/blog/odoo-20-whats-new-for-finance-teams/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-whats-new-for-finance-teams/</guid>
-      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
-      <description>مميزات Odoo 20 لفرق المالية: قيود البنك، وسداد فواتير الموردين، وتحذيرات التكرار، وتقييم المخزون، ورصيد الذكاء الاصطناعي، وتغييرات ETA وZATCA، وما يجب اختباره أولًا.</description>
+      <title>ميزات الذكاء الاصطناعي في Odoo 20 للمحاسبة: خريطة ميزة بميزة</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-20-ai-features-accounting/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-ai-features-accounting/</guid>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+      <description>خريطة لميزات الذكاء الاصطناعي في Odoo 20 للمحاسبة: ماذا تفعل كل ميزة، وأيها يستهلك رصيد IAP، وما الضوابط التي تتغير حين يبدأ الذكاء الاصطناعي بإعداد القيود.</description>
       <category>Odoo</category>
+    </item>
+    <item>
+      <title>مسار التدقيق في الذكاء الاصطناعي: قاعدة الدليل أو الصمت</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-audit-trail-zero-hallucination/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-audit-trail-zero-hallucination/</guid>
+      <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
+      <description>كيف تبني مسار تدقيق للذكاء الاصطناعي يعتمد عليه المراجع: ربط كل مخرج بمعرّفات السجلات، وقاعدة الدليل أو الصمت، واختبار إعادة أداء لكل ملاحظة.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي والفصل بين المهام: الوكيل مستخدم داخل الضوابط الرقابية</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-segregation-of-duties-internal-controls/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-segregation-of-duties-internal-controls/</guid>
+      <pubDate>Tue, 29 Sep 2026 09:00:00 GMT</pubDate>
+      <description>كيف يغيّر الذكاء الاصطناعي الفصل بين المهام والضوابط الرقابية: عامل كل وكيل كمستخدم، وارسم تعارضاته، واختبر الفصل على كل المعاملات لا على عينة منها.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية: ماذا تؤتمت؟</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-month-end-close-financial-reporting/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-month-end-close-financial-reporting/</guid>
+      <pubDate>Mon, 28 Sep 2026 09:00:00 GMT</pubDate>
+      <description>كيف تستخدم الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية: ما المهام التي تؤتمتها، وما الذي يبقى للمراجعة، وقواعد الاعتماد التي تحمي الأرقام.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>كشف الاحتيال المالي بالذكاء الاصطناعي: المؤشرات والنماذج والحدود</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-financial-fraud-detection/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-financial-fraud-detection/</guid>
+      <pubDate>Sun, 27 Sep 2026 09:00:00 GMT</pubDate>
+      <description>كيف يعمل كشف الاحتيال المالي بالذكاء الاصطناعي في المحاسبة: المؤشرات التي تفحصها النماذج، والضوابط التي تقف خلفها، ولماذا التنبيه بداية فحص لا دليل إدانة.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>أتمتة قيود اليومية والتسوية البنكية بالذكاء الاصطناعي دون فقدان الرقابة</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-journal-entries-bank-reconciliation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-journal-entries-bank-reconciliation/</guid>
+      <pubDate>Sat, 26 Sep 2026 09:00:00 GMT</pubDate>
+      <description>كيف يؤتمت الذكاء الاصطناعي قيود اليومية والتسوية البنكية: منطق المطابقة، وتغييرات Odoo 20، وما يصلح للأتمتة، والضوابط التي تحفظ مسار التدقيق.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي في المحاسبة: دليل عملي لفرق المالية في 2026</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-in-accounting-guide-2026/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-in-accounting-guide-2026/</guid>
+      <pubDate>Fri, 25 Sep 2026 09:00:00 GMT</pubDate>
+      <description>الذكاء الاصطناعي في المحاسبة 2026: دوره في القيود والتسوية البنكية والإقفال والمراجعة، والضوابط الرقابية اللازمة، ومن أين يبدأ الفريق المالي.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
       <title>وكلاء الذكاء الاصطناعي في Odoo 20 للمالية: مفيدون، بتكلفة، ويحتاجون إلى معتمِد</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-20-ai-agents-finance-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-ai-agents-finance-controls/</guid>
-      <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
       <description>شرح وكلاء الذكاء الاصطناعي في Odoo 20 للإدارة المالية: المهارات والمصادر والمحفزات ورصيد IAP واتصال MCP، مع إطار رقابي: الوكيل يعدّ المسودة وشخص مسمّى يعتمد.</description>
       <category>MFT Intelligence</category>
     </item>
@@ -491,31 +459,15 @@
       <title>التسوية البنكية وسداد فواتير الموردين في Odoo 20: القواعد الجديدة والضوابط التي تحتاجها</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-20-bank-reconciliation-and-bill-payments/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-bank-reconciliation-and-bill-payments/</guid>
-      <pubDate>Sun, 04 Oct 2026 09:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Sep 2026 09:00:00 GMT</pubDate>
       <description>شرح التسوية البنكية في Odoo 20: قيود تنشأ من معاملات البنك، وتقرير الملخص، وقواعد المطابقة، وسداد الفواتير عبر PISP، وتحذيرات التكرار، والضوابط المطلوبة لكل منها.</description>
-      <category>Odoo</category>
-    </item>
-    <item>
-      <title>قائمة الإقفال الشهري في Odoo يستطيع المراجع أن يوقّعها</title>
-      <link>https://www.seg-audit.com/ar/blog/month-end-close-checklist-odoo/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/month-end-close-checklist-odoo/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:00:00 GMT</pubDate>
-      <description>قائمة عملية لإقفال الشهر في نظام أودو: الفصل الزمني، والبنوك، والعملاء والموردين، والمستحقات، والمخزون، والأصول، والضريبة، والمراجعة وتواريخ القفل، والفرق بين الإقفال الشهري والسنوي.</description>
-      <category>Odoo</category>
-    </item>
-    <item>
-      <title>هل ترقّي إلى Odoo 20؟ خطة للشركات على الإصدارات 17 و18 و19</title>
-      <link>https://www.seg-audit.com/ar/blog/odoo-20-upgrade-plan-17-18-19/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-upgrade-plan-17-18-19/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:00:00 GMT</pubDate>
-      <description>متى تكون الترقية إلى Odoo 20 من الإصدار 17 أو 18 أو 19: مواعيد الدعم، وما الذي يتغير، وقائمة ترقية تبدأ بالمالية: مطابقة الأرصدة واختبار الفوترة الإلكترونية وإقفال موازٍ.</description>
       <category>Odoo</category>
     </item>
     <item>
       <title>تغييرات تقييم المخزون في Odoo 20: ماذا تعني لتكلفة البضاعة المباعة وهامش الربح</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-20-inventory-valuation-changes/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-20-inventory-valuation-changes/</guid>
-      <pubDate>Fri, 02 Oct 2026 09:00:00 GMT</pubDate>
+      <pubDate>Tue, 22 Sep 2026 09:00:00 GMT</pubDate>
       <description>تغييرات تقييم المخزون في Odoo 20 وأثرها على تكلفة البضاعة المباعة والهامش: قيود استحقاق الإقفال، والتكلفة بأثر رجعي، والتكاليف الإضافية، وأعمار المخزون، والضوابط.</description>
       <category>Odoo</category>
     </item>
@@ -523,31 +475,15 @@
       <title>الوارد أولًا صادر أولًا أم المتوسط المرجح في Odoo: اختيار طريقة تقييم المخزون</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-inventory-valuation-fifo-avco/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-inventory-valuation-fifo-avco/</guid>
-      <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
+      <pubDate>Mon, 21 Sep 2026 09:00:00 GMT</pubDate>
       <description>الفرق بين طريقة الوارد أولًا صادر أولًا والمتوسط المرجح في أودو: أثر كل منهما على تكلفة المبيعات والهامش وفق معيار المخزون، والتقييم الآلي، وتكاليف الشحن، ومخاطر تغيير الطريقة.</description>
       <category>Odoo</category>
-    </item>
-    <item>
-      <title>كيف تبني توقعات تدفق نقدي لمدة 13 أسبوعًا من دفاترك</title>
-      <link>https://www.seg-audit.com/ar/blog/thirteen-week-cash-flow-forecast/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/thirteen-week-cash-flow-forecast/</guid>
-      <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
-      <description>كيف تبني توقعات التدفق النقدي لمدة 13 أسبوعًا من الدفاتر: الطريقة المباشرة، ونموذج بندًا بندًا، وتحصيلات واقعية، ومواعيد الضرائب، والتحديث الأسبوعي، ومراجعة الانحرافات.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>مدير مالي افتراضي أم مدير مالي متفرغ: كيف تعرف أيهما تحتاج</title>
-      <link>https://www.seg-audit.com/ar/blog/virtual-cfo-vs-full-time-cfo/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/virtual-cfo-vs-full-time-cfo/</guid>
-      <pubDate>Mon, 28 Sep 2026 09:00:00 GMT</pubDate>
-      <description>المدير المالي الافتراضي أم المدير المالي المتفرغ: دور كل منهما، ومقارنة مباشرة، وقاعدة قرار، وما يجب أن يتضمنه خطاب التكليف، وأول 90 يومًا، والمؤشرات المقلقة.</description>
-      <category>المراجعة الداخلية</category>
     </item>
     <item>
       <title>مراحل تنفيذ نظام Odoo المحاسبي، والأخطاء الأعلى تكلفة</title>
       <link>https://www.seg-audit.com/ar/blog/odoo-accounting-implementation-steps/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-accounting-implementation-steps/</guid>
-      <pubDate>Sun, 27 Sep 2026 09:00:00 GMT</pubDate>
+      <pubDate>Sun, 20 Sep 2026 09:00:00 GMT</pubDate>
       <description>مراحل تنفيذ نظام أودو المحاسبي التي تصمد أمام المراجعة: تحديد النطاق، ودليل الحسابات، والضرائب، والصلاحيات، والأرصدة الافتتاحية، والتشغيل المتوازي، والإطلاق.</description>
       <category>Odoo</category>
     </item>
@@ -555,23 +491,15 @@
       <title>التسوية البنكية ضابط رقابي، لا عبء روتيني: كيف تُعدّها بشكل صحيح</title>
       <link>https://www.seg-audit.com/ar/blog/bank-reconciliation-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/bank-reconciliation-controls/</guid>
-      <pubDate>Sat, 26 Sep 2026 09:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Sep 2026 09:00:00 GMT</pubDate>
       <description>التسوية البنكية كضابط رقابي: خطوات إعداد مذكرة التسوية، وكم مرة تُعدّ، وبنود التسوية، والفروق غير المفسرة، ونماذج التسوية في Odoo، ومن يراجعها.</description>
       <category>Odoo</category>
-    </item>
-    <item>
-      <title>الفرق بين الزكاة وضريبة الدخل في السعودية: من يدفع ماذا، وما الذي يجب أن تُظهره الدفاتر</title>
-      <link>https://www.seg-audit.com/ar/blog/zakat-vs-corporate-income-tax-saudi/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/zakat-vs-corporate-income-tax-saudi/</guid>
-      <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
-      <description>الفرق بين الزكاة وضريبة الدخل في السعودية: من يخضع لكل منهما، وكيف يُحسب الوعاء الزكوي والربح الخاضع، وموعد الإقرار، وما يجب أن تدعمه الدفاتر طوال السنة.</description>
-      <category>الامتثال</category>
     </item>
     <item>
       <title>المطابقة الثلاثية: ضابط المشتريات الذي يمنعك من الدفع مقابل ما لم يصل</title>
       <link>https://www.seg-audit.com/ar/blog/three-way-match-purchase-controls/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/three-way-match-purchase-controls/</guid>
-      <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
+      <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
       <description>ما المطابقة الثلاثية بين أمر الشراء وإذن الاستلام وفاتورة المورد، وكيف تحدد حدود التسامح، وكيف تعمل سياسة الفوترة والمطابقة الثلاثية في Odoo، وكيف تختبرها.</description>
       <category>المراجعة الداخلية</category>
     </item>
@@ -579,64 +507,8 @@
       <title>الفصل بين المهام في Odoo: من لا ينبغي أن يحمل المفتاحين معًا</title>
       <link>https://www.seg-audit.com/ar/blog/segregation-of-duties-odoo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/segregation-of-duties-odoo/</guid>
-      <pubDate>Tue, 22 Sep 2026 09:00:00 GMT</pubDate>
+      <pubDate>Thu, 17 Sep 2026 09:00:00 GMT</pubDate>
       <description>الفصل بين المهام في Odoo: المهام المتعارضة، ومصفوفة الصلاحيات، ومجموعات المستخدمين والاعتمادات وتواريخ القفل، والضوابط التعويضية للفرق الصغيرة، وطريقة الاختبار.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>منظومة الإيصال الإلكتروني في مصر: ما المطلوب من تجار التجزئة وما الذي تحتاجه نقاط البيع في Odoo</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-e-receipt-b2c/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-e-receipt-b2c/</guid>
-      <pubDate>Mon, 21 Sep 2026 09:00:00 GMT</pubDate>
-      <description>ما المطلوب في منظومة الإيصال الإلكتروني المصرية ممن يبيع للمستهلك النهائي، والفرق بينها وبين الفاتورة الإلكترونية، وإعداد نقاط البيع في أودو، والمطابقة اليومية وخطوات التشغيل.</description>
-      <category>الامتثال</category>
-    </item>
-    <item>
-      <title>ما هي المراجعة الداخلية؟ التعريف والمعايير وكيف تسير مهمة المراجعة</title>
-      <link>https://www.seg-audit.com/ar/blog/what-is-internal-audit/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/what-is-internal-audit/</guid>
-      <pubDate>Sun, 20 Sep 2026 09:00:00 GMT</pubDate>
-      <description>ما هي المراجعة الداخلية؟ تعريف معهد المراجعين الداخليين IIA، والمعايير العالمية للمراجعة الداخلية 2024، ونموذج الخطوط الثلاثة، وخطوات مهمة المراجعة، ومكونات الملاحظة.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>إقرار ضريبة القيمة المضافة الشهري في مصر من Odoo: طريقة عملية بلا جداول بيانات</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-vat-return-odoo/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-vat-return-odoo/</guid>
-      <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
-      <description>كيف تعد إقرار ضريبة القيمة المضافة الشهري في مصر من نظام أودو: الموعد القانوني، وربط الضرائب بشبكات التقرير، والمطابقة مع دفتر الأستاذ والفواتير الإلكترونية، وأشهر الأخطاء.</description>
-      <category>الامتثال</category>
-    </item>
-    <item>
-      <title>الأهمية النسبية في المراجعة وفق ISA 320: منهج لا رقم مدوّر</title>
-      <link>https://www.seg-audit.com/ar/blog/materiality-isa-320-threshold/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/materiality-isa-320-threshold/</guid>
-      <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>كيفية حساب الأهمية النسبية في المراجعة وفق ISA 320: اختيار المقياس والنسبة، والأهمية النسبية للأداء، وحد الأخطاء التافهة، وكيف تطبّقها المراجعة الداخلية عمليًا.</description>
-      <category>المراجعة الداخلية</category>
-    </item>
-    <item>
-      <title>المرحلة الثانية من الفوترة الإلكترونية في Odoo: قائمة التحقق قبل الربط مع ZATCA</title>
-      <link>https://www.seg-audit.com/ar/blog/zatca-phase-two-odoo-checklist/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/zatca-phase-two-odoo-checklist/</guid>
-      <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>المرحلة الثانية من الفوترة الإلكترونية (مرحلة الربط والتكامل) في Odoo: من يلزمه الربط، والفرق بين الاعتماد والإبلاغ، وتهيئة اليوميات، وفحوص ما قبل التشغيل وأسباب الرفض.</description>
-      <category>الامتثال</category>
-    </item>
-    <item>
-      <title>رفض الفاتورة الإلكترونية في Odoo: سبعة أخطاء إعداد وكيف تصلحها</title>
-      <link>https://www.seg-audit.com/ar/blog/egypt-eta-einvoicing-odoo-mistakes/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-eta-einvoicing-odoo-mistakes/</guid>
-      <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>لماذا ترفض مصلحة الضرائب المصرية الفاتورة الإلكترونية الصادرة من Odoo: سبعة أخطاء في البيانات الأساسية، وقواعد إشعار الدائن، وخطوات الإعداد، والمطابقة الشهرية.</description>
-      <category>الامتثال</category>
-    </item>
-    <item>
-      <title>المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية</title>
-      <link>https://www.seg-audit.com/ar/blog/continuous-audit-eleven-months/</link>
-      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/continuous-audit-eleven-months/</guid>
-      <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
-      <description>ما المراجعة المستمرة، وما الذي تكشفه ولا تراه المراجعة السنوية (مدفوعات مكررة، فصل زمني، اعتمادات خارج الصلاحيات)، وكيف تبدأها، وكيف تتكامل مع المراجع الخارجي.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
@@ -646,6 +518,438 @@
       <pubDate>Wed, 16 Sep 2026 09:00:00 GMT</pubDate>
       <description>الرقابة على الذكاء الاصطناعي في المحاسبة: لماذا يُعدّ الوكلاء مسودات القيود فقط، وكيف يعمل الاعتماد المتدرج حسب الأهمية النسبية، وما تسأله لأي أداة تقرأ دفاترك.</description>
       <category>MFT Intelligence</category>
+    </item>
+    <item>
+      <title>الإقرار الضريبي للشركات عن 2026: من ميزان المراجعة إلى الإقرار المقدَّم قبل 30 أبريل 2027</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-corporate-tax-return-2026/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-corporate-tax-return-2026/</guid>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
+      <description>إقرار ضريبة الأشخاص الاعتبارية عن 2026 المستحق في 30 أبريل 2027: التقديم الإلكتروني، وسعر 22.5%، وتعديلات 2026، والمرفقات، والخطوات من ميزان المراجعة.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>مسك الحسابات الخارجي في مصر: ماذا يشمل، وكيف يُسعَّر، ومتى يكون أوفر من محاسب داخلي</title>
+      <link>https://www.seg-audit.com/ar/blog/outsourced-accounting-egypt/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/outsourced-accounting-egypt/</guid>
+      <pubDate>Wed, 02 Sep 2026 09:00:00 GMT</pubDate>
+      <description>مسك الحسابات الخارجي في مصر: نطاق العمل الشهري، والعوامل التي تحدد السعر، وكيف تقرأ عرض السعر، ومتى يكون أوفر من محاسب داخلي.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>التسويات الضريبية في مصر: من الربح المحاسبي إلى الوعاء الضريبي وما يراجعه الفاحص</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-book-tax-adjustments/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-book-tax-adjustments/</guid>
+      <pubDate>Sat, 08 Aug 2026 09:00:00 GMT</pubDate>
+      <description>التسويات الضريبية في مصر: الإهلاك الضريبي، والمخصصات، والغرامات، وحد التبرعات، والديون المعدومة، وحدود الفوائد، وشرط الفاتورة الإلكترونية، ومثال تسوية محسوب.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>النظام الضريبي المبسط وفق القانون 6 لسنة 2025: هل تنضم؟ وما الذي تظل ملزمًا به؟</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-simplified-tax-regime-law-6-2025/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-simplified-tax-regime-law-6-2025/</guid>
+      <pubDate>Fri, 07 Aug 2026 09:00:00 GMT</pubDate>
+      <description>النظام الضريبي المبسط وفق القانون 6 لسنة 2025: حد 20 مليون جنيه، ونسب من 0.4% إلى 1.5%، ونموذج 1/10، وشرط الفاتورة الإلكترونية، والتزام خمس سنوات، والدفاتر المطلوبة.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>المشاكل الضريبية للشركات في مصر وحلولها القانونية: أكثر عشر مشكلات شيوعًا</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</guid>
+      <pubDate>Thu, 06 Aug 2026 09:00:00 GMT</pubDate>
+      <description>المشاكل الضريبية للشركات في مصر وحلولها: الربط التقديري، ورفض خصم ضريبة المدخلات بلا فاتورة إلكترونية، والخصم والإضافة، والمرتبات، والغرامات، والدمغة، وتسعير المعاملات، مع السند القانوني والعلاج والوقاية.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>من العينة إلى اختبار المجتمع الكامل بالذكاء الاصطناعي: دليل عملي للمراجعين</title>
+      <link>https://www.seg-audit.com/ar/blog/full-population-testing-ai-vs-sampling/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/full-population-testing-ai-vs-sampling/</guid>
+      <pubDate>Wed, 05 Aug 2026 09:00:00 GMT</pubDate>
+      <description>اختبار المجتمع الكامل بالذكاء الاصطناعي مقابل العينة وفق ISA 530: ما الذي يتغير، وما المخاطر الباقية، وإجراء عملي لاختبار كل فواتير المورّدين.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>المراجعة المستمرة بالذكاء الاصطناعي والمراجعة التقليدية: مقارنة جنبًا إلى جنب</title>
+      <link>https://www.seg-audit.com/ar/blog/continuous-auditing-ai-vs-traditional-audit/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/continuous-auditing-ai-vs-traditional-audit/</guid>
+      <pubDate>Tue, 04 Aug 2026 09:00:00 GMT</pubDate>
+      <description>مقارنة عملية بين المراجعة المستمرة بالذكاء الاصطناعي والمراجعة التقليدية: التوقيت والتغطية والأدلة والأدوار والمخاطر، وخطة بداية واقعية للإدارة المالية.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>الفحص الضريبي في مصر: كيف تستعد، وماذا تطابق، وكيف ترد على نتائج الفحص</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</guid>
+      <pubDate>Mon, 03 Aug 2026 09:00:00 GMT</pubDate>
+      <description>الاستعداد للفحص الضريبي في مصر: السنوات المفتوحة والتقادم، وإخطار الفحص، ومطابقة إقرارات القيمة المضافة بالفواتير الإلكترونية والدفاتر، والمرتبات بالتأمينات، ونماذج الخصم، والرد على نتائج الفحص، وقائمة مراجعة.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>منظومة الإيصال الإلكتروني في مصر: ما المطلوب من تجار التجزئة وما الذي تحتاجه نقاط البيع في Odoo</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-e-receipt-b2c/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-e-receipt-b2c/</guid>
+      <pubDate>Sun, 02 Aug 2026 09:00:00 GMT</pubDate>
+      <description>ما المطلوب في منظومة الإيصال الإلكتروني المصرية ممن يبيع للمستهلك النهائي، والفرق بينها وبين الفاتورة الإلكترونية، وإعداد نقاط البيع في أودو، والمطابقة اليومية وخطوات التشغيل.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>إقرار ضريبة القيمة المضافة الشهري في مصر من Odoo: طريقة عملية بلا جداول بيانات</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-vat-return-odoo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-vat-return-odoo/</guid>
+      <pubDate>Sat, 01 Aug 2026 09:00:00 GMT</pubDate>
+      <description>كيف تعد إقرار ضريبة القيمة المضافة الشهري في مصر من نظام أودو: الموعد القانوني، وربط الضرائب بشبكات التقرير، والمطابقة مع دفتر الأستاذ والفواتير الإلكترونية، وأشهر الأخطاء.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>رفض الفاتورة الإلكترونية في Odoo: سبعة أخطاء إعداد وكيف تصلحها</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-eta-einvoicing-odoo-mistakes/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-eta-einvoicing-odoo-mistakes/</guid>
+      <pubDate>Fri, 31 Jul 2026 09:00:00 GMT</pubDate>
+      <description>لماذا ترفض مصلحة الضرائب المصرية الفاتورة الإلكترونية الصادرة من Odoo: سبعة أخطاء في البيانات الأساسية، وقواعد إشعار الدائن، وخطوات الإعداد، والمطابقة الشهرية.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>ربط أودو (Odoo) بالمرحلة الثانية من الفوترة الإلكترونية: على ماذا تدفع وكيف تختار الشريك</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-zatca-phase-2-integration-cost/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-zatca-phase-2-integration-cost/</guid>
+      <pubDate>Sun, 26 Jul 2026 09:00:00 GMT</pubDate>
+      <description>ما الذي يحدد تكلفة ربط أودو بالمرحلة الثانية من الفوترة الإلكترونية: التهيئة والبيانات والفروع ونقاط البيع والاختبار والدعم، وكيف تختار الشريك.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>الموجة 25 من الفوترة الإلكترونية: هل منشأتك مشمولة؟ وخطة الربط قبل 1 فبراير 2027</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zatca-wave-25-e-invoicing/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-wave-25-e-invoicing/</guid>
+      <pubDate>Sat, 25 Jul 2026 09:00:00 GMT</pubDate>
+      <description>الموجة 25 من الفوترة الإلكترونية: من المشمول (أكثر من 187,500 ريال في أي سنة من 2022 إلى 2025)، وموعد 1 فبراير 2027، وخطة ربط، وخطوات Odoo.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>الأنظمة الجديدة للشركات في السعودية 2025 و2026: ما الذي تغير؟</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</guid>
+      <pubDate>Sun, 05 Jul 2026 09:00:00 GMT</pubDate>
+      <description>الأنظمة الجديدة للشركات في السعودية 2025 و2026: لائحة الزكاة، وتعديلات القيمة المضافة، والتصرفات العقارية، وموجات الفوترة، ونظام الاستثمار، والسجل التجاري، ومبادرة الغرامات.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>مستندات التسعير التحويلي في مصر: الملف المحلي والملف الرئيسي وتقرير كل دولة على حدة</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-transfer-pricing-documentation/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-transfer-pricing-documentation/</guid>
+      <pubDate>Sat, 04 Jul 2026 09:00:00 GMT</pubDate>
+      <description>مستندات التسعير التحويلي في مصر: الملف المحلي والرئيسي وتقرير كل دولة، وحد 30 مليون جنيه، والمواعيد، والغرامات، والبيانات التي تعدها الإدارة المالية.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>غرامات هيئة الزكاة والضريبة والجمارك وكيف تستعد للفحص الضريبي</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</guid>
+      <pubDate>Fri, 03 Jul 2026 09:00:00 GMT</pubDate>
+      <description>غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص والزيارة الميدانية، والسجلات والمطابقات، والتصحيح الطوعي، وقائمة جاهزية.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>الاعتراض على الربط الزكوي والضريبي والاستئناف أمام اللجان: الدليل الكامل</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</guid>
+      <pubDate>Thu, 02 Jul 2026 09:00:00 GMT</pubDate>
+      <description>كيف تعترض على الربط الزكوي أو الضريبي: مهلة 60 يومًا للاعتراض، وبتّ الهيئة خلال 90 يومًا، والتسوية، ودوائر الفصل، ولجنة الاستئناف، والمواعيد والمستندات المطلوبة.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>مشاكل الزكاة والضرائب في السعودية وحلولها النظامية للشركات</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</guid>
+      <pubDate>Wed, 01 Jul 2026 09:00:00 GMT</pubDate>
+      <description>مشاكل الزكاة والضرائب الشائعة للشركات في السعودية: الوعاء الزكوي، والملكية المختلطة، وضريبة المدخلات، وفاتورة، وضريبة الاستقطاع، والتصرفات العقارية، وأسعار التحويل، وحلولها النظامية.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>ضريبة الاستقطاع في السعودية: النسب والإقرار الشهري واتفاقيات تجنب الازدواج الضريبي</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-withholding-tax-guide/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-withholding-tax-guide/</guid>
+      <pubDate>Thu, 11 Jun 2026 09:00:00 GMT</pubDate>
+      <description>ضريبة الاستقطاع في السعودية: من يستقطع، وجدول النسب (5% و15% و20%)، والإقرار الشهري قبل يوم 10، والغرامات، والاتفاقيات، ودليل الهيئة الصادر في مايو 2026.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية</title>
+      <link>https://www.seg-audit.com/ar/blog/continuous-audit-eleven-months/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/continuous-audit-eleven-months/</guid>
+      <pubDate>Wed, 20 May 2026 09:00:00 GMT</pubDate>
+      <description>ما المراجعة المستمرة، وما الذي تكشفه ولا تراه المراجعة السنوية (مدفوعات مكررة، فصل زمني، اعتمادات خارج الصلاحيات)، وكيف تبدأها، وكيف تتكامل مع المراجع الخارجي.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>إيداع القوائم المالية على منصة قوائم: المواعيد والغرامات ومتى تُعفى من مراجع الحسابات</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-qawaem-financial-statements-filing/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-qawaem-financial-statements-filing/</guid>
+      <pubDate>Sat, 02 May 2026 09:00:00 GMT</pubDate>
+      <description>منصة قوائم في السعودية: مهلة الستة أشهر (30 يونيو 2027 لسنة 2026)، وغرامات القرار الوزاري 236، وإعفاء الشركات الصغيرة من تعيين مراجع الحسابات.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>الفرق بين الزكاة وضريبة الدخل في السعودية: من يدفع ماذا، وما الذي يجب أن تُظهره الدفاتر</title>
+      <link>https://www.seg-audit.com/ar/blog/zakat-vs-corporate-income-tax-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/zakat-vs-corporate-income-tax-saudi/</guid>
+      <pubDate>Fri, 01 May 2026 09:00:00 GMT</pubDate>
+      <description>الفرق بين الزكاة وضريبة الدخل في السعودية: من يخضع لكل منهما، وكيف يُحسب الوعاء الزكوي والربح الخاضع، وموعد الإقرار، وما يجب أن تدعمه الدفاتر طوال السنة.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>ما هي المراجعة الداخلية؟ التعريف والمعايير وكيف تسير مهمة المراجعة</title>
+      <link>https://www.seg-audit.com/ar/blog/what-is-internal-audit/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/what-is-internal-audit/</guid>
+      <pubDate>Sat, 25 Apr 2026 09:00:00 GMT</pubDate>
+      <description>ما هي المراجعة الداخلية؟ تعريف معهد المراجعين الداخليين IIA، والمعايير العالمية للمراجعة الداخلية 2024، ونموذج الخطوط الثلاثة، وخطوات مهمة المراجعة، ومكونات الملاحظة.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>قيود ضريبة القيمة المضافة في مصر والسعودية: أمثلة محلولة</title>
+      <link>https://www.seg-audit.com/ar/blog/vat-journal-entries-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/vat-journal-entries-egypt-saudi/</guid>
+      <pubDate>Tue, 21 Apr 2026 09:00:00 GMT</pubDate>
+      <description>قيود ضريبة القيمة المضافة بأمثلة لمصر (14%) والسعودية (15%): المبيعات والمشتريات والواردات والإشعارات الدائنة والتسوية والضريبة غير القابلة للخصم.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>أودو (Odoo) Community أم Enterprise في مصر: الربط مع منظومة الفاتورة الإلكترونية والدعم والتكلفة على المدى الطويل</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-community-vs-enterprise-egypt/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-community-vs-enterprise-egypt/</guid>
+      <pubDate>Fri, 17 Apr 2026 09:00:00 GMT</pubDate>
+      <description>أودو Community أم Enterprise للشركات المصرية: ربط الفاتورة الإلكترونية، والتوقيع بالتوكن، والإيصال الإلكتروني، والتطبيقات، والدعم، والترقيات، والتكلفة.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>رفضت الهيئة فاتورتك من أودو (Odoo)؟ أسباب الرفض والتحذيرات الشائعة وطريقة معالجتها</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/</guid>
+      <pubDate>Tue, 14 Apr 2026 09:00:00 GMT</pubDate>
+      <description>لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>الخصم والتحصيل تحت حساب الضريبة في مصر: نموذج 41 كل ربع سنة دون رفض غلق الفترة</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-withholding-tax-form-41/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-withholding-tax-form-41/</guid>
+      <pubDate>Fri, 10 Apr 2026 09:00:00 GMT</pubDate>
+      <description>الخصم والتحصيل تحت حساب الضريبة في مصر: نسب نموذج 41 حسب نوع التعامل، والمواعيد الربع سنوية، وأسباب تعثر غلق الفترة على بوابة المصلحة، والإعداد على Odoo.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>دليل الحسابات في أودو (Odoo) للشركات المصرية والسعودية: الهيكل وقواعد الترقيم</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-chart-of-accounts-egypt-saudi/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-chart-of-accounts-egypt-saudi/</guid>
+      <pubDate>Tue, 07 Apr 2026 09:00:00 GMT</pubDate>
+      <description>كيف تبني دليل الحسابات (شجرة الحسابات) في أودو لشركة مصرية أو سعودية: الأكواد، وأنواع الحسابات، والمجموعات، والخطط التحليلية، وحسابات الضرائب، ونموذج هيكل.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>المراقبة المستمرة للضوابط والمراجعة المستمرة على Odoo: من يملك ماذا</title>
+      <link>https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/</guid>
+      <pubDate>Fri, 03 Apr 2026 09:00:00 GMT</pubDate>
+      <description>المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>ما الذي يحدد أتعاب المراجعة الخارجية، وكيف تخفضها الجاهزية للمراجعة</title>
+      <link>https://www.seg-audit.com/ar/blog/external-audit-fees-readiness/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/external-audit-fees-readiness/</guid>
+      <pubDate>Tue, 31 Mar 2026 09:00:00 GMT</pubDate>
+      <description>محددات أتعاب المراجعة الخارجية: المخاطر والتعقيد والضوابط والتسويات والتوقيت، وكيف تقرأ عرض الأتعاب، وخطوات الجاهزية التي تقلل ساعات المراجعة.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>قبل أن تطلب تمويلًا بنكيًا أو ضمان كفالة: ما الذي يقرؤه المموّل في قوائمك المالية</title>
+      <link>https://www.seg-audit.com/ar/blog/financing-readiness-bank-kafalah/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/financing-readiness-bank-kafalah/</guid>
+      <pubDate>Fri, 27 Mar 2026 09:00:00 GMT</pubDate>
+      <description>الاستعداد للتمويل البنكي في مصر أو تمويل كفالة في السعودية: ما يقرؤه المموّل في قوائمك، وكيف يعمل برنامج كفالة، وقائمة جاهزية للتمويل.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>حوكمة الشركات العائلية في مصر: دستور العائلة، والفصل بين الملكية والإدارة، والضوابط المالية التي تحمي الشركاء</title>
+      <link>https://www.seg-audit.com/ar/blog/family-business-governance-egypt/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/family-business-governance-egypt/</guid>
+      <pubDate>Tue, 24 Mar 2026 09:00:00 GMT</pubDate>
+      <description>حوكمة الشركات العائلية في مصر: محتوى دستور العائلة، والفصل بين الملكية والإدارة، والضوابط المالية التي تحمي حقوق الشركاء، وخطوات البدء.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>علامات أن حسابات شركتك غير موثوقة: دليل المالك لما يفحصه وما يصلحه</title>
+      <link>https://www.seg-audit.com/ar/blog/signs-company-accounts-unreliable/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/signs-company-accounts-unreliable/</guid>
+      <pubDate>Fri, 20 Mar 2026 09:00:00 GMT</pubDate>
+      <description>علامات تدل على أن حسابات الشركة غير موثوقة، ولماذا لا تعني الاحتيال غالبًا، وفحوص يجريها المالك بنفسه، والضوابط التي تصلحها.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>المراجعة الداخلية (التدقيق الداخلي): داخلية أم خارجية أم مشتركة؟ نموذج للقرار في مصر والسعودية</title>
+      <link>https://www.seg-audit.com/ar/blog/internal-audit-in-house-outsourced-cosourced/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/internal-audit-in-house-outsourced-cosourced/</guid>
+      <pubDate>Mon, 16 Mar 2026 09:00:00 GMT</pubDate>
+      <description>المراجعة الداخلية داخلية أم خارجية أم مشتركة: نموذج قرار للشركات في مصر والسعودية، مع عوامل التكلفة والمتطلبات التنظيمية وخطة الانتقال.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>حساب الوعاء الزكوي في السعودية: الحد الأدنى والحد الأعلى بمثال محلول</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-zakat-base-calculation-example/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zakat-base-calculation-example/</guid>
+      <pubDate>Fri, 13 Mar 2026 09:00:00 GMT</pubDate>
+      <description>كيف يُحسب الوعاء الزكوي وفق اللائحة التنفيذية لجباية الزكاة 1445هـ: الإضافات والحسميات وصافي الربح المعدل والحدان الأدنى والأعلى والنسبة ومثال محلول.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>أودو (Odoo) أم قيود أم دفترة أم وافق أم Zoho Books: متى تتجاوز شركتك برامج المحاسبة السحابية؟</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-vs-qoyod-daftra-wafeq-zoho/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-vs-qoyod-daftra-wafeq-zoho/</guid>
+      <pubDate>Mon, 09 Mar 2026 09:00:00 GMT</pubDate>
+      <description>أودو أم قيود أم دفترة أم وافق أم Zoho Books: ما ينشره كل مورد عن نفسه، والعلامات التي تدل على أن الشركة تجاوزت برامج المحاسبة السحابية.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>اختبار القيود اليومية: المعايير وقائمة الفحص واختبار المجتمع كاملًا من Odoo</title>
+      <link>https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/journal-entry-testing-checklist/</guid>
+      <pubDate>Fri, 06 Mar 2026 09:00:00 GMT</pubDate>
+      <description>قائمة فحص اختبار القيود اليومية: معايير الاختيار وفق ISA 240، وكيف تستخرج المجتمع كاملًا من Odoo وتطابقه، وكيف تعالج الاستثناءات.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>معيار المراجعة ISA 240 المعدل: ما الذي يتغير للشركات ولجان المراجعة في مواجهة الغش</title>
+      <link>https://www.seg-audit.com/ar/blog/isa-240-revised-fraud-standard/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/isa-240-revised-fraud-standard/</guid>
+      <pubDate>Mon, 02 Mar 2026 09:00:00 GMT</pubDate>
+      <description>معيار ISA 240 المعدل للغش: تاريخ السريان، وما يتغير في المراجعة، وما سيسأل عنه المراجع الإدارة ولجنة المراجعة، وكيف تجهز أدلتك.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>ضريبة المرتبات في مصر 2026: الشرائح والإعفاء ومنظومة توحيد المرتبات والتسوية السنوية</title>
+      <link>https://www.seg-audit.com/ar/blog/egypt-payroll-tax-2026/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-payroll-tax-2026/</guid>
+      <pubDate>Fri, 27 Feb 2026 09:00:00 GMT</pubDate>
+      <description>ضريبة المرتبات في مصر 2026: شرائح من 0% إلى 27.5%، وإعفاء شخصي 20 ألف جنيه، وسقوط الشرائح، ومنظومة توحيد المرتبات، والتوريد الشهري، والتسوية السنوية في يناير.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>أسعار التحويل للمكلفين بالزكاة من 2027: نموذج الإفصاح والملف الرئيسي والملف المحلي</title>
+      <link>https://www.seg-audit.com/ar/blog/saudi-transfer-pricing-zakat-payers-2027/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-transfer-pricing-zakat-payers-2027/</guid>
+      <pubDate>Mon, 23 Feb 2026 09:00:00 GMT</pubDate>
+      <description>أسعار التحويل للمكلفين بالزكاة من 2027: نموذج الإفصاح، والملف الرئيسي والمحلي فوق 48 مليون ريال، وحد 6 ملايين لمكلفي ضريبة الدخل، وخطوات الاستعداد.</description>
+      <category>الضرائب والتشريعات</category>
+    </item>
+    <item>
+      <title>كيف تختار شريك أودو (Odoo) في مصر: 12 سؤالًا قبل التوقيع</title>
+      <link>https://www.seg-audit.com/ar/blog/how-to-choose-odoo-partner-egypt/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/how-to-choose-odoo-partner-egypt/</guid>
+      <pubDate>Thu, 19 Feb 2026 09:00:00 GMT</pubDate>
+      <description>كيف تختار شريك تطبيق أودو في مصر: 12 سؤالًا عن الفريق والمراجع والفاتورة الإلكترونية والنطاق والبيانات والرقابة والاختبار والدعم والعقد.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>كم تكلفة أودو (Odoo) في مصر؟ التراخيص والتنفيذ والربط مع منظومة الفاتورة الإلكترونية</title>
+      <link>https://www.seg-audit.com/ar/blog/odoo-implementation-cost-egypt/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/odoo-implementation-cost-egypt/</guid>
+      <pubDate>Mon, 16 Feb 2026 09:00:00 GMT</pubDate>
+      <description>ما الذي يحدد تكلفة أودو في مصر: هيكل التراخيص، والاستضافة، والتنفيذ، والربط مع الفاتورة والإيصال الإلكتروني، وترحيل البيانات، والتدريب، والدعم.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>أوامر الذكاء الاصطناعي للمحاسبين والمراجعين: 18 أمرًا جاهزًا وقواعد استخدامها</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</guid>
+      <pubDate>Thu, 12 Feb 2026 09:00:00 GMT</pubDate>
+      <description>أوامر الذكاء الاصطناعي (البرومبت) للمحاسبين والمراجعين: بنية من خمسة أجزاء، و18 أمرًا جاهزًا للتسويات والانحرافات والسياسات وملاحظات المراجعة والبحث الضريبي، مع الضوابط.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: أطر الحوكمة وبرنامج المراجعة</title>
+      <link>https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</guid>
+      <pubDate>Mon, 09 Feb 2026 09:00:00 GMT</pubDate>
+      <description>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار IIA لمراجعة الذكاء الاصطناعي، وNIST AI RMF، وISO/IEC 42001، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>تقييم المخاطر وإعداد خطة المراجعة الداخلية السنوية بالذكاء الاصطناعي</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</guid>
+      <pubDate>Thu, 05 Feb 2026 09:00:00 GMT</pubDate>
+      <description>كيف تستخدم الذكاء الاصطناعي في تقييم المخاطر وإعداد خطة المراجعة الداخلية المبنية على المخاطر: مجتمع المراجعة، ومؤشرات الخطر من الدفاتر، وبرامج العمل، ومتطلبات معايير IIA، والضوابط.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: ضريبة القيمة المضافة والفاتورة الإلكترونية وضريبة الخصم</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</guid>
+      <pubDate>Mon, 02 Feb 2026 09:00:00 GMT</pubDate>
+      <description>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: مطابقة إقرار ضريبة القيمة المضافة مع الدفاتر، والتحقق من بيانات الفاتورة الإلكترونية في مصر والسعودية، وفحوص ضريبة الخصم، ومسار التدقيق.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>الذكاء الاصطناعي في الذمم المدينة والتحصيل: بمن تتصل أولًا ولماذا</title>
+      <link>https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</guid>
+      <pubDate>Thu, 29 Jan 2026 09:00:00 GMT</pubDate>
+      <description>الذكاء الاصطناعي في الذمم المدينة وتحصيل المديونيات: توقع السداد، وترتيب قائمة التحصيل، وتقييم خطر العملاء، ومطابقة التحصيلات، وخطابات المطالبة، والربط بالمعيار IFRS 9.</description>
+      <category>الذكاء الاصطناعي في المحاسبة</category>
+    </item>
+    <item>
+      <title>الفرق بين المراجعة الداخلية والمراجعة الخارجية: مقارنة شاملة</title>
+      <link>https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</guid>
+      <pubDate>Sun, 25 Jan 2026 09:00:00 GMT</pubDate>
+      <description>الفرق بين المراجعة الداخلية والمراجعة الخارجية: الهدف والتبعية والتعيين والاستقلال والمعايير والنطاق والمخرجات والمؤهلات، وكيف تعمل المراجعتان معًا وأيهما تحتاجه شركتك أولًا.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>أهمية المراجعة الداخلية: ماذا تضيف فعلًا للمالك ومجلس الإدارة؟</title>
+      <link>https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</guid>
+      <pubDate>Thu, 22 Jan 2026 09:00:00 GMT</pubDate>
+      <description>أهمية المراجعة الداخلية للمالك ومجلس الإدارة: حماية النقدية والأصول، واكتشاف ضعف الرقابة مبكرًا، وأرقام موثوقة للبنوك، ومتطلبات الحوكمة، والاستعداد للنمو والاستثمار.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>قائمة الإقفال الشهري في Odoo يستطيع المراجع أن يوقّعها</title>
+      <link>https://www.seg-audit.com/ar/blog/month-end-close-checklist-odoo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/month-end-close-checklist-odoo/</guid>
+      <pubDate>Sun, 18 Jan 2026 09:00:00 GMT</pubDate>
+      <description>قائمة عملية لإقفال الشهر في نظام أودو: الفصل الزمني، والبنوك، والعملاء والموردين، والمستحقات، والمخزون، والأصول، والضريبة، والمراجعة وتواريخ القفل، والفرق بين الإقفال الشهري والسنوي.</description>
+      <category>Odoo</category>
+    </item>
+    <item>
+      <title>كيف تبني توقعات تدفق نقدي لمدة 13 أسبوعًا من دفاترك</title>
+      <link>https://www.seg-audit.com/ar/blog/thirteen-week-cash-flow-forecast/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/thirteen-week-cash-flow-forecast/</guid>
+      <pubDate>Thu, 15 Jan 2026 09:00:00 GMT</pubDate>
+      <description>كيف تبني توقعات التدفق النقدي لمدة 13 أسبوعًا من الدفاتر: الطريقة المباشرة، ونموذج بندًا بندًا، وتحصيلات واقعية، ومواعيد الضرائب، والتحديث الأسبوعي، ومراجعة الانحرافات.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>مدير مالي افتراضي أم مدير مالي متفرغ: كيف تعرف أيهما تحتاج</title>
+      <link>https://www.seg-audit.com/ar/blog/virtual-cfo-vs-full-time-cfo/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/virtual-cfo-vs-full-time-cfo/</guid>
+      <pubDate>Sun, 11 Jan 2026 09:00:00 GMT</pubDate>
+      <description>المدير المالي الافتراضي أم المدير المالي المتفرغ: دور كل منهما، ومقارنة مباشرة، وقاعدة قرار، وما يجب أن يتضمنه خطاب التكليف، وأول 90 يومًا، والمؤشرات المقلقة.</description>
+      <category>المراجعة الداخلية</category>
+    </item>
+    <item>
+      <title>المرحلة الثانية من الفوترة الإلكترونية في Odoo: قائمة التحقق قبل الربط مع ZATCA</title>
+      <link>https://www.seg-audit.com/ar/blog/zatca-phase-two-odoo-checklist/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/zatca-phase-two-odoo-checklist/</guid>
+      <pubDate>Thu, 08 Jan 2026 09:00:00 GMT</pubDate>
+      <description>المرحلة الثانية من الفوترة الإلكترونية (مرحلة الربط والتكامل) في Odoo: من يلزمه الربط، والفرق بين الاعتماد والإبلاغ، وتهيئة اليوميات، وفحوص ما قبل التشغيل وأسباب الرفض.</description>
+      <category>الامتثال</category>
+    </item>
+    <item>
+      <title>الأهمية النسبية في المراجعة وفق ISA 320: منهج لا رقم مدوّر</title>
+      <link>https://www.seg-audit.com/ar/blog/materiality-isa-320-threshold/</link>
+      <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/materiality-isa-320-threshold/</guid>
+      <pubDate>Sun, 04 Jan 2026 09:00:00 GMT</pubDate>
+      <description>كيفية حساب الأهمية النسبية في المراجعة وفق ISA 320: اختيار المقياس والنسبة، والأهمية النسبية للأداء، وحد الأخطاء التافهة، وكيف تطبّقها المراجعة الداخلية عمليًا.</description>
+      <category>المراجعة الداخلية</category>
     </item>
   </channel>
 </rss>

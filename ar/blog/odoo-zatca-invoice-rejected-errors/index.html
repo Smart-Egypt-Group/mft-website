@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رفض فواتير أودو (Odoo) لدى الهيئة: الأسباب والحلول | MFT</title>
+  <meta name="description" content="لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-zatca-invoice-rejected-errors/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="رفض فواتير أودو (Odoo) لدى الهيئة: الأسباب والحلول | MFT">
+  <meta property="og:description" content="لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر فاتورة إلكترونية تُراجع حقولها، مع حقل واحد مُعلَّم باللون السماوي وختم إلكتروني أسفلها.">
+  <meta property="article:published_time" content="2026-04-14">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="رفض فواتير أودو (Odoo) لدى الهيئة: الأسباب والحلول | MFT">
+  <meta name="twitter:description" content="لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg">
+  <meta name="twitter:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر فاتورة إلكترونية تُراجع حقولها، مع حقل واحد مُعلَّم باللون السماوي وختم إلكتروني أسفلها.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxglwzqg">
+  
+  <script src="/assets/js/pre.js?v=mxglwzqg"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxglwzqg" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/","name":"رفض فواتير أودو (Odoo) لدى الهيئة: الأسباب والحلول | MFT","description":"لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"رفض فواتير أودو (Odoo) لدى الهيئة: الأسباب والحلول","item":"https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"رفضت الهيئة فاتورتك من أودو (Odoo)؟ أسباب الرفض والتحذيرات الشائعة وطريقة معالجتها","description":"لماذا ترفض الهيئة فواتير أودو الإلكترونية أو تقبلها بتحذير: رموز 202 و400 و401، وفحوص Odoo قبل الإرسال، وتوقف سلسلة الفواتير، وطريقة المعالجة وإعادة الإرسال.","inLanguage":"ar","datePublished":"2026-04-14","dateModified":"2026-12-08","wordCount":1142,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-og.jpg","width":1200,"height":630,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر فاتورة إلكترونية تُراجع حقولها، مع حقل واحد مُعلَّم باللون السماوي وختم إلكتروني أسفلها."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.jpg","width":1600,"height":900,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر فاتورة إلكترونية تُراجع حقولها، مع حقل واحد مُعلَّم باللون السماوي وختم إلكتروني أسفلها."}],"abstract":"ترفض الهيئة فاتورة أودو (الرمز 400) حين تخالف إحدى قواعد الأعمال لديها، وتعيد تحذيرًا (202) حين تُقبل الفاتورة مع مخالفة يجب تصحيحها. ومعظم الأسباب في البيانات الأساسية: عناوين ناقصة للبائع أو المشتري، أو أرقام ضريبية أو أرقام تعريف غير صحيحة، أو سطر بلا ضريبة، أو إشعار دائن بلا سبب معتمد ومرجع للفاتورة الأصلية. صحّح البيانات ثم استخدم زر إعادة المحاولة في Odoo.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"رفض الفاتورة الإلكترونية أودو, أخطاء الربط مع الزكاة في أودو, تحذير 202 فاتورة, رفض الفاتورة 400 هيئة الزكاة, الفاتورة متوقفة في أودو, قواعد الأعمال BR-KSA","about":[{"@type":"Thing","name":"هيئة الزكاة والضريبة والجمارك"},{"@type":"Thing","name":"الفوترة الإلكترونية (فاتورة): المرحلة الثانية"},{"@type":"Thing","name":"الاعتماد (Clearance) والإبلاغ (Reporting)"},{"@type":"Thing","name":"الحزمة المحلية السعودية في Odoo (l10n_sa_edi)"},{"@type":"Thing","name":"قواعد الأعمال لدى الهيئة (BR-KSA)"}],"citation":[{"@type":"CreativeWork","name":"توثيق Odoo 19.0، الحزمة المحلية السعودية (إرسال الفواتير ورموز الرد)","url":"https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html"},{"@type":"CreativeWork","name":"الكود المصدري لـOdoo 19.0، ملف account_edi_format.py في وحدة l10n_sa_edi (فحوص ما قبل الإرسال والسلسلة)","url":"https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_edi_format.py"},{"@type":"CreativeWork","name":"الكود المصدري لـOdoo 19.0، ملف account_journal.py في وحدة l10n_sa_edi (التهيئة وتجديد الشهادة)","url":"https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_journal.py"},{"@type":"CreativeWork","name":"هيئة الزكاة والضريبة والجمارك، معيار تنفيذ الفاتورة الإلكترونية بصيغة XML (قواعد الأعمال)","url":"https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf"},{"@type":"CreativeWork","name":"هيئة الزكاة والضريبة والجمارك، الدليل التفصيلي للفوترة الإلكترونية","url":"https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf"},{"@type":"CreativeWork","name":"هيئة الزكاة والضريبة والجمارك، الإبلاغ عن أعطال الفوترة الإلكترونية","url":"https://zatca.gov.sa/en/E-Invoicing/FailureNotifications/Pages/VerifyTaxpayer.aspx"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/","url":"https://www.seg-audit.com/ar/blog/odoo-zatca-invoice-rejected-errors/","name":"رفضت الهيئة فاتورتك من أودو (Odoo)؟ أسباب الرفض والتحذيرات الشائعة وطريقة معالجتها","inLanguage":"ar","lastReviewed":"2026-12-08","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل الفاتورة المقبولة بتحذير (202) صحيحة نظامًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم. يصفها توثيق Odoo بأنها صحيحة نظامًا لكنها قُبلت مع تحذير يجب تصحيحه في الإرسالات القادمة. وقد تتحول التحذيرات إلى رفض مستقبلًا، وتكرارها قد يلفت انتباه الهيئة."}},{"@type":"Question","name":"هل أستطيع تعديل فاتورة مرفوضة وإعادة إرسالها؟","acceptedAnswer":{"@type":"Answer","text":"صحّح السبب في الفاتورة أو بيانات العميل أو إعدادات المنشأة، ثم اضغط إعادة المحاولة في Odoo. ولا تحذف الفاتورة المرفوضة. أما الفاتورة المقبولة في الإنتاج فاستخدم معها إشعارًا دائنًا أو مدينًا بدلًا من تعديلها."}},{"@type":"Question","name":"لماذا يقول أودو إن فاتورتي متوقفة بسبب فاتورة أخرى؟","acceptedAnswer":{"@type":"Answer","text":"لأن فواتير الدفتر مترابطة في سلسلة، والفاتورة السابقة لم تُرسل بنجاح، غالبًا بعد انتهاء مهلة. افتح الفاتورة المذكورة في الرسالة وعالجها، ثم عالج الفواتير المتوقفة بالترتيب."}},{"@type":"Question","name":"ماذا يعني الخطأ 401؟","acceptedAnswer":{"@type":"Answer","text":"لم تقبل الهيئة بيانات الاعتماد. تحقق من شهادة الدفتر ورمزه السري، وجدد الشهادة إن انتهت، أو أعد تهيئة الدفتر، ثم أعد الإرسال."}},{"@type":"Question","name":"أين أجد معنى رمز BR-KSA؟","acceptedAnswer":{"@type":"Answer","text":"في معيار تنفيذ الفاتورة الإلكترونية بصيغة XML لدى الهيئة، الذي يسرد قواعد الأعمال. ويعرض Odoo رمز القاعدة ورسالتها في سجل الفاتورة؛ فقارنها بالإصدار الساري من المعيار."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">التدريب</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/odoo-zatca-invoice-rejected-errors/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page"><span class="lat">Odoo</span></li></ol></nav>
+      <p class="eyebrow"><span class="lat">Odoo</span></p>
+      <h1>رفضت الهيئة فاتورتك من أودو <span class="lat">(Odoo)</span>؟ أسباب الرفض والتحذيرات الشائعة وطريقة معالجتها</h1>
+      <p class="lead">حين تعيد هيئة الزكاة والضريبة والجمارك رسالة حمراء أو صفراء في سجل الفاتورة، يكون السبب في الغالب البيانات لا الربط نفسه. يشرح هذا الدليل كيف تقرأ ردود الهيئة في أودو، والفحوص التي يجريها <span class="lat">Odoo</span> قبل الإرسال، وأكثر أسباب الرفض والتحذير شيوعًا، وكيف تعالجها وتعيد الإرسال بأمان.</p>
+      <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-04-14">14 أبريل 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-12-08">8 ديسمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/odoo-zatca-invoice-rejected-errors-800.webp 800w, /assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/odoo-zatca-invoice-rejected-errors-1600.jpg" width="1600" height="900" alt="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر فاتورة إلكترونية تُراجع حقولها، مع حقل واحد مُعلَّم باللون السماوي وختم إلكتروني أسفلها." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">ترفض الهيئة فاتورة أودو (الرمز <span class="lat">400</span>) حين تخالف إحدى قواعد الأعمال لديها، وتعيد تحذيرًا <span class="lat">(202)</span> حين تُقبل الفاتورة مع مخالفة يجب تصحيحها. ومعظم الأسباب في البيانات الأساسية: عناوين ناقصة للبائع أو المشتري، أو أرقام ضريبية أو أرقام تعريف غير صحيحة، أو سطر بلا ضريبة، أو إشعار دائن بلا سبب معتمد ومرجع للفاتورة الأصلية. صحّح البيانات ثم استخدم زر إعادة المحاولة في <span class="lat">Odoo</span>.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>يعرض <span class="lat">Odoo</span> رد الهيئة في سجل المحادثة على الفاتورة: الأخضر للقبول، والأصفر للقبول مع تحذيرات، والأحمر للرفض؛ والفواتير المرفوضة تبقى بحالة مرفوضة وغير صحيحة نظامًا.</li><li>ينص توثيق <span class="lat">Odoo</span> على أن التحذيرات مقبولة مؤقتًا لكنها قد تتحول إلى رفض، وأن تكرارها قد يستدعي تحقيقًا أو توعية أو تدقيقًا من الهيئة.</li><li>يجري <span class="lat">Odoo</span> فحوصه قبل الإرسال (صيغة الرقم الضريبي، وعنوان البائع، والضرائب على الأسطر، وسبب الإشعار ومرجعه، ومنع التواريخ المستقبلية)، فتظهر أخطاء كثيرة قبل أن تصل الفاتورة إلى الهيئة.</li><li>قد تتوقف فاتورة لأن فاتورة سابقة في سلسلة الدفتر نفسه لم تُرسل بنجاح؛ فعالج الفاتورة السابقة أولًا.</li><li>الرموز <span class="lat">429</span> و<span class="lat">500</span> و<span class="lat">503</span> و<span class="lat">504</span> تعني أن الفاتورة لم تُستلم: أعد إرسالها ولا تعدّلها.</li></ul></aside>
+      <p>بعد تشغيل قاعدة بيانات أودو مع المرحلة الثانية، يقابل الفريق المالي نوعًا جديدًا من الرسائل: شريطًا ملونًا في سجل الفاتورة برمز ومرجع لقاعدة أعمال. ومعظم المنشآت تعالج الرسائل الأولى بالتجربة والخطأ. يقدم لك هذا الدليل منهجًا بدلًا من ذلك: كيف تقرأ الرد، وأي طبقة أنتجت الخطأ، والأسباب الشائعة وحلولها، وما الذي يجب ألا تفعله. وهو مبني على مقالنا <a href="/ar/blog/zatca-phase-two-odoo-checklist/">قائمة التشغيل للمرحلة الثانية في <span class="lat">Odoo</span></a> الذي يغطي الإعداد، ويركز على ما يحدث بعد التشغيل. ويعكس توثيق <span class="lat">Odoo 19.0</span> وكوده المصدري حتى <span class="lat">8</span> ديسمبر <span class="lat">2026</span>.</p>
+<h2>كيف ترد الهيئة على فاتورة مرسلة من أودو؟</h2>
+<p>تعتمد المرحلة الثانية نموذج الاعتماد المسبق للفواتير الضريبية بين المنشآت، ونموذج الإبلاغ للفواتير المبسطة للمستهلكين، وفق توثيق <span class="lat">Odoo</span> للحزمة السعودية. وبعد الإرسال تعيد الهيئة ردًا منظمًا يضعه <span class="lat">Odoo</span> في سجل المحادثة على الفاتورة. ويسرد توثيق <span class="lat">Odoo</span> الرموز الشائعة والإجراء المناسب لكل منها.</p>
+<div class="table-wrap" role="region" aria-label="رموز رد الهيئة في أودو والإجراء لكل منها (وفق توثيق Odoo)" tabindex="0"><table class="data-table">
+  <caption>رموز رد الهيئة في أودو والإجراء لكل منها (وفق توثيق <span class="lat">Odoo</span>)</caption>
+  <thead><tr><th scope="col">الرمز</th><th scope="col">المعنى</th><th scope="col">ما تفعله</th></tr></thead>
+  <tbody><tr><th scope="row"><span class="lat">200</span></th><td>تم الإجراء بنجاح</td><td>لا شيء.</td></tr><tr><th scope="row"><span class="lat">202</span></th><td>تم الإجراء بنجاح مع تحذيرات</td><td>صحّح السبب للفواتير القادمة في أقرب وقت؛ فالتحذيرات قد تتحول إلى رفض.</td></tr><tr><th scope="row"><span class="lat">303</span></th><td>الاعتماد المسبق متوقف</td><td>أرسل الفاتورة عبر مسار الإبلاغ بدلًا من الاعتماد.</td></tr><tr><th scope="row"><span class="lat">400</span></th><td>فشل الإجراء (رفض)</td><td>اقرأ تفاصيل الخطأ، وصحّح المشكلة، وأعد الإرسال.</td></tr><tr><th scope="row"><span class="lat">401</span></th><td>غير مصرح</td><td>تحقق من الشهادة والرمز السري؛ صحّح بيانات الاعتماد وأعد الإرسال.</td></tr><tr><th scope="row"><span class="lat">413</span></th><td>حجم الفاتورة كبير جدًا (لم تُستلم)</td><td>قلّل حجم الفاتورة وأعد الإرسال.</td></tr><tr><th scope="row"><span class="lat">429</span> و<span class="lat">500</span> و<span class="lat">503</span> و<span class="lat">504</span></th><td>طلبات كثيرة، أو خطأ في الخادم، أو الخدمة غير متاحة، أو انتهاء المهلة (لم تُستلم)</td><td>أعد إرسال الفاتورة؛ ولا تغيّرها.</td></tr></tbody>
+</table></div>
+<p>ولون السجل يعطيك المعلومة نفسها بنظرة: الأخضر يعني القبول والتوافق الكامل، والأصفر يعني القبول مع تحذير والفاتورة صحيحة نظامًا، والأحمر يعني الرفض والفاتورة غير صحيحة نظامًا حتى تُصحح وتُعاد عبر زر إعادة المحاولة.</p>
+<h2>أي طبقة أنتجت الخطأ: أودو أم الهيئة؟</h2>
+<p>تأتي الأخطاء من طبقتين، والمعالجة تبدأ بمعرفة أيهما. فـ<span class="lat">Odoo</span> يجري فحوص إعداد قبل أن يرسل أي شيء؛ وإذا فشل أحدها لا تصل الفاتورة إلى الهيئة أصلًا. وإذا نجحت الفحوص تتحقق الهيئة من ملف <span class="lat">XML</span> وفق قواعد الأعمال المنشورة في معيار تنفيذ الفاتورة الإلكترونية بصيغة <span class="lat">XML</span>، وتعيد رمزًا مع مراجع للقواعد مثل <span class="lat">BR-KSA-F-13</span>. ويضرب توثيق <span class="lat">Odoo</span> مثالًا على تحذير من هذا النوع يطلب إعادة التحقق من رقم التعريف الآخر للبائع أو المشتري (<span class="lat">BT-29</span> أو <span class="lat">BT-46</span>) لاحتوائه على قيمة غير صحيحة.</p>
+<h2>ماذا يفحص أودو قبل إرسال الفاتورة؟</h2>
+<p>توقف وحدة الفوترة الإلكترونية السعودية في <span class="lat">Odoo</span> <span class="lat">(l10n_sa_edi)</span> الإرسال إذا وجدت أحد الأوضاع التالية. والرسائل أدناه بصياغتنا اعتمادًا على الكود المصدري لـ<span class="lat">Odoo 19.0</span>.</p>
+<ul class="check-list"><li>المورد والمشتري جهة واحدة.</li><li>سطر في الفاتورة بلا ضريبة.</li><li>دفتر يومية المبيعات لم يُهيأ بعد.</li><li>الرقم الضريبي للمنشأة لا يتكون من <span class="lat">15</span> رقمًا يبدأ وينتهي بالرقم <span class="lat">3</span>، ويربط <span class="lat">Odoo</span> ذلك بقاعدتي الهيئة <span class="lat">BR-KSA-39</span> و<span class="lat">BR-KSA-40</span>.</li><li>لم يُولَّد مفتاح خاص للمنشأة، فلا يمكن إنشاء طلب توقيع الشهادة.</li><li>المنطقة أو المدينة ناقصة في بيانات البائع.</li><li>المشتري مسجل بنظام تعريف الرقم الضريبي دون رقم ضريبي.</li><li>سطر يستخدم سبب الإعفاء للصحة أو التعليم (<span class="lat">VATEX-SA-HEA</span> أو <span class="lat">VATEX-SA-EDU</span>) والمشتري غير مسجل بالهوية الوطنية ورقمها.</li><li>تاريخ الفاتورة بعد اليوم بتوقيت الرياض؛ فالهيئة لا تقبل الفواتير المؤرخة بتاريخ مستقبلي.</li><li>إشعار دائن أو مدين بلا سبب معتمد من الهيئة، أو بلا رقم الفاتورة الأصلية في حقل مرجع العميل.</li></ul>
+<h2>ما أكثر أسباب الرفض والتحذير شيوعًا؟</h2>
+<p>عمليًا يعود معظم حالات الرفض والتحذير إلى عدد قليل من الأسباب. ويربط الجدول بين العَرَض والسبب المعتاد والمعالجة.</p>
+<div class="table-wrap" role="region" aria-label="أسباب الرفض والتحذير الشائعة في أودو وطريقة معالجتها" tabindex="0"><table class="data-table">
+  <caption>أسباب الرفض والتحذير الشائعة في أودو وطريقة معالجتها</caption>
+  <thead><tr><th scope="col">العَرَض</th><th scope="col">السبب المعتاد</th><th scope="col">المعالجة</th></tr></thead>
+  <tbody><tr><th scope="row">قاعدة تخص تعريف البائع أو عنوانه</th><td>بيانات المنشأة ناقصة: الحي أو رقم المبنى أو رقم القطعة أو نظام التعريف أو السجل التجاري ناقص أو بصيغة خاطئة</td><td>استكمل بيانات المنشأة والفروع كما يسردها توثيق <span class="lat">Odoo</span> للحزمة السعودية، ثم أعد المحاولة</td></tr><tr><th scope="row">قاعدة تخص تعريف المشتري (مثل <span class="lat">BR-KSA-F-13</span>)</th><td>رقم تعريف العميل يحمل قيمة غير صحيحة لنظام التعريف المختار</td><td>صحّح نظام التعريف ورقمه في بطاقة العميل، ثم أعد المحاولة</td></tr><tr><th scope="row">فاتورة أُرسلت إلى مسار غير المقصود</th><td>للفاتورة جهة اتصال مرتبطة (مثل عنوان الفوترة)، فيرسلها <span class="lat">Odoo</span> إلى الاعتماد المسبق</td><td>راجع إعداد العميل والعنوان لتكون الفاتورة ضريبية أو مبسطة كما تقصد</td></tr><tr><th scope="row">إشعار دائن متوقف أو مرفوض</th><td>لا يوجد سبب معتمد من الهيئة، أو رقم الفاتورة الأصلية ناقص في مرجع العميل</td><td>اختر سبب الهيئة وأدخل الرقم التسلسلي للفاتورة الأصلية</td></tr><tr><th scope="row">رفض فاتورة فيها خصم</th><td>سطر الخصم الإجمالي بلا ضريبة <span class="lat">15%</span></td><td>أسند ضريبة <span class="lat">15%</span> إلى سطر الخصم الإجمالي كما يشترط توثيق <span class="lat">Odoo</span></td></tr><tr><th scope="row">مشكلات فواتير المحتجزات</th><td>إعداد المحتجزات خارج المركز الضريبي الموثق</td><td>اتبع مسار المحتجزات في <span class="lat">Odoo</span>؛ ولا تعدّل ضريبة <span class="lat">0%</span> غير الخاضعة المهيأة مسبقًا</td></tr><tr><th scope="row"><span class="lat">401</span> غير مصرح</th><td>انتهاء الشهادة أو خطأ في بيانات اعتماد الدفتر</td><td>جدد الشهادة أو أعد تهيئة الدفتر؛ ولا يسمح <span class="lat">Odoo</span> بتجديد شهادة الإنتاج إلا بعد انتهائها</td></tr></tbody>
+</table></div>
+<h2>لماذا تتوقف فاتورة بسبب فاتورة أخرى؟</h2>
+<p>فواتير المرحلة الثانية مترابطة في سلسلة: تحمل كل فاتورة في الدفتر إشارة إلى الفاتورة السابقة. ويتحقق كود <span class="lat">Odoo</span> من أن آخر فاتورة في السلسلة أُرسلت إلى الهيئة فعلًا؛ فإن لم تكن كذلك، بعد انتهاء مهلة مثلًا، تظهر على الفاتورة الجديدة رسالة بأنها متوقفة بسبب الفاتورة السابقة. ويشير الكود المصدري أيضًا إلى أن الفاتورة التي انتهت مهلة إرسالها يجب إرسالها من جديد، وأن الهيئة قد تتواصل مع المكلف إذا أُرسلت الفاتورة نفسها أكثر من مرة. والمعالجة أن تفتح رأس السلسلة وتعالجه، ثم تعالج الفواتير المتوقفة بالترتيب. كما يرفض <span class="lat">Odoo</span> إعادة تهيئة دفتر ما دامت فيه فواتير معلقة، فأرسلها أولًا.</p>
+<h2>ما الذي يجب ألا تفعله أبدًا بفاتورة مرفوضة؟</h2>
+<ul class="check-list"><li>لا تحذفها. ففي وضع الإنتاج يمنع <span class="lat">Odoo</span> تعديل الفواتير المرتبطة بمستند مرفوض لدى الهيئة، والسجل جزء من مسار التدقيق لديك.</li><li>لا تُعِد فاتورة أُرسلت بنجاح إلى المسودة «لتصحيحها». فـ<span class="lat">Odoo</span> لا يسمح بذلك إلا في وضعي التجربة والمحاكاة؛ أما في الإنتاج فأصدر إشعارًا دائنًا أو مدينًا بسبب الهيئة الصحيح.</li><li>لا تعدّل فاتورة عاد لها الرمز <span class="lat">429</span> أو <span class="lat">500</span> أو <span class="lat">503</span> أو <span class="lat">504</span>؛ فهي لم تُستلم، فأعد إرسالها كما هي.</li><li>لا تتجاهل التحذيرات الصفراء لأن الفاتورة صحيحة. صحّح السبب في البيانات الأساسية لتكون الفاتورة التالية سليمة.</li></ul>
+<h2>ماذا لو تعطل نظام الهيئة أو اتصالك؟</h2>
+<p>ينصح توثيق <span class="lat">Odoo</span> بإبلاغ الهيئة عبر خدمة الإبلاغ عن الأعطال عند وقوع حوادث أو أخطاء فنية أو حالات طارئة تمنع إصدار الفواتير أو الإيصالات الإلكترونية، ثم التواصل مع الهيئة مرة أخرى عبر القناة نفسها بعد زوال المشكلة. ويصف الدليل التفصيلي للفوترة الإلكترونية لدى الهيئة خطوات حالات الأعطال المحددة. احتفظ بسجل مؤرخ للحادثة والإبلاغ.</p>
+<h2>كيف تمنع عودة حالات الرفض؟</h2>
+<p>تعود حالات الرفض حين تستمر البيانات التي سببتها في التكوّن. والإجراء الشهري التالي يمنع معظمها:</p>
+<ol class="steps-list"><li>استخرج كل الفواتير المرفوضة أو المقبولة بتحذير خلال الشهر وجمّعها حسب رمز القاعدة.</li><li>صحّح البيانات الأساسية وراء كل رمز متكرر: تعريف العملاء، والعناوين، والضرائب على الأصناف.</li><li>قيّد صلاحية إنشاء العملاء وتعديل الضرائب، كما في <a href="/ar/blog/segregation-of-duties-odoo/">الفصل بين المهام في <span class="lat">Odoo</span></a>.</li><li>طابق إقرار ضريبة القيمة المضافة مع الفواتير المقبولة لدى الهيئة ومع الدفتر، ضمن <a href="/ar/blog/saudi-zatca-penalties-audit-readiness/">الاستعداد لفحص الهيئة</a>.</li><li>تابع تواريخ انتهاء الشهادات لكل دفتر ليكون التجديد مخططًا لا مفاجئًا.</li></ol>
+<p>وإن كنت ما زلت تحدد نطاق الربط، فالعمل وراء هذه الفحوص مشروح في مقال <a href="/ar/blog/odoo-zatca-phase-2-integration-cost/">على ماذا تدفع في ربط أودو بالمرحلة الثانية</a>.</p>
+<p>تدعم <span class="lat">MFT</span> المنشآت في السعودية بمراجعات جاهزية المرحلة الثانية لأنظمة <span class="lat">Odoo</span>، وتصحيح الإعداد، ودعم التدقيق الداخلي (المراجعة الداخلية)، وفحوص منصة <span class="lat">SEG Audit</span> التي تُبرز الفواتير التي تحتاج إلى تفسير على مدى فترة كاملة. ولا نقدم خدمات مسك الدفاتر داخل المملكة. تواصل مع <a href="/ar/services/odoo-erp/">فريق <span class="lat">Odoo ERP</span></a>. هذا الدليل معلومات عامة حتى <span class="lat">8</span> ديسمبر <span class="lat">2026</span>؛ ونصوص قواعد الهيئة وسلوك <span class="lat">Odoo</span> يتغيران مع الإصدارات، فتحقق من المعيار الساري لدى الهيئة ومن إصدار <span class="lat">Odoo</span> لديك.</p>
+      <aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">أداة مجانية مرتبطة بهذا المقال</p><p class="tool-callout-name">فاحص الموجة 25 من الفوترة الإلكترونية</p><p>هل منشأتك ملزمة بالربط مع منصة «فاتورة» قبل 1 فبراير 2027؟</p><p class="cta-row"><a class="btn btn-ghost btn-sm" href="/ar/tools/zatca-wave-checker/">افتح الأداة</a></p></aside>
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">المصادر</h2><ol><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html" rel="noopener" target="_blank">توثيق <span class="lat">Odoo 19.0</span>، الحزمة المحلية السعودية (إرسال الفواتير ورموز الرد)</a></li><li><a href="https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_edi_format.py" rel="noopener" target="_blank">الكود المصدري لـ<span class="lat">Odoo 19.0</span>، ملف <span class="lat">account_edi_format.py</span> في وحدة <span class="lat">l10n_sa_edi</span> (فحوص ما قبل الإرسال والسلسلة)</a></li><li><a href="https://github.com/odoo/odoo/blob/19.0/addons/l10n_sa_edi/models/account_journal.py" rel="noopener" target="_blank">الكود المصدري لـ<span class="lat">Odoo 19.0</span>، ملف <span class="lat">account_journal.py</span> في وحدة <span class="lat">l10n_sa_edi</span> (التهيئة وتجديد الشهادة)</a></li><li><a href="https://zatca.gov.sa/ar/E-Invoicing/SystemsDevelopers/Documents/20230519_ZATCA_Electronic_Invoice_XML_Implementation_Standard_%20vF.pdf" rel="noopener" target="_blank">هيئة الزكاة والضريبة والجمارك، معيار تنفيذ الفاتورة الإلكترونية بصيغة <span class="lat">XML</span> (قواعد الأعمال)</a></li><li><a href="https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf" rel="noopener" target="_blank">هيئة الزكاة والضريبة والجمارك، الدليل التفصيلي للفوترة الإلكترونية</a></li><li><a href="https://zatca.gov.sa/en/E-Invoicing/FailureNotifications/Pages/VerifyTaxpayer.aspx" rel="noopener" target="_blank">هيئة الزكاة والضريبة والجمارك، الإبلاغ عن أعطال الفوترة الإلكترونية</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/contact/?service=odoo-erp#lead-form">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+      <p class="article-freecheck">أو ابدأ بنفسك: فحص مجاني لميزان المراجعة على منصة <span class="lat">SEG</span> (حساب مجاني، وترفع ملف <span class="lat">CSV</span> أو <span class="lat">XLSX</span>). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/ar/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fodoo-zatca-invoice-rejected-errors%2F" data-track="lead">افحص ميزانك مجانًا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>هل الفاتورة المقبولة بتحذير <span class="lat">(202)</span> صحيحة نظامًا؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>نعم. يصفها توثيق <span class="lat">Odoo</span> بأنها صحيحة نظامًا لكنها قُبلت مع تحذير يجب تصحيحه في الإرسالات القادمة. وقد تتحول التحذيرات إلى رفض مستقبلًا، وتكرارها قد يلفت انتباه الهيئة.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>هل أستطيع تعديل فاتورة مرفوضة وإعادة إرسالها؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>صحّح السبب في الفاتورة أو بيانات العميل أو إعدادات المنشأة، ثم اضغط إعادة المحاولة في <span class="lat">Odoo</span>. ولا تحذف الفاتورة المرفوضة. أما الفاتورة المقبولة في الإنتاج فاستخدم معها إشعارًا دائنًا أو مدينًا بدلًا من تعديلها.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>لماذا يقول أودو إن فاتورتي متوقفة بسبب فاتورة أخرى؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لأن فواتير الدفتر مترابطة في سلسلة، والفاتورة السابقة لم تُرسل بنجاح، غالبًا بعد انتهاء مهلة. افتح الفاتورة المذكورة في الرسالة وعالجها، ثم عالج الفواتير المتوقفة بالترتيب.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>ماذا يعني الخطأ <span class="lat">401</span>؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لم تقبل الهيئة بيانات الاعتماد. تحقق من شهادة الدفتر ورمزه السري، وجدد الشهادة إن انتهت، أو أعد تهيئة الدفتر، ثم أعد الإرسال.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>أين أجد معنى رمز <span class="lat">BR-KSA</span>؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>في معيار تنفيذ الفاتورة الإلكترونية بصيغة <span class="lat">XML</span> لدى الهيئة، الذي يسرد قواعد الأعمال. ويعرض <span class="lat">Odoo</span> رمز القاعدة ورسالتها في سجل الفاتورة؛ فقارنها بالإصدار الساري من المعيار.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-20">20 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/odoo-accounting-implementation-steps/">مراحل تنفيذ نظام <span class="lat">Odoo</span> المحاسبي، والأخطاء الأعلى تكلفة</a></h2>
+    <p>تثبيت <span class="lat">Odoo</span> يستغرق ظهيرة واحدة. أما التطبيق الذي يقبله المراجع فيمر بمراحل، وكل مرحلة تنتهي بمطابقة.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-21">21 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/odoo-inventory-valuation-fifo-avco/">الوارد أولًا صادر أولًا أم المتوسط المرجح في <span class="lat">Odoo</span>: اختيار طريقة تقييم المخزون</a></h2>
+    <p>طريقة التكلفة تحدد مجمل الربح الذي يراه مجلس الإدارة كل شهر. اختيارها سهل أثناء الإعداد، وتغييرها لاحقًا مكلف.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">Odoo</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-01-18">18 يناير 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/month-end-close-checklist-odoo/">قائمة الإقفال الشهري في <span class="lat">Odoo</span> يستطيع المراجع أن يوقّعها</a></h2>
+    <p>أغلب الأدوات موجودة بالفعل في <span class="lat">Odoo</span>. أما ما ينقص عادة فهو الترتيب والدليل والتوقيع.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/services/odoo-erp/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">اطلب مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">برنامج التدريب</a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/tools/">أدوات وقوالب مجانية</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20MFT%20%D8%B9%D9%86%3A%20%D8%B1%D9%81%D8%B6%20%D9%81%D9%88%D8%A7%D8%AA%D9%8A%D8%B1%20%D8%A3%D9%88%D8%AF%D9%88%20(Odoo)%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%3A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8%20%D9%88%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener" aria-label="تواصل على واتساب"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">تواصل على واتساب</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxglwzqg" defer></script>
+<script src="/assets/js/main.js?v=mxglwzqg" defer></script>
+
+</body>
+</html>

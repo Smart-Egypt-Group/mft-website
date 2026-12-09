@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MFT//Tax calendar 2027//AR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:التقويم الضريبي 2027 لمصر والسعودي
+ ة · مصر
+BEGIN:VEVENT
+UID:eg-vat-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:نموذج 41 (الخصم والتحصيل تحت حساب الض
+ ريبة)
+DESCRIPTION:عن الربع السابق، في أشهر يناير وأب
+ ريل ويوليو وأكتوبر.\nEgyptian Tax Authority\, Income Tax 
+ Law No. 91 of 2005 and Unified Tax Procedures Law No. 206 of 2020 https:/
+ /www.eta.gov.eg/ar/law/income-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:نموذج 41 (الخصم والتحصيل تحت حساب ا
+ لضريبة)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270228@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-ind-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:آخر موعد لإقرار ضريبة دخل الأشخاص ال
+ طبيعيين عن 2026
+DESCRIPTION:Egyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Uni
+ fied Tax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/inc
+ ome-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد لإقرار ضريبة دخل الأشخاص 
+ الطبيعيين عن 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-waiver-20270402@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:نهاية مهلة الإعفاء من مقابل التأخير 
+ المُعلنة (تأكد من النص المنشور)
+DESCRIPTION:أعلنه وزير المالية في 29 سبتمبر 2026؛
+  راجع شروطه في الجريدة الرسمية قبل الاعت
+ ماد عليه.\nMinistry of Finance\, Egypt\, Ministry of Finance state
+ ments on the tax facilitation packages https://mof.gov.eg/ar
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:نهاية مهلة الإعفاء من مقابل التأخ
+ ير المُعلنة (تأكد من النص المنشور)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:نموذج 41 (الخصم والتحصيل تحت حساب الض
+ ريبة)
+DESCRIPTION:عن الربع السابق، في أشهر يناير وأب
+ ريل ويوليو وأكتوبر.\nEgyptian Tax Authority\, Income Tax 
+ Law No. 91 of 2005 and Unified Tax Procedures Law No. 206 of 2020 https:/
+ /www.eta.gov.eg/ar/law/income-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:نموذج 41 (الخصم والتحصيل تحت حساب ا
+ لضريبة)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-corp-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:آخر موعد لإقرار ضريبة دخل الأشخاص ال
+ اعتبارية عن 2026 (السنة المالية المنتهية ف
+ ي 31 ديسمبر)
+DESCRIPTION:Egyptian Tax Authority\, Income Tax Law No. 91 of 2005 and Uni
+ fied Tax Procedures Law No. 206 of 2020 https://www.eta.gov.eg/ar/law/inc
+ ome-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد لإقرار ضريبة دخل الأشخاص 
+ الاعتبارية عن 2026 (السنة المالية المنتهي
+ ة في 31 ديسمبر)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270531@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:نموذج 41 (الخصم والتحصيل تحت حساب الض
+ ريبة)
+DESCRIPTION:عن الربع السابق، في أشهر يناير وأب
+ ريل ويوليو وأكتوبر.\nEgyptian Tax Authority\, Income Tax 
+ Law No. 91 of 2005 and Unified Tax Procedures Law No. 206 of 2020 https:/
+ /www.eta.gov.eg/ar/law/income-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:نموذج 41 (الخصم والتحصيل تحت حساب ا
+ لضريبة)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270831@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20270930@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-wht-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:نموذج 41 (الخصم والتحصيل تحت حساب الض
+ ريبة)
+DESCRIPTION:عن الربع السابق، في أشهر يناير وأب
+ ريل ويوليو وأكتوبر.\nEgyptian Tax Authority\, Income Tax 
+ Law No. 91 of 2005 and Unified Tax Procedures Law No. 206 of 2020 https:/
+ /www.eta.gov.eg/ar/law/income-tax-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:نموذج 41 (الخصم والتحصيل تحت حساب ا
+ لضريبة)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271130@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eg-vat-20271231@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري و
+ سداد الضريبة
+DESCRIPTION:عن الشهر السابق، خلال الشهر التال
+ ي لانتهاء الفترة الضريبية.\nEgyptian Tax Authority\
+ , Value Added Tax Law No. 67 of 2016 and its Executive Regulations https:
+ //www.eta.gov.eg/ar/law/vat-law
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  وسداد الضريبة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

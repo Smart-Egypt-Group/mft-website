@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المراقبة المستمرة والمراجعة المستمرة على Odoo | MFT</title>
+  <meta name="description" content="المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="المراقبة المستمرة والمراجعة المستمرة على Odoo | MFT">
+  <meta property="og:description" content="المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر نقطة مراجعة سنوية واحدة فوق إشارة مراقبة مستمرة باللون السماوي.">
+  <meta property="article:published_time" content="2026-04-03">
+  <meta property="article:modified_time" content="2026-12-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="المراقبة المستمرة والمراجعة المستمرة على Odoo | MFT">
+  <meta name="twitter:description" content="المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-og.jpg">
+  <meta name="twitter:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر نقطة مراجعة سنوية واحدة فوق إشارة مراقبة مستمرة باللون السماوي.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxglwzqg">
+  
+  <script src="/assets/js/pre.js?v=mxglwzqg"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxglwzqg" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/","name":"المراقبة المستمرة والمراجعة المستمرة على Odoo | MFT","description":"المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"المراقبة المستمرة والمراجعة المستمرة على Odoo","item":"https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"المراقبة المستمرة للضوابط والمراجعة المستمرة على Odoo: من يملك ماذا","description":"المراقبة المستمرة للضوابط والمراجعة المستمرة: التعريف، ومن يملك كلًا منهما، وأي ضوابط Odoo تُراقب، وكيف تبني المراجعة الداخلية على المراقبة.","inLanguage":"ar","datePublished":"2026-04-03","dateModified":"2026-12-08","wordCount":1085,"articleSection":"المراجعة الداخلية","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-og.jpg","width":1200,"height":630,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر نقطة مراجعة سنوية واحدة فوق إشارة مراقبة مستمرة باللون السماوي."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-1600.jpg","width":1600,"height":900,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر نقطة مراجعة سنوية واحدة فوق إشارة مراقبة مستمرة باللون السماوي."}],"abstract":"المراقبة المستمرة للضوابط عملية إدارية: يتحقق خطا الدفاع الأول والثاني بصورة روتينية، وغالبًا بقواعد آلية، من أن ضوابطهما تعمل. أما المراجعة المستمرة فتقييم مستمر للمخاطر والضوابط تجريه المراجعة الداخلية بالاستعانة بالتقنية، لتقدم تأكيدًا مستقلًا لمجلس الإدارة. وعلى Odoo يمكن أن تقرأ كلتاهما البيانات نفسها، لكنهما تحتاجان مالكًا مختلفًا ومتابعة مختلفة، ويحتاج المراجع إلى صلاحية قراءة فقط.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"المراقبة المستمرة للضوابط, المراجعة المستمرة, التدقيق المستمر, المراقبة المستمرة في أودو, دليل معهد المراجعين الداخليين للمراجعة المستمرة, اختبار الضوابط آليا في نظام تخطيط الموارد","about":[{"@type":"Thing","name":"المراقبة المستمرة للضوابط"},{"@type":"Thing","name":"المراجعة المستمرة"},{"@type":"Thing","name":"دليل الممارسة العالمي للمراجعة والمراقبة المستمرة (IIA)"},{"@type":"Thing","name":"محاسبة Odoo"},{"@type":"Thing","name":"المراجعة الداخلية"}],"citation":[{"@type":"CreativeWork","name":"معهد المراجعين الداخليين، دليل الممارسة العالمي: المراجعة والمراقبة المستمرة، الطبعة الثالثة","url":"https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/continuous-auditing-and-monitoring"},{"@type":"CreativeWork","name":"معهد المراجعين الداخليين، دليل GTAG: المراجعة المستمرة وتنسيقها مع المراقبة المستمرة، الطبعة الثانية","url":"https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/gtag-continuous-auditing-coordinating-continuous-auditing-and-monitoring-to-provide-continuous-assurance-2nd-edition"},{"@type":"CreativeWork","name":"Odoo، إقفال نهاية السنة وتواريخ الإقفال (وثائق الإصدار 19.0)","url":"https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/year_end.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/","url":"https://www.seg-audit.com/ar/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/","name":"المراقبة المستمرة للضوابط والمراجعة المستمرة على Odoo: من يملك ماذا","inLanguage":"ar","lastReviewed":"2026-12-08","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل المراقبة المستمرة للضوابط هي المراجعة المستمرة نفسها؟","acceptedAnswer":{"@type":"Answer","text":"لا. المراقبة عملية إدارية تفحص الضوابط بصورة روتينية وتقود الإصلاح، والمراجعة المستمرة تقييم مستمر ومستقل للمخاطر والضوابط تجريه المراجعة الداخلية للمجلس. يجب التنسيق بينهما مع فصل الملكية."}},{"@type":"Question","name":"من يملك قائمة الاستثناءات؟","acceptedAnswer":{"@type":"Answer","text":"صاحب الدورة في الإدارة. وعلى المراجعة الداخلية أن تقيّم هل تُعالج الاستثناءات بشكل سليم وترفع تقريرًا بذلك، لا أن تعالجها بنفسها، حفاظًا على استقلالها."}},{"@type":"Question","name":"هل تستطيع الشركة الصغيرة تطبيق الاثنين؟","acceptedAnswer":{"@type":"Answer","text":"نعم، على نطاق أصغر. تستطيع الإدارة تشغيل عدد قليل من أدوات المراقبة في Odoo ضمن الإقفال الشهري، وتراجعها وظيفة مراجعة داخلية مُسندة دوريًا وتشغل اختبارات مستقلة على المجتمع كاملًا."}},{"@type":"Question","name":"لماذا يجب أن يكون اتصال المراجعة بـOdoo للقراءة فقط؟","acceptedAnswer":{"@type":"Answer","text":"لأن الجهة التي تختبر الدفتر يجب ألا تستطيع تغييره. فالاتصال الذي يملك صلاحية الكتابة يكسر الفصل بين المهام الذي يُفترض أن تختبره المراجعة."}},{"@type":"Question","name":"هل تخفض المراجعة المستمرة أتعاب المراجعة الخارجية؟","acceptedAnswer":{"@type":"Answer","text":"قد تقلل المشكلات التي يجدها المراجع الخارجي وقد تدعم الاعتماد على الضوابط، لكن المراجع الخارجي يقرر عمله بنفسه. عامل انخفاض جهد المراجعة بوصفه فائدة محتملة لا وعدًا."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">التدريب</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page">المراجعة الداخلية</li></ol></nav>
+      <p class="eyebrow">المراجعة الداخلية</p>
+      <h1>المراقبة المستمرة للضوابط والمراجعة المستمرة على <span class="lat">Odoo</span>: من يملك ماذا</h1>
+      <p class="lead">المراقبة المستمرة للضوابط هي فحص الإدارة لضوابطها كل يوم، والمراجعة المستمرة تأكيد مستقل يعمل على البيانات نفسها. ليسا شيئًا واحدًا، والخلط بينهما يضعفهما معًا. إليك كيف تميز بينهما وكيف تبنيهما على <span class="lat">Odoo</span>.</p>
+      <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-04-03">3 أبريل 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-12-08">8 ديسمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-800.webp 800w, /assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/continuous-controls-monitoring-vs-continuous-auditing-odoo-1600.jpg" width="1600" height="900" alt="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر نقطة مراجعة سنوية واحدة فوق إشارة مراقبة مستمرة باللون السماوي." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">المراقبة المستمرة للضوابط عملية إدارية: يتحقق خطا الدفاع الأول والثاني بصورة روتينية، وغالبًا بقواعد آلية، من أن ضوابطهما تعمل. أما المراجعة المستمرة فتقييم مستمر للمخاطر والضوابط تجريه المراجعة الداخلية بالاستعانة بالتقنية، لتقدم تأكيدًا مستقلًا لمجلس الإدارة. وعلى <span class="lat">Odoo</span> يمكن أن تقرأ كلتاهما البيانات نفسها، لكنهما تحتاجان مالكًا مختلفًا ومتابعة مختلفة، ويحتاج المراجع إلى صلاحية قراءة فقط.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>يصف دليل معهد المراجعين الداخليين، في طبعته الثالثة (سبتمبر <span class="lat">2025</span>)، المراجعة المستمرة بأنها تقييم مستمر للمخاطر والضوابط تجريه المراجعة الداخلية بالتقنية، والمراقبة المستمرة بأنها عملية إدارية.</li><li>الملكية هي الفرق الجوهري: الإدارة تصلح ما تكشفه المراقبة، والمراجعة الداخلية تقيّم هل تعمل المراقبة والضوابط وترفع تقاريرها باستقلال.</li><li>التنسيق بينهما يمنع تكرار القواعد ويتيح للمراجعة الداخلية الاعتماد على مراقبة جيدة بدل إعادة بنائها.</li><li>أنفع أدوات المراقبة على <span class="lat">Odoo</span> تغطي القيود اليومية، وتغييرات البيانات الأساسية، ومطابقة المشتريات والمدفوعات، وحدود الائتمان، والتسوية البنكية، والضرائب، والصلاحيات.</li><li>يجب أن يكون اتصال المراجعة للقراءة فقط، حتى لا تستطيع الجهة التي تختبر الدفتر تغييره.</li></ul></aside>
+      <p>تقول شركات كثيرة إنها تريد «مراجعة مستمرة» بينما ما تحتاجه أولًا هو المراقبة المستمرة، وتُعرض لوحات مراقبة كثيرة على مجالس الإدارة كأنها تأكيد. الأمران مترابطان ويجب التنسيق بينهما، لكنهما يجيبان عن أسئلة مختلفة لجهات مختلفة. يشرح هذا المقال الفرق بينهما، ومن يملك كلًا منهما، وأي الضوابط تُراقب على <span class="lat">Odoo</span>، وكيف تبني المراجعة الداخلية على المراقبة، كما في <span class="lat">8</span> ديسمبر <span class="lat">2026</span>.</p>
+<h2>ما الفرق بين المراقبة المستمرة والمراجعة المستمرة؟</h2>
+<p>نشر معهد المراجعين الداخليين <span class="lat">(IIA)</span> إرشادات في هذا الموضوع منذ سنوات، وحل دليل الممارسة العالمي «المراجعة والمراقبة المستمرة» في طبعته الثالثة الصادرة في سبتمبر <span class="lat">2025</span> محل طبعة <span class="lat">2015</span>. ووفق صياغة المعهد، المراجعة المستمرة تقييم مستمر للمخاطر والضوابط تجريه المراجعة الداخلية بالاستعانة بالتقنية، يمكّنها من تقديم تأكيد مستمر لمجلس الإدارة والإدارة العليا. أما المراقبة المستمرة فعملية إدارية مستمرة لمراجعة فعالية تشغيل الضوابط، وقد نسبتها الطبعة السابقة إلى خطي الدفاع الأول والثاني.</p>
+<div class="table-wrap" role="region" aria-label="المراقبة المستمرة للضوابط مقابل المراجعة المستمرة" tabindex="0"><table class="data-table">
+  <caption>المراقبة المستمرة للضوابط مقابل المراجعة المستمرة</caption>
+  <thead><tr><th scope="col">الجانب</th><th scope="col">المراقبة المستمرة للضوابط</th><th scope="col">المراجعة المستمرة</th></tr></thead>
+  <tbody><tr><th scope="row">المالك</th><td>الإدارة: أصحاب الدورات ووظائف الرقابة (الخطان الأول والثاني)</td><td>المراجعة الداخلية (الخط الثالث)</td></tr><tr><th scope="row">السؤال الذي تجيب عنه</th><td>هل يعمل هذا الضابط اليوم، وما الذي يجب إصلاحه؟</td><td>هل يستطيع المجلس الاعتماد على الضوابط وعلى مراقبة الإدارة؟</td></tr><tr><th scope="row">المخرج المعتاد</th><td>تنبيهات وقوائم استثناءات للتصرف</td><td>تقارير تأكيد، ودرجات خطر، وملاحظات بأدلتها</td></tr><tr><th scope="row">من يصلح الاستثناءات</th><td>صاحب الدورة</td><td>ليست المراجعة الداخلية؛ فهي ترفع التقارير وتتابع</td></tr><tr><th scope="row">التكرار</th><td>يوميًا أو مع كل معاملة</td><td>مستمر، مع تقارير دورية للمجلس أو لجنة المراجعة</td></tr><tr><th scope="row">الاستقلال</th><td>غير مستقلة عن الدورة</td><td>مستقلة عن الإدارة</td></tr><tr><th scope="row">الوصول إلى النظام</th><td>ضمن النظام التشغيلي والأدوار</td><td>قراءة فقط، حتى لا يغير المختبِر ما يختبره</td></tr></tbody>
+</table></div>
+<blockquote class="pull"><p>المراقبة تخبر الإدارة بما يجب إصلاحه، والمراجعة تخبر المجلس هل يستطيع الاعتماد على الإدارة في مواصلة الإصلاح.</p></blockquote>
+<h2>لماذا يهم هذا التمييز؟</h2>
+<p>لأن الخلط يضعف الاثنين. فإن أدارت المراجعة الداخلية قائمة الاستثناءات اليومية وطاردت الإصلاحات، صارت جزءًا من الضابط الذي يُفترض أن تقيّمه، وتضرر استقلالها. وإن عُرضت لوحة مراقبة الإدارة على لجنة المراجعة بوصفها تأكيدًا، فإن اللجنة تسمع من أصحاب الضوابط التي يجري الحكم عليها. ويقدم دليل المعهد النقطة البناءة: دمج المراجعة المستمرة مع مراقبة الإدارة يرفع الكفاءة، لأن المراجعة الداخلية تستطيع تقييم المراقبة المصممة جيدًا والاستفادة منها بدل تكرارها.</p>
+<h2>أي الضوابط تُراقب على <span class="lat">Odoo</span>؟</h2>
+<p>ابدأ بالضوابط التي يكون فشلها مكلفًا والتي يحتفظ <span class="lat">Odoo</span> ببياناتها أصلًا. هذه القائمة هي مجموعة البداية العملية التي نستخدمها، وكل سطر قاعدة تعمل على كل المعاملات لا على عينة.</p>
+<div class="table-wrap" role="region" aria-label="مجموعة بداية لأدوات المراقبة المستمرة على Odoo" tabindex="0"><table class="data-table">
+  <caption>مجموعة بداية لأدوات المراقبة المستمرة على <span class="lat">Odoo</span></caption>
+  <thead><tr><th scope="col">المجال</th><th scope="col">أداة المراقبة</th><th scope="col">مالك الإصلاح</th></tr></thead>
+  <tbody><tr><th scope="row">القيود اليومية</th><td>قيود يدوية على الإيرادات أو العملاء أو البنك أو الضرائب؛ قيود أنشأها ورحّلها المستخدم نفسه؛ ترحيل في فترات مقفلة</td><td>رئيس الحسابات</td></tr><tr><th scope="row">البيانات الأساسية</th><td>تغيير الحسابات البنكية للموردين؛ موردون جدد دون اعتماد؛ شركاء مكررون</td><td>المشتريات والمالية</td></tr><tr><th scope="row">من الشراء إلى الدفع</th><td>فواتير مدفوعة دون مطابقة أمر الشراء والاستلام؛ فروق سعر أو كمية فوق الحد المسموح</td><td>المشتريات</td></tr><tr><th scope="row">من البيع إلى التحصيل</th><td>مبيعات تتجاوز حد الائتمان؛ إشعارات دائنة دون اعتماد؛ مديونيات متأخرة لكل عميل</td><td>مالية المبيعات</td></tr><tr><th scope="row">البنك والنقدية</th><td>بنود بنكية غير مسواة أقدم من عدد أيام محدد</td><td>الخزينة</td></tr><tr><th scope="row">الضرائب</th><td>فواتير لم تقبلها منظومة الفوترة الإلكترونية؛ فروق ضريبية بين الفاتورة والقيد</td><td>الضرائب</td></tr><tr><th scope="row">الصلاحيات</th><td>مستخدمون بصلاحيات متعارضة، وحسابات مشتركة، ومستخدمون خاملون بصلاحيات نشطة</td><td>تقنية المعلومات والمالية</td></tr></tbody>
+</table></div>
+<p>ويستند عدد من هذه الأدوات إلى ضوابط الفصل بين المهام والمطابقة المشروحة في <a href="/ar/blog/segregation-of-duties-odoo/">الفصل بين المهام في <span class="lat">Odoo</span></a> و<a href="/ar/blog/three-way-match-purchase-controls/">ضوابط المطابقة الثلاثية في المشتريات</a>، وقواعد القيود اليومية مفصلة في <a href="/ar/blog/journal-entry-testing-checklist/">قائمة فحص اختبار القيود اليومية</a>.</p>
+<h2>كيف تبني الإدارة المراقبة؟</h2>
+<ol class="steps-list"><li>اختر عددًا قليلًا من أدوات المراقبة عالية القيمة أولًا؛ فالقائمة الطويلة من التنبيهات المزعجة تُتجاهل خلال أسابيع.</li><li>حدد لكل أداة مالكًا ووقتًا للاستجابة، وسجل الاستجابة في النظام لا في البريد.</li><li>اضبط الحدود بحيث يحتاج معظم التنبيهات إلى تصرف، وتابع نسبة التنبيهات الخاطئة.</li><li>ارفع تقريرًا شهريًا: عدد الاستثناءات، ووقت المعالجة، والتكرار.</li><li>راجع القواعد عند تغير الدورة أو إعدادات <span class="lat">Odoo</span>، كما بعد الترقية.</li></ol>
+<h2>كيف تبني المراجعة الداخلية المراجعة المستمرة فوق ذلك؟</h2>
+<p>تؤدي المراجعة الداخلية ثلاثة أمور لا تستطيع المراقبة أداءها لنفسها: تقيّم هل أدوات المراقبة مصممة جيدًا ومكتملة، وتختبر هل تُعالج الاستثناءات فعلًا لا أنها تُغلق فقط، وتشغل تحليلاتها المستقلة على المجتمع كاملًا بما في ذلك المجالات التي لا تراقبها الإدارة. وتعرض الطبعة الثالثة من دليل المعهد خطوات تطبيق تبدأ بوضع استراتيجية للمراجعة المستمرة، ثم تحديد التقنية والحصول على البيانات للاستخدام الروتيني، وبناء مؤشرات للتقييم المستمر للمخاطر والضوابط، ثم رفع التقارير وإدارة النتائج.</p>
+<ul class="check-list"><li>اتفق على الوصول إلى البيانات: اتصال قراءة فقط بـ<span class="lat">Odoo</span>، توافق عليه تقنية المعلومات ويُوثق.</li><li>ارسم خريطة لأدوات مراقبة الإدارة وحدد ما تستطيع المراجعة الداخلية الاعتماد عليه بعد الاختبار.</li><li>ابنِ اختبارات مستقلة للفجوات، بدءًا بتجاوز الإدارة للضوابط والصلاحيات.</li><li>قيّم الخطر لكل دورة وارفع الاتجاهات إلى لجنة المراجعة، لا أعداد التنبيهات الخام.</li><li>تابع التكرار: عودة الاستثناء نفسه بعد «إصلاحه» ملاحظة عن الضابط لا عن المعاملة.</li></ul>
+<p>والجانب الفني لربط طبقة ذكاء اصطناعي أو منصة مراجعة بـ<span class="lat">Odoo</span> بأمان، ولماذا يجب أن يكون الاتصال للقراءة فقط، مشروح في <a href="/ar/blog/connect-ai-to-odoo-continuous-audit/">ربط الذكاء الاصطناعي بـ<span class="lat">Odoo</span> للمراجعة المستمرة</a>. ولمقارنة المراجعة المستمرة بالدورة السنوية التقليدية اقرأ <a href="/ar/blog/continuous-auditing-ai-vs-traditional-audit/">المراجعة المستمرة مقابل المراجعة التقليدية</a>.</p>
+<h2>كيف تعرف أن المراقبة تعمل؟</h2>
+<p>قِس الاستجابة لا القواعد. يعمل برنامج المراقبة حين تُعالج الاستثناءات خلال الوقت المتفق عليه، وحين يتوقف الاستثناء نفسه عن التكرار بعد إصلاح سببه الجذري، وحين ينخفض عدد التنبيهات التي لا تحتاج إلى تصرف مع ضبط الحدود. وتستطيع المراجعة الداخلية اختبار هذه المقاييس مباشرة: تختار استثناءات معالجة وتفحص دليل الإصلاح، وتقارن نسب التكرار بين الفترات، وتتأكد أن لكل أداة مراقبة مالكًا نشطًا. واللوحة التي تُظهر أضواء خضراء كثيرة دون سجل لاستثناءات عولجت فعلًا علامة تحذير لا مصدر اطمئنان. وفي الشركات التي تعمل على أكثر من فرع أو شركة داخل <span class="lat">Odoo</span>، قارن هذه المقاييس بين الوحدات، فالفروق بينها غالبًا ما تدل على المكان الذي يحتاج إلى تدريب أو إلى إعادة ضبط الصلاحيات.</p>
+<h2>هل تحل المراجعة المستمرة محل المراجعة الخارجية؟</h2>
+<p>لا. المراجعة المستمرة تأكيد داخلي للمجلس والإدارة، أما المراجع الخارجي فيصدر رأيًا مستقلًا في القوائم المالية وفق معايير المراجعة ويقرر العمل الذي يتطلبه. والمراجعة المستمرة الجيدة تعني عادة مفاجآت أقل في نهاية السنة، وقد ينظر المراجع الخارجي في عمل المراجعة الداخلية وفق المعايير المطبقة، لكن المراجعة الخارجية تبقى تكليفًا مستقلًا. والفرق مشروح في <a href="/ar/blog/internal-audit-vs-external-audit/">المراجعة الداخلية والمراجعة الخارجية</a>.</p>
+<h2>ما الأخطاء الشائعة؟</h2>
+<ul class="check-list"><li>شراء أداة مراقبة وتسميتها مراجعة داخلية.</li><li>السماح لاتصال المراجعة بالكتابة في الدفتر، أو استخدام حساب مدير النظام لاستخراج البيانات.</li><li>البدء بعشرات القواعد دون مالكين، فتتراكم التنبيهات دون رد.</li><li>رفع أعداد التنبيهات إلى المجلس بدل الخطر والاتجاهات والمعالجة.</li><li>وصف كل استثناء بأنه مشكلة؛ فمعظمها مؤشرات تحتاج إلى تفسير، وكثير منها له أسباب عادية.</li></ul>
+<h2>أين تقع منصة <span class="lat">SEG</span>؟</h2>
+<p><span class="lat">SEG Audit</span> هو منتج المراجعة المستمرة في منصة <span class="lat">MFT</span> للحوكمة <span class="lat">Standard Enterprise Governance (SEG)</span>. يقرأ دفاتر <span class="lat">Odoo</span> للقراءة فقط، ويفحص مجتمع القيود كاملًا لا عينة منه عبر أكثر من <span class="lat">40</span> محور مراجعة، ويحفظ كل ملاحظة في السجل مع دليلها ودرجة خطورتها. يصوغ الذكاء الاصطناعي تفسير كل ملاحظة والإصلاح المقترح، ويعتمده مراجع من <span class="lat">MFT</span> قبل أن يصل إلى العميل، ولا يُعلَّم الإصلاح كمُتحقَّق إلا بمراجع مسمّى، وتُربط الملاحظات المتكررة بما سبقها. وهو أداة مراجعة داخلية وتأكيد؛ فلا توقع <span class="lat">MFT</span> تقارير المراجعة القانونية. ويمكنك البدء بفحص مجاني لميزان المراجعة على المنصة.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">المصادر</h2><ol><li><a href="https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/continuous-auditing-and-monitoring" rel="noopener" target="_blank">معهد المراجعين الداخليين، دليل الممارسة العالمي: المراجعة والمراقبة المستمرة، الطبعة الثالثة</a></li><li><a href="https://www.theiia.org/en/content/guidance/recommended/supplemental/gtags/gtag-continuous-auditing-coordinating-continuous-auditing-and-monitoring-to-provide-continuous-assurance-2nd-edition" rel="noopener" target="_blank">معهد المراجعين الداخليين، دليل <span class="lat">GTAG</span>: المراجعة المستمرة وتنسيقها مع المراقبة المستمرة، الطبعة الثانية</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/year_end.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، إقفال نهاية السنة وتواريخ الإقفال (وثائق الإصدار <span class="lat">19.0</span>)</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/contact/?service=internal-audit#lead-form">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+      <p class="article-freecheck">أو ابدأ بنفسك: فحص مجاني لميزان المراجعة على منصة <span class="lat">SEG</span> (حساب مجاني، وترفع ملف <span class="lat">CSV</span> أو <span class="lat">XLSX</span>). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/ar/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fcontinuous-controls-monitoring-vs-continuous-auditing-odoo%2F" data-track="lead">افحص ميزانك مجانًا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>هل المراقبة المستمرة للضوابط هي المراجعة المستمرة نفسها؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لا. المراقبة عملية إدارية تفحص الضوابط بصورة روتينية وتقود الإصلاح، والمراجعة المستمرة تقييم مستمر ومستقل للمخاطر والضوابط تجريه المراجعة الداخلية للمجلس. يجب التنسيق بينهما مع فصل الملكية.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>من يملك قائمة الاستثناءات؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>صاحب الدورة في الإدارة. وعلى المراجعة الداخلية أن تقيّم هل تُعالج الاستثناءات بشكل سليم وترفع تقريرًا بذلك، لا أن تعالجها بنفسها، حفاظًا على استقلالها.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>هل تستطيع الشركة الصغيرة تطبيق الاثنين؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>نعم، على نطاق أصغر. تستطيع الإدارة تشغيل عدد قليل من أدوات المراقبة في <span class="lat">Odoo</span> ضمن الإقفال الشهري، وتراجعها وظيفة مراجعة داخلية مُسندة دوريًا وتشغل اختبارات مستقلة على المجتمع كاملًا.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>لماذا يجب أن يكون اتصال المراجعة بـ<span class="lat">Odoo</span> للقراءة فقط؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لأن الجهة التي تختبر الدفتر يجب ألا تستطيع تغييره. فالاتصال الذي يملك صلاحية الكتابة يكسر الفصل بين المهام الذي يُفترض أن تختبره المراجعة.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>هل تخفض المراجعة المستمرة أتعاب المراجعة الخارجية؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>قد تقلل المشكلات التي يجدها المراجع الخارجي وقد تدعم الاعتماد على الضوابط، لكن المراجع الخارجي يقرر عمله بنفسه. عامل انخفاض جهد المراجعة بوصفه فائدة محتملة لا وعدًا.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-01-04">4 يناير 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/materiality-isa-320-threshold/">الأهمية النسبية في المراجعة وفق <span class="lat">ISA 320</span>: منهج لا رقم مدوّر</a></h2>
+    <p>كيف يحوّل معيار <span class="lat">ISA 320</span> سؤال «ما الذي يهم» إلى حد يطبّقه فريقك كل يوم، ولماذا الرقم الثابت المدوّر إجابة خاطئة لكل الشركات في وقت واحد.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-05-20">20 مايو 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/continuous-audit-eleven-months/">المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية</a></h2>
+    <p>العينة مرة في السنة خيار تصميمي من عصر الورق. ما الذي تجده المراجعة الداخلية المستمرة، وكيف تبدأها في ربع سنة، وكيف تغيّر علاقتك بمراجعك الخارجي.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-04-25">25 أبريل 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/what-is-internal-audit/">ما هي المراجعة الداخلية؟ التعريف والمعايير وكيف تسير مهمة المراجعة</a></h2>
+    <p>المراجعة الداخلية ليست مراجعة خارجية مصغّرة. إنها تجيب عن سؤال مختلف، لقارئ مختلف، وفق جدول زمني مختلف. هنا تعريفها، والمعايير التي تحكمها، وما تُنتجه مهمة مراجعة حقيقية.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/services/internal-audit/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">اطلب مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">برنامج التدريب</a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/tools/">أدوات وقوالب مجانية</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20MFT%20%D8%B9%D9%86%3A%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9%20%D8%B9%D9%84%D9%89%20Odoo" target="_blank" rel="noopener" aria-label="تواصل على واتساب"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">تواصل على واتساب</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxglwzqg" defer></script>
+<script src="/assets/js/main.js?v=mxglwzqg" defer></script>
+
+</body>
+</html>

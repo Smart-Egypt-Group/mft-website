@@ -1,0 +1,603 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MFT//Tax calendar 2027//AR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:التقويم الضريبي 2027 لمصر والسعودي
+ ة · السعودية
+BEGIN:VEVENT
+UID:sa-wht-20270110@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270131@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:إقرار ضريبة القيمة المضافة ربع السن
+ وي
+DESCRIPTION:عن الربع السابق، حتى آخر يوم من ال
+ شهر التالي لنهاية الربع.\nZATCA\, VAT Implementing Re
+ gulations (tax periods and filing) https://zatca.gov.sa/en/RulesRegulatio
+ ns/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة ربع ال
+ سنوي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wave25-20270201@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:آخر موعد لربط المجموعة 25 من الفوترة 
+ الإلكترونية (المرحلة الثانية)
+DESCRIPTION:للمنشآت التي تجاوزت إيراداتها الخ
+ اضعة للضريبة 187\,500 ريال في أي من السنوات 2
+ 022 إلى 2025 وتلقت إشعار الهيئة.\nZATCA\, ZATCA announ
+ ces the criteria for Wave 25 of e-invoicing integration https://zatca.gov
+ .sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد لربط المجموعة 25 من الفوتر
+ ة الإلكترونية (المرحلة الثانية)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270210@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270228@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270310@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270331@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270410@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:إقرار ضريبة القيمة المضافة ربع السن
+ وي
+DESCRIPTION:عن الربع السابق، حتى آخر يوم من ال
+ شهر التالي لنهاية الربع.\nZATCA\, VAT Implementing Re
+ gulations (tax periods and filing) https://zatca.gov.sa/en/RulesRegulatio
+ ns/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة ربع ال
+ سنوي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-zakat-20270430@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:آخر موعد للإقرار الزكوي والضريبي عن 
+ 2026 (السنة المنتهية في 31 ديسمبر)
+DESCRIPTION:خلال 120 يومًا من نهاية السنة المال
+ ية.\nZATCA\, Implementing Regulations for Zakat Collection (filing with
+ in 120 days) https://zatca.gov.sa/en/RulesRegulations/Zakat/Pages/default
+ .aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد للإقرار الزكوي والضريبي 
+ عن 2026 (السنة المنتهية في 31 ديسمبر)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270510@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270531@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270610@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-qawaem-20270630@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:إيداع القوائم المالية لعام 2026 على من
+ صة «قوائم» (السنة المنتهية في 31 ديسمبر)
+DESCRIPTION:خلال ستة أشهر من نهاية السنة المال
+ ية.\nMinistry of Commerce\, Ministry of Commerce: filing financial stat
+ ements within six months on Qawaem https://mc.gov.sa/ar/mediacenter/News/
+ Pages/15-05-26-01.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إيداع القوائم المالية لعام 2026 على 
+ منصة «قوائم» (السنة المنتهية في 31 ديسمبر
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270710@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20270731@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:إقرار ضريبة القيمة المضافة ربع السن
+ وي
+DESCRIPTION:عن الربع السابق، حتى آخر يوم من ال
+ شهر التالي لنهاية الربع.\nZATCA\, VAT Implementing Re
+ gulations (tax periods and filing) https://zatca.gov.sa/en/RulesRegulatio
+ ns/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة ربع ال
+ سنوي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270810@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270831@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20270910@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20270930@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271010@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-q-20271031@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:إقرار ضريبة القيمة المضافة ربع السن
+ وي
+DESCRIPTION:عن الربع السابق، حتى آخر يوم من ال
+ شهر التالي لنهاية الربع.\nZATCA\, VAT Implementing Re
+ gulations (tax periods and filing) https://zatca.gov.sa/en/RulesRegulatio
+ ns/Taxes/Pages/default.aspx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة ربع ال
+ سنوي
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271110@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271130@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-wht-20271210@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:إقرار ضريبة الاستقطاع وسدادها
+DESCRIPTION:عن المبالغ المدفوعة لغير المقيمين
+  في الشهر السابق، خلال الأيام العشرة الأ
+ ولى من الشهر التالي.\nZATCA\, General Guideline for Withh
+ olding Tax (2nd edition\, May 2026) https://zatca.gov.sa/ar/HelpCenter/gu
+ idelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-wi
+ th-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.
+ pdf
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة الاستقطاع وسدادها
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-vat-m-20271231@seg-audit.com
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:إقرار ضريبة القيمة المضافة الشهري (ل
+ لمنشآت التي تتجاوز توريداتها 40 مليون ري
+ ال)
+DESCRIPTION:عن الشهر السابق، حتى آخر يوم من ال
+ شهر التالي.\nZATCA\, VAT Implementing Regulations (tax periods a
+ nd filing) https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/default.a
+ spx
+BEGIN:VALARM
+TRIGGER:-P3D
+ACTION:DISPLAY
+DESCRIPTION:إقرار ضريبة القيمة المضافة الشهري
+  (للمنشآت التي تتجاوز توريداتها 40 مليون 
+ ريال)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
