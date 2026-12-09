@@ -63,6 +63,14 @@ module.exports = {
       { h2: 'When are contributions due and what are the penalties for late payment?' },
       { p: 'Monthly contributions fall due from the first day of the month following the month they relate to, according to reports of the law’s provisions. If they are paid late, Article 121 imposes an additional amount for each month of delay, calculated at the average yield of Treasury bills and bonds issued in the month before the payment was due plus 2%, and the additional amount is waived if the employer pays within 15 days of the due date, according to Egyptian press and legal commentary on the law. The rate therefore moves with Treasury yields; it is not a fixed fine.' },
       { p: 'Because these details come from secondary sources, check the current text of Articles 121 and 122 and the executive regulations, or the authority’s own guidance, before you rely on a specific rate or grace period. The practical rule does not change: pay on time every month, and treat the 15-day window as a safety margin, not as the deadline.' },
+      { h2: 'How should the employer record social insurance in the books?' },
+      { p: 'Record the two shares separately, because they behave differently. The employee’s 11% is a deduction from gross pay held for the authority; the employer’s 18.75% is a cost of employment. A simple structure keeps both visible:' },
+      { ul: [
+        'Gross salaries expense, with the employee contribution credited to a social insurance payable account at each payroll run.',
+        'A separate employer social insurance expense account, credited to the same payable account.',
+        'Payments to the authority debited to the payable account, so its balance at month end equals contributions due but not yet paid.',
+        'A monthly check that the payable balance agrees with the authority’s statement of account.'
+      ] },
       { h2: 'How should social insurance reconcile with payroll and tax?' },
       { p: 'The tax inspector compares the payroll register with the payroll tax filings and with the wages reported for social insurance. Our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]] calls this the three-way tie-out, and it is where most payroll findings start. Prepare it monthly and close it annually:' },
       { ol: [
@@ -159,6 +167,15 @@ module.exports = {
       { h2: 'متى تُستحق الاشتراكات وما غرامة التأخير في سداد التأمينات؟' },
       { p: 'تُستحق الاشتراكات الشهرية من أول الشهر التالي للشهر الذي تخصه، وفق ما نُشر من أحكام القانون. وإذا تأخر السداد، تفرض المادة {lat}121{/lat} مبلغًا إضافيًا عن كل شهر تأخير، يُحسب بنسبة متوسط عائد إصدارات الخزانة من الأذون والسندات في الشهر السابق لشهر وجوب الأداء مضافًا إليه {lat}2%{/lat}، ويُعفى منه صاحب العمل إذا سدد خلال {lat}15{/lat} يومًا من تاريخ وجوب الأداء، وفق الصحافة المصرية والشروح القانونية للقانون. فالنسبة تتحرك مع عائد الخزانة، وليست غرامة ثابتة.' },
       { p: 'ولأن هذه التفاصيل مأخوذة من مصادر ثانوية، راجع النص الساري للمادتين {lat}121{/lat} و{lat}122{/lat} واللائحة التنفيذية، أو إرشادات الهيئة نفسها، قبل الاعتماد على نسبة أو مهلة محددة. والقاعدة العملية لا تتغير: سدّد في الموعد كل شهر، وتعامل مع مهلة الخمسة عشر يومًا باعتبارها هامش أمان لا موعدًا نهائيًا.' },
+      { h2: 'كيف يقيد صاحب العمل التأمينات في الدفاتر؟' },
+      { p: 'قيّد الحصتين منفصلتين، لأن طبيعتهما مختلفة. فحصة العامل {lat}11%{/lat} استقطاع من إجمالي الأجر محتجز لحساب الهيئة، أما حصة صاحب العمل {lat}18.75%{/lat} فتكلفة من تكاليف التوظيف. وهيكل بسيط يُبقي الاثنتين ظاهرتين:' },
+      { ul: [
+        'مصروف الأجور الإجمالية، مع إضافة حصة العامل إلى حساب دائني التأمينات الاجتماعية عند كل مسير مرتبات.',
+        'حساب مصروف مستقل لحصة صاحب العمل في التأمينات، يقابله الحساب الدائن نفسه.',
+        'المدفوعات للهيئة تُقيد في الجانب المدين من حساب الدائنين، فيساوي رصيده في نهاية الشهر الاشتراكات المستحقة غير المسددة.',
+        'مراجعة شهرية لمطابقة رصيد الدائنين بكشف حساب الهيئة، وتفسير أي فرق قبل إقفال الشهر.',
+        'تحليل للمصروف حسب الإدارة أو مركز التكلفة، حتى تظهر تكلفة التوظيف الكاملة في تقارير الربحية لا في بند عام واحد.'
+      ] },
       { h2: 'كيف تُطابق التأمينات بالمرتبات والضريبة؟' },
       { p: 'يقارن الفاحص الضريبي سجل المرتبات بإقرارات ضريبة المرتبات وبالأجور المبلغة للتأمينات. ويسمي [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] ذلك المطابقة الثلاثية، ومنها تبدأ معظم ملاحظات المرتبات. جهّزها شهريًا وأقفلها سنويًا:' },
       { ol: [
