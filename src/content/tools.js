@@ -416,9 +416,11 @@ const GLOSSARY = [
 // Extra articles (beyond each tool's `related`) that show a callout to the tool. First match in TOOL_ORDER wins.
 const TOOL_ORDER = ['egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'egypt-simplified-regime-checker', 'zatca-wave-checker', 'odoo-scope-estimator', 'tax-calendar-2027', 'templates'];
 const PROMOTE = {
-  'odoo-scope-estimator': ['odoo-vs-qoyod-daftra-wafeq-zoho', 'odoo-community-vs-enterprise-egypt', 'odoo-chart-of-accounts-egypt-saudi'],
-  'zatca-wave-checker': ['odoo-zatca-invoice-rejected-errors'],
-  'tax-calendar-2027': ['saudi-withholding-tax-guide', 'egypt-withholding-tax-form-41'],
+  'egypt-payroll-tax-calculator': ['egypt-social-insurance-employer', 'odoo-payroll-egypt-saudi'],
+  'zakat-base-worksheet': ['saudi-corporate-income-tax-foreign-companies'],
+  'odoo-scope-estimator': ['odoo-vs-qoyod-daftra-wafeq-zoho', 'odoo-community-vs-enterprise-egypt', 'odoo-chart-of-accounts-egypt-saudi', 'odoo-multi-company-consolidation', 'odoo-analytic-accounting-budgets', 'odoo-manufacturing-costing', 'odoo-data-migration', 'odoo-restaurant-pos'],
+  'zatca-wave-checker': ['odoo-zatca-invoice-rejected-errors', 'simplified-tax-invoice-saudi'],
+  'tax-calendar-2027': ['saudi-withholding-tax-guide', 'egypt-withholding-tax-form-41', 'egypt-stamp-duty', 'egypt-real-estate-tax-companies', 'saudi-excise-tax', 'saudi-vat-refund'],
   'templates': ['inventory-count-audit-program']
 };
 
