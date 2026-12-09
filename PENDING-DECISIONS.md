@@ -1,10 +1,10 @@
 # Pending decisions (Ahmed)
 
-All site copy is final. Only the two items below are open. Each is marked in exactly one place in the code, so nothing else needs to change when a decision lands.
+All site copy is final. Item 1 is resolved; item 2 is open. Each is marked in exactly one place in the code, so nothing else needs to change when a decision lands.
 
 | # | Decision | Where to apply it | Current state |
 |---|---|---|---|
-| 1 | **Production domain** — buy `mftfintech.com` or fix the certificate on `mft-eg.com` | `src/site.config.js → siteUrl` (one line, boxed comment) | `https://PENDING-DOMAIN.example`. `npm run check` prints a warning until it is set. Drives canonical, hreflang, sitemap, robots, OG. |
+| 1 | **Production domain**: resolved 9 Dec 2026, `www.seg-audit.com` | `src/site.config.js → siteUrl` | `https://www.seg-audit.com` (matches `CNAME` on gh-pages and the deploy workflow's `SITE_URL`). |
 | 2 | **Pricing packages** — fixed packages vs. indicative ranges, and the prices | `src/site.config.js → showPricingSlot` (flip to `true`), prices into `home.pricing.tiers` in both content files | Section fully written (Starter / Growth / Enterprise, no prices) and **hidden**. |
 
 ## Open: SEG Audit Founding Members launch (PR launch/founding-members, 3 Nov 2026)
