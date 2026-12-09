@@ -1,3 +1,4 @@
+const { guidesBlock } = require('../guides');
 const { t, esc, plain, url, btn, pad2 } = require('../html');
 const { ctaBand } = require('../layout');
 const { pageHeader, faqBlock, faqSchema, seeAlso } = require('./services');
@@ -109,6 +110,7 @@ module.exports = function intelligence(ctx) {
 </section>
 
 ${faqBlock(ctx, I.faq.title, I.faq.items)}
+${guidesBlock(ctx, 'intelligence')}
 ${seeAlso(ctx, [...ctx.c.agentPages.items.map((a) => ({ label: a.name, href: `intelligence/${a.slug}/` })), { label: ctx.c.quote.page.eyebrow, href: 'request-quote/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
 ${ctaBand(ctx)}`;
 

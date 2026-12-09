@@ -167,6 +167,14 @@ for (const lang of CONTENT_FILES) {
 if (!money) ok('no client financial amounts in content (dashboard sample excluded)');
 const cfg = fs.readFileSync(path.join(ROOT, 'src/site.config.js'), 'utf8');
 if (/PENDING-DOMAIN/.test(cfg)) console.log('  ! siteUrl still PENDING (decision with Ahmed) — set it before production deploy');
+// A production build (SITE_URL set, as the deploy does) must not ship the placeholder domain anywhere:
+// the careers pages once went live with it in canonical, hreflang, og:url and JSON-LD.
+if (process.env.SITE_URL) {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
+  const leaked = walk(DIST).filter((f) => /\.(html|xml|txt)$/.test(f) && fs.readFileSync(f, 'utf8').includes('PENDING-DOMAIN'));
+  if (leaked.length) fail(`PENDING-DOMAIN in a production build (SITE_URL set): ${leaked.slice(0, 3).map((f) => path.relative(DIST, f)).join(', ')}${leaked.length > 3 ? '…' : ''}`);
+  else ok('no placeholder domain in the production build');
+}
 else ok('siteUrl set');
 const siteCfg = require(path.join(ROOT, 'src/site.config.js'));
 const noSocial = Object.entries(siteCfg.contact.social || {}).filter(([, v]) => !v).map(([k]) => k);

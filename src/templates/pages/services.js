@@ -1,10 +1,11 @@
+const { guidesBlock } = require('../guides');
 const { t, esc, plain, url, btn, sectionHead, pad2 } = require('../html');
 const { ctaBand } = require('../layout');
 
 function pageHeader(ctx, o, crumbs) {
   const trail = crumbs
     ? `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${crumbs
-        .map((cr) => (cr.href ? `<li><a href="${url(ctx, cr.href)}">${t(cr.label)}</a></li>` : `<li aria-current="page">${t(cr.label)}</li>`))
+        .map((cr) => (cr.href != null ? `<li><a href="${url(ctx, cr.href)}">${t(cr.label)}</a></li>` : `<li aria-current="page">${t(cr.label)}</li>`))
         .join('')}</ol></nav>`
     : '';
   return `<section class="page-header">
@@ -140,7 +141,7 @@ function detail(ctx, item) {
     .join('');
   const body = `${pageHeader(
     ctx,
-    { eyebrow: S.page.eyebrow, title: item.name, intro: item.tagline },
+    { eyebrow: S.page.eyebrow, title: item.h1 || item.name, intro: item.tagline },
     [{ label: ctx.c.ui.breadcrumbHome, href: '' }, { label: S.page.eyebrow, href: 'services/' }, { label: item.name }]
   )}
 <section class="section">
@@ -156,7 +157,7 @@ function detail(ctx, item) {
       <ul class="system-list">${item.systems.map((x) => `<li class="system system-${x.status}"><span class="lat">${esc(x.name)}</span><span class="system-status">${t(x.status === 'now' ? L.now : L.soon)}</span></li>`).join('')}</ul>` : ''}
       <h2>${t(L.forWho)}</h2>
       <p>${t(item.forWho)}</p>
-      <p class="cta-row">${btn(ctx, { label: L.cta, href: 'contact/' }, 'btn btn-primary')}</p>
+      <p class="cta-row">${btn(ctx, { label: L.cta, href: `contact/?service=${item.slug}#lead-form` }, 'btn btn-primary')}</p>
     </article>
     <aside class="detail-side" aria-labelledby="related-title">
       <h2 id="related-title" class="footer-title">${t(L.related)}</h2>
@@ -166,6 +167,7 @@ function detail(ctx, item) {
   </div>
 </section>
 ${faqBlock(ctx, ctx.c.ui.faqTitle, item.faq)}
+${guidesBlock(ctx, item.slug)}
 ${proofBlock(ctx, { stories: item.slug === 'internal-audit' || item.slug === 'virtual-cfo' })}
 ${ctaBand(ctx)}`;
   const jsonld = [
@@ -184,7 +186,7 @@ ${ctaBand(ctx)}`;
   if (item.faq) jsonld.push(faqSchema(item.faq));
   return {
     title: `${plain(item.name)} ${plain(ctx.c.services.titleSuffix)}`,
-    description: item.short,
+    description: item.metaDescription || item.short,
     body,
     bodyClass: 'page-service-detail',
     jsonld: jsonld.filter(Boolean)
