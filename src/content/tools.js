@@ -70,7 +70,8 @@ const ar = {
     download: 'تنزيل',
     related: 'مقالات ذات صلة',
     toolsCrumb: 'الأدوات',
-    open: 'افتح الأداة'
+    open: 'افتح الأداة',
+    tryTool: 'أداة مجانية مرتبطة بهذا المقال'
   },
   tools: {
     'zatca-wave-checker': {
@@ -231,7 +232,8 @@ const en = {
     download: 'Download',
     related: 'Related articles',
     toolsCrumb: 'Tools',
-    open: 'Open the tool'
+    open: 'Open the tool',
+    tryTool: 'A free tool for this topic'
   },
   tools: {
     'zatca-wave-checker': {
@@ -411,4 +413,13 @@ const GLOSSARY = [
   ['Virtual CFO', 'المدير المالي الافتراضي', 'Part-time or outsourced CFO services: reporting, cash planning, budgeting and finance governance without a full-time hire.', 'خدمات مدير مالي بدوام جزئي أو خارجي: التقارير وتخطيط النقد والموازنات والحوكمة المالية دون تعيين بدوام كامل.', 'financing-readiness-bank-kafalah']
 ];
 
-module.exports = { ar, en, VERIFIED, CALENDAR, SOURCES, GLOSSARY };
+// Extra articles (beyond each tool's `related`) that show a callout to the tool. First match in TOOL_ORDER wins.
+const TOOL_ORDER = ['egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'egypt-simplified-regime-checker', 'zatca-wave-checker', 'odoo-scope-estimator', 'tax-calendar-2027', 'templates'];
+const PROMOTE = {
+  'odoo-scope-estimator': ['odoo-vs-qoyod-daftra-wafeq-zoho', 'odoo-community-vs-enterprise-egypt', 'odoo-chart-of-accounts-egypt-saudi'],
+  'zatca-wave-checker': ['odoo-zatca-invoice-rejected-errors'],
+  'tax-calendar-2027': ['saudi-withholding-tax-guide', 'egypt-withholding-tax-form-41'],
+  'templates': ['inventory-count-audit-program']
+};
+
+module.exports = { ar, en, VERIFIED, CALENDAR, SOURCES, GLOSSARY, TOOL_ORDER, PROMOTE };

@@ -687,6 +687,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .article-body .check-list li { font-size: 1.0625rem; color: var(--ink-2); margin-bottom: 12px; }
 .answer-box { background: var(--mist); border-inline-start: 4px solid var(--accent); padding: 20px 24px; margin: 0 0 36px; }
 .answer-box .eyebrow { margin-bottom: 8px; }
+.tool-callout { border: 1px solid var(--line); border-inline-start: 4px solid var(--accent); padding: 20px 24px; margin: 36px 0; }
+.tool-callout .eyebrow { margin-bottom: 6px; }
+.article-body .tool-callout p { margin: 0 0 10px; }
+.article-body .tool-callout .tool-callout-name { font-weight: 700; color: var(--ink); font-size: 1.125rem; }
+.article-body .tool-callout .cta-row { margin: 12px 0 0; }
 .article-body .answer-box .answer-text { font-size: 1.1875rem; font-weight: 600; color: var(--ink); margin: 0; }
 .answer-box .takeaways-title { font-weight: 700; color: var(--ink); margin: 16px 0 8px; font-size: 1rem; }
 .answer-box .check-list { margin: 0; }
