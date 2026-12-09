@@ -230,7 +230,7 @@ Sources:
 
 ### رفض الفاتورة الإلكترونية في Odoo: سبعة أخطاء إعداد وكيف تصلحها
 URL: https://www.seg-audit.com/ar/blog/egypt-eta-einvoicing-odoo-mistakes/
-Published: 2026-11-30
+Published: 2026-12-02
 
 أغلب حالات رفض الفاتورة الإلكترونية الصادرة من Odoo لدى مصلحة الضرائب المصرية سببها البيانات الأساسية لا الضريبة: منتجات بلا كود صنف GS1 أو EGS معتمد، وعملاء بنوع تعريف خاطئ، وبيانات فروع تخالف التسجيل، ووحدات قياس خارج القائمة، وخصومات في المستوى الخطأ، وأسعار صرف ناقصة، وإشعارات دائن لا تشير بشكل صحيح إلى المعرّف الفريد للفاتورة الأصلية.
 
@@ -261,6 +261,8 @@ Published: 2026-11-30
 
 وتستحق أكواد الضرائب سطرًا خاصًا. يأتي Odoo بأغلب أكواد الضرائب لدى المصلحة مضبوطة مسبقًا على كل ضريبة، وينصح توثيقه بالتأكد من مطابقتها لضرائب شركتك. والضريبة التي تُنشأ لاحقًا بنسخ ضريبة قديمة دون كودها مصدر هادئ للرفض بعد التشغيل بأشهر.
 
+وتزداد أهمية ذلك منذ 29 يوليو 2026. فقد أخضع القانون رقم 149 لسنة 2026 تأجير المقار المستخدمة في ممارسة نشاط للضريبة (مع استثناءات محددة)، وطبّق سعرًا مخفضًا قدره 5% على الأجهزة الطبية المستخدمة في الإنتاج، ونقل الجبس والصابون والمنظفات المنزلية إلى السعر العام، وفق PwC. وكل ضريبة جديدة أو معدّلة في Odoo تحتاج مراجعة نوعها ونوعها الفرعي لدى المصلحة مقابل قائمة الأكواد الحالية قبل أول فاتورة، لا بعد أول رفض. والقائمة الكاملة للتغييرات في مقالنا عن التعديلات الضريبية الجديدة في مصر.
+
 #### ما قواعد إشعار الدائن في الفاتورة الإلكترونية؟
 
 يجب أن يشير إشعار الدائن إلى الفواتير التي يصححها وأن يبقى في حدودها. وتضع مواصفة إشعار الدائن في حزمة التطوير الخاصة بالمصلحة (SDK) هذه القواعد، ولكل منها ضابط مقابل في Odoo.
@@ -284,6 +286,8 @@ Published: 2026-11-30
 6. جهّز التوقيع الإلكتروني: تشترط حزمة التطوير توقيعًا بشهادة صادرة للمكلّف أو لممثله النشط، وسارية في تاريخ الإرسال.
 7. أرسل كل نوع مستند في بيئة ما قبل الإنتاج: الفواتير المحلية والتصدير، وإشعارات الدائن والمدين، والعملات الأجنبية، والبنود المعفاة. وأصلح كل رفض من مصدره.
 8. انتقل إلى الإنتاج، وأرسل أول مستند حقيقي من كل نوع، وتأكد أن كلًا منها عاد صالحًا.
+
+وفي الشركة الجديدة تأكد أي تسجيل تضبطه. فمنذ 29 يوليو 2026 يجيز القانون رقم 150 لسنة 2026 للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر ليستكمل المشروع الجديد التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق PwC. فاربط موعد الانتقال إلى الإنتاج بالتسجيل الدائم، ولا تحدد أول فاتورة لعميل في تاريخ لا تملك فيه الشركة إلا البطاقة المؤقتة.
 
 #### كيف تمنع الأخطاء عند الإدخال؟
 
@@ -326,11 +330,16 @@ A: نعم. يستطيع Odoo فرض قواعد تحقق عند الإدخال، 
 Q: هل ينطبق إلزام الإيصال الإلكتروني إلى جانب الفاتورة الإلكترونية؟
 A: نعم على المنشآت التي تبيع للمستهلك وشملها قرار من المصلحة. فمنظومة الإيصال الإلكتروني تُطبَّق على مراحل منذ 2022، وتعمل بواجهة مستقلة مع تسجيل أجهزة نقاط البيع، وتُختبر منفصلة عن الفواتير.
 
+Q: هل تستطيع شركة جديدة إصدار فواتير إلكترونية بالبطاقة الضريبية المؤقتة؟
+A: لا. منذ 29 يوليو 2026 يجيز القانون رقم 150 لسنة 2026 للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر لاستكمال التأسيس والترخيص، ووفق PwC لا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية. فاربط الانتقال إلى الإنتاج بالتسجيل الدائم.
+
 Sources:
 - مصلحة الضرائب المصرية، حزمة تطوير منظومتي الفاتورة والإيصال الإلكتروني (eInvoicing and eReceipt SDK): https://sdk.invoicing.eta.gov.eg/
 - مصلحة الضرائب المصرية، مواصفة إشعار الدائن (Credit Note v1.0): https://sdk.invoicing.eta.gov.eg/documents/credit-note-v1-0/
 - مصلحة الضرائب المصرية، واجهة رفض المستند (Reject Document): https://sdk.invoicing.eta.gov.eg/einvoicingapi/03-reject-document/
 - مصلحة الضرائب المصرية، الأسئلة الشائعة عن إصدار الإيصال الإلكتروني (Receipt Issuance FAQ): https://sdk.invoicing.eta.gov.eg/receiptissuancefaq/
+- مصلحة الضرائب المصرية، نص القانون رقم 150 لسنة 2026 بتعديل قانون الإجراءات الضريبية الموحد: https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf
+- PwC الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر: القوانين من 148 إلى 155 لسنة 2026 (تنبيه من إحدى شركات Big Four): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
 - توثيق Odoo 19.0، التوطين المالي لمصر (الفاتورة الإلكترونية): https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/egypt.html
 
 ### المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية
@@ -549,12 +558,12 @@ Sources:
 
 ### إقرار ضريبة القيمة المضافة الشهري في مصر من Odoo: طريقة عملية بلا جداول بيانات
 URL: https://www.seg-audit.com/ar/blog/egypt-vat-return-odoo/
-Published: 2026-11-30
+Published: 2026-12-02
 
 أعدّ إقرار ضريبة القيمة المضافة من تقرير الضرائب في Odoo لا من جدول بيانات: اربط كل ضريبة مستخدمة بالشبكة الضريبية الصحيحة، وطابق ضريبة المخرجات والمدخلات في التقرير مع حسابات الضريبة في دفتر الأستاذ، وقارن المبيعات والمشتريات بالمستندات المقبولة على منظومة المصلحة، ثم قدّم الإقرار خلال الشهر التالي لانتهاء الفترة الضريبية واقفل الفترة في النظام.
 
 - الإقرار الشهري يُقدَّم خلال الشهر التالي لانتهاء الفترة الضريبية وفق القانون رقم 206 لسنة 2020.
-- كل ضريبة مستخدمة يجب أن ترتبط بالشبكة الضريبية الصحيحة، للفواتير وللمرتجعات.
+- كل ضريبة مستخدمة يجب أن ترتبط بالشبكة الضريبية الصحيحة، للفواتير وللمرتجعات، بما فيها الأكواد الجديدة اللازمة منذ القانون رقم 149 لسنة 2026 (إيجار المقار التجارية، والأجهزة الطبية بسعر 5%).
 - تقرير الضرائب وحركة حسابات الضريبة يجب أن يتفقا قبل التقديم.
 - ضريبة المخرجات والمدخلات يجب أن تطابق ما لدى المصلحة من فواتير وإيصالات إلكترونية.
 - اقفل الفترة المُقرّ عنها في Odoo فور تقديم الإقرار.
@@ -573,6 +582,18 @@ Published: 2026-11-30
 
 وهناك تنبيهان عمليان. الأول: إذا وافق الموعد عطلة رسمية فتأكد من المعاملة المطبقة في ذلك الشهر مع المصلحة ولا تفترضها. والثاني: عُدّل قانون القيمة المضافة بالقانون رقم 157 لسنة 2025، الساري من 18 يوليو 2025، فتغيّرت معاملة عدد من السلع والخدمات، ومنها نقل أعمال المقاولات والإنشاءات من سعر الجدول 5% إلى السعر العام. فإن كانت شركتك تورّد شيئًا مما ورد في التعديل، فراجع إعداد الضرائب والعقود مقابل النص الحالي مع مستشارك الضريبي. وعلى المنشآت المسجلة في نظام مبسّط للمشروعات الصغيرة أن تتأكد من دورة التقديم الخاصة بها.
 
+#### ما الذي غيّره القانون رقم 149 لسنة 2026 في إقرار القيمة المضافة؟
+
+منذ 29 يوليو 2026 غيّر القانون رقم 149 لسنة 2026 عدة معاملات في القيمة المضافة تصل مباشرة إلى الإقرار الشهري. وقد نُشر في الجريدة الرسمية في 28 يوليو 2026 ضمن حزمة التسهيلات الضريبية الثانية التي لخّصناها في مقالنا عن التعديلات الضريبية الجديدة في مصر. والتغييرات التالية وفق ما نشرته PwC وDeloitte حتى 2 ديسمبر 2026؛ وبعضها يتوقف على تعديلات في اللائحة التنفيذية ما زالت تصدر، فتأكد من كل كود مع مستشارك الضريبي قبل تغييره.
+
+| التغيير | أثره في الإقرار | ما تفعله في Odoo |
+| خضوع تأجير المباني والوحدات المستخدمة في ممارسة نشاط للضريبة، مع استثناءات محددة (وفق PwC: بالسعر العام) | الإيجار الذي يفوتره المؤجر عن هذه المقار صار يحمل ضريبة مخرجات، وقد تكون لدى المستأجر ضريبة مدخلات تحتاج إلى مستند | أنشئ ضريبة مستقلة لإيجار المقار الخاضع، وأبقِ إيجار السكن المعفى على ضريبة إعفاء مستقلة، وراجع كل عقد إيجار لمعرفة المعاملة المنطبقة |
+| انتقال الأجهزة الطبية المستخدمة في إنتاج سلع أو أداء خدمات إلى سعر مخفض قدره 5% | ضريبة مخرجات بسعر 5% على هذه التوريدات في سطرها | أضف ضريبة 5% مستقلة بشبكاتها، ولا تعدّل ضريبة 14% |
+| إلغاء إعفاء الغاز الطبيعي، وانتقال الجبس والصابون والمنظفات المنزلية إلى السعر العام | توريدات كانت تُعرض معفاة أو بسعر آخر صارت تحمل ضريبة مخرجات | أعد ربط الضريبة على الأصناف المتأثرة وراجع أوامر البيع وقوائم الأسعار المفتوحة |
+| رد الرصيد الدائن: تنخفض مدة الانتظار من أكثر من ست فترات ضريبية متتالية إلى أكثر من أربع، وإلى أكثر من ثلاثة أشهر للمشروعات الصغيرة المشمولة بالقانون رقم 6 لسنة 2025 | الرصيد المرحّل قد يصبح قابلًا للرد في وقت أقرب | تابع الرصيد الدائن لكل فترة حتى تقدّم طلب الرد فور استيفاء شرطه |
+
+وتغيّر جانب الإجراءات أيضًا. فالقانون رقم 150 لسنة 2026 يجيز للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر للمشروع الجديد حتى يستكمل التأسيس، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق PwC. لذلك قد لا يستطيع مورد حديث التأسيس أن يصدر لك فاتورة إلكترونية بعد؛ فتحقق من حالة تسجيله قبل أن تعتمد على مستنداته في خصم ضريبة المدخلات.
+
 #### ما الضرائب التي يجب إعدادها في Odoo قبل بداية الشهر؟
 
 كل ضريبة في Odoo تحمل شبكات ضريبية تخبر النظام بأي سطر في تقرير الضرائب ينتمي إليه الوعاء والضريبة. وتوفّر الحزمة المحلية المصرية (وحدة l10n_eg) مجموعة للبداية. والعمل الحقيقي هو التأكد من أن كل ضريبة مستخدمة فعلًا، بما فيها ما أُنشئ يدويًا في السنة الأولى، مربوطة بالشبكة الصحيحة للوعاء وللضريبة معًا، وللفواتير وللمرتجعات معًا.
@@ -582,6 +603,8 @@ Published: 2026-11-30
 | الصادرات | سعر صفر عمومًا، وتُعرض منفصلة | ضريبة صفرية مخصصة للتصدير ووضع مالي للعملاء في الخارج |
 | التوريدات المعفاة | تُعرض كمعفاة بلا ضريبة مخرجات | ضريبة إعفاء مستقلة، لا ضريبة صفرية عامة |
 | سلع وخدمات الجدول | ضريبة الجدول بقواعدها الخاصة | ضرائب مستقلة لكل بند، تُراجع بعد كل تعديل تشريعي |
+| التوريدات بالسعر المخفض (5% للأجهزة الطبية المستخدمة في الإنتاج منذ 29 يوليو 2026) | ضريبة مخرجات بالسعر المخفض، تُعرض منفصلة | ضريبة 5% مستقلة بشبكاتها، لا ضريبة 14% أُعيدت تسميتها |
+| تأجير المقار المستخدمة في ممارسة نشاط (منذ 29 يوليو 2026) | خاضع وفق القانون رقم 149 لسنة 2026 ما لم ينطبق استثناء، ويبقى إيجار السكن معفى | ضريبة إيجار مستقلة على صنف الإيجار، منفصلة عن ضريبة الإيجار المعفى |
 | المشتريات المحلية | ضريبة مدخلات قابلة للخصم إذا تحققت الشروط | ضريبة مشتريات على شبكة المدخلات، مع اشتراط الرقم الضريبي للمورد |
 | الواردات | ضريبة تُسدَّد في الجمارك وتُخصم بالمستندات الجمركية | تسجيل ضريبة الواردات على البيان الجمركي لا على فاتورة المورد |
 
@@ -638,7 +661,10 @@ Published: 2026-11-30
 وبعد التقديم اضبط تاريخ قفل الإقرار الضريبي في Odoo حتى لا يُرحّل شيء في فترة مُقرّ عنها إلا بتغيير متعمد ومسجّل. وعندما تنفّذ MFT مشروع تطبيق Odoo لشركة مصرية، يكون ربط الشبكات الضريبية وهذه المطابقة جزءًا من اختبارات القبول لا تحسينًا لاحقًا، ويراجع فريق الحلول الضريبية لدينا أول إقرارات تخرج من النظام الجديد.
 
 Q: ما السعر العام لضريبة القيمة المضافة في مصر؟
-A: السعر العام وفق قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016 هو 14%. وبعض التوريدات معفاة، والصادرات عمومًا بسعر صفر، وبنود الجدول تخضع لضريبة الجدول بقواعدها، لذا يحتاج كل منها ضريبة مستقلة في Odoo.
+A: السعر العام وفق قانون الضريبة على القيمة المضافة رقم 67 لسنة 2016 هو 14%. وبعض التوريدات معفاة، والصادرات عمومًا بسعر صفر، وبنود الجدول تخضع لضريبة الجدول بقواعدها. ومنذ 29 يوليو 2026 طبّق القانون رقم 149 لسنة 2026 سعرًا مخفضًا قدره 5% على الأجهزة الطبية المستخدمة في الإنتاج، لذا يحتاج كل منها ضريبة مستقلة في Odoo.
+
+Q: هل يخضع الإيجار التجاري لضريبة القيمة المضافة في مصر؟
+A: منذ 29 يوليو 2026 أخضع القانون رقم 149 لسنة 2026 تأجير المباني والوحدات المستخدمة في ممارسة نشاط للضريبة، مع استثناءات محددة، وتذكر PwC أنه بالسعر العام. ويبقى إيجار السكن معفى. ولأن اللائحة التنفيذية كانت ما زالت تُعدَّل، فتأكد من معاملة كل عقد إيجار مع مستشارك الضريبي قبل الفوترة.
 
 Q: هل يجب تقديم إقرار القيمة المضافة عن شهر بلا مبيعات؟
 A: نعم. يقدّم المسجّل الإقرار الشهري حتى إن لم يكن هناك نشاط خاضع في الفترة. وتقديم الإقرار الصفري في موعده يجنّب الشركة مخاطر التأخير ويحفظ سجل الإقرارات كاملًا.
@@ -657,18 +683,20 @@ Sources:
 - مصلحة الضرائب المصرية، اللائحة التنفيذية لقانون الضريبة على القيمة المضافة (ترجمة إنجليزية): https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf
 - PwC Worldwide Tax Summaries، مصر: الإدارة الضريبية (موعد الإقرار الشهري): https://taxsummaries.pwc.com/egypt/corporate/tax-administration
 - EY Global Tax News، تعديلات ضريبة القيمة المضافة بالقانون رقم 157 لسنة 2025 (22 يوليو 2025): https://taxnews.ey.com/news/2025-1554-egypt-introduces-significant-vat-updates-on-certain-goods-and-services
+- PwC الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر: القوانين من 148 إلى 155 لسنة 2026 (تنبيه من إحدى شركات Big Four): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
+- Deloitte الشرق الأوسط، أهم تعديلات قانون القيمة المضافة المصري (القانون رقم 149 لسنة 2026، تنبيه من إحدى شركات Big Four): https://www.deloitte.com/middle-east/en/services/tax/perspectives/key-changes-to-egypts-vat-law.html
 - توثيق Odoo 18.0، الحزمة المحلية المصرية: https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html
 - توثيق Odoo 19.0، الإقرار الضريبي (تقرير القيمة المضافة): https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/tax_returns.html
 
 ### منظومة الإيصال الإلكتروني في مصر: ما المطلوب من تجار التجزئة وما الذي تحتاجه نقاط البيع في Odoo
 URL: https://www.seg-audit.com/ar/blog/egypt-e-receipt-b2c/
-Published: 2026-11-30
+Published: 2026-12-02
 
 تُلزم منظومة الإيصال الإلكتروني الممولين الواردة أسماؤهم في قرارات الإلزام بإصدار كل عملية بيع للمستهلك النهائي في صورة إيصال إلكتروني يُرسل إلى مصلحة الضرائب المصرية، يحمل رقم تسجيل البائع والرقم التسلسلي لجهاز نقطة البيع المسجّل ورمز QR. ولأنها تعمل عند الكاشير وبأحجام كبيرة، يجب تجهيز الأجهزة وبيانات الأصناف والمرتجعات والمطابقة اليومية.
 
 - الإيصال الإلكتروني يغطي البيع للمستهلك عند نقطة البيع، والفاتورة الإلكترونية تغطي البيع بين الشركات.
 - طبّقت المصلحة المنظومة على مراحل منذ 2022 بقرارات تسمّي الممولين الملزمين.
-- كل جهاز نقطة بيع جزء من إعداد الامتثال ويجب تسجيله.
+- كل جهاز نقطة بيع جزء من إعداد الامتثال ويجب تسجيله؛ ومنذ 29 يوليو 2026 لا يجوز إصدار الإيصالات الإلكترونية بالبطاقة الضريبية المؤقتة.
 - المرتجع يجب أن يشير إلى الإيصال الأصلي، لا أن يُكتب بيعًا سالبًا.
 - طابق جلسات نقاط البيع والإيصالات المقبولة والإيداعات البنكية كل يوم.
 
@@ -685,6 +713,14 @@ Published: 2026-11-30
 ينطبق الالتزام على الممولين الواردة أسماؤهم في قرارات الإلزام الصادرة عن المصلحة، مرحلة بعد مرحلة. فقد بدأت وزارة المالية فترة تجريبية في أبريل 2022، والتزمت أول مجموعة من كبار تجار التجزئة في يوليو 2022. ثم توالت المجموعات: فقد رصدت KPMG مرحلة سارية من 15 يناير 2025، ومرحلة أخرى بموجب قرار المصلحة رقم 281 لسنة 2025 سارية من 15 سبتمبر 2025، وواصلت المصلحة إصدار قرارات بعدها.
 
 لا تعتمد على موعد سمعته من زميل أو مورّد. فكل قرار تُرفق به قائمة بأسماء الممولين، وتتيح المصلحة على موقعها خدمة استعلام لمعرفة هل رقم تسجيلك مدرج ومن أي تاريخ. سجّل رقم القرار وتاريخ سريانه في ملف الامتثال لديك.
+
+#### ما الذي تغيّر على البائعين للمستهلك في يوليو 2026؟
+
+منذ 29 يوليو 2026 تؤثر ثلاثة تغييرات من حزمة التسهيلات الضريبية الثانية في المنشآت التي تبيع للمستهلك. وهي من القانونين رقمي 149 و150 لسنة 2026، المنشورين في الجريدة الرسمية في 28 يوليو 2026، وقد لخّصناها في مقالنا عن التعديلات الضريبية الجديدة في مصر. والنقاط التالية وفق ما نشرته PwC حتى 2 ديسمبر 2026.
+
+- البطاقة الضريبية المؤقتة: يجيز القانون رقم 150 لسنة 2026 للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر ليستكمل المشروع الجديد التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية. فالمتجر أو العلامة الجديدة لا تستطيع بدء إصدار الإيصالات بها؛ اربط موعد الافتتاح بالتسجيل الدائم لا بالبطاقة المؤقتة.
+- الدفاتر للجميع: يوجب القانون رقم 150 لسنة 2026 إمساك الدفاتر والسجلات أيًا كان حجم الأعمال، مع مراعاة تيسيرات المشروعات الصغيرة في القانون رقم 6 لسنة 2025. فتاجر التجزئة الصغير الذي اكتفى بإيصال الماكينة يحتاج الآن دفاتر تتطابق مع إيصالاته المقبولة.
+- الضريبة على كل صنف عند الكاشير: بموجب القانون رقم 149 لسنة 2026 انتقل الصابون والمنظفات المنزلية إلى السعر العام للقيمة المضافة. فعلى المتاجر الكبرى ومحلات البقالة وغيرها ممن يبيع هذه المنتجات مراجعة الضريبة على كل صنف متأثر في بيانات نقاط البيع، لأن الضريبة الخاطئة عند الكاشير تتكرر في كل إيصال. أما السعر المخفض 5% للأجهزة الطبية فيخص الأجهزة المستخدمة في إنتاج سلع أو أداء خدمات، فلا تطبقه على البيع للمستهلك دون تأكيد مستشارك.
 
 #### ما الفرق بين الإيصال الإلكتروني والفاتورة الإلكترونية؟
 
@@ -756,6 +792,9 @@ A: توثّق الحزمة المحلية المصرية الرسمية في Odo
 Q: كيف أعرف أن شركتي ملزمة بإصدار الإيصال الإلكتروني؟
 A: راجع قرارات الإلزام وخدمة الاستعلام على موقع مصلحة الضرائب برقم التسجيل الضريبي. فكل قرار يسمّي الممولين الملزمين والتاريخ الذي يبدأ منه التزامهم.
 
+Q: هل يستطيع مشروع جديد إصدار إيصالات إلكترونية بالبطاقة الضريبية المؤقتة؟
+A: لا. بموجب القانون رقم 150 لسنة 2026، الساري منذ 29 يوليو 2026، تصلح البطاقة المؤقتة ثمانية أشهر لاستكمال التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق PwC. فخطط لبدء البيع للمستهلك على أساس التسجيل الدائم.
+
 Q: كيف تُعالج المرتجعات في منظومة الإيصال الإلكتروني؟
 A: أصدر إيصال مرتجع يشير إلى الإيصال الأصلي من خلال نقطة البيع. أما البيع السالب المكتوب يدويًا فيقطع الصلة بالأصل ويترك سجل المصلحة ودفاترك غير متطابقين.
 
@@ -768,6 +807,8 @@ Sources:
 - مصلحة الضرائب المصرية، متطلبات نقاط البيع v3.2: https://www.eta.gov.eg/sites/default/files/2023-02/POS-requirements_v3.2.pdf
 - KPMG TaxNewsFlash، إلزام ممولين بإصدار الإيصالات الإلكترونية ليناير 2025: https://kpmg.com/us/en/taxnewsflash/news/2025/01/tnf-egypt-taxpayers-required-comply-mandate-electronic-receipts-b2c-transactions.html
 - KPMG TaxNewsFlash، إلزام ممولين جدد بإصدار الإيصالات الإلكترونية (يوليو 2025): https://kpmg.com/us/en/taxnewsflash/news/2025/07/tnf-egypt-new-taxpayers-required-to-comply-with-mandate-to-issue-electronic-receipts-for-b2c-transactions.html
+- مصلحة الضرائب المصرية، نص القانون رقم 150 لسنة 2026 بتعديل قانون الإجراءات الضريبية الموحد: https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf
+- PwC الشرق الأوسط، الحزمة الثانية من التسهيلات الضريبية في مصر: القوانين من 148 إلى 155 لسنة 2026 (تنبيه من إحدى شركات Big Four): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
 - توثيق Odoo 18.0، الحزمة المحلية المصرية: https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html
 
 ### الفرق بين الزكاة وضريبة الدخل في السعودية: من يدفع ماذا، وما الذي يجب أن تُظهره الدفاتر
@@ -6358,14 +6399,14 @@ Sources:
 
 ### التعديلات الضريبية الجديدة في مصر 2025 و2026: ما الذي تغيّر وماذا تفعل شركتك الآن
 URL: https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/
-Published: 2026-11-30
+Published: 2026-12-02
 
 أهم التعديلات الضريبية في مصر خلال 2025 و2026: حزمة التسهيلات الأولى (القوانين 5 و6 و7 لسنة 2025، سارية من 13 فبراير 2025)، وقانون تعديل القيمة المضافة رقم 157 لسنة 2025 (ساري من 18 يوليو 2025)، وحزمة التسهيلات الثانية (القوانين من 148 إلى 155 لسنة 2026، وأغلبها ساري من 29 يوليو 2026) التي عدّلت القيمة المضافة والدخل والإجراءات والدمغة وجدّدت إنهاء المنازعات حتى 31 ديسمبر 2026.
 
 - القانون رقم 7 لسنة 2025 وضع حدًا أقصى لمقابل التأخير والضريبة الإضافية قدره 100% من أصل الضريبة، وفتح طرقًا للتصالح في الجرائم الضريبية.
 - القانون رقم 6 لسنة 2025 أنشأ نظامًا مبسطًا اختياريًا للمشروعات التي يقل حجم أعمالها عن حد معين، بضريبة نسبتها صغيرة من حجم الأعمال.
 - القانون رقم 157 لسنة 2025 نقل أعمال المقاولات من ضريبة الجدول بسعر 5% إلى السعر العام للقيمة المضافة اعتبارًا من 18 يوليو 2025.
-- الحزمة الثانية (يوليو 2026) جاءت بإخضاع الإيجارات التجارية للقيمة المضافة، والبطاقة الضريبية المؤقتة، وإلزام الجميع بإمساك الدفاتر، وتيسير الديون المعدومة، وضريبة دمغة جديدة على تداول الأسهم المقيدة.
+- الحزمة الثانية (يوليو 2026) جاءت بإخضاع الإيجارات التجارية للقيمة المضافة، والبطاقة الضريبية المؤقتة، وإلزام الجميع بإمساك الدفاتر، وتيسير الديون المعدومة، وضريبة دمغة جديدة على تداول الأوراق المالية المقيدة.
 - نافذة إنهاء المنازعات بموجب القانون رقم 152 لسنة 2026 تُغلق في 31 ديسمبر 2026: راجع منازعاتك القائمة الآن.
 
 تغيّر التشريع الضريبي المصري في 2025 و2026 أكثر مما تغيّر في أي عامين منذ قانون الإجراءات الضريبية الموحد في 2020. معظم التعديلات قُدّمت بوصفها تسهيلات، لكن بعضها يوسّع القاعدة الضريبية أو يشدد الإجراءات، ولبعضها مواعيد اقتربت بالفعل. يعرض هذا المقال التعديلات الضريبية الجديدة في مصر التي تحققنا منها حتى 30 نوفمبر 2026، مع تاريخ السريان ومن يتأثر وما ينبغي على الشركة فعله الآن.
@@ -6384,9 +6425,10 @@ Published: 2026-11-30
 | القراران الوزاريان رقما 417 و418 لسنة 2025: تعديل اللائحة التنفيذية للقيمة المضافة | أكتوبر 2025 | عقود المقاولات المنقولة إلى السعر العام | طبّق قواعد ضريبة المدخلات والأحكام الانتقالية على العقود القائمة |
 | القانون رقم 149 لسنة 2026: تعديل قانون القيمة المضافة | 29 يوليو 2026 | مؤجرو ومستأجرو الوحدات التجارية والإدارية، ومستخدمو الأجهزة الطبية، وسلاسل توريد الغاز والجبس والمنظفات | حدّث فوترة الإيجارات وأكواد الضريبة، وراجع الاستثناءات |
 | القانون رقم 150 لسنة 2026: تعديل القانون رقم 206 لسنة 2020 | 29 يوليو 2026 | جميع الممولين (الدفاتر)، والمشروعات الجديدة (البطاقة الضريبية المؤقتة) | تأكد أن دفاترك تفي بالالتزام، وخطط لمواعيد التأسيس |
-| القانون رقم 151 لسنة 2026: تعديل قانون الضريبة على الدخل | 29 يوليو 2026 | المُقرضون ومن لديهم ديون معدومة، وكل الشركات (مساهمة التأمين الصحي) | راجع إجراءات إعدام الديون والتكاليف واجبة الخصم |
+| القانون رقم 151 لسنة 2026: تعديل قانون الضريبة على الدخل | 29 يوليو 2026 | المُقرضون ومن لديهم ديون معدومة | راجع إجراءات إعدام الديون |
+| القانون رقم 155 لسنة 2026: تعديل قانون التأمين الصحي الشامل | 3 أغسطس 2026 | كل الشركات التي تسدد مساهمة 0.25% | عامل المساهمة كتكلفة واجبة الخصم في الحساب الضريبي |
 | القانون رقم 152 لسنة 2026: تجديد العمل بقانون إنهاء المنازعات الضريبية | 29 يوليو 2026، والطلبات حتى 31 ديسمبر 2026 | الشركات التي لها منازعات أمام لجان الطعن أو المحاكم | اتخذ قرارًا في كل نزاع قائم قبل 31 ديسمبر 2026 |
-| القانون رقم 153 لسنة 2026: تعديل قانون ضريبة الدمغة | 29 يوليو 2026 | بائعو ومشترو الأسهم المقيدة في البورصة المصرية | حدّث نماذج تكلفة الاستثمار والضريبة |
+| القانون رقم 153 لسنة 2026: تعديل قانون ضريبة الدمغة | 29 يوليو 2026 | بائعو ومشترو الأوراق المالية المقيدة في البورصة المصرية | حدّث نماذج تكلفة الاستثمار والضريبة |
 
 #### ما الذي غيّرته حزمة التسهيلات الضريبية الأولى في 2025؟
 
@@ -6416,7 +6458,8 @@ Published: 2026-11-30
 
 - القيمة المضافة (القانون رقم 149 لسنة 2026): يخضع تأجير المباني والوحدات المستخدمة في ممارسة نشاط تجاري للضريبة بالسعر العام، مع استثناءات محددة؛ وتنتقل الأجهزة الطبية المستخدمة في إنتاج سلع أو أداء خدمات إلى سعر مخفض قدره 5%؛ ويُلغى إعفاء الغاز الطبيعي، وينتقل الجبس والصابون والمنظفات المنزلية إلى السعر العام، وفق PwC. وأشارت الهيئة العامة للاستعلامات، عند موافقة البرلمان على التعديلات في يونيو 2026، إلى تسريع رد الضريبة للمشروعات الصغيرة.
 - الإجراءات (القانون رقم 150 لسنة 2026): إمساك الدفاتر واجب أيًا كان حجم الأعمال، ويجوز للمصلحة إصدار بطاقة ضريبية مؤقتة صالحة ثمانية أشهر لاستكمال التأسيس والترخيص، ولا يجوز استخدامها في إصدار فواتير أو إيصالات إلكترونية، وفق PwC.
-- الضريبة على الدخل (القانون رقم 151 لسنة 2026): تنخفض مدة إجراءات التحصيل القانونية اللازمة لخصم الدين المعدوم من 18 إلى 12 شهرًا من تاريخ الاستحقاق، وتصبح مساهمة التأمين الصحي الشامل بنسبة 0.25% من الإيرادات السنوية تكلفة واجبة الخصم، وفق EY.
+- الضريبة على الدخل (القانون رقم 151 لسنة 2026): تنخفض مدة إجراءات التحصيل القانونية اللازمة لخصم الدين المعدوم من 18 إلى 12 شهرًا من تاريخ الاستحقاق، وفق EY وPwC.
+- التأمين الصحي الشامل (القانون رقم 155 لسنة 2026 بتعديل قانون التأمين الصحي الشامل رقم 2 لسنة 2018، ساري من 3 أغسطس 2026): تصبح المساهمة بنسبة 0.25% من الإيرادات السنوية تكلفة واجبة الخصم، وفق KPMG وPwC.
 - المنازعات (القانون رقم 152 لسنة 2026): تجديد العمل بقانون إنهاء المنازعات الضريبية رقم 79 لسنة 2016، مع قبول الطلبات الجديدة حتى 31 ديسمبر 2026.
 - الدمغة (القانون رقم 153 لسنة 2026): تخضع معاملات الأوراق المالية المقيدة لضريبة دمغة قدرها 0.5 في الألف على كل من المشتري والبائع، وفق PwC.
 
@@ -7790,7 +7833,7 @@ A: مش في حد ذاتها. بس دي بالظبط المكان اللي مم�
 
 ### تقرير الامتثال الضريبي (مصر): الفاتورة الإلكترونية والقيمة المضافة
 URL: https://www.seg-audit.com/ar/blog/academy-egypt-tax-compliance/
-Published: 2026-11-15
+Published: 2026-12-02
 
 تقرير الامتثال الضريبي (مصر) بيقرا فواتيرك وضرايبك في Odoo ويراجع أربع حاجات: الفاتورة الإلكترونية، وبيانات الأصناف، ومطابقة إقرار القيمة المضافة بالدفاتر، والخصم والإضافة. التقرير ده بيظهر للشركات المسجّلة في مصر بس.
 
@@ -7813,7 +7856,7 @@ Published: 2026-11-15
 
 #### 3. نسبة قيمة مضافة غير 14% (متوسطة أو عالية)
 
-ضريبة مبيعات بنسبة غير 14% اتستخدمت فعلًا في فواتير عملاء مرحّلة. الصفر والإعفاء مستثنيين، والضريبة المعرّفة اللي ما اتستخدمتش مش بتتحسب. ولو النسبة 15%، وهي نسبة السعودية، الشدّة بتبقى عالية. السؤال: النسبة دي اتختارت ليه على الفاتورة دي؟
+ضريبة مبيعات بنسبة غير 14% اتستخدمت فعلًا في فواتير عملاء مرحّلة. الصفر والإعفاء مستثنيين، والضريبة المعرّفة اللي ما اتستخدمتش مش بتتحسب. ولو النسبة 15%، وهي نسبة السعودية، الشدّة بتبقى عالية. السؤال: النسبة دي اتختارت ليه على الفاتورة دي؟ وخلّي بالك إن من 29 يوليو 2026 القانون رقم 149 لسنة 2026 حط نسبة مخفّضة 5% على الأجهزة الطبية المستخدمة في إنتاج سلع أو أداء خدمات، يعني 5% على فاتورة من النوع ده ممكن تكون هي الإجابة الصح، بشرط إن الصنف فعلًا من البنود دي. باقي التعديلات في مقالنا عن التعديلات الضريبية الجديدة في مصر.
 
 #### 4. أصناف من غير كود صنف (شدّة عالية)
 
@@ -8732,7 +8775,7 @@ Sources:
 
 ### ETA e-invoice rejected in Odoo? Seven configuration mistakes and how to fix them
 URL: https://www.seg-audit.com/en/blog/egypt-eta-einvoicing-odoo-mistakes/
-Published: 2026-11-30
+Published: 2026-12-02
 
 Most Egyptian Tax Authority e-invoice rejections from Odoo come from master data, not tax: products without an approved GS1 or EGS item code, customers with the wrong identification type, branch data that differs from the registration, unlisted units of measure, discounts at the wrong level, missing exchange rates, and credit notes that do not correctly reference the original invoice’s UUID.
 
@@ -8763,6 +8806,8 @@ The ETA rejects an e-invoice when the document fails a structural or business va
 
 Tax codes deserve a line of their own. Odoo ships most ETA tax codes preconfigured on each tax, and its documentation advises checking that they match your company’s taxes. A tax created later by copying an old one, without its ETA code, is a quiet source of rejections months after go-live.
 
+This matters more since 29 July 2026. Law No. 149 of 2026 made the leasing of premises used for a business activity taxable (with specified exceptions), applied a reduced 5% rate to medical devices used in production, and moved gypsum and household soap and detergents to the standard rate, according to PwC. Each new or changed tax in Odoo needs its ETA tax type and subtype checked against the current ETA code list before the first invoice, not after the first rejection. The full list of changes is in our overview of the new tax laws in Egypt.
+
 #### What rules apply to ETA credit notes?
 
 An ETA credit note must reference the invoices it corrects and stay inside them. The ETA SDK’s credit note specification sets the rules, and each one maps to a control in Odoo.
@@ -8786,6 +8831,8 @@ You set up Odoo for ETA e-invoicing by registering the ERP with the portal, ente
 6. Prepare the electronic signature: the SDK requires a signature from a certificate issued to the taxpayer or to its active representative, valid on the date of submission.
 7. Submit each document type in pre-production: local and export invoices, credit and debit notes, foreign-currency and exempt lines. Fix every rejection at its source.
 8. Switch to production, submit a first live document of each type, and confirm each returns as valid.
+
+For a new company, check which registration you are configuring. Since 29 July 2026, Law No. 150 of 2026 lets the ETA issue a temporary tax card, valid for eight months, so a new business can complete establishment and licensing, and that card cannot be used to issue e-invoices or e-receipts, according to PwC. Plan the production switch around the permanent registration, and do not schedule the first customer invoice for a date when only the temporary card exists.
 
 #### How do you stop errors at the point of entry?
 
@@ -8828,11 +8875,16 @@ A: Yes. Odoo can enforce validation rules at entry, such as refusing to save a s
 Q: Does the e-receipt mandate apply alongside e-invoicing?
 A: For businesses that sell to consumers and have been brought into it by an ETA decision, yes. The e-receipt system has been rolled out in phases since 2022, runs on its own API with point-of-sale device registration, and is tested separately from invoices.
 
+Q: Can a new company issue e-invoices with a temporary tax card?
+A: No. Since 29 July 2026, Law No. 150 of 2026 lets the ETA issue a temporary tax card valid for eight months to complete establishment and licensing, and according to PwC it cannot be used to issue e-invoices or e-receipts. Plan the switch to production around the permanent registration.
+
 Sources:
 - Egyptian Tax Authority, Egyptian eInvoicing and eReceipt SDK: https://sdk.invoicing.eta.gov.eg/
 - Egyptian Tax Authority SDK, Credit Note v1.0 document specification: https://sdk.invoicing.eta.gov.eg/documents/credit-note-v1-0/
 - Egyptian Tax Authority SDK, Reject Document (e-invoicing API): https://sdk.invoicing.eta.gov.eg/einvoicingapi/03-reject-document/
 - Egyptian Tax Authority SDK, Receipt Issuance FAQ: https://sdk.invoicing.eta.gov.eg/receiptissuancefaq/
+- Egyptian Tax Authority, text of Law No. 150 of 2026 amending the Unified Tax Procedures Law (Arabic): https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf
+- PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
 - Odoo 19.0 documentation, Egypt fiscal localisation (ETA e-invoicing): https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/egypt.html
 
 ### Continuous auditing: the eleven months your annual audit does not see
@@ -9051,12 +9103,12 @@ Sources:
 
 ### Egypt VAT return from Odoo: a monthly method without the spreadsheet
 URL: https://www.seg-audit.com/en/blog/egypt-vat-return-odoo/
-Published: 2026-11-30
+Published: 2026-12-02
 
 Prepare the Egypt VAT return from Odoo’s tax report, not a spreadsheet. Map every tax in use to the correct tax grid, reconcile output and input VAT on the report to the VAT accounts in the general ledger, match sales and purchases to the documents accepted on the ETA portal, file within the month after the tax period, then lock the period in Odoo.
 
 - The monthly return is due within the month following the end of the tax period, under Law No. 206 of 2020.
-- Every tax in use must map to the right tax grid, for invoices and for refunds.
+- Every tax in use must map to the right tax grid, for invoices and for refunds, including the new codes needed since Law No. 149 of 2026 (business leases, 5% medical devices).
 - The tax report and the VAT account movements must agree before you file.
 - Output and input tax should match what the ETA already holds from e-invoices and e-receipts.
 - Lock the declared period in Odoo once the return is filed.
@@ -9075,6 +9127,18 @@ The monthly VAT return is due within the month following the end of the tax peri
 
 Two practical cautions. First, if a deadline falls on an official holiday, confirm the treatment for that month with the ETA rather than assuming. Second, the VAT law was amended by Law No. 157 of 2025, effective 18 July 2025, which changed the treatment of several goods and services, including moving construction and contracting work from the 5% schedule rate to the general rate. If your company supplies anything named in that amendment, review your tax setup and contracts against the current text with your tax adviser. Businesses registered under a simplified regime for small enterprises should also confirm their own filing cycle.
 
+#### What did Law No. 149 of 2026 change for the VAT return?
+
+Since 29 July 2026, Law No. 149 of 2026 has changed several VAT treatments that reach the monthly return. It was published in the Official Gazette on 28 July 2026 as part of Egypt’s second tax facilitation package, summarised in our overview of the new tax laws in Egypt. The changes below are as reported by PwC and Deloitte as of 2 December 2026; several depend on executive regulations still being amended, so confirm each code with your tax adviser before you change it.
+
+| Change | What it means on the return | What to do in Odoo |
+| Leasing of buildings and units used for a business activity becomes taxable, with specified exceptions (PwC: at the standard rate) | Rent invoiced by a landlord on such premises now carries output tax; tenants may have input tax to support | Create a separate tax for taxable business leases, keep exempt residential rent on its own exempt tax, and review every lease contract for the treatment that applies |
+| Medical devices used to produce goods or provide services move to a reduced 5% rate | Output tax at 5% on those supplies, on its own line | Add a dedicated 5% tax with its own grids; never edit the 14% tax |
+| Natural gas loses its exemption; gypsum and household soap and detergents move to the standard rate | Supplies previously reported as exempt or at another rate now carry output tax | Re-map the tax on the affected products and check open sales orders and price lists |
+| Excess input credit refunds: the waiting period falls from more than six to more than four consecutive tax periods, and to more than three months for small enterprises covered by Law No. 6 of 2025 | A credit carried forward can become refundable sooner | Track the credit balance per period so the refund request can be filed as soon as it qualifies |
+
+The procedures side changed too. Law No. 150 of 2026 lets the ETA issue a temporary tax card valid for eight months to a new business completing its establishment, and that card cannot be used to issue e-invoices or e-receipts, according to PwC. A newly established supplier may therefore not yet be able to give you an e-invoice; check its registration status before you rely on its documents to support input tax.
+
 #### Which taxes must be configured in Odoo before the month starts?
 
 Every tax in Odoo carries tax grids that tell the system which line of the tax report the base and the tax belong to. The Egyptian localization (the l10n_eg module) provides a starting set. The real work is checking that every tax actually in use, including any created by hand during the first year, maps to the correct grid for both the base and the tax amount, and for both invoices and refunds.
@@ -9084,6 +9148,8 @@ Every tax in Odoo carries tax grids that tell the system which line of the tax r
 | Exports | Generally zero-rated, reported separately | A dedicated 0% export tax and a fiscal position for foreign customers |
 | Exempt supplies | Reported as exempt, no output tax | A distinct exempt tax, never a generic 0% tax |
 | Schedule (table) goods and services | Schedule tax under its own rules | Separate taxes per schedule item, reviewed after each amendment |
+| Reduced-rate supplies (5% for medical devices used in production since 29 July 2026) | Output tax at the reduced rate, reported separately | A distinct 5% tax with its own grids, never a renamed 14% tax |
+| Leases of premises used for a business activity (since 29 July 2026) | Taxable under Law No. 149 of 2026 unless an exception applies; residential rent stays exempt | A dedicated lease tax on the rent product, separate from the exempt rent tax |
 | Local purchases | Deductible input tax if conditions are met | A purchase tax mapped to the input grid, with the supplier’s tax number required |
 | Imports | VAT paid at customs, deductible with customs documents | Import VAT recorded against the customs declaration, not the supplier invoice |
 
@@ -9140,7 +9206,10 @@ The VAT work belongs inside the month-end close, after bank reconciliation and b
 Once the return is filed, set the tax return lock date in Odoo so that nothing can be posted into a declared period without a deliberate, logged change. When MFT runs an Odoo implementation for Egyptian companies, tax grid mapping and this reconciliation are acceptance tests, not later improvements, and our tax team reviews the first returns produced from the new system.
 
 Q: What is the standard VAT rate in Egypt?
-A: The general rate under Value Added Tax Law No. 67 of 2016 is 14%. Some supplies are exempt, exports are generally zero-rated, and items in the law’s schedule carry schedule tax under their own rules, so each treatment needs its own tax in Odoo.
+A: The general rate under Value Added Tax Law No. 67 of 2016 is 14%. Some supplies are exempt, exports are generally zero-rated, and items in the law’s schedule carry schedule tax under their own rules. Since 29 July 2026, Law No. 149 of 2026 has also applied a reduced 5% rate to medical devices used in production, so each treatment needs its own tax in Odoo.
+
+Q: Is commercial rent subject to VAT in Egypt?
+A: Since 29 July 2026, Law No. 149 of 2026 has made the leasing of buildings and units used for a business activity taxable, with specified exceptions; PwC reports the standard rate. Residential rent remains exempt. Because the executive regulations were still being amended, confirm the treatment of each lease with your tax adviser before you invoice.
 
 Q: Do I have to file a VAT return in a month with no sales?
 A: Yes. A registered person files the monthly return even when there was no taxable activity in the period. Filing a nil return on time avoids late filing exposure and keeps the return history complete.
@@ -9159,18 +9228,20 @@ Sources:
 - Egyptian Tax Authority, Executive Regulations of the VAT Law (English translation): https://eta.gov.eg/sites/default/files/2024-02/VAT-Executive-Regulations-English.pdf
 - PwC Worldwide Tax Summaries, Egypt: tax administration (monthly VAT return deadline): https://taxsummaries.pwc.com/egypt/corporate/tax-administration
 - EY Global Tax News, "Egypt introduces significant VAT updates on certain goods and services" (Law No. 157 of 2025, 22 July 2025): https://taxnews.ey.com/news/2025-1554-egypt-introduces-significant-vat-updates-on-certain-goods-and-services
+- PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
+- Deloitte Middle East, "Key changes to Egypt’s VAT law" (Law No. 149 of 2026, Big Four alert): https://www.deloitte.com/middle-east/en/services/tax/perspectives/key-changes-to-egypts-vat-law.html
 - Odoo 18.0 documentation, Egypt fiscal localization: https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html
 - Odoo 19.0 documentation, Tax return (VAT report): https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/tax_returns.html
 
 ### Egypt e-receipt system: what retailers must do and what Odoo POS needs
 URL: https://www.seg-audit.com/en/blog/egypt-e-receipt-b2c/
-Published: 2026-11-30
+Published: 2026-12-02
 
 Egypt’s e-receipt system requires taxpayers named in ETA obligation resolutions to issue every sale to a final consumer as an electronic receipt and transmit it to the Egyptian Tax Authority. Each receipt carries the seller’s registration number, the registered POS device serial number and a QR code. It runs at the till in high volume, so devices, product data, returns and daily reconciliation must all be ready.
 
 - E-receipts cover B2C sales at the point of sale; e-invoices cover B2B sales.
 - The ETA has phased the system in since 2022 through resolutions that name the obliged taxpayers.
-- Each POS device is part of the compliance setup and must be registered.
+- Each POS device is part of the compliance setup and must be registered; since 29 July 2026, a temporary tax card cannot be used to issue e-receipts.
 - Returns must reference the original receipt, never be typed as a negative sale.
 - Reconcile POS sessions, accepted receipts and bank deposits every day.
 
@@ -9187,6 +9258,14 @@ The printed or digital receipt also carries a QR code. The ETA’s receipt issua
 The obligation applies to taxpayers named in ETA obligation resolutions, phase by phase. The Ministry of Finance ran a trial from April 2022, and the first mandatory group of large retailers started in July 2022. Further groups followed: KPMG reported a phase effective 15 January 2025 and a further phase under ETA Resolution No. 281 of 2025, effective 15 September 2025, and the ETA has continued to issue resolutions after that.
 
 Do not rely on a date heard from a peer or a supplier. Each resolution attaches a list of named taxpayers, and the ETA provides an inquiry service on its website to check whether your registration number is included and from which date. Record the resolution number and effective date in your compliance file.
+
+#### What changed for B2C sellers in July 2026?
+
+Since 29 July 2026, three changes in Egypt’s second tax facilitation package affect businesses that sell to consumers. They come from Laws No. 149 and 150 of 2026, published in the Official Gazette on 28 July 2026 and summarised in our overview of the new tax laws in Egypt. The points below are as reported by PwC as of 2 December 2026.
+
+- Temporary tax card: under Law No. 150 of 2026, the ETA may issue a temporary tax card valid for eight months so a new business can complete its establishment and licensing. The card cannot be used to issue e-invoices or e-receipts, so a new store or brand cannot start issuing e-receipts on it. Plan the opening date around the permanent registration, not the temporary card.
+- Bookkeeping for all: Law No. 150 of 2026 requires books and records regardless of turnover, taking into account the facilitations for small projects under Law No. 6 of 2025. A small retailer that relied on the till slip alone now needs books that reconcile to its accepted receipts.
+- Tax per item at the till: under Law No. 149 of 2026, household soap and detergents moved to the standard VAT rate. Supermarkets, grocers and other retailers of these products should check the tax on every affected item in the POS master data, because a wrong tax at the till is repeated on every receipt. The reduced 5% rate for medical devices applies to devices used to produce goods or provide services, so do not apply it to consumer sales without your adviser’s confirmation.
 
 #### What is the difference between an e-receipt and an e-invoice in Egypt?
 
@@ -9258,6 +9337,9 @@ A: Odoo’s official Egyptian localization documents e-invoicing with the ETA. E
 Q: How do I know if my company is required to issue e-receipts?
 A: Check the ETA obligation resolutions and the inquiry service on the ETA website using your tax registration number. Each resolution names the obliged taxpayers and the date from which they must issue e-receipts.
 
+Q: Can a new business issue e-receipts with a temporary tax card?
+A: No. Under Law No. 150 of 2026, in force since 29 July 2026, the temporary tax card is valid for eight months to complete establishment and licensing, and it cannot be used to issue e-invoices or e-receipts, according to PwC. Plan the start of B2C sales around the permanent registration.
+
 Q: How should returns be handled under the e-receipt system?
 A: Issue a return receipt that references the original receipt, through the POS. A negative sale typed by hand breaks the link to the original and leaves the Authority’s record and your ledger out of step.
 
@@ -9270,6 +9352,8 @@ Sources:
 - Egyptian Tax Authority, POS requirements v3.2: https://www.eta.gov.eg/sites/default/files/2023-02/POS-requirements_v3.2.pdf
 - KPMG TaxNewsFlash, "Egypt: Taxpayers required to comply with mandate to issue electronic receipts for B2C transactions" (January 2025): https://kpmg.com/us/en/taxnewsflash/news/2025/01/tnf-egypt-taxpayers-required-comply-mandate-electronic-receipts-b2c-transactions.html
 - KPMG TaxNewsFlash, "Egypt: New taxpayers required to comply with mandate to issue electronic receipts for B2C transactions" (July 2025): https://kpmg.com/us/en/taxnewsflash/news/2025/07/tnf-egypt-new-taxpayers-required-to-comply-with-mandate-to-issue-electronic-receipts-for-b2c-transactions.html
+- Egyptian Tax Authority, text of Law No. 150 of 2026 amending the Unified Tax Procedures Law (Arabic): https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf
+- PwC Middle East, "Egypt’s Second Tax Facilitation Package: Laws Nos. 148 to 155 of 2026" (Big Four alert): https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/egypt-second-tax-facilitation-package.html
 - Odoo 18.0 documentation, Egypt fiscal localization: https://www.odoo.com/documentation/18.0/applications/finance/fiscal_localizations/egypt.html
 
 ### Zakat vs corporate income tax in Saudi Arabia: who pays which, and what the ledger must show
@@ -14858,7 +14942,7 @@ Sources:
 
 ### New tax laws in Egypt 2025 and 2026: what changed and what companies should do now
 URL: https://www.seg-audit.com/en/blog/egypt-new-tax-laws-2025-2026/
-Published: 2026-11-30
+Published: 2026-12-02
 
 Egypt’s main tax changes in 2025 and 2026 are the first facilitation package (Laws 5, 6 and 7 of 2025, effective 13 February 2025), the VAT amendment Law 157 of 2025 (effective 18 July 2025), and the second facilitation package (Laws 148 to 155 of 2026, mostly effective 29 July 2026), which changed VAT, income tax, procedures and stamp tax and renewed dispute settlement until 31 December 2026.
 
@@ -14884,9 +14968,10 @@ The new tax laws in Egypt for 2025 and 2026 fall into four groups: the first fac
 | Ministerial Decrees No. 417 and 418 of 2025: VAT executive regulation amendments | October 2025 | Construction contracts moved to the standard rate | Apply the input tax and transitional rules to existing contracts |
 | Law No. 149 of 2026: VAT amendments | 29 July 2026 | Landlords and tenants of commercial and administrative units; medical device users; gas, gypsum and detergent supply chains | Update lease invoicing and tax codes; check exceptions |
 | Law No. 150 of 2026: amendments to Law No. 206 of 2020 | 29 July 2026 | All taxpayers (bookkeeping); new businesses (temporary tax card) | Confirm books meet the requirement; plan incorporation timelines |
-| Law No. 151 of 2026: income tax amendments | 29 July 2026 | Lenders and businesses with bad debts; all companies (health contribution) | Revisit the bad-debt write-off process and deductions |
+| Law No. 151 of 2026: income tax amendments | 29 July 2026 | Lenders and businesses with bad debts | Revisit the bad-debt write-off process |
+| Law No. 155 of 2026: comprehensive health insurance amendments | 3 August 2026 | All companies paying the 0.25% contribution | Treat the contribution as a deductible cost in the tax computation |
 | Law No. 152 of 2026: renewal of the dispute settlement law | 29 July 2026, applications until 31 December 2026 | Companies with disputes before appeal committees or courts | Decide on each open dispute before 31 December 2026 |
-| Law No. 153 of 2026: stamp tax amendments | 29 July 2026 | Buyers and sellers of listed shares on the Egyptian Exchange | Update investment cost and tax modelling |
+| Law No. 153 of 2026: stamp tax amendments | 29 July 2026 | Buyers and sellers of securities listed on the Egyptian Exchange | Update investment cost and tax modelling |
 
 #### What did the first tax facilitation package of 2025 change?
 
@@ -14916,7 +15001,8 @@ Egypt’s second tax facilitation package is Laws No. 148 to 155 of 2026, publis
 
 - VAT (Law No. 149 of 2026): the leasing of buildings and units used for business activities becomes subject to VAT at the standard rate, with specified exceptions; medical devices used to produce goods or services move to a reduced 5% rate; natural gas loses its exemption, and gypsum and household soap and detergents move to the standard rate, according to PwC. SIS reported, when parliament approved the amendments in June 2026, faster VAT refunds for small enterprises.
 - Procedures (Law No. 150 of 2026): bookkeeping is required regardless of turnover, and the ETA may issue a temporary tax card valid for eight months to complete establishment and licensing; it cannot be used to issue e-invoices or e-receipts, according to PwC.
-- Income tax (Law No. 151 of 2026): the period of legal recovery procedures required to deduct a bad debt falls from 18 to 12 months from maturity, and the comprehensive health insurance contribution of 0.25% of annual revenues is deductible, according to EY.
+- Income tax (Law No. 151 of 2026): the period of legal recovery procedures required to deduct a bad debt falls from 18 to 12 months from maturity, according to EY and PwC.
+- Comprehensive health insurance (Law No. 155 of 2026, which amends the Comprehensive Health Insurance Law No. 2 of 2018, effective 3 August 2026): the contribution of 0.25% of annual revenues becomes a deductible cost, according to KPMG and PwC.
 - Disputes (Law No. 152 of 2026): the dispute settlement law (Law No. 79 of 2016) is renewed, with new applications accepted until 31 December 2026.
 - Stamp tax (Law No. 153 of 2026): transactions in listed securities are subject to stamp tax of 0.5 per thousand on each of the buyer and the seller, according to PwC.
 
@@ -16322,7 +16408,7 @@ A: Not in itself. It is, however, exactly where results can move between periods
 
 ### Tax Compliance Report (Egypt): E-Invoicing and VAT
 URL: https://www.seg-audit.com/en/blog/academy-egypt-tax-compliance/
-Published: 2026-11-15
+Published: 2026-12-02
 
 The Egypt tax compliance report reads your invoices and taxes in Odoo and reviews four areas: electronic invoicing with the Egyptian Tax Authority, product data, reconciliation of the VAT return to the ledger, and withholding tax on supplier invoices. It appears only for companies registered in Egypt, because its content is tied to Egyptian law and the ETA system.
 
@@ -16347,7 +16433,7 @@ Invoices posted in the period without an electronic signature, never submitted t
 
 ##### 3. A VAT rate other than 14% (medium or high severity)
 
-A sales tax at a rate other than 14% that was actually used on posted customer invoices. Zero-rated and exempt taxes are excluded, and a tax that is defined but never used does not count. If the rate is 15%, which is the Saudi rate, the severity is high. The question: why was this rate selected on this invoice?
+A sales tax at a rate other than 14% that was actually used on posted customer invoices. Zero-rated and exempt taxes are excluded, and a tax that is defined but never used does not count. If the rate is 15%, which is the Saudi rate, the severity is high. The question: why was this rate selected on this invoice? Note that since 29 July 2026, Law No. 149 of 2026 has applied a reduced 5% rate to medical devices used to produce goods or provide services, so a 5% tax on such an invoice can be the right answer, provided the item really falls in that category. The other changes are in our overview of the new tax laws in Egypt.
 
 ##### 4. Products without an item code (high severity)
 

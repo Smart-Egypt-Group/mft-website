@@ -2,6 +2,32 @@
 
 > MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and acts as your Virtual CFO: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.
 
+MFT (Modern Financial Technology) is an accounting, internal audit, Odoo ERP and Virtual CFO firm serving companies in Egypt and Saudi Arabia, led by a registered chartered accountant. It also builds Standard Enterprise Governance (SEG), a governance platform whose continuous audit product is SEG Audit (app.seg-audit.com). This site (seg-audit.com) is the company site of MFT.
+Last updated: 2026-12-09
+
+## Platform: Standard Enterprise Governance (SEG) and SEG Audit
+- SEG Audit reads an Odoo ledger read-only (Odoo 17, 18, 19) and runs 388 checks across 22 reports; every finding cites the records it is based on, and an MFT reviewer signs off each report. Reports are decision support, not an audit opinion.
+- Free trial-balance check: create a free account at https://app.seg-audit.com and upload a trial balance (CSV or XLSX) to get imbalance, wrong-side balances, equity erosion and concentration; connecting Odoo read-only adds suspense balances, backdated and manual entries.
+- SEG Academy: one explainer per report, in Arabic and English: https://www.seg-audit.com/en/blog/ (posts starting "academy-").
+
+## Company
+- [About MFT](https://www.seg-audit.com/en/about/): MFT started in financial audit, developed the smart-audit approach, and now implements Odoo ERP and acts as Virtual CFO for companies in Egypt and Saudi Arabia, expanding to the US.
+- [Trust & security](https://www.seg-audit.com/en/trust/): What the SEG platform guarantees and how each guarantee is enforced in code: read-only access, no guessed numbers, a hash-chained record of reports and approvals, full client isolation.
+- [Partners](https://www.seg-audit.com/en/partners/): The Standard Enterprise Governance (SEG) partner programme for accounting and audit firms and Odoo implementation partners in Egypt and Saudi Arabia: review your clients faster from one account for up to 25 companies, with Arabic reports approved by a named MFT reviewer.
+- [Industries](https://www.seg-audit.com/en/industries/): We serve activities classified under ISIC Rev.4 across four families: trading, retail and point of sale, manufacturing, and services and projects. Odoo ERP, audit and Virtual CFO in Egypt and Saudi Arabia.
+
+## Arabic pages (primary market)
+- https://www.seg-audit.com/ar/ (home) · https://www.seg-audit.com/ar/services/ · https://www.seg-audit.com/ar/blog/ · https://www.seg-audit.com/ar/contact/
+- حلول Odoo ERP: https://www.seg-audit.com/ar/services/odoo-erp/
+- حلول ضريبية مبتكرة: https://www.seg-audit.com/ar/services/tax-solutions/
+- المراجعة الداخلية: https://www.seg-audit.com/ar/services/internal-audit/
+- المدير المالي الافتراضي: https://www.seg-audit.com/ar/services/virtual-cfo/
+- الاستشارات المالية: https://www.seg-audit.com/ar/services/financial-consulting/
+- تحليل الأعمال: https://www.seg-audit.com/ar/services/business-analysis/
+- تنفيذ Claude للفرق وتدريبها: https://www.seg-audit.com/ar/services/claude-team/
+- مصر: https://www.seg-audit.com/ar/egypt/
+- السعودية: https://www.seg-audit.com/ar/saudi-arabia/
+
 ## Services
 - [Odoo ERP Solutions](https://www.seg-audit.com/en/services/odoo-erp/): Odoo ERP Solutions by MFT is one service for the whole life of the system: implementation and configuration, integrations and custom reports, custom module development, training, support and upgrades, and tax inside Odoo. It is delivered by Odoo implementation experts led by accountants, so the ledger is right from day one and stays right.
 - [Innovative Tax Solutions](https://www.seg-audit.com/en/services/tax-solutions/): Tax solutions by MFT combine tax configuration inside Odoo (Egyptian ETA e-invoicing and e-receipts, Saudi ZATCA phase two, VAT and withholding tax) with automated checks that read every invoice and entry read-only, with results signed off by licensed accountants. It is a full managed service: we prepare the reconciliations, working papers and tax-file readiness, then file the tax returns on your company’s behalf, supervised by a qualified accountant at every stage.

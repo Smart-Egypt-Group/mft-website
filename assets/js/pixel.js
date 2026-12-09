@@ -118,11 +118,11 @@
     })(window.lintrk);
   }
 
-  /* ---------- Lead: a founding seat application received (202), fired by apply.js. Only the
+  /* ---------- Lead: a lead form sent (contact, quote, partners: main.js) or a founding application received (apply.js). Only the
      event name and this visit's UTMs: never what was typed in the form (privacy notice). ---------- */
   document.addEventListener('mft:lead', function (e) {
     var d = (e && e.detail) || {};
-    var params = { content_name: d.name || 'founding-application', content_category: d.waitlist ? 'waitlist' : 'founding-seat' };
+    var params = { content_name: d.name || 'lead-form', content_category: d.category || (d.waitlist ? 'waitlist' : 'founding-seat') };
     try {
       var utm = JSON.parse(window.sessionStorage.getItem('mft-utm') || 'null');
       if (utm) ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) { if (utm[k]) params[k] = utm[k]; });
