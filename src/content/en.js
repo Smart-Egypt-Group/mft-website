@@ -54,6 +54,8 @@ module.exports = {
       { label: 'MFT Intelligence', href: 'intelligence/' },
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
+      { label: 'Careers', href: 'careers/' },
+      { label: 'Training', href: 'training/' },
       { label: 'Contact', href: 'contact/' }
     ],
     cta: { label: 'Talk to Us', href: 'contact/' }
@@ -96,6 +98,8 @@ module.exports = {
         links: [
           { label: 'About MFT', href: 'about/' },
           { label: 'MFT Intelligence AI Agents', href: 'intelligence/' },
+          { label: 'Careers', href: 'careers/' },
+          { label: 'Graduate Program', href: 'training/' },
           { label: 'Request a quote', href: 'request-quote/' },
           { label: 'Free tools and templates', href: 'tools/' },
           { label: 'Insights (blog)', href: 'blog/' },
@@ -767,6 +771,57 @@ module.exports = {
     }
   },
 
+  support: {
+    title: 'Technical support | Modern Financial Technology',
+    description: 'Support portal for MFT clients on an Odoo support contract. Every request becomes a ticket with a number and an agreed response time.',
+    page: {
+      eyebrow: 'Technical support',
+      title: 'Your request becomes a ticket with a number and a clock.',
+      intro:
+        'This page is for {lat}MFT{/lat} clients on an {lat}Odoo{/lat} support contract. Every request becomes a ticket under your company, assigned to a support engineer, with response and resolution times measured from the moment you submit it.'
+    },
+    form: {
+      heading: 'Log a support request',
+      subject: 'What is the problem?',
+      subjectHint: 'Example: error when confirming a manufacturing order',
+      email: 'Your e-mail',
+      name: 'Name',
+      phone: 'Contact number',
+      module: 'Module',
+      modulePlaceholder: 'Select a module',
+      modules: ['Accounting', 'Sales', 'Purchase', 'Inventory', 'Manufacturing', 'HR and Payroll', 'E-invoicing', 'Reporting', 'Other'],
+      priority: 'Impact',
+      priorityHint: '"Work is stopped" means an actual standstill. Using it otherwise delays the genuinely critical cases.',
+      priorities: [
+        { value: 'low', label: 'Question, nothing is blocked' },
+        { value: 'normal', label: 'Partial problem, a workaround exists' },
+        { value: 'high', label: 'Work is stopped' }
+      ],
+      message: 'Details',
+      messageHint: 'What happened, the steps that reproduce it, and the exact error text if there is one.',
+      submit: 'Send request',
+      sending: 'Sending…',
+      success: 'Received. Your ticket number is {ref}. A reply will reach you by e-mail.',
+      error: 'The request could not be sent. Check the fields or write to {email}.',
+      busy: 'The system is busy right now. Try again shortly or write to {email}.',
+      required: 'This field is required',
+      invalidEmail: 'Enter a valid e-mail address',
+      honeypotLabel: 'Website'
+    },
+    details: {
+      title: 'Other channels',
+      emailLabel: 'Support e-mail',
+      phoneLabel: 'Phone',
+      whatsappLabel: 'WhatsApp',
+      whatsappCta: 'Message us on WhatsApp',
+      portalLabel: 'Track your tickets',
+      portal: 'Sign in to the client portal to see all your tickets, their stage, and reply on them.',
+      portalCta: 'Open the client portal',
+      slaLabel: 'Response times',
+      sla: 'Work stopped: reply within 4 working hours. Partial problem: reply within one working day. Question: resolved within 5 working days.',
+      scope: 'This service is for clients on a support contract. If you are not on one and need help, use the contact page.'
+    }
+  },
   contact: {
     title: 'Contact | Modern Financial Technology',
     description: 'Send one question or your last closed month. A licensed accountant aims to reply within one business day with a first diagnosis and one concrete next step.',

@@ -1,0 +1,61 @@
+<section class="page-header cr-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="/ar/">الرئيسية</a></li><li aria-current="page">الوظائف</li></ol></nav>
+    <p class="eyebrow">الوظائف</p>
+    <h1>انضم إلى فريق <span class="lat">MFT</span></h1>
+    <p class="lead">نبني فريقًا يجمع المحاسبة والمراجعة وهندسة البرمجيات والذكاء الاصطناعي، ويعمل على أنظمة حقيقية لعملاء في مصر والسعودية.</p>
+  </div>
+</section>
+
+<section class="section" id="jobs" aria-labelledby="cr-open">
+  <div class="container">
+    <div class="section-head"><h2 id="cr-open">الوظائف المتاحة</h2></div>
+    <div id="cr-list" class="cr-list" aria-live="polite"><p class="cr-note">جارٍ تحميل الوظائف…</p></div>
+    <p id="cr-empty" class="cr-note card" hidden>لا توجد وظائف مفتوحة حاليًا. تابع الصفحة، أو قدّم على <a href="/ar/training/">برنامج التدريب</a> لو كنت حديث التخرج.</p>
+  </div>
+</section>
+
+<section class="section cr-detail" id="cr-detail" hidden aria-labelledby="cr-title">
+  <div class="container contact-grid">
+    <div>
+      <p><a href="#jobs" class="cr-back" id="cr-back">كل الوظائف</a></p>
+      <h2 id="cr-title" tabindex="-1"></h2>
+      <ul class="tp-badges" id="cr-meta"></ul>
+      <div class="prose cr-body" id="cr-body"></div>
+    </div>
+    <div>
+      <form class="lead-form card" id="career-form" method="post" action="https://erp.seg-audit.com/mft/form/job" enctype="multipart/form-data" novalidate>
+        <h2>قدّم على الوظيفة</h2>
+        <input type="hidden" name="job" value="">
+        <div class="field"><label for="c-name">الاسم بالكامل <span class="req" aria-hidden="true">*</span></label><input id="c-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+        <div class="field-row">
+          <div class="field"><label for="c-phone">رقم الموبايل (واتساب) <span class="req" aria-hidden="true">*</span></label><input id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" dir="ltr" required placeholder="01xxxxxxxxx"></div>
+          <div class="field"><label for="c-email">البريد الإلكتروني <span class="req" aria-hidden="true">*</span></label><input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" dir="ltr" required></div>
+        </div>
+        <span class="hint cr-hint">يصلك عليه تأكيد الطلب والاختبار الفني إن وُجد.</span>
+        <div class="field-row">
+          <div class="field"><label for="c-exp">سنوات الخبرة</label><select id="c-exp" name="experience"><option value="">اختر</option><option>أقل من سنة</option><option>من سنة إلى 3 سنوات</option><option>من 3 إلى 5 سنوات</option><option>أكثر من 5 سنوات</option></select></div>
+          <div class="field"><label for="c-avail">متى تستطيع البدء؟</label><input id="c-avail" name="availability" type="text" maxlength="60" placeholder="مثال: فورًا، أو بعد شهر"></div>
+        </div>
+        <div class="field"><label for="c-links">LinkedIn أو GitHub أو أعمال سابقة</label><input id="c-links" name="links" type="text" maxlength="300" dir="ltr" placeholder="https://"></div>
+        <div class="field-row">
+          <div class="field"><label for="c-cv">السيرة الذاتية</label><input id="c-cv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf"><span class="hint">PDF أو Word</span></div>
+          <div class="field"><label for="c-salary">الراتب المتوقع (اختياري)</label><input id="c-salary" name="salary" type="text" maxlength="60"></div>
+        </div>
+        <div class="field"><label for="c-msg">رسالة قصيرة (اختياري)</label><textarea id="c-msg" name="message" rows="3" maxlength="2000"></textarea></div>
+        <div class="field field-check"><input id="c-consent" name="consent" type="checkbox" required><label for="c-consent">أوافق على استخدام بياناتي لأغراض التقديم والتواصل، وفق <a href="/ar/privacy/">سياسة الخصوصية</a>. <span class="req" aria-hidden="true">*</span></label></div>
+        <div class="hp" aria-hidden="true"><label for="c-website">اترك هذا الحقل فارغًا</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" value=""></div>
+        <p class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+        <button class="btn btn-primary btn-lg" type="submit">إرسال الطلب</button>
+      </form>
+      <div class="card cr-done" id="career-done" hidden tabindex="-1"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-mist" aria-labelledby="cr-grad">
+  <div class="container cr-grad">
+    <div><h2 id="cr-grad">حديث التخرج؟</h2><p>برنامج تدريب عملي مجاني لمدة 30 يومًا في المحاسبة أو تنفيذ <span class="lat">Odoo</span>، والمتميزون ينضمون للفريق.</p></div>
+    <a class="btn btn-navy" href="/ar/training/">برنامج التدريب</a>
+  </div>
+</section>

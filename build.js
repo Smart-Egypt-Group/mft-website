@@ -38,6 +38,7 @@ const services = require('./src/templates/pages/services');
 const industries = require('./src/templates/pages/industries');
 const about = require('./src/templates/pages/about');
 const contact = require('./src/templates/pages/contact');
+const support = require('./src/templates/pages/support');
 const notFound = require('./src/templates/pages/notfound');
 const privacy = require('./src/templates/pages/privacy');
 const trust = require('./src/templates/pages/trust');
@@ -50,6 +51,8 @@ const quote = require('./src/templates/pages/quote');
 const locationPage = require('./src/templates/pages/locations');
 const blog = require('./src/templates/pages/blog');
 const tools = require('./src/templates/pages/tools');
+const training = require('./src/templates/pages/training');
+const careers = require('./src/templates/pages/careers');
 // Blog = base file + extra post batches + AEO fields (short answer, takeaways, FAQ) for the original posts.
 function loadBlog(lang) {
   const b = require(`./src/content/blog.${lang}.js`);
@@ -101,9 +104,15 @@ function pageList(c) {
     ...tools.SLUGS.map((slug) => ({ path: `tools/${slug}/`, render: (ctx) => tools.RENDER[slug](ctx) })),
     { path: 'about/', render: (ctx) => about(ctx) },
     { path: 'contact/', render: (ctx) => contact(ctx) },
+    // Support portal for contracted Odoo clients: reached by a per-client link, not from the nav.
+    { path: 'support/', render: (ctx) => support(ctx), noindex: true },
     { path: 'privacy/', render: (ctx) => privacy(ctx) },
     { path: 'trust/', render: (ctx) => trust(ctx) },
     { path: 'partners/', render: (ctx) => partners(ctx) },
+    // Graduate program: landing + admission test (raw = full document, no site header/footer; noindex in its own head).
+    { path: 'careers/', render: (ctx) => careers(ctx) },
+    { path: 'training/', render: (ctx) => training.landing(ctx) },
+    { path: 'training/test/', render: (ctx) => training.test(ctx), raw: true, noindex: true },
     ...(config.founding && config.founding.enabled
       ? [{ path: 'founding-members/', render: (ctx) => founding(ctx) }, { path: 'founding-members/apply/', render: (ctx) => foundingApply(ctx) }]
       // Offer off: the old URLs still answer, with an "offer ended" note that forwards to the home page.
@@ -146,8 +155,9 @@ function build() {
       if (slug) for (const l of config.languages) if (!contents[l].blog.posts.some((x) => x.slug === slug)) altPaths[l] = null;
       const ctx = { lang, c, config, path: page.path, altPaths, buildId, gsapVersion, markPlaceholders };
       const rendered = page.render(ctx);
-      let html = layout(ctx, rendered);
-      if (page.noindex) html = html.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n  <meta name="viewport"');
+      // raw = the page is a whole document already (the admission test), so no site layout.
+      let html = page.raw ? rendered : layout(ctx, rendered);
+      if (page.noindex && !page.raw) html = html.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n  <meta name="viewport"');
       // redirect '' = the language home page.
       if (page.redirect != null) {
         const to = `/${lang}/${page.redirect}`;
