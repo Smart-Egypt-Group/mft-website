@@ -55,8 +55,6 @@ module.exports = {
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
       { label: 'Tools', href: 'tools/' },
-      { label: 'Careers', href: 'careers/' },
-      { label: 'Training', href: 'training/' },
       { label: 'Contact', href: 'contact/' }
     ],
     cta: { label: 'Talk to Us', href: 'contact/' }
@@ -170,7 +168,7 @@ module.exports = {
       // The hero hooks on the first line: a live "scanning" strip, then a question about real money, not audit jargon.
       eyebrow: 'Financial Clarity, Delivered',
       live: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
-      headline: 'Standard Enterprise Governance (SEG): {accent}the platform that audits itself{/accent}',
+      headline: 'SEG:\n{accent}the platform that audits itself{/accent}',
       subhead: 'How many duplicate payments left your company this year without anyone noticing? SEG reads your books straight from your ERP, read-only, and shows you every finding ranked by severity, with its evidence.',
       assurance: ['Read-only', 'We change nothing in your system', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },

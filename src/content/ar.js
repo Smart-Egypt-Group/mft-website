@@ -56,8 +56,6 @@ module.exports = {
       { label: 'عن الشركة', href: 'about/' },
       { label: 'المقالات', href: 'blog/' },
       { label: 'الأدوات', href: 'tools/' },
-      { label: 'الوظائف', href: 'careers/' },
-      { label: 'التدريب', href: 'training/' },
       { label: 'تواصل معنا', href: 'contact/' }
     ],
     cta: { label: 'تحدث معنا', href: 'contact/' }
@@ -171,7 +169,7 @@ module.exports = {
       // الهيرو يخطف من أول سطر: شريط «فحص مباشر» ثم سؤال عن مال حقيقي، لا مصطلح مراجعة.
       eyebrow: 'وضوح مالي، يُسلَّم في موعده',
       live: `فحص مباشر لدفاترك: {lat}${N(F.checks)}{/lat} فحصًا في {lat}${F.reports}{/lat} تقريرًا`,
-      headline: '{lat}Standard Enterprise Governance (SEG){/lat}: {accent}المنصة التي تراجع نفسها{/accent}',
+      headline: 'منصة {lat}SEG{/lat}\n{accent}المنصة التي تراجع نفسها{/accent}',
       subhead: 'كم دفعة مكررة خرجت من شركتك هذا العام ولم يلاحظها أحد؟ {lat}SEG{/lat} يقرأ دفاترك من نظامك بصلاحية قراءة فقط، ويُريك كل ملاحظة مرتبة حسب خطورتها، ومعها دليلها.',
       assurance: ['قراءة فقط', 'لا نعدّل شيئًا في نظامك', 'لا رقم من غير دليل'],
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
