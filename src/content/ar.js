@@ -168,29 +168,30 @@ module.exports = {
     heroRisk: {
       // Customer-first hero (Dec 2026, report «آلام العملاء والقيمة المضافة»): the outcome and the feeling lead; MFT and SEG move to the proof lines.
       eyebrow: '{lat}Modern Financial Technology{/lat}',
-      liveStrip: `فحص مباشر لدفاترك: {lat}${N(F.checks)}{/lat} فحصًا في {lat}${F.reports}{/lat} تقريرًا`,
       headline: 'أرقامك مضبوطة.\n{accent}وبالك مرتاح.{/accent}',
       subhead: 'نضبط نظامك المالي ونراجع دفاترك كل شهر، فتعرف أين تقف شركتك قبل أن يسألك البنك أو المراجع أو جهة الضرائب.',
       assurance: ['بقيادة محاسب قانوني مقيّد برقم قيد {lat}57986{/lat}', 'مصر والسعودية', 'لا رقم من غير دليل'],
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
       secondary: { label: 'تعرّف على الخدمات', href: 'services/' },
       risk: {
-        title: 'نموذج توضيحي لنتيجة فحص كامل مع ربط {lat}Odoo{/lat}. ملف الميزان وحده يعطي جزءًا من هذه الفحوص.',
-        badge: 'مثال توضيحي',
+        // Every counter means something real (Dec 2026): platform figures read from the seg-audit code, not sample findings.
+        title: 'ما يحدث لدفاترك عند الفحص. مع ربط {lat}Odoo{/lat} تمر على الفحوص كلها، وملف الميزان وحده يغطي جزءًا منها.',
+        badge: 'أرقام المنصة الفعلية',
         scanning: 'جارٍ الفحص',
         done: 'اكتمل الفحص',
         findings: [
+          { text: 'أمثلة لما يكشفه الفحص، مرتبة حسب خطورتها:', tag: '', level: 'head' },
           { text: 'فاتورة المورّد نفسها دُفعت مرتين', tag: 'حرجة', level: 'critical' },
           { text: 'مورّد واحد مسجّل باسمين مختلفين', tag: 'عالية', level: 'high' },
           { text: 'قيد مُرحّل بعد إقفال الفترة', tag: 'عالية', level: 'high' },
           { text: 'فاتورة مورّد بلا أمر شراء', tag: 'متوسطة', level: 'medium' }
         ],
         counters: [
-          { value: 3, label: 'ملاحظات حرجة', level: 'critical' },
-          { value: 7, label: 'ملاحظات عالية', level: 'high' },
-          { value: 12, label: 'ملاحظات متوسطة', level: 'medium' }
+          { value: F.checks, label: 'فحصًا تمر عليها دفاترك', level: 'brand' },
+          { value: F.reports, label: 'تقريرًا جاهزًا لقرارك', level: 'brand' },
+          { value: 0, label: 'تعديل في نظامك: قراءة فقط', level: 'safe' }
         ],
-        caption: 'لكل ملاحظة مصدر واضح من دفاترك. لا رقم من غير دليل.'
+        caption: 'لكل ملاحظة دليلها من دفاترك، ومحاسب مرخّص يعتمدها قبل أن تصلك.'
       }
     },
 

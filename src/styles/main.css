@@ -1167,3 +1167,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hero-c-side .risk-panel { max-width: none; }
 .hero-c .hero-eyebrow { color: var(--cyan); }
 @media (max-width: 899px) { .hero-c-side, [dir="rtl"] .hero-c-side { justify-self: stretch; max-width: none; } }
+/* Hero panel counters with real meaning: platform figures (brand) and the read-only promise (safe) */
+.risk-brand { background: rgba(27, 183, 205, 0.12); }
+.risk-brand .risk-num { color: var(--cyan); }
+.risk-brand .risk-label, .risk-safe .risk-label { color: var(--on-navy); }
+.risk-safe { background: rgba(46, 190, 120, 0.12); }
+.risk-safe .risk-num { color: #4fd18b; }
+.risk-findings li.sev-head { background: none; border: 0; padding-inline: 0; font-weight: 700; color: var(--on-navy); }
+.risk-findings li.sev-head .finding-tag { display: none; }

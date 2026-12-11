@@ -89,7 +89,7 @@ function heroC(ctx) {
   const findings = (r.findings || []).length
     ? `<ul class="risk-findings" aria-hidden="true">${r.findings.map((f, i) => `<li class="sev-${esc(f.level)}" style="--i:${i}"><span>${t(f.text)}</span><span class="finding-tag">${t(f.tag)}</span></li>`).join('')}</ul>`
     : '';
-  const panelLabel = `${plain(r.title)} ${r.counters.map((k) => `${k.value} ${plain(k.label)}`).join(', ')}. ${(r.findings || []).map((f) => `${plain(f.text)} (${plain(f.tag)})`).join('. ')}. ${plain(r.caption)}`;
+  const panelLabel = `${plain(r.title)} ${r.counters.map((k) => `${k.value} ${plain(k.label)}`).join(', ')}. ${(r.findings || []).map((f) => (f.tag ? `${plain(f.text)} (${plain(f.tag)})` : plain(f.text))).join('. ')}. ${plain(r.caption)}`;
   return `<section class="hero hero-c" aria-labelledby="hero-title">
   <div class="container hero-c-inner">
     <div class="hero-copy">

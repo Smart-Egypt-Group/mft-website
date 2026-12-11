@@ -168,29 +168,30 @@ module.exports = {
       // The hero hooks on the first line: a live "scanning" strip, then a question about real money, not audit jargon.
       // Customer-first hero (Dec 2026, customer pain and value report): the outcome and the feeling lead; MFT and SEG move to the proof lines.
       eyebrow: 'Modern Financial Technology',
-      liveStrip: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
       headline: 'Numbers you can trust.\n{accent}A mind at rest.{/accent}',
       subhead: 'We set up your finance system and review your books every month, so you know where your company stands before the bank, the auditor or the tax authority asks.',
       assurance: ['Led by a registered chartered accountant (reg. 57986)', 'Egypt and Saudi Arabia', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
       risk: {
-        title: 'Illustrative sample of a full check with Odoo connected. A trial-balance file alone gives part of these checks.',
-        badge: 'Illustrative example',
+        // Every counter means something real (Dec 2026): platform figures read from the seg-audit code, not sample findings.
+        title: 'What happens to your books in a check. With Odoo connected they go through every check; a trial-balance file alone covers part of them.',
+        badge: 'Real platform figures',
         scanning: 'Scanning',
         done: 'Check complete',
         findings: [
+          { text: 'Examples of what a check finds, ranked by severity:', tag: '', level: 'head' },
           { text: 'Same vendor bill paid twice', tag: 'Critical', level: 'critical' },
           { text: 'One vendor registered under two names', tag: 'High', level: 'high' },
           { text: 'Entry posted after the period was closed', tag: 'High', level: 'high' },
           { text: 'Vendor bill with no purchase order', tag: 'Medium', level: 'medium' }
         ],
         counters: [
-          { value: 3, label: 'Critical findings', level: 'critical' },
-          { value: 7, label: 'High findings', level: 'high' },
-          { value: 12, label: 'Medium findings', level: 'medium' }
+          { value: F.checks, label: 'checks your books go through', level: 'brand' },
+          { value: F.reports, label: 'reports ready for your decisions', level: 'brand' },
+          { value: 0, label: 'changes to your system: read-only', level: 'safe' }
         ],
-        caption: 'Every finding has a clear source in your books. No number without evidence.'
+        caption: 'Every finding comes with its evidence from your books, and a licensed accountant approves it before it reaches you.'
       }
     },
 
