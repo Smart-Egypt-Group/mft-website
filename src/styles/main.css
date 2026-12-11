@@ -1166,5 +1166,4 @@ button, input, select, textarea { font: inherit; color: inherit; }
 [dir="rtl"] .hero-c-side { justify-self: start; }
 .hero-c-side .risk-panel { max-width: none; }
 .hero-c .hero-eyebrow { color: var(--cyan); }
-.hero-c h1 .accent { font-size: 0.78em; line-height: 1.2; display: inline-block; margin-top: 6px; }
 @media (max-width: 899px) { .hero-c-side, [dir="rtl"] .hero-c-side { justify-self: stretch; max-width: none; } }

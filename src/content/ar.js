@@ -166,11 +166,11 @@ module.exports = {
     // الهيرو الحالي (C): سطح كحلي واحد وعداد مخاطر. الأرقام 3/7/12 توضيحية إلى أن يزوّدنا أحمد
     // بمجاميع حقيقية من تقارير فعلية (من غير اسم عميل). العنوان يحمل الخوف الحقيقي: مخاطر مجهولة في الدفاتر.
     heroRisk: {
-      // Company hero (Dec 2026): the home page opens on MFT itself, the platform panel stays beside it as proof.
+      // Customer-first hero (Dec 2026, report «آلام العملاء والقيمة المضافة»): the outcome and the feeling lead; MFT and SEG move to the proof lines.
       eyebrow: '{lat}Modern Financial Technology{/lat}',
       liveStrip: `فحص مباشر لدفاترك: {lat}${N(F.checks)}{/lat} فحصًا في {lat}${F.reports}{/lat} تقريرًا`,
-      headline: 'شركة {lat}MFT{/lat}\n{accent}محاسبون بنوا منصة مراجعتهم بأنفسهم{/accent}',
-      subhead: 'فريق واحد بقيادة محاسب قانوني مقيّد: ننفّذ {lat}Odoo ERP{/lat}، وندير المراجعة الداخلية، ونعمل مديرًا ماليًا افتراضيًا لشركتك. ومعنا منصة {lat}SEG{/lat} التي بنيناها لتقرأ دفاترك بصلاحية قراءة فقط وتُريك كل ملاحظة ومعها دليلها.',
+      headline: 'أرقامك مضبوطة.\n{accent}وبالك مرتاح.{/accent}',
+      subhead: 'نضبط نظامك المالي ونراجع دفاترك كل شهر، فتعرف أين تقف شركتك قبل أن يسألك البنك أو المراجع أو جهة الضرائب.',
       assurance: ['بقيادة محاسب قانوني مقيّد برقم قيد {lat}57986{/lat}', 'مصر والسعودية', 'لا رقم من غير دليل'],
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
       secondary: { label: 'تعرّف على الخدمات', href: 'services/' },
