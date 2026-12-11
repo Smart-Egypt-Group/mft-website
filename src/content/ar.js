@@ -173,24 +173,24 @@ module.exports = {
       assurance: ['بقيادة محاسب قانوني مقيّد برقم قيد {lat}57986{/lat}', 'مصر والسعودية', 'لا رقم من غير دليل'],
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
       secondary: { label: 'تعرّف على الخدمات', href: 'services/' },
-      risk: {
-        // Gains the customer feels (Dec 2026): each counter is a commitment already written in a service
-        // (Virtual CFO: 13-week cash forecast, monthly reports; support page: 4 working hours when work stops).
-        title: 'ما يتغيّر عندك بعد أن تعمل معنا',
-        badge: 'من التزامات خدماتنا',
-        findings: [
-          { text: 'إقرارك الضريبي مطابق لدفاترك قبل أن يُقدَّم', tag: 'أمام الضرائب', level: 'good' },
-          { text: 'كل ملاحظة تصلك ومعها دليلها ومسؤولها', tag: 'أمام المراجع', level: 'good' },
-          { text: 'تقرير إداري تقرؤه وتقرر منه، لا جداول خام', tag: 'أمام البنك', level: 'good' },
-          { text: 'مسؤول واحد بالاسم من جانبنا حتى الإغلاق', tag: 'راحة بالك', level: 'good' }
+      // Professional hero (Dec 2026): a clean monthly report card, the document the customer receives.
+      // Rows restate written service commitments; the card is marked as an illustration.
+      report: {
+        title: 'تقرير الإقفال الشهري',
+        meta: 'شركتك، نهاية الشهر',
+        badge: 'نموذج توضيحي',
+        rows: [
+          { label: 'الإقفال الشهري', status: 'مكتمل في موعده' },
+          { label: 'الإقرار الضريبي', status: 'مطابق للدفاتر' },
+          { label: 'الفواتير الإلكترونية', status: 'مقبولة ومتابعة' },
+          { label: 'ملاحظات المراجعة', status: 'لكل ملاحظة دليل ومسؤول' },
+          { label: 'توقع النقد', status: '{lat}13{/lat} أسبوعًا قادمة' }
         ],
-        counters: [
-          { value: 13, label: 'أسبوعًا ترى فيها كاشك مقدّمًا', level: 'brand' },
-          { value: 12, label: 'تقريرًا في السنة، تقرير كل شهر', level: 'brand' },
-          { value: 4, label: 'ساعات عمل أقصى رد لو شغلك واقف', level: 'brand' }
-        ],
-        caption: 'كلها التزامات مكتوبة في نطاق خدماتنا، وتختلف حسب الخدمة التي تختارها.'
-      }
+        signoff: 'يعتمده محاسب مرخّص قبل أن يصلك'
+      },
+      // Real results strip: fill with audited figures from Ahmed (happy clients, value reviewed, exposures found).
+      // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
+      stats: []
     },
 
     // الثقة: خمس ضمانات مبنية ومختبَرة فعلًا في seg-audit اليوم (سجل المراجعة، عزل المؤسسات،

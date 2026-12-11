@@ -173,24 +173,24 @@ module.exports = {
       assurance: ['Led by a registered chartered accountant (reg. 57986)', 'Egypt and Saudi Arabia', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
-      risk: {
-        // Gains the customer feels (Dec 2026): each counter is a commitment already written in a service
-        // (Virtual CFO: 13-week cash forecast, monthly reports; support page: 4 working hours when work stops).
-        title: 'What changes for you when you work with us',
-        badge: 'From our service commitments',
-        findings: [
-          { text: 'Your tax return matches your books before it is filed', tag: 'Tax authority', level: 'good' },
-          { text: 'Every finding reaches you with its evidence and an owner', tag: 'Auditor', level: 'good' },
-          { text: 'A management report you can decide from, not raw tables', tag: 'Bank', level: 'good' },
-          { text: 'One named person on our side until the work is closed', tag: 'Peace of mind', level: 'good' }
+      // Professional hero (Dec 2026): a clean monthly report card, the document the customer receives.
+      // Rows restate written service commitments; the card is marked as an illustration.
+      report: {
+        title: 'Monthly close report',
+        meta: 'Your company, month end',
+        badge: 'Illustration',
+        rows: [
+          { label: 'Month-end close', status: 'Done on time' },
+          { label: 'Tax return', status: 'Matches the books' },
+          { label: 'E-invoices', status: 'Accepted and tracked' },
+          { label: 'Audit findings', status: 'Each with evidence and an owner' },
+          { label: 'Cash forecast', status: 'Next 13 weeks' }
         ],
-        counters: [
-          { value: 13, label: 'weeks of cash visible ahead', level: 'brand' },
-          { value: 12, label: 'reports a year, one every month', level: 'brand' },
-          { value: 4, label: 'working hours, max reply if work stops', level: 'brand' }
-        ],
-        caption: 'All written commitments in our service scopes; what applies depends on the service you choose.'
-      }
+        signoff: 'Approved by a licensed accountant before it reaches you'
+      },
+      // Real results strip: fill with audited figures (happy clients, value reviewed, exposures found).
+      // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
+      stats: []
     },
 
     // Trust: five guarantees that are built and tested in seg-audit today (audit ledger, tenant
