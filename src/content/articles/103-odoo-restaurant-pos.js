@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Odoo POS for restaurants: tables, kitchen display, cash control and tax compliance in Egypt and Saudi Arabia',
     metaTitle: 'Odoo POS for Restaurants: Setup and Cash Control',
-    dek: 'Odoo’s point of sale handles floor plans, kitchen tickets, courses and split bills out of the box. The finance work is elsewhere: cash differences, refunds, and the receipt that must reach the tax authority. Here is what Odoo does for restaurants and the controls and compliance steps to add in Egypt and Saudi Arabia.',
+    dek: 'Odoo’s point of sale handles floor plans, kitchen tickets, courses and split bills out of the box. The finance work is elsewhere: cash differences, refunds, and the receipt that must reach the tax authority.',
     description: 'Odoo POS for restaurants: floor plans, kitchen printers and display, courses, split bills, cash control, Egypt e-receipts and Saudi simplified tax invoices.',
     keywords: [
       'Odoo POS for restaurants',
@@ -22,19 +22,19 @@ module.exports = {
       'restaurant POS system Saudi Arabia Odoo'
     ],
     about: ['Odoo Point of Sale', 'Odoo restaurant features', 'Preparation display (kitchen display)', 'Cash control', 'ZATCA simplified tax invoices', 'Egypt e-receipt'],
-    answer: 'Odoo POS for restaurants covers floor plans and tables, orders sent to kitchen printers or a preparation display, courses, transfers, split bills, tips and eat-in or takeaway presets. Cash control comes from opening and closing counts, cash in and out with reasons, and a maximum authorised difference. In Saudi Arabia, Odoo documents ZATCA Phase 2 reporting for POS receipts; in Egypt, e-receipts need a connector you must confirm.',
+    answer: 'Odoo POS for restaurants covers floor plans and tables, orders sent to kitchen printers or a preparation display, courses, transfers, split bills, tips and eat-in or takeaway presets. Cash control comes from opening and closing counts, cash in and out with reasons, and a maximum authorised difference. In Saudi Arabia, Odoo documents ZATCA Phase 2 reporting for POS receipts. In Egypt, e-receipts need a connector you must confirm.',
     takeaways: [
       'As documented in Odoo 19 and 20 documentation as of 9 December 2026, a restaurant is a point of sale with the Is a Bar/Restaurant setting, giving floors, tables, tabs, transfers, merges and courses.',
       'Orders reach the kitchen through preparation printers by product category or through a preparation display with stages and alert timers.',
-      'Closing the register compares counted cash with expected amounts; a Set Maximum Difference limit forces a manager to approve larger differences.',
+      'Closing the register compares counted cash with expected amounts. A Set Maximum Difference limit forces a manager to approve larger differences.',
       'Odoo blocks closing a restaurant register while orders are still in draft, and strongly advises closing the register every day.',
       'For Saudi Arabia, the l10n_sa_edi_pos module reports POS receipts to ZATCA as simplified e-invoices with the Phase 2 QR code, after onboarding the invoices journal with an OTP from FATOORA.',
-      'For Egypt, Odoo’s documented localisation covers e-invoicing, not e-receipts; confirm the e-receipt connector before you commit to a go-live date.'
+      'For Egypt, Odoo’s documented localisation covers e-invoicing and does not list e-receipts. Confirm the e-receipt connector before you commit to a go-live date.'
     ],
     body: [
-      { p: 'Restaurants are among the hardest businesses to control financially: high volumes of small cash and card payments, staff turnover at the till, voids and comps, and stock that turns into dishes within hours. A point of sale system has to keep service fast and give finance a clean daily record. This guide explains what Odoo POS for restaurants does as documented in Odoo 19 and 20 documentation as of 9 December 2026, and what we add in terms of controls and tax compliance for restaurants in Egypt and Saudi Arabia.' },
+      { p: 'Restaurants are among the hardest businesses to control financially: high volumes of small cash and card payments, staff turnover at the till, voids and comps, and stock that turns into dishes within hours. A point of sale system has to keep service fast and give finance a clean daily record. Odoo’s restaurant features handle the first job, as described in Odoo 19 and 20 documentation as of 9 December 2026. For the second, we add controls and tax compliance steps for restaurants in Egypt and Saudi Arabia.' },
       { h2: 'What does Odoo POS for restaurants include?' },
-      { p: 'Odoo POS for restaurants is the standard Odoo point of sale with restaurant features enabled. You create a new shop in the POS settings and enable Is a Bar/Restaurant. The register then opens three main views: Tables for the floor plan, Register for taking orders, and Orders for an overview of all orders, plus Booking if reservations are enabled.' },
+      { p: 'It is the standard Odoo point of sale with restaurant features switched on. You create a new shop in the POS settings and enable Is a Bar/Restaurant. The register then opens three main views: Tables for the floor plan, Register for taking orders, and Orders for an overview of all orders, plus Booking if reservations are enabled.' },
       { table: {
         caption: 'Odoo restaurant POS features, as documented in Odoo 19 and 20 documentation as of 9 December 2026',
         head: ['Feature', 'What it does', 'Why finance cares'],
@@ -50,16 +50,16 @@ module.exports = {
           ['Early receipt printing', 'Prints a pro forma bill before payment', 'A pro forma is not the final receipt; staff must not treat it as proof of payment']
         ]
       } },
-      { h2: 'How does the kitchen display work in Odoo POS?' },
-      { p: 'The kitchen display in Odoo is called the preparation display. You create one per station, such as main kitchen, grill or bar, choose the points of sale and the product categories it receives, and define stages, each with an alert timer in minutes; orders are highlighted when the time is exceeded. An auto clear option removes finished orders from the customer-facing order status screen after a set time.' },
-      { p: 'Preparation printers are the alternative or the complement: a printer with its IP address, linked to the product categories it prints. Odoo’s documentation mentions a Local Network Access option to connect a printer to the browser without an SSL certificate. Test printing under real load before opening day; a kitchen that does not receive tickets stops the restaurant faster than any accounting issue.' },
-      { p: 'Check whether the preparation display is included in your Odoo edition and plan before you design the kitchen around it; our guide to [[blog/odoo-community-vs-enterprise-egypt/|Odoo Community or Enterprise in Egypt]] explains how to compare editions.' },
+      { h2: 'Kitchen screens and preparation printers' },
+      { p: 'Odoo calls its kitchen screen the preparation display. You create one per station, such as main kitchen, grill or bar, and choose the points of sale and the product categories it receives. Then you define stages, each with an alert timer in minutes, and orders are highlighted when the time is exceeded. An auto clear option removes finished orders from the customer-facing order status screen after a set time.' },
+      { p: 'Preparation printers are the alternative or the complement: a printer with its IP address, linked to the product categories it prints. Odoo’s documentation mentions a Local Network Access option to connect a printer to the browser without an SSL certificate. Test printing under real load before opening day. A kitchen that does not receive tickets stops the restaurant faster than any accounting issue.' },
+      { p: 'Check whether the preparation display is included in your Odoo edition and plan before you design the kitchen around it. Our guide to [[blog/odoo-community-vs-enterprise-egypt/|Odoo Community or Enterprise in Egypt]] explains how to compare editions.' },
       { h2: 'How does cash control work in Odoo POS?' },
-      { p: 'Cash control in Odoo POS runs from the opening of the register to its closing. When a cashier opens the register, Odoo asks for the opening cash. During the session, cash added or removed outside a sale is recorded through Cash In/Out with an amount and a reason, and only employees with the right access level can do it. At closing, Odoo shows the number of orders, the total, and the expected amount by payment method; the cashier counts coins and notes, and closing posts the accounting entries.' },
+      { p: 'It runs from the opening of the register to its closing. When a cashier opens the register, Odoo asks for the opening cash. During the session, cash added or removed outside a sale is recorded through Cash In/Out with an amount and a reason, and only employees with the right access level can do it. At closing, Odoo shows the number of orders, the total, and the expected amount by payment method. The cashier counts coins and notes, and closing posts the accounting entries.' },
       { ul: [
-        'If counted cash differs from expected, Odoo shows a payments difference window; proceeding posts the difference to the cash difference account.',
+        'If counted cash differs from expected, Odoo shows a payments difference window. Proceeding posts the difference to the cash difference account.',
         'Set Maximum Difference, with an Authorized Difference amount, stops a cashier from closing alone when the difference exceeds the limit and asks for a manager.',
-        'A restaurant register cannot be closed while orders are still in draft and not scheduled for later; Odoo asks you to review or cancel them.',
+        'A restaurant register cannot be closed while orders are still in draft and not scheduled for later. Odoo asks you to review or cancel them.',
         'Odoo strongly advises closing the register at the end of each day, and recommends a dedicated cash payment method and cash journal for each POS so entries are traceable to the till.',
         'Coins and notes accepted are defined in the configuration, which speeds up counting.'
       ] },
@@ -67,13 +67,13 @@ module.exports = {
       { ol: [
         'One register per till and one cashier login per person, using employee login, so every sale, refund and cash movement has a name.',
         'A maximum difference set low enough to matter, with every approved difference explained in the closing note.',
-        'A daily review of refunds, cancellations after kitchen send, discounts and comps by employee; repeated patterns are red flags that need explanation, not proof of wrongdoing.',
+        'A daily review of refunds, cancellations after kitchen send, discounts and comps by employee. Repeated patterns are red flags to explain and test, and none of them proves wrongdoing on its own.',
         'Card settlement reports matched to the card payment method totals, and cash deposits matched to the bank within a set number of days.',
         'A weekly comparison of theoretical food cost from sales and recipes with purchases and stock counts, linked to the [[blog/inventory-count-audit-program/|inventory count programme]].'
       ] },
       { quote: 'In a restaurant, the till closes every night. The question is whether anyone reads what it says.' },
       { h2: 'How does Odoo POS handle ZATCA simplified invoices in Saudi Arabia?' },
-      { p: 'Odoo POS handles ZATCA requirements in Saudi Arabia through two modules listed in the Saudi localisation documentation: Saudi Arabia - Point of Sale (l10n_sa_pos), which adds compliance fields and behaviour for POS invoices, and Saudi Arabia - E-invoicing (Simplified) (l10n_sa_edi_pos), which enables e-invoicing through the POS.' },
+      { p: 'Two modules listed in the Saudi localisation documentation do the work. Saudi Arabia - Point of Sale (l10n_sa_pos) adds compliance fields and behaviour for POS invoices. Saudi Arabia - E-invoicing (Simplified) (l10n_sa_edi_pos) enables e-invoicing through the POS.' },
       { p: 'Under ZATCA’s e-invoicing rules, simplified tax invoices, the B2C documents a restaurant issues, are reported to the FATOORA platform within 24 hours, while standard tax invoices to businesses are cleared before reaching the buyer. Odoo’s documentation sets out the POS steps:' },
       { ol: [
         'Install the l10n_sa_edi_pos module.',
@@ -81,11 +81,11 @@ module.exports = {
         'Assign a customer to the order before finalising the transaction, as the documentation instructs.',
         'Once the receipt is generated, it is processed as a compliant e-invoice and reported to ZATCA, and the Phase 2 QR code appears on the printed receipt and the PDF.'
       ] },
-      { p: 'Test in the simulation environment first, including refunds, split bills and offline periods, and monitor rejected documents daily. Our [[blog/zatca-phase-two-odoo-checklist/|ZATCA Phase 2 checklist for Odoo]] covers onboarding, and [[blog/odoo-zatca-invoice-rejected-errors/|Odoo ZATCA invoice rejection errors]] explains the common fixes. For a business customer who asks for a tax invoice with their VAT number, the document type changes; train cashiers to recognise the request.' },
-      { h2: 'What does an Odoo restaurant POS need for the Egypt e-receipt?' },
-      { p: 'An Odoo restaurant POS in Egypt needs a working connection to the Egyptian Tax Authority’s e-receipt system for every sale to a final consumer, if the restaurant is among the taxpayers obliged under the ETA’s phased resolutions. Odoo’s official Egyptian localisation documentation, as of 9 December 2026, lists the accounting package and the ETA e-invoicing integration (l10n_eg_edi_eta); it does not list a module for POS e-receipts. The connection may therefore come from a module in your version, a connector on the Odoo Apps store or a certified integrator. Confirm which one, and test it against the ETA’s pre-production environment, before fixing a go-live date.' },
+      { p: 'Test in the simulation environment first, including refunds, split bills and offline periods, and monitor rejected documents daily. Our [[blog/zatca-phase-two-odoo-checklist/|ZATCA Phase 2 checklist for Odoo]] covers onboarding, and [[blog/odoo-zatca-invoice-rejected-errors/|Odoo ZATCA invoice rejection errors]] explains the common fixes. For a business customer who asks for a tax invoice with their VAT number, the document type changes, so train cashiers to recognise the request.' },
+      { h2: 'Egypt e-receipts: confirm the connector first' },
+      { p: 'A restaurant in Egypt that falls among the taxpayers obliged under the ETA’s phased resolutions needs a working connection to the Egyptian Tax Authority’s e-receipt system. The connection must cover every sale to a final consumer. Odoo’s official Egyptian localisation documentation, as of 9 December 2026, lists the accounting package and the ETA e-invoicing integration (l10n_eg_edi_eta). It does not list a module for POS e-receipts. The connection may therefore come from a module in your version, a connector on the Odoo Apps store or a certified integrator. Confirm which one, and test it against the ETA’s pre-production environment, before fixing a go-live date.' },
       { p: 'Whatever the connector, the restaurant project has the same parts: each POS device registered with the ETA and mapped to one Odoo register, menu items with valid item codes and the correct tax, refunds issued as return receipts that reference the original, a tested plan for connectivity loss, and a receipt layout with the QR code printed on the actual printers. Our guide to [[blog/egypt-e-receipt-b2c/|the Egypt e-receipt system and Odoo POS]] sets out the requirements and go-live steps in detail.' },
-      { h2: 'How should a restaurant prepare for an Odoo POS go-live?' },
+      { h2: 'Six steps to a clean go-live' },
       { ol: [
         'Build the menu as products with POS categories, taxes, item codes and, where used, recipes for stock and food cost.',
         'Draw the floor plan and set preparation printers or displays per station.',
@@ -95,8 +95,8 @@ module.exports = {
         'Run a soft opening with real orders, close the register, and reconcile cash, cards and tax submissions before the official launch.'
       ] },
       { p: 'Multi-branch restaurant groups should also read our guide to [[blog/odoo-analytic-accounting-budgets/|analytic accounting in Odoo]] to report profit by branch. The [[tools/odoo-scope-estimator/|Odoo scope estimator]] counts POS registers, branches and compliance integrations as separate drivers.' },
-      { p: 'MFT’s [[services/odoo-erp/|Odoo team]] implements restaurant POS, cash controls and e-receipt readiness for restaurants in Egypt, and supports Saudi restaurants with Odoo POS configuration, ZATCA readiness reviews and internal audit testing of the cash cycle.' },
-      { p: 'This article is general information as of 9 December 2026, not tax advice. Odoo features vary by version and edition, and e-receipt and e-invoicing obligations depend on the decisions that name your business; confirm both before planning.' }
+      { p: 'For restaurants in Egypt, MFT’s [[services/odoo-erp/|Odoo team]] implements POS, cash controls and e-receipt readiness. It also supports Saudi restaurants with Odoo POS configuration, ZATCA readiness reviews and internal audit testing of the cash cycle.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Nor is it tax advice. Odoo features vary by version and edition. E-receipt and e-invoicing obligations depend on the decisions that name your business, so confirm both before planning.' }
     ],
     faq: [
       { q: 'Does Odoo have a kitchen display for restaurants?', a: 'Yes. Odoo’s preparation display shows orders by station, with stages, alert timers and an optional order status screen for customers. Preparation printers by product category are the alternative. Check that the display is included in your edition and plan.' },
@@ -125,7 +125,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'نقاط البيع للمطاعم في أودو: الطاولات وشاشة المطبخ ورقابة النقدية والامتثال الضريبي في مصر والسعودية',
     metaTitle: 'نقاط البيع للمطاعم في أودو: الإعداد ورقابة النقدية',
-    dek: 'تتعامل نقاط البيع في {lat}Odoo{/lat} مع مخطط الصالة وتذاكر المطبخ والأطباق المتتالية وتقسيم الفاتورة مباشرة. أما العمل المالي فموضعه آخر: فروق الصندوق، والمرتجعات، والإيصال الذي يجب أن يصل إلى الجهة الضريبية. نشرح ما يفعله النظام للمطاعم، والضوابط وخطوات الامتثال الواجب إضافتها في مصر والسعودية.',
+    dek: 'تتعامل نقاط البيع في {lat}Odoo{/lat} مع مخطط الصالة وتذاكر المطبخ والأطباق المتتالية وتقسيم الفاتورة مباشرة. أما العمل المالي فموضعه آخر: فروق الصندوق، والمرتجعات، والإيصال الذي يجب أن يصل إلى الجهة الضريبية.',
     description: 'نقاط البيع للمطاعم في أودو: مخطط الصالة، وطابعات وشاشة المطبخ، وتقسيم الفاتورة، ورقابة النقدية، والإيصال الإلكتروني في مصر، والفاتورة المبسطة في السعودية.',
     keywords: [
       'نقاط البيع للمطاعم في أودو',
@@ -144,19 +144,19 @@ module.exports = {
       'يقارن إقفال الصندوق النقدية المعدودة بالمبالغ المتوقعة، وحد الفرق الأقصى يفرض اعتماد المدير للفروق الأكبر.',
       'يمنع النظام إقفال صندوق المطعم وفيه طلبات مسودة، وينصح بشدة بإقفاله يوميًا.',
       'في السعودية، تُبلّغ وحدة {lat}l10n_sa_edi_pos{/lat} إيصالات نقاط البيع إلى الهيئة كفواتير مبسطة برمز الاستجابة السريعة للمرحلة الثانية، بعد ربط يومية الفواتير برمز تحقق من منصة فاتورة.',
-      'في مصر، تغطي الحزمة المحلية الموثقة الفاتورة الإلكترونية لا الإيصال الإلكتروني؛ فتحقق من وسيلة ربط الإيصال قبل الالتزام بموعد التشغيل.'
+      'في مصر، تغطي الحزمة المحلية الموثقة الفاتورة الإلكترونية دون الإيصال الإلكتروني، فتحقق من وسيلة ربط الإيصال قبل الالتزام بموعد التشغيل.'
     ],
     body: [
-      { p: 'المطاعم من أصعب الأنشطة رقابة من الناحية المالية: أعداد كبيرة من المدفوعات النقدية والبطاقات الصغيرة، وتغير مستمر في العاملين على الكاشير، وإلغاءات وضيافات، ومخزون يتحول إلى أطباق خلال ساعات. ونظام نقاط البيع مطالب بإبقاء الخدمة سريعة وتسليم الإدارة المالية سجلًا يوميًا نظيفًا. يشرح هذا الدليل ما تفعله نقاط البيع للمطاعم في أودو وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وما نضيفه من ضوابط وامتثال ضريبي للمطاعم في مصر والسعودية.' },
+      { p: 'المطاعم من أصعب الأنشطة رقابة من الناحية المالية: أعداد كبيرة من المدفوعات النقدية والبطاقات الصغيرة، وتغير مستمر في العاملين على الكاشير، وإلغاءات وضيافات، ومخزون يتحول إلى أطباق خلال ساعات. ونظام نقاط البيع مطالب بإبقاء الخدمة سريعة وتسليم الإدارة المالية سجلًا يوميًا نظيفًا. وتتكفل خصائص المطاعم في النظام بالمهمة الأولى، وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}. أما الثانية فنضيف لها ضوابط وخطوات امتثال ضريبي للمطاعم في مصر والسعودية.' },
       { h2: 'ماذا تشمل نقاط البيع للمطاعم في أودو؟' },
-      { p: 'نقاط البيع للمطاعم في أودو هي نقطة البيع القياسية في {lat}Odoo{/lat} مع تفعيل خصائص المطاعم. تنشئ متجرًا جديدًا من إعدادات نقاط البيع وتفعّل إعداد بار أو مطعم. فيفتح الصندوق على ثلاث شاشات رئيسية: الطاولات لمخطط الصالة، والصندوق لتسجيل الطلبات، والطلبات لعرض كل الطلبات، إضافة إلى الحجوزات إن فُعّلت.' },
+      { p: 'هي نقطة البيع القياسية في {lat}Odoo{/lat} بعد تفعيل خصائص المطاعم. تنشئ متجرًا جديدًا من إعدادات نقاط البيع وتفعّل إعداد بار أو مطعم. فيفتح الصندوق على ثلاث شاشات رئيسية: الطاولات لمخطط الصالة، والصندوق لتسجيل الطلبات، والطلبات لعرض كل الطلبات، إضافة إلى الحجوزات إن فُعّلت.' },
       { table: {
         caption: 'خصائص نقاط البيع للمطاعم في {lat}Odoo{/lat}، وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}',
         head: ['الخاصية', 'ما تفعله', 'لماذا تهم الإدارة المالية'],
         rows: [
           ['الصالات والطاولات', 'محرر مخطط بالطاولات والمقاعد والديكور وحالة الإشغال لحظيًا', 'كل طلب مرتبط بطاولة أو حساب مسمى، فتظهر الطلبات المفتوحة عند الإقفال'],
           ['النقل والدمج', 'نقل الطلب إلى طاولة شاغرة أو دمجه مع طاولة مشغولة', 'يمنع الطلبات المكررة للضيوف أنفسهم'],
-          ['الأطباق المتتالية', 'تقسيم الطلب إلى مراحل يدويًا أو تلقائيًا حسب فئة الصنف، وإطلاق كل مرحلة عند جاهزيتها', 'توقيت المطبخ؛ بلا أثر محاسبي مباشر'],
+          ['الأطباق المتتالية', 'تقسيم الطلب إلى مراحل يدويًا أو تلقائيًا حسب فئة الصنف، وإطلاق كل مرحلة عند جاهزيتها', 'توقيت المطبخ، بلا أثر محاسبي مباشر'],
           ['طابعات التحضير', 'إرسال التذاكر إلى طابعات المطبخ أو البار حسب الفئة؛ والإلغاء يطبع تذكرة إلغاء', 'الإلغاء بعد الإرسال يترك أثرًا في المطبخ'],
           ['شاشة التحضير', 'شاشة مطبخ بمراحل ومؤقت تنبيه لكل مرحلة وشاشة حالة للطلبات', 'تبين ما حُضّر فعلًا، وتفيد عند مراجعة الإلغاءات'],
           ['الأنماط المسبقة', 'صالة وسفري وتوصيل كأنواع خدمة', 'ضرائب أو أسعار مختلفة حسب نوع الخدمة عند الحاجة'],
@@ -166,15 +166,15 @@ module.exports = {
         ]
       } },
       { h2: 'كيف تعمل شاشة المطبخ في نقاط البيع في أودو؟' },
-      { p: 'شاشة المطبخ في {lat}Odoo{/lat} اسمها شاشة التحضير. تنشئ شاشة لكل محطة، كالمطبخ الرئيسي أو الشواية أو البار، وتختار نقاط البيع وفئات الأصناف التي تستقبلها، وتحدد المراحل ولكل منها مؤقت تنبيه بالدقائق؛ ويُبرز الطلب إذا تجاوز الوقت. ويزيل خيار المسح التلقائي الطلبات المنتهية من شاشة حالة الطلبات المعروضة للعملاء بعد مدة محددة.' },
-      { p: 'وطابعات التحضير بديل أو مكمل: طابعة بعنوان {lat}IP{/lat} مرتبطة بفئات الأصناف التي تطبعها. ويذكر التوثيق خيار الوصول عبر الشبكة المحلية لربط الطابعة بالمتصفح دون شهادة {lat}SSL{/lat}. واختبر الطباعة تحت ضغط حقيقي قبل الافتتاح؛ فالمطبخ الذي لا تصله التذاكر يوقف المطعم أسرع من أي مشكلة محاسبية.' },
-      { p: 'وتحقق من أن شاشة التحضير مشمولة في إصدار {lat}Odoo{/lat} وخطتك قبل تصميم المطبخ حولها؛ ويشرح مقال [[blog/odoo-community-vs-enterprise-egypt/|أودو Community أم Enterprise في مصر]] كيف تقارن بين الإصدارات.' },
-      { h2: 'كيف تعمل رقابة النقدية في نقاط البيع في أودو؟' },
-      { p: 'تمتد رقابة النقدية في نقاط البيع في {lat}Odoo{/lat} من فتح الصندوق إلى إقفاله. فعند فتح الصندوق يطلب النظام نقدية الافتتاح. وخلال الجلسة تُسجل النقدية المضافة أو المسحوبة خارج المبيعات من خلال الإيداع والسحب بمبلغ وسبب، ولا يقوم بها إلا الموظف صاحب الصلاحية المناسبة. وعند الإقفال يعرض النظام عدد الطلبات والإجمالي والمبلغ المتوقع لكل وسيلة دفع، ويعدّ الكاشير العملات والأوراق، ويرحّل الإقفال القيود المحاسبية.' },
+      { p: 'يسميها {lat}Odoo{/lat} شاشة التحضير. تنشئ شاشة لكل محطة، كالمطبخ الرئيسي أو الشواية أو البار، وتختار نقاط البيع وفئات الأصناف التي تستقبلها. ثم تحدد المراحل ولكل منها مؤقت تنبيه بالدقائق، ويُبرز الطلب إذا تجاوز الوقت. ويزيل خيار المسح التلقائي الطلبات المنتهية من شاشة حالة الطلبات المعروضة للعملاء بعد مدة محددة.' },
+      { p: 'وطابعات التحضير بديل أو مكمل: طابعة بعنوان {lat}IP{/lat} مرتبطة بفئات الأصناف التي تطبعها. ويذكر التوثيق خيار الوصول عبر الشبكة المحلية لربط الطابعة بالمتصفح دون شهادة {lat}SSL{/lat}. واختبر الطباعة تحت ضغط حقيقي قبل الافتتاح. فالمطبخ الذي لا تصله التذاكر يوقف المطعم أسرع من أي مشكلة محاسبية.' },
+      { p: 'وتحقق من أن شاشة التحضير مشمولة في إصدار {lat}Odoo{/lat} وخطتك قبل تصميم المطبخ حولها. ويشرح مقال [[blog/odoo-community-vs-enterprise-egypt/|أودو Community أم Enterprise في مصر]] كيف تقارن بين الإصدارات.' },
+      { h2: 'رقابة النقدية من الافتتاح إلى الإقفال' },
+      { p: 'تبدأ الرقابة لحظة فتح الصندوق، إذ يطلب النظام نقدية الافتتاح. وخلال الجلسة تُسجل النقدية المضافة أو المسحوبة خارج المبيعات من خلال الإيداع والسحب بمبلغ وسبب، ولا يقوم بها إلا الموظف صاحب الصلاحية المناسبة. وعند الإقفال يعرض النظام عدد الطلبات والإجمالي والمبلغ المتوقع لكل وسيلة دفع، ويعدّ الكاشير العملات والأوراق، ويرحّل الإقفال القيود المحاسبية.' },
       { ul: [
-        'إذا اختلفت النقدية المعدودة عن المتوقعة، تظهر نافذة فرق المدفوعات؛ والمتابعة ترحّل الفرق إلى حساب فروق النقدية.',
+        'إذا اختلفت النقدية المعدودة عن المتوقعة، تظهر نافذة فرق المدفوعات. والمتابعة ترحّل الفرق إلى حساب فروق النقدية.',
         'يمنع إعداد الحد الأقصى للفرق، مع مبلغ الفرق المسموح، الكاشير من الإقفال منفردًا إذا تجاوز الفرق الحد، ويطلب اعتماد المدير.',
-        'لا يمكن إقفال صندوق المطعم وفيه طلبات مسودة غير مجدولة لاحقًا؛ ويطلب النظام مراجعتها أو إلغاءها.',
+        'لا يمكن إقفال صندوق المطعم وفيه طلبات مسودة غير مجدولة لاحقًا، ويطلب النظام مراجعتها أو إلغاءها.',
         'ينصح التوثيق بشدة بإقفال الصندوق نهاية كل يوم، ويوصي بوسيلة دفع نقدية ويومية نقدية مستقلتين لكل نقطة بيع لتُنسب القيود إلى صندوقها.',
         'تُعرّف العملات والأوراق المقبولة في الإعدادات، مما يسرّع العدّ.'
       ] },
@@ -182,13 +182,13 @@ module.exports = {
       { ol: [
         'صندوق لكل كاشير ودخول مستقل لكل موظف عبر خاصية دخول الموظفين، ليحمل كل بيع ومرتجع وحركة نقدية اسمًا.',
         'حد أقصى للفرق منخفض بما يكفي ليكون ذا معنى، مع تفسير كل فرق معتمد في ملاحظة الإقفال.',
-        'مراجعة يومية للمرتجعات والإلغاءات بعد الإرسال للمطبخ والخصومات والضيافات حسب الموظف؛ والأنماط المتكررة علامات تحتاج إلى تفسير، لا دليل على مخالفة.',
+        'مراجعة يومية للمرتجعات والإلغاءات بعد الإرسال للمطبخ والخصومات والضيافات حسب الموظف. والأنماط المتكررة علامات تُختبر وتحتاج إلى تفسير، ولا يثبت أي منها مخالفة بذاته.',
         'مطابقة تقارير تسوية البطاقات مع إجماليات وسيلة الدفع بالبطاقة، ومطابقة إيداعات النقدية مع البنك خلال عدد أيام محدد.',
         'مقارنة أسبوعية بين تكلفة الطعام النظرية من المبيعات والوصفات والمشتريات والجرد، بالربط مع [[blog/inventory-count-audit-program/|برنامج مراجعة الجرد]].'
       ] },
       { quote: 'في المطعم يُقفل الصندوق كل ليلة. والسؤال: هل يقرأ أحد ما يقوله؟' },
-      { h2: 'كيف تتعامل نقاط البيع في أودو مع الفاتورة المبسطة في السعودية؟' },
-      { p: 'تتعامل نقاط البيع في {lat}Odoo{/lat} مع متطلبات هيئة الزكاة والضريبة والجمارك من خلال وحدتين يذكرهما توثيق الحزمة السعودية: وحدة نقاط البيع السعودية {lat}(l10n_sa_pos){/lat} التي تضيف حقول الامتثال وسلوكه لفواتير نقاط البيع، ووحدة الفوترة الإلكترونية المبسطة {lat}(l10n_sa_edi_pos){/lat} التي تفعّل الفوترة الإلكترونية من نقطة البيع.' },
+      { h2: 'الفاتورة المبسطة في السعودية: وحدتان وأربع خطوات' },
+      { p: 'لمتطلبات هيئة الزكاة والضريبة والجمارك يذكر توثيق الحزمة السعودية وحدتين. الأولى وحدة نقاط البيع السعودية {lat}(l10n_sa_pos){/lat}، وتضيف حقول الامتثال وسلوكه لفواتير نقاط البيع. والثانية وحدة الفوترة الإلكترونية المبسطة {lat}(l10n_sa_edi_pos){/lat}، وتفعّل الفوترة الإلكترونية من نقطة البيع.' },
       { p: 'وبموجب قواعد الفوترة الإلكترونية لدى الهيئة، تُبلّغ الفواتير الضريبية المبسطة، وهي المستندات التي يصدرها المطعم للأفراد، إلى منصة فاتورة خلال {lat}24{/lat} ساعة، بينما تُعتمد الفواتير الضريبية القياسية للمنشآت قبل وصولها إلى المشتري. ويحدد التوثيق خطوات نقطة البيع:' },
       { ol: [
         'ثبّت وحدة {lat}l10n_sa_edi_pos{/lat}.',
@@ -196,11 +196,11 @@ module.exports = {
         'حدد عميلًا للطلب قبل إتمام العملية، كما ينص التوثيق.',
         'بعد إصدار الإيصال يُعالج كفاتورة إلكترونية ممتثلة ويُبلّغ إلى الهيئة، ويظهر رمز الاستجابة السريعة للمرحلة الثانية على الإيصال المطبوع وملف {lat}PDF{/lat}.'
       ] },
-      { p: 'اختبر في بيئة المحاكاة أولًا، بما في ذلك المرتجعات وتقسيم الفاتورة وفترات انقطاع الاتصال، وتابع المستندات المرفوضة يوميًا. وتغطي [[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية للفوترة الإلكترونية على أودو]] خطوات الربط، ويشرح مقال [[blog/odoo-zatca-invoice-rejected-errors/|أخطاء رفض الفواتير في أودو]] الحلول الشائعة. وإذا طلب عميل من منشأة فاتورة ضريبية برقمه الضريبي تغير نوع المستند؛ فدرّب الكاشير على التعرف على هذا الطلب.' },
+      { p: 'اختبر في بيئة المحاكاة أولًا، بما في ذلك المرتجعات وتقسيم الفاتورة وفترات انقطاع الاتصال، وتابع المستندات المرفوضة يوميًا. وتغطي [[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية للفوترة الإلكترونية على أودو]] خطوات الربط، ويشرح مقال [[blog/odoo-zatca-invoice-rejected-errors/|أخطاء رفض الفواتير في أودو]] الحلول الشائعة. وإذا طلب عميل من منشأة فاتورة ضريبية برقمه الضريبي تغير نوع المستند، فدرّب الكاشير على التعرف على هذا الطلب.' },
       { h2: 'ماذا تحتاج نقاط البيع للمطاعم في أودو للإيصال الإلكتروني في مصر؟' },
-      { p: 'تحتاج نقطة البيع في مطعم مصري إلى ربط عامل بمنظومة الإيصال الإلكتروني لدى مصلحة الضرائب المصرية لكل بيع للمستهلك النهائي، إذا كان المطعم من الممولين الملزمين بقرارات المصلحة المرحلية. ويذكر التوثيق الرسمي للحزمة المصرية في {lat}Odoo{/lat}، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، الحزمة المحاسبية والربط مع الفاتورة الإلكترونية {lat}(l10n_eg_edi_eta){/lat}، ولا يذكر وحدة لإيصالات نقاط البيع. فقد يأتي الربط من وحدة في إصدارك، أو من موصل في متجر تطبيقات {lat}Odoo{/lat}، أو من جهة تكامل معتمدة. تحقق من الجهة واختبر الربط في بيئة ما قبل الإنتاج لدى المصلحة قبل تحديد موعد التشغيل.' },
+      { p: 'المطلوب ربط عامل بمنظومة الإيصال الإلكتروني لدى مصلحة الضرائب المصرية لكل بيع للمستهلك النهائي، إذا كان المطعم من الممولين الملزمين بقرارات المصلحة المرحلية. ويذكر التوثيق الرسمي للحزمة المصرية في {lat}Odoo{/lat}، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، الحزمة المحاسبية والربط مع الفاتورة الإلكترونية {lat}(l10n_eg_edi_eta){/lat}، ولا يذكر وحدة لإيصالات نقاط البيع. فقد يأتي الربط من وحدة في إصدارك، أو من موصل في متجر تطبيقات {lat}Odoo{/lat}، أو من جهة تكامل معتمدة. تحقق من الجهة واختبر الربط في بيئة ما قبل الإنتاج لدى المصلحة قبل تحديد موعد التشغيل.' },
       { p: 'وأيًا كان الموصل، فلمشروع المطعم الأجزاء نفسها: تسجيل كل جهاز نقطة بيع لدى المصلحة وربطه بصندوق واحد في النظام، وأصناف قائمة طعام بأكواد صحيحة وضريبة صحيحة، ومرتجعات تصدر كإيصالات مرتجع تشير إلى الإيصال الأصلي، وخطة مختبرة لانقطاع الاتصال، وتصميم إيصال برمز الاستجابة السريعة مطبوع على الطابعات الفعلية. ويعرض دليل [[blog/egypt-e-receipt-b2c/|منظومة الإيصال الإلكتروني في مصر ونقاط البيع في أودو]] المتطلبات وخطوات التشغيل بالتفصيل.' },
-      { h2: 'كيف يستعد المطعم لتشغيل نقاط البيع في أودو؟' },
+      { h2: 'ست خطوات قبل الافتتاح الرسمي' },
       { ol: [
         'ابنِ قائمة الطعام كأصناف بفئات نقاط البيع والضرائب والأكواد، والوصفات عند استخدامها للمخزون وتكلفة الطعام.',
         'ارسم مخطط الصالة واضبط طابعات أو شاشات التحضير لكل محطة.',
@@ -210,8 +210,8 @@ module.exports = {
         'نفّذ افتتاحًا تجريبيًا بطلبات حقيقية، وأقفل الصندوق، وطابق النقدية والبطاقات والإرسال الضريبي قبل الافتتاح الرسمي.'
       ] },
       { p: 'وعلى مجموعات المطاعم متعددة الفروع قراءة دليل [[blog/odoo-analytic-accounting-budgets/|المحاسبة التحليلية في أودو]] لعرض الربح حسب الفرع. وتحسب [[tools/odoo-scope-estimator/|أداة تقدير نطاق مشروع أودو]] صناديق نقاط البيع والفروع وربط الامتثال كمحركات مستقلة.' },
-      { p: 'يطبق [[services/odoo-erp/|فريق أودو في MFT]] نقاط البيع ورقابة النقدية والجاهزية للإيصال الإلكتروني للمطاعم في مصر، ويدعم المطاعم السعودية في إعداد نقاط البيع في {lat}Odoo{/lat} ومراجعات الجاهزية للفوترة الإلكترونية واختبارات التدقيق الداخلي على دورة النقدية.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة ضريبية. تختلف خصائص {lat}Odoo{/lat} بحسب الإصدار ونوع الاشتراك، والتزامات الإيصال والفاتورة الإلكترونية تتوقف على القرارات التي تسمي منشأتك؛ فتحقق من الأمرين قبل التخطيط.' }
+      { p: 'للمطاعم في مصر يطبق [[services/odoo-erp/|فريق أودو في MFT]] نقاط البيع ورقابة النقدية والجاهزية للإيصال الإلكتروني، ويدعم المطاعم السعودية في إعداد نقاط البيع في {lat}Odoo{/lat} ومراجعات الجاهزية للفوترة الإلكترونية واختبارات التدقيق الداخلي على دورة النقدية.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. وهو ليس استشارة ضريبية كذلك. تختلف خصائص {lat}Odoo{/lat} بحسب الإصدار ونوع الاشتراك. والتزامات الإيصال والفاتورة الإلكترونية تتوقف على القرارات التي تسمي منشأتك، فتحقق من الأمرين قبل التخطيط.' }
     ],
     faq: [
       { q: 'هل يوجد في أودو شاشة مطبخ للمطاعم؟', a: 'نعم. تعرض شاشة التحضير في {lat}Odoo{/lat} الطلبات حسب المحطة، بمراحل ومؤقتات تنبيه وشاشة اختيارية لحالة الطلبات للعملاء. وطابعات التحضير حسب فئة الصنف هي البديل. وتحقق من أن الشاشة مشمولة في إصدارك وخطتك.' },

@@ -22,11 +22,11 @@ module.exports = {
       'late payment of social insurance contributions Egypt'
     ],
     about: ['Social Insurance and Pensions Law No. 148 of 2019 (Egypt)', 'National Organization for Social Insurance (Egypt)', 'Insurable wage (Egypt)', 'Payroll tax in Egypt', 'Employer obligations (Egypt)'],
-    answer: 'Social insurance in Egypt for employers is governed by Law No. 148 of 2019. The employer pays 18.75% and the employee 11% of the monthly insurable wage, according to PwC. For 2026 the insurable wage is at least EGP 2,700 and at most EGP 16,700 a month, so the employer’s share is capped at EGP 3,131.25. Limits rise each January; EGP 3,200 and 19,300 are announced for 2027.',
+    answer: 'Social insurance in Egypt for employers is governed by Law No. 148 of 2019. The employer pays 18.75% and the employee 11% of the monthly insurable wage, according to PwC. For 2026 the insurable wage is at least EGP 2,700 and at most EGP 16,700 a month, so the employer’s share is capped at EGP 3,131.25. Limits rise each January, and EGP 3,200 and 19,300 are announced for 2027.',
     takeaways: [
       'Law No. 148 of 2019, in force since 1 January 2020, sets the employer contribution at 18.75% and the employee contribution at 11% of the insurable wage, according to PwC and Deloitte.',
-      'For 2026 the monthly insurable wage is at least EGP 2,700 and at most EGP 16,700; at the maximum, the employer pays EGP 3,131.25 and the employee EGP 1,837 a month.',
-      'Press reports of the National Organization for Social Insurance announcement give EGP 3,200 and EGP 19,300 as the minimum and maximum from January 2027; payroll must be updated before the January 2027 run.',
+      'For 2026 the monthly insurable wage is at least EGP 2,700 and at most EGP 16,700. At the maximum, the employer pays EGP 3,131.25 and the employee EGP 1,837 a month.',
+      'Press reports of the National Organization for Social Insurance announcement give EGP 3,200 and EGP 19,300 as the minimum and maximum from January 2027, so payroll must be updated before the January 2027 run.',
       'Deloitte lists a different rate of 21% for managers and board members listed in the commercial register, so check the category of each executive.',
       'New employees must be registered on Form 1 within two weeks of joining, according to the National Organization for Social Insurance.',
       'Late contributions carry an additional amount linked to Treasury bill and bond yields plus 2%, waived if payment is made within 15 days of the due date, according to reports of Article 121 of the law.'
@@ -48,10 +48,10 @@ module.exports = {
           ['EGP 16,700 (2026 maximum)', 'EGP 3,131.25', 'EGP 1,837.00', 'EGP 4,968.25']
         ]
       } },
-      { p: 'The figures are our arithmetic on the published rates and limits. They do not include other payroll-related contributions, such as the Martyrs Fund contribution under Law No. 4 of 2021 that PwC mentions, or the comprehensive health insurance contributions, which should be modelled separately.' },
+      { p: 'The figures are our arithmetic on the published rates and limits. They leave out other payroll-related contributions, which should be modelled separately. Examples are the Martyrs Fund contribution under Law No. 4 of 2021 that PwC mentions and the comprehensive health insurance contributions.' },
       { h2: 'The announced 2027 limits and the January payroll' },
       { p: 'Egyptian press reports of the National Organization for Social Insurance announcement give a minimum insurable wage of EGP 3,200 and a maximum of EGP 19,300 a month from January 2027, up from EGP 2,700 and EGP 16,700. At those limits, the employer’s monthly share would range from EGP 600 to EGP 3,618.75, by our arithmetic on the 18.75% rate. We have not seen the authority’s decision itself, so confirm the figures on nosi.gov.eg before the January 2027 payroll.' },
-      { p: 'Updating the limits is a recurring January control. A payroll that still uses the 2026 maximum in January 2027 under-deducts the employee share, under-pays the employer share and understates the deduction used in the salary tax computation, so three figures are wrong from the first month.' },
+      { p: 'Updating the limits is a recurring January control. A payroll that still uses the 2026 maximum in January 2027 under-deducts the employee share and under-pays the employer share. It also understates the deduction used in the salary tax computation, so three figures are wrong from the first month.' },
       { h2: 'How does an employer register and report employees?' },
       { p: 'The employer opens a file with the social insurance office that covers its activity, and registers each new employee. The National Organization for Social Insurance states that the employer, or a person it authorises, submits Form 1 for each employee joining the service, on paper or electronically. Press reports of the authority’s guidance state that private-sector employers must register a new employee within two weeks of the joining date.' },
       { ol: [
@@ -63,7 +63,7 @@ module.exports = {
       ] },
       { h2: 'Due dates and the cost of paying late' },
       { p: 'Monthly contributions fall due from the first day of the month following the month they relate to, according to reports of the law’s provisions. According to Egyptian press and legal commentary on the law, Article 121 imposes an additional amount for each month of delay when they are paid late. It is calculated at the average yield of Treasury bills and bonds issued in the month before the payment was due, plus 2%, and it is waived if the employer pays within 15 days of the due date. The charge therefore moves with Treasury yields and differs from a fixed fine.' },
-      { p: 'Because these details come from secondary sources, check the current text of Articles 121 and 122 and the executive regulations, or the authority’s own guidance, before you rely on a specific rate or grace period. The practical rule does not change: pay on time every month, and treat the 15-day window as a safety margin, not as the deadline.' },
+      { p: 'Because these details come from secondary sources, check the current text of Articles 121 and 122 and the executive regulations, or the authority’s own guidance, before you rely on a specific rate or grace period. The practical rule does not change: pay on time every month, and keep the 15-day window as a safety margin behind the real due date.' },
       { h2: 'In the ledger: a held deduction and an employment cost' },
       { p: 'Record the two shares separately, because they behave differently. The employee’s 11% comes out of gross pay and is held for the authority, while the employer’s 18.75% is a cost of employment. A simple structure keeps both visible:' },
       { ul: [
@@ -131,7 +131,7 @@ module.exports = {
     answer: 'نسبة التأمينات على صاحب العمل في مصر {lat}18.75%{/lat} من أجر الاشتراك الشهري، وحصة العامل {lat}11%{/lat}، وفق القانون رقم {lat}148{/lat} لسنة {lat}2019{/lat} وملخص {lat}PwC{/lat}. وفي {lat}2026{/lat} لا يقل أجر الاشتراك عن {lat}2,700{/lat} جنيه ولا يزيد على {lat}16,700{/lat} جنيه شهريًا، فتصل حصة صاحب العمل بحد أقصى إلى {lat}3,131.25{/lat} جنيه. وترتفع الحدود كل يناير، والمعلن لعام {lat}2027{/lat} هو {lat}3,200{/lat} و{lat}19,300{/lat} جنيه.',
     takeaways: [
       'يحدد القانون رقم {lat}148{/lat} لسنة {lat}2019{/lat}، الساري منذ {lat}1{/lat} يناير {lat}2020{/lat}، حصة صاحب العمل بنسبة {lat}18.75%{/lat} وحصة العامل بنسبة {lat}11%{/lat} من أجر الاشتراك، وفق {lat}PwC{/lat} و{lat}Deloitte{/lat}.',
-      'في {lat}2026{/lat} لا يقل أجر الاشتراك الشهري عن {lat}2,700{/lat} جنيه ولا يزيد على {lat}16,700{/lat} جنيه؛ وعند الحد الأقصى يؤدي صاحب العمل {lat}3,131.25{/lat} جنيه والعامل {lat}1,837{/lat} جنيهًا شهريًا.',
+      'في {lat}2026{/lat} لا يقل أجر الاشتراك الشهري عن {lat}2,700{/lat} جنيه ولا يزيد على {lat}16,700{/lat} جنيه. وعند الحد الأقصى يؤدي صاحب العمل {lat}3,131.25{/lat} جنيه والعامل {lat}1,837{/lat} جنيهًا شهريًا.',
       'تنقل الصحافة عن إعلان الهيئة القومية للتأمين الاجتماعي أن الحدين الأدنى والأقصى من يناير {lat}2027{/lat} هما {lat}3,200{/lat} و{lat}19,300{/lat} جنيه، فيجب تحديث المرتبات قبل مسير يناير {lat}2027{/lat}.',
       'تذكر {lat}Deloitte{/lat} نسبة مختلفة قدرها {lat}21%{/lat} للمديرين وأعضاء مجالس الإدارة المقيدين في السجل التجاري، فتأكد من فئة كل مسؤول.',
       'يجب تسجيل العامل الجديد على الاستمارة رقم {lat}1{/lat} خلال أسبوعين من التحاقه، وفق الهيئة القومية للتأمين الاجتماعي.',
@@ -169,7 +169,7 @@ module.exports = {
       ] },
       { h2: 'متى تُستحق الاشتراكات وما غرامة التأخير في سداد التأمينات؟' },
       { p: 'تُستحق الاشتراكات الشهرية من أول الشهر التالي للشهر الذي تخصه، وفق ما نُشر من أحكام القانون. وتذكر الصحافة المصرية والشروح القانونية للقانون أن المادة {lat}121{/lat} تفرض عند تأخر السداد مبلغًا إضافيًا عن كل شهر تأخير. ويُحسب هذا المبلغ بنسبة متوسط عائد إصدارات الخزانة من الأذون والسندات في الشهر السابق لشهر وجوب الأداء مضافًا إليه {lat}2%{/lat}، ويُعفى منه صاحب العمل إذا سدد خلال {lat}15{/lat} يومًا من تاريخ وجوب الأداء. فهي نسبة تتحرك مع عائد الخزانة، وتختلف بذلك عن الغرامة الثابتة.' },
-      { p: 'ولأن هذه التفاصيل مأخوذة من مصادر ثانوية، راجع النص الساري للمادتين {lat}121{/lat} و{lat}122{/lat} واللائحة التنفيذية، أو إرشادات الهيئة نفسها، قبل الاعتماد على نسبة أو مهلة محددة. والقاعدة العملية لا تتغير: سدّد في الموعد كل شهر، وتعامل مع مهلة الخمسة عشر يومًا باعتبارها هامش أمان لا موعدًا نهائيًا.' },
+      { p: 'ولأن هذه التفاصيل مأخوذة من مصادر ثانوية، راجع النص الساري للمادتين {lat}121{/lat} و{lat}122{/lat} واللائحة التنفيذية، أو إرشادات الهيئة نفسها، قبل الاعتماد على نسبة أو مهلة محددة. والقاعدة العملية لا تتغير: سدّد في الموعد كل شهر، واجعل مهلة الخمسة عشر يومًا هامش أمان يلي موعد الاستحقاق الحقيقي.' },
       { h2: 'في الدفاتر: استقطاع محتجز وتكلفة توظيف' },
       { p: 'قيّد الحصتين منفصلتين، لأن طبيعتهما مختلفة. فحصة العامل {lat}11%{/lat} استقطاع من إجمالي الأجر محتجز لحساب الهيئة، أما حصة صاحب العمل {lat}18.75%{/lat} فتكلفة من تكاليف التوظيف. وهيكل بسيط يُبقي الاثنتين ظاهرتين:' },
       { ul: [

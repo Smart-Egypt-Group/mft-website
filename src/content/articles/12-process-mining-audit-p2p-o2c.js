@@ -125,7 +125,7 @@ module.exports = {
       { q: 'Do I need a process mining tool to start?', a: 'No. A first analysis needs only an event log with a case id, activity, timestamp and user, which you can build from an ERP export in a spreadsheet. Specialist tools add visual maps and scale once the approach has proved its value.' },
       { q: 'What is the difference between process mining and data analytics in audit?', a: 'Traditional audit analytics test individual records against rules, such as duplicates or round amounts. Process mining tests the sequence of events in each case, such as whether approval came before the order. The two complement each other and can run on the same extract.' },
       { q: 'Which process should internal audit mine first?', a: 'Procure-to-pay is usually the best start: the steps are clear, the data is well recorded in the ERP, and deviations move cash out of the business. Order-to-cash is a strong second because of credit control and cut-off risks.' },
-      { q: 'Is process mining evidence acceptable in an audit file?', a: 'The underlying records are the evidence; the process map is an analysis of them. Keep the extract, the reconciliation to the ledger, the rules applied and the reviewed exceptions, so another auditor can re-perform the work.' },
+      { q: 'Is process mining evidence acceptable in an audit file?', a: 'The underlying records are the evidence, and the process map is an analysis of them. Keep the extract, the reconciliation to the ledger, the rules applied and the reviewed exceptions, so another auditor can re-perform the work.' },
       { q: 'Can process mining work with Odoo Online?', a: 'Yes for analysis based on exports, because standard list views and reports can be exported. Automated, recurring extraction through an API user depends on the plan and hosting, so confirm what your edition allows before designing a continuous process.' }
     ],
     sources: [
@@ -243,7 +243,7 @@ module.exports = {
         'طابق عدد الحالات والمبالغ مع الدفاتر للفترة، لتعرف أن السجل كامل.',
         'راجع أبرز الاستثناءات مع صاحب العملية قبل تسمية أي شيء ملاحظة.'
       ] },
-      { p: 'وحين يضيق جدول البيانات تستطيع مكتبات التنقيب مفتوحة المصدر قراءة الجدول نفسه، ويمكن لمساعدات الذكاء الاصطناعي المساعدة في كتابة المعادلات أو الاستعلام، بشرط بقاء البيانات داخل بيئتك المعتمدة. وانظر [[blog/ai-financial-data-privacy-egypt-saudi/|الذكاء الاصطناعي وخصوصية البيانات المالية]]، لأن أسماء المستخدمين في السجل بيانات شخصية.' },
+      { p: 'وحين يضيق جدول البيانات تستطيع مكتبات التنقيب مفتوحة المصدر قراءة الجدول نفسه. ويمكن لمساعدات الذكاء الاصطناعي المساعدة في كتابة المعادلات أو الاستعلام، بشرط بقاء البيانات داخل بيئتك المعتمدة. وانظر [[blog/ai-financial-data-privacy-egypt-saudi/|الذكاء الاصطناعي وخصوصية البيانات المالية]]، لأن أسماء المستخدمين في السجل بيانات شخصية.' },
       { h2: 'حدود المنهج' },
       { ul: [
         'التوقيتات تصف ما سجّله النظام: فتاريخ الإنشاء قد يختلف عن تاريخ العمل، وقد تُؤرَّخ المستندات بأثر رجعي.',
@@ -253,7 +253,7 @@ module.exports = {
         'الانحراف ليس تحريفًا ولا احتيالًا: إنه سؤال لصاحب العملية، كما يؤكد [[blog/ai-financial-fraud-detection/|مقالنا عن كشف الاحتيال]] لكل مؤشر خطر.'
       ] },
       { quote: 'خريطة التدفق تُظهر كيف صُممت العملية، وسجل الأحداث يُظهر كيف أُديرت.' },
-      { p: 'يجعل التنقيب في العمليات تقييم مخاطر المراجعة الداخلية أدق، لأنه يُظهر أين تتسرب العمليات فعلًا، ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تخطيط المراجعة الداخلية]] كيف تُدخل نتائجه في الخطة. وفي {lat}MFT{/lat} نبني سجلات الأحداث مباشرة من نظام {lat}ERP{/lat} لدى العميل ونختبر المجتمع كله. ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا تنفيذ أول مراجعة لدورة الشراء أو البيع مع فريقك.' }
+      { p: 'يجعل التنقيب في العمليات تقييم مخاطر المراجعة الداخلية أدق، لأنه يُظهر أين تتسرب العمليات فعلًا. ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تخطيط المراجعة الداخلية]] كيف تُدخل نتائجه في الخطة. وفي {lat}MFT{/lat} نبني سجلات الأحداث مباشرة من نظام {lat}ERP{/lat} لدى العميل ونختبر المجتمع كله. ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا تنفيذ أول مراجعة لدورة الشراء أو البيع مع فريقك.' }
     ],
     faq: [
       { q: 'هل أحتاج إلى أداة تنقيب في العمليات لأبدأ؟', a: 'لا. التحليل الأول يحتاج فقط سجل أحداث فيه معرّف الحالة والنشاط والتوقيت والمستخدم، ويمكنك بناؤه من ملف مستخرج في جدول بيانات. وتضيف الأدوات المتخصصة الخرائط المرئية والقدرة على الحجم بعد أن يثبت المنهج قيمته.' },

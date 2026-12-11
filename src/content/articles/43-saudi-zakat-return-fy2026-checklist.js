@@ -21,7 +21,7 @@ module.exports = {
       'ZATCA zakat filing calendar'
     ],
     about: ['Zakat, Tax and Customs Authority (ZATCA)', 'Implementing Regulations for Zakat Collection', 'Zakat return', 'Related-party disclosure form for zakat payers', 'Audited financial statements'],
-    answer: 'A company with a fiscal year ending 31 December 2026 must file its FY2026 zakat return and pay the zakat due within 120 days of year-end, that is by 30 April 2027. ZATCA’s FAQ states that the financial statements supporting a zakat return must be audited by an independent licensed accountant. Groups also file the related-party disclosure form with the return.',
+    answer: 'A company with a fiscal year ending 31 December 2026 must file its FY2026 zakat return and pay the zakat due within 120 days of year-end. That puts the deadline at 30 April 2027. ZATCA’s FAQ states that the financial statements supporting a zakat return must be audited by an independent licensed accountant. Groups also file the related-party disclosure form with the return.',
     takeaways: [
       'Deadline: 120 days after year-end. For a 31 December 2026 year-end that is 30 April 2027, as ZATCA’s guidance on the 120-day period and its April 2026 reminder for FY2025 show.',
       'ZATCA’s FAQ states the financial statements supporting a zakat return must be audited by an independent licensed accountant. Plan the audit to finish by late March.',
@@ -72,7 +72,7 @@ module.exports = {
         'Withholding tax and VAT returns for the year, reconciled to the ledger, because ZATCA compares data across taxes.'
       ] },
       { h2: 'Related parties and transfer pricing' },
-      { p: 'Since fiscal years starting 1 January 2024, zakat payers file the related-party disclosure form with the zakat return without any value threshold, accompanied by an affidavit, according to KPMG and Grant Thornton. For FY2026, the Master File and Local File were mandatory for zakat payers at SAR 100 million of related-party transactions. They were optional between SAR 48 million and SAR 100 million. The threshold drops to above SAR 48 million for fiscal years starting 1 January 2027. Details are in [[blog/saudi-transfer-pricing-zakat-payers-2027/|transfer pricing for zakat payers from 2027]].' },
+      { p: 'Since fiscal years starting 1 January 2024, zakat payers file the related-party disclosure form with the zakat return, accompanied by an affidavit. KPMG and Grant Thornton report that no value threshold applies. For FY2026, the Master File and Local File were mandatory for zakat payers at SAR 100 million of related-party transactions. They were optional between SAR 48 million and SAR 100 million. The threshold drops to above SAR 48 million for fiscal years starting 1 January 2027. Details are in [[blog/saudi-transfer-pricing-zakat-payers-2027/|transfer pricing for zakat payers from 2027]].' },
       { h2: 'Mixed companies file zakat and income tax together' },
       { p: 'Where ownership is split between Saudi or GCC shareholders and foreign shareholders, one return covers zakat on the Saudi or GCC share and corporate income tax on the foreign share. It is due in the same 120-day window. The ownership split at year-end drives both calculations, so confirm the shareholder register early, and reconcile the tax computation and the zakat base to the same audited statements. Differences between the two are explained in [[blog/zakat-vs-corporate-income-tax-saudi/|zakat versus corporate income tax in Saudi Arabia]].' },
       { quote: 'The deadline is 30 April. The real deadline is the day the auditor signs, because nothing reliable can be filed before it.' },
@@ -184,7 +184,7 @@ module.exports = {
       { p: 'منذ السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2024{/lat} يقدم المكلفون بالزكاة نموذج الإفصاح عن الأطراف ذات العلاقة مع الإقرار الزكوي دون حد قيمة، مرفقًا بإقرار، بحسب {lat}KPMG{/lat} و{lat}Grant Thornton{/lat}. وعن سنة {lat}2026{/lat} كان الملفان الرئيسي والمحلي إلزاميين للمكلفين بالزكاة عند {lat}100{/lat} مليون ريال من المعاملات مع الأطراف ذات العلاقة. وكانا اختياريين بين {lat}48{/lat} و{lat}100{/lat} مليون ريال. وينخفض الحد إلى ما فوق {lat}48{/lat} مليونًا للسنوات التي تبدأ في {lat}1{/lat} يناير {lat}2027{/lat}. والتفاصيل في [[blog/saudi-transfer-pricing-zakat-payers-2027/|أسعار التحويل للمكلفين بالزكاة من {lat}2027{/lat}]].' },
       { h2: 'ما الذي يختلف للشركات المختلطة؟' },
       { p: 'الشركة المملوكة جزئيًا لمساهمين سعوديين أو خليجيين وجزئيًا لأجانب تقدم إقرارًا واحدًا يشمل الزكاة على الحصة السعودية أو الخليجية وضريبة الدخل على الحصة الأجنبية، في مدة الـ{lat}120{/lat} يومًا نفسها. ونسب الملكية في نهاية السنة تحكم الحسابين معًا، فأكد سجل المساهمين مبكرًا، وطابق الحساب الضريبي والوعاء الزكوي مع القوائم المراجعة نفسها. وتجد الفروق بين النظامين في [[blog/zakat-vs-corporate-income-tax-saudi/|الزكاة مقابل ضريبة دخل الشركات في السعودية]].' },
-      { quote: 'الموعد {lat}30{/lat} أبريل. والموعد الحقيقي يوم يوقع المراجع، لأن لا شيء موثوقًا يمكن تقديمه قبله.' },
+      { quote: 'الموعد {lat}30{/lat} أبريل. والموعد الحقيقي يوم يوقع المراجع، إذ لا يمكن تقديم شيء موثوق قبله.' },
       { h2: 'أكثر الثغرات إزعاجًا' },
       { ul: [
         'تبدأ المراجعة في مارس لأن الدفاتر أُقفلت متأخرة، فيُعد الوعاء الزكوي في أسبوع.',

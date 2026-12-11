@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Filing financial statements on Qawaem: deadlines, fines and when you are exempt from an auditor',
     metaTitle: 'Qawaem Filing in Saudi Arabia: Deadline, Fines, Exemption',
-    dek: 'Every company in Saudi Arabia must deposit its financial statements on the Ministry of Commerce’s Qawaem platform within six months of year-end. The Ministry now imposes direct fines on the managers responsible, and small companies may be exempt from appointing an auditor if they meet two of three criteria. Here is what applies for FY2026.',
+    dek: 'Every company in Saudi Arabia must deposit its financial statements on the Ministry of Commerce’s Qawaem platform within six months of year-end. The Ministry now imposes direct fines on the managers responsible, and small companies may be exempt from appointing an auditor if they meet two of three criteria. For FY2026 the deposit deadline is 30 June 2027.',
     description: 'Qawaem in Saudi Arabia: the six-month deadline (30 June 2027 for FY2026), Ministerial Decision 236 fines, and the small company auditor exemption.',
     keywords: [
       'Qawaem financial statements filing',
@@ -26,19 +26,19 @@ module.exports = {
       'The Ministry of Commerce states that financial statements must be filed within six months from the end of the financial year, for all company types, through Qawaem.',
       'Ministerial Decision No. 236 imposes direct fines: for small and micro companies SAR 4,000 where there is one manager or chair and SAR 2,000 where several are responsible, with higher amounts for larger companies.',
       'Fines increase by 50% if the failure is repeated, under conditions the decision sets.',
-      'Under Article 19 of the Companies Law and its implementing regulations, a micro or small company may be exempt from appointing an auditor if it meets two of: revenue up to SAR 10 million, assets up to SAR 10 million, up to 49 employees.',
-      'The exemption has limits: the articles of association may require an auditor, and shareholders holding at least 10% can request one; an exempt company attaches a statement when filing on Qawaem.',
+      'Under Article 19 of the Companies Law and its implementing regulations, a micro or small company may be exempt from appointing an auditor. It qualifies if it meets two of: revenue up to SAR 10 million, assets up to SAR 10 million, up to 49 employees.',
+      'The exemption has limits: the articles of association may require an auditor, and shareholders holding at least 10% can request one. An exempt company attaches a statement when filing on Qawaem.',
       'Exemption from an auditor is not exemption from good statements: zakat, banks and buyers will still ask for reliable numbers.'
     ],
     body: [
-      { p: 'Qawaem is the Ministry of Commerce’s electronic platform for depositing company financial statements. It converts the statements into XBRL, a structured reporting format, so that the Ministry and other government bodies can read them. For most owners it is a once-a-year task that becomes urgent in June. This article covers the deadline, who files, the direct fines introduced by Ministerial Decision No. 236, and when a small company may be exempt from appointing an auditor under the Companies Law, as of 8 December 2026.' },
+      { p: 'Qawaem is the Ministry of Commerce’s electronic platform for depositing company financial statements. It converts the statements into XBRL, a structured reporting format, so that the Ministry and other government bodies can read them. For most owners it is a once-a-year task that becomes urgent in June.' },
       { h2: 'When must financial statements be filed on Qawaem?' },
       { p: 'The Ministry of Commerce states that financial statements must be filed within six months from the end of the financial year, for all types of companies, electronically through Qawaem. For a company with a 31 December 2026 year-end, that is by 30 June 2027. The Ministry runs reminder campaigns each year ahead of the deadline.' },
-      { p: 'Plan backwards from the date. Statements that need an audit must be signed by the auditor first, and the zakat return, due 120 days after year-end, usually needs the audited statements earlier still; see the [[blog/saudi-zakat-return-fy2026-checklist/|FY2026 zakat return checklist]]. A company that closes its audit for zakat by the end of March has three months to spare for Qawaem.' },
-      { h2: 'Who files on Qawaem?' },
-      { p: 'According to the Ministry of Commerce, statements can be deposited through Qawaem by licensed chartered accounting firms or by the company itself. Where the company has an auditor, the audit firm commonly uploads the audited statements; where it is exempt, the company files its own statements with the required statement of exemption. Either way, the company’s management is responsible for the statements and for filing on time, which is why the fines fall on the managers.' },
-      { h2: 'What are the fines for late filing?' },
-      { p: 'The Minister of Commerce issued Ministerial Decision No. 236 imposing a direct penalty on anyone who failed in their duty to deposit the financial statements within the statutory period, replacing an earlier decision. The amounts below are as announced by the Ministry and reported in the press; confirm them in the published decision.' },
+      { p: 'Plan backwards from the date. Statements that need an audit must be signed by the auditor first. The zakat return, due 120 days after year-end, usually needs the audited statements earlier still (see the [[blog/saudi-zakat-return-fy2026-checklist/|FY2026 zakat return checklist]]). A company that closes its audit for zakat by the end of March has three months to spare for Qawaem.' },
+      { h2: 'The uploader and the responsible managers' },
+      { p: 'According to the Ministry of Commerce, statements can be deposited through Qawaem by licensed chartered accounting firms or by the company itself. Where the company has an auditor, the audit firm commonly uploads the audited statements. Where it is exempt, the company files its own statements with the required statement of exemption. Either way, the company’s management is responsible for the statements and for filing on time, which is why the fines fall on the managers.' },
+      { h2: 'Fines under Ministerial Decision No. 236' },
+      { p: 'The Minister of Commerce issued the decision to impose a direct penalty on anyone who failed in their duty to deposit the financial statements within the statutory period. It replaced an earlier decision. The amounts below are as announced by the Ministry and reported in the press. Confirm them in the published decision.' },
       { table: {
         caption: 'Direct fines for not depositing financial statements under Ministerial Decision No. 236 (as announced, as of 8 December 2026)',
         head: ['Company', 'One manager or chair responsible', 'Two or more responsible'],
@@ -49,25 +49,25 @@ module.exports = {
           ['Unlisted joint stock companies', 'SAR 15,000 (capital up to SAR 5 million); SAR 20,000 (capital above SAR 5 million)', 'As set in the decision']
         ]
       } },
-      { p: 'The fine increases by 50% if the failure is repeated. Sources describe the condition slightly differently: one Ministry release refers to a repeat in the financial year following a final decision on the previous violation, while another report refers to failure in two consecutive financial years after the first decision becomes final. For FY2024, the Ministry limited the sanction for this violation to a warning. Read the published decision for the exact condition.' },
+      { p: 'The fine increases by 50% if the failure is repeated. Sources describe the condition slightly differently. One Ministry release refers to a repeat in the financial year following a final decision on the previous violation. Another report refers to failure in two consecutive financial years after the first decision becomes final. For FY2024, the Ministry limited the sanction for this violation to a warning. Read the published decision for the exact condition.' },
       { h2: 'When is a company exempt from appointing an auditor?' },
       { p: 'The Companies Law, in force since 19 January 2023, provides in Article 19 that the requirement to appoint an auditor does not apply to micro and small companies. The implementing regulations define a micro or small company for a financial year as one that meets at least two of three conditions:' },
       { ul: [
-        'annual revenue not exceeding SAR 10 million;',
-        'total assets not exceeding SAR 10 million;',
-        'no more than 49 employees.'
+        'Annual revenue not exceeding SAR 10 million.',
+        'Total assets not exceeding SAR 10 million.',
+        'No more than 49 employees.'
       ] },
       { p: 'Public sources number the implementing regulation article differently (Article 6 or Article 7), so cite it from the official text. The exemption is not absolute:' },
       { ul: [
         'If the articles of association require an auditor, the company must appoint one.',
         'Partners or shareholders representing at least 10% of the shares or voting rights may request in writing that an auditor be appointed.',
-        'Law firm summaries report further exclusions, for example for a company that owns or is owned by another company unless all of them qualify; confirm whether this applies to your group.',
-        'An exempt company attaches a statement, signed by the manager or chair, that the auditor requirement does not apply, when depositing its statements on Qawaem; the Ministry publishes a template.'
+        'Law firm summaries report further exclusions, for example for a company that owns or is owned by another company unless all of them qualify. Confirm whether this applies to your group.',
+        'An exempt company attaches a statement, signed by the manager or chair, that the auditor requirement does not apply, when depositing its statements on Qawaem. The Ministry publishes a template.'
       ] },
       { p: 'Some commentaries also mention a limit on how long the exemption can apply. We could not confirm such a limit in the regulation text, so check the current wording before relying on it.' },
-      { h2: 'Should an exempt company still have its statements audited?' },
-      { p: 'Often, yes. The exemption concerns the Companies Law requirement only. Other parties may still ask for audited statements: ZATCA’s FAQ states that the statements supporting a zakat return must be audited by an independent licensed accountant, banks and financing programmes often require them, and government or large buyers may ask for them in tenders. Ask each of them before deciding, and decide early in the year, not in June.' },
-      { p: 'Whether audited or not, the statements should be prepared under the standards adopted in the Kingdom (IFRS as endorsed by SOCPA, or the standard for small and medium-sized entities where applicable) and should agree with the zakat file. The differences between the two kinds of audit are explained in [[blog/internal-audit-vs-external-audit/|internal audit versus external audit]].' },
+      { h2: 'Why exempt companies often audit anyway' },
+      { p: 'The exemption concerns the Companies Law requirement only. Other parties may still ask for audited statements. ZATCA’s FAQ states that the statements supporting a zakat return must be audited by an independent licensed accountant. Banks and financing programmes often require them, and government or large buyers may ask for them in tenders. Ask each of them before deciding, and decide early in the year, not in June.' },
+      { p: 'Whether audited or not, the statements should be prepared under the standards adopted in the Kingdom (IFRS as endorsed by SOCPA, or the standard for small and medium-sized entities where applicable). They should also agree with the zakat file. The differences between the two kinds of audit are explained in [[blog/internal-audit-vs-external-audit/|internal audit versus external audit]].' },
       { quote: 'The Qawaem deadline is in June, but a company that files its zakat on audited numbers in April has already done most of the work.' },
       { h2: 'A checklist for the FY2026 Qawaem filing' },
       { ol: [
@@ -79,14 +79,14 @@ module.exports = {
         'Agree who uploads (the audit firm or the company) and test access to Qawaem before June.',
         'File by 30 June 2027 and keep the filing confirmation with the year-end file.'
       ] },
-      { p: 'The January close that feeds these statements is in the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]], and the [[blog/academy-financial-statements-review/|SEG Academy guide to financial statements review]] shows how the platform checks statements against the trial balance. Wider Companies Law changes are in [[blog/saudi-new-laws-2025-2026-companies/|what changed for companies in 2025 and 2026]].' },
+      { p: 'The January close that feeds these statements is in the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]]. The [[blog/academy-financial-statements-review/|SEG Academy guide to financial statements review]] shows how the platform checks statements against the trial balance. Wider Companies Law changes are in [[blog/saudi-new-laws-2025-2026-companies/|what changed for companies in 2025 and 2026]].' },
       { p: 'MFT supports companies in Saudi Arabia with year-end readiness reviews, [[services/odoo-erp/|Odoo]] reporting that produces statements from the ledger, and [[services/internal-audit/|internal audit support]]. The statutory audit itself is performed by a licensed Saudi auditor.' },
-      { p: 'This article is general information as of 8 December 2026, not legal advice. Deadlines, fines and exemption criteria are set by the Companies Law, its regulations and Ministry decisions, and can change; confirm them on the Ministry of Commerce’s website or with a licensed adviser.' }
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. It is not legal advice. Deadlines, fines and exemption criteria are set by the Companies Law, its regulations and Ministry decisions, and can change. Confirm them on the Ministry of Commerce’s website or with a licensed adviser.' }
     ],
     faq: [
       { q: 'What is the Qawaem deadline for FY2026?', a: 'Six months after year-end. For a 31 December 2026 year-end, that is 30 June 2027, according to the Ministry of Commerce’s six-month rule.' },
-      { q: 'Who pays the fine for not filing?', a: 'Ministerial Decision No. 236 imposes a direct penalty on those who failed in their duty to deposit the statements, that is, the manager or the chair and, where several are responsible, each of them at the lower amount set in the decision.' },
-      { q: 'Our revenue is SAR 12 million but we have 30 employees and SAR 6 million of assets. Are we exempt from an auditor?', a: 'Based on the two-of-three test in the implementing regulations, yes, you meet two conditions (assets and employees), unless your articles require an auditor, shareholders holding at least 10% request one, or another exclusion applies. Confirm against the official text.' },
+      { q: 'Who pays the fine for not filing?', a: 'Ministerial Decision No. 236 imposes a direct penalty on those who failed in their duty to deposit the statements, that is, the manager or the chair. Where several are responsible, the penalty applies to each of them at the lower amount set in the decision.' },
+      { q: 'Our revenue is SAR 12 million but we have 30 employees and SAR 6 million of assets. Are we exempt from an auditor?', a: 'Based on the two-of-three test in the implementing regulations, yes, you meet two conditions (assets and employees). That holds unless your articles require an auditor, shareholders holding at least 10% request one, or another exclusion applies. Confirm against the official text.' },
       { q: 'Do exempt companies still file on Qawaem?', a: 'Yes. They deposit their financial statements within six months with a statement that the auditor requirement does not apply, using the Ministry’s template.' },
       { q: 'Does the auditor exemption also apply to zakat?', a: 'Not automatically. ZATCA’s FAQ states that statements supporting a zakat return must be audited by an independent licensed accountant. Confirm your position with ZATCA or your adviser.' }
     ],
@@ -110,7 +110,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'إيداع القوائم المالية على منصة قوائم: المواعيد والغرامات ومتى تُعفى من مراجع الحسابات',
     metaTitle: 'منصة قوائم: موعد الإيداع والغرامات والإعفاء من المراجع',
-    dek: 'على كل شركة في السعودية إيداع قوائمها المالية على منصة قوائم لدى وزارة التجارة خلال ستة أشهر من نهاية السنة. وتفرض الوزارة الآن غرامات مباشرة على المديرين المسؤولين، وقد تُعفى الشركات الصغيرة من تعيين مراجع حسابات إذا استوفت شرطين من ثلاثة. إليك ما يسري عن سنة {lat}2026{/lat}.',
+    dek: 'على كل شركة في السعودية إيداع قوائمها المالية على منصة قوائم لدى وزارة التجارة خلال ستة أشهر من نهاية السنة. وتفرض الوزارة الآن غرامات مباشرة على المديرين المسؤولين، وقد تُعفى الشركات الصغيرة من تعيين مراجع حسابات إذا استوفت شرطين من ثلاثة. وعن سنة {lat}2026{/lat} يحل موعد الإيداع في {lat}30{/lat} يونيو {lat}2027{/lat}.',
     description: 'منصة قوائم في السعودية: مهلة الستة أشهر ({lat}30{/lat} يونيو {lat}2027{/lat} لسنة {lat}2026{/lat})، وغرامات القرار الوزاري {lat}236{/lat}، وإعفاء الشركات الصغيرة من تعيين مراجع الحسابات.',
     keywords: [
       'منصة قوائم رفع القوائم المالية',
@@ -126,19 +126,19 @@ module.exports = {
       'تذكر وزارة التجارة أن القوائم المالية تُودع خلال ستة أشهر من نهاية السنة المالية لجميع أنواع الشركات عبر منصة قوائم.',
       'يفرض القرار الوزاري رقم {lat}236{/lat} غرامات مباشرة: للشركات الصغيرة ومتناهية الصغر {lat}4,000{/lat} ريال عند وجود مدير واحد أو رئيس مجلس، و{lat}2,000{/lat} ريال عند تعدد المسؤولين، ومبالغ أعلى للشركات الأكبر.',
       'تزداد الغرامة بنسبة {lat}50%{/lat} عند تكرار المخالفة وفق الشروط التي يحددها القرار.',
-      'وفق المادة التاسعة عشرة من نظام الشركات ولائحته التنفيذية، قد تُعفى الشركة متناهية الصغر أو الصغيرة من تعيين مراجع الحسابات إذا استوفت شرطين من: إيرادات حتى {lat}10{/lat} ملايين ريال، وأصول حتى {lat}10{/lat} ملايين ريال، وعدد موظفين حتى {lat}49{/lat}.',
-      'للإعفاء حدود: فقد يشترط عقد التأسيس أو النظام الأساسي تعيين مراجع، ولمن يملك {lat}10%{/lat} على الأقل طلب تعيينه؛ وترفق الشركة المعفاة بيانًا عند الإيداع على منصة قوائم.',
+      'وفق المادة التاسعة عشرة من نظام الشركات ولائحته التنفيذية، قد تُعفى الشركة متناهية الصغر أو الصغيرة من تعيين مراجع الحسابات. ويكفي لذلك أن تستوفي شرطين من: إيرادات حتى {lat}10{/lat} ملايين ريال، وأصول حتى {lat}10{/lat} ملايين ريال، وعدد موظفين حتى {lat}49{/lat}.',
+      'للإعفاء حدود: فقد يشترط عقد التأسيس أو النظام الأساسي تعيين مراجع، ولمن يملك {lat}10%{/lat} على الأقل طلب تعيينه. وترفق الشركة المعفاة بيانًا عند الإيداع على منصة قوائم.',
       'الإعفاء من المراجع ليس إعفاء من قوائم سليمة: فالزكاة والبنوك والمشترون سيطلبون أرقامًا موثوقة.'
     ],
     body: [
-      { p: 'منصة قوائم هي المنصة الإلكترونية لوزارة التجارة لإيداع القوائم المالية للشركات، وتحوّل القوائم إلى صيغة {lat}XBRL{/lat}، وهي صيغة تقارير منظمة تتيح للوزارة والجهات الحكومية الأخرى قراءتها. وهي لمعظم الملاك مهمة سنوية تصبح عاجلة في يونيو. يتناول هذا المقال الموعد، ومن يتولى الإيداع، والغرامات المباشرة التي أتى بها القرار الوزاري رقم {lat}236{/lat}، ومتى تُعفى الشركة الصغيرة من تعيين مراجع الحسابات وفق نظام الشركات، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'منصة قوائم هي المنصة الإلكترونية لوزارة التجارة لإيداع القوائم المالية للشركات، وتحوّل القوائم إلى صيغة {lat}XBRL{/lat}، وهي صيغة تقارير منظمة تتيح للوزارة والجهات الحكومية الأخرى قراءتها. وهي لمعظم الملاك مهمة سنوية تصبح عاجلة في يونيو.' },
       { h2: 'متى يجب إيداع القوائم المالية على منصة قوائم؟' },
       { p: 'تذكر وزارة التجارة أن القوائم المالية تُودع خلال ستة أشهر من نهاية السنة المالية، لجميع أنواع الشركات، إلكترونيًا عبر منصة قوائم. وللشركة التي تنتهي سنتها في {lat}31{/lat} ديسمبر {lat}2026{/lat} يكون الموعد {lat}30{/lat} يونيو {lat}2027{/lat}. وتنظم الوزارة حملات تذكير كل عام قبل الموعد.' },
-      { p: 'خطط بالرجوع من التاريخ. فالقوائم التي تحتاج مراجعة يجب أن يوقعها المراجع أولًا، والإقرار الزكوي المستحق بعد {lat}120{/lat} يومًا من نهاية السنة يحتاج القوائم المراجعة قبل ذلك؛ راجع [[blog/saudi-zakat-return-fy2026-checklist/|قائمة الإقرار الزكوي عن {lat}2026{/lat}]]. والشركة التي تنهي مراجعتها للزكاة بنهاية مارس يبقى لديها ثلاثة أشهر لمنصة قوائم.' },
-      { h2: 'من يتولى الإيداع على منصة قوائم؟' },
-      { p: 'بحسب وزارة التجارة، يمكن إيداع القوائم عبر منصة قوائم من مكاتب المحاسبين القانونيين المرخصة أو من الشركة نفسها. فإن كان للشركة مراجع حسابات فالمعتاد أن يرفع مكتب المراجعة القوائم المراجعة؛ وإن كانت معفاة فتودع الشركة قوائمها بنفسها مع بيان الإعفاء المطلوب. وفي الحالتين تتحمل إدارة الشركة مسؤولية القوائم والإيداع في الموعد، ولهذا تقع الغرامات على المديرين.' },
-      { h2: 'ما غرامات التأخر في الإيداع؟' },
-      { p: 'أصدر وزير التجارة القرار الوزاري رقم {lat}236{/lat} بإيقاع عقوبة مباشرة على كل من أخل بأداء واجبه في إيداع القوائم المالية خلال المدة النظامية، وألغى به قرارًا سابقًا. والمبالغ أدناه كما أعلنتها الوزارة ونقلتها الصحافة؛ فتحقق منها في القرار المنشور.' },
+      { p: 'خطط بالرجوع من التاريخ. فالقوائم التي تحتاج مراجعة يجب أن يوقعها المراجع أولًا، والإقرار الزكوي المستحق بعد {lat}120{/lat} يومًا من نهاية السنة يحتاج القوائم المراجعة قبل ذلك (راجع [[blog/saudi-zakat-return-fy2026-checklist/|قائمة الإقرار الزكوي عن {lat}2026{/lat}]]). والشركة التي تنهي مراجعتها للزكاة بنهاية مارس يبقى لديها ثلاثة أشهر لمنصة قوائم.' },
+      { h2: 'الرفع على المنصة ومسؤولية الإدارة' },
+      { p: 'بحسب وزارة التجارة، يمكن إيداع القوائم عبر منصة قوائم من مكاتب المحاسبين القانونيين المرخصة أو من الشركة نفسها. فإن كان للشركة مراجع حسابات فالمعتاد أن يرفع مكتب المراجعة القوائم المراجعة. وإن كانت معفاة فتودع الشركة قوائمها بنفسها مع بيان الإعفاء المطلوب. وفي الحالتين تتحمل إدارة الشركة مسؤولية القوائم والإيداع في الموعد، ولهذا تقع الغرامات على المديرين.' },
+      { h2: 'مبالغ الغرامات وزيادتها عند التكرار' },
+      { p: 'أصدر وزير التجارة القرار الوزاري رقم {lat}236{/lat} بإيقاع عقوبة مباشرة على كل من أخل بأداء واجبه في إيداع القوائم المالية خلال المدة النظامية، وألغى به قرارًا سابقًا. والمبالغ أدناه كما أعلنتها الوزارة ونقلتها الصحافة، فتحقق منها في القرار المنشور.' },
       { table: {
         caption: 'الغرامات المباشرة على عدم إيداع القوائم المالية وفق القرار الوزاري رقم {lat}236{/lat} (كما أُعلنت، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat})',
         head: ['الشركة', 'مدير واحد أو رئيس مجلس مسؤول', 'مسؤولان أو أكثر'],
@@ -149,27 +149,27 @@ module.exports = {
           ['الشركات المساهمة غير المدرجة', '{lat}15,000{/lat} ريال (رأس مال حتى {lat}5{/lat} ملايين ريال)؛ و{lat}20,000{/lat} ريال (رأس مال يزيد على {lat}5{/lat} ملايين ريال)', 'وفق ما يحدده القرار']
         ]
       } },
-      { p: 'وتزداد الغرامة بنسبة {lat}50%{/lat} عند تكرار المخالفة. وتصف المصادر الشرط بصيغ متقاربة: فأحد بيانات الوزارة يشير إلى التكرار في السنة المالية التالية لاكتساب قرار المخالفة السابقة القطعية، وتقرير آخر يشير إلى عدم الإيداع لسنتين ماليتين متتاليتين بعد اكتساب قرار المخالفة الأولى القطعية. وعن سنة {lat}2024{/lat} اكتفت الوزارة بعقوبة الإنذار لهذه المخالفة. فاقرأ القرار المنشور للشرط الدقيق.' },
+      { p: 'وتزداد الغرامة بنسبة {lat}50%{/lat} عند تكرار المخالفة. وتصف المصادر الشرط بصيغ متقاربة. فأحد بيانات الوزارة يشير إلى التكرار في السنة المالية التالية لاكتساب قرار المخالفة السابقة القطعية. ويشير تقرير آخر إلى عدم الإيداع لسنتين ماليتين متتاليتين بعد اكتساب قرار المخالفة الأولى القطعية. وعن سنة {lat}2024{/lat} اكتفت الوزارة بعقوبة الإنذار لهذه المخالفة. فاقرأ القرار المنشور للشرط الدقيق.' },
       { h2: 'متى تُعفى الشركة من تعيين مراجع الحسابات؟' },
       { p: 'ينص نظام الشركات، النافذ منذ {lat}19{/lat} يناير {lat}2023{/lat}، في مادته التاسعة عشرة على أن حكم إلزامية تعيين مراجع الحسابات لا يسري على الشركة متناهية الصغر والصغيرة. وتعرّف اللائحة التنفيذية الشركة متناهية الصغر أو الصغيرة خلال السنة المالية بأنها التي يتحقق فيها اثنان على الأقل من ثلاثة شروط:' },
       { ul: [
-        'ألا تتجاوز إيراداتها السنوية {lat}10{/lat} ملايين ريال؛',
-        'ألا يتجاوز إجمالي أصولها {lat}10{/lat} ملايين ريال؛',
+        'ألا تتجاوز إيراداتها السنوية {lat}10{/lat} ملايين ريال.',
+        'ألا يتجاوز إجمالي أصولها {lat}10{/lat} ملايين ريال.',
         'ألا يتجاوز عدد موظفيها {lat}49{/lat} موظفًا.'
       ] },
       { p: 'وتختلف المصادر العامة في رقم مادة اللائحة (السادسة أو السابعة)، فاستشهد بها من النص الرسمي. والإعفاء ليس مطلقًا:' },
       { ul: [
         'إن نص عقد التأسيس أو النظام الأساسي على تعيين مراجع، وجب تعيينه.',
         'يجوز للشركاء أو المساهمين الممثلين لـ{lat}10%{/lat} على الأقل من الحصص أو الأسهم ذات حق التصويت طلب تعيين مراجع كتابةً.',
-        'تذكر ملخصات مكاتب محاماة استثناءات أخرى، كالشركة المالكة لشركة أخرى أو التابعة لها ما لم تنطبق الصفة على جميع الشركات المعنية؛ فتحقق هل ينطبق ذلك على مجموعتك.',
+        'تذكر ملخصات مكاتب محاماة استثناءات أخرى، كالشركة المالكة لشركة أخرى أو التابعة لها ما لم تنطبق الصفة على جميع الشركات المعنية، فتحقق هل ينطبق ذلك على مجموعتك.',
         'ترفق الشركة المعفاة عند إيداع قوائمها على منصة قوائم بيانًا يوقعه المدير أو رئيس المجلس يفيد عدم سريان متطلب تعيين المراجع، وتنشر الوزارة نموذجًا له.'
       ] },
       { p: 'وتذكر بعض الشروح حدًا زمنيًا لمدة تطبيق الإعفاء، ولم نتمكن من تأكيده في نص اللائحة، فتحقق من الصياغة السارية قبل الاعتماد عليه.' },
-      { h2: 'هل تراجع الشركة المعفاة قوائمها مع ذلك؟' },
-      { p: 'كثيرًا ما يكون ذلك أفضل. فالإعفاء يخص متطلب نظام الشركات فقط، وقد تطلب جهات أخرى قوائم مراجعة: فالأسئلة الشائعة للهيئة تذكر أن القوائم المساندة للإقرار الزكوي يجب أن يراجعها محاسب قانوني مستقل مرخص، والبنوك وبرامج التمويل كثيرًا ما تشترطها، وقد تطلبها الجهات الحكومية أو كبار المشترين في المنافسات. فاسأل كلًا منها قبل أن تقرر، وقرر مبكرًا في السنة لا في يونيو.' },
-      { p: 'وسواء رُوجعت القوائم أم لا، ينبغي إعدادها وفق المعايير المعتمدة في المملكة (المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، أو معيار المنشآت الصغيرة والمتوسطة حيث ينطبق)، وأن تتطابق مع ملف الزكاة. وتجد الفرق بين نوعي المراجعة في [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية مقابل المراجعة الخارجية]].' },
+      { h2: 'الإعفاء لا يغني عن المراجعة دائمًا' },
+      { p: 'يخص الإعفاء متطلب نظام الشركات وحده، وقد تطلب جهات أخرى قوائم مراجعة. فالأسئلة الشائعة للهيئة تذكر أن القوائم المساندة للإقرار الزكوي يجب أن يراجعها محاسب قانوني مستقل مرخص. والبنوك وبرامج التمويل كثيرًا ما تشترطها، وقد تطلبها الجهات الحكومية أو كبار المشترين في المنافسات. فاسأل كلًا منها قبل أن تقرر، وقرر مبكرًا في السنة لا في يونيو.' },
+      { p: 'وسواء رُوجعت القوائم أم لا، ينبغي إعدادها وفق المعايير المعتمدة في المملكة (المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، أو معيار المنشآت الصغيرة والمتوسطة حيث ينطبق). وينبغي كذلك أن تتطابق مع ملف الزكاة. وتجد الفرق بين نوعي المراجعة في [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية مقابل المراجعة الخارجية]].' },
       { quote: 'موعد منصة قوائم في يونيو، لكن الشركة التي تقدم زكاتها بأرقام مراجعة في أبريل أنجزت معظم العمل.' },
-      { h2: 'قائمة تحقق لإيداع قوائم 2026' },
+      { h2: 'قائمة تحقق لإيداع قوائم {lat}2026{/lat}' },
       { ol: [
         'تحقق من تصنيفك لسنة {lat}2026{/lat} وفق اختبار الشرطين من ثلاثة، بالإيرادات وإجمالي الأصول وعدد الموظفين في نهاية السنة، واحفظ الحساب.',
         'راجع عقد التأسيس أو النظام الأساسي وأي طلب من الشركاء لتعيين مراجع.',
@@ -181,7 +181,7 @@ module.exports = {
       ] },
       { p: 'وتجد إقفال يناير الذي يغذي هذه القوائم في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]]، ويوضح [[blog/academy-financial-statements-review/|دليل أكاديمية {lat}SEG{/lat} لمراجعة القوائم المالية]] كيف تفحص المنصة القوائم مقابل ميزان المراجعة. والتغييرات الأوسع في نظام الشركات في [[blog/saudi-new-laws-2025-2026-companies/|ما الذي تغير على الشركات في {lat}2025{/lat} و{lat}2026{/lat}]].' },
       { p: 'تدعم {lat}MFT{/lat} المنشآت في السعودية بمراجعات جاهزية نهاية السنة، وتقارير [[services/odoo-erp/|{lat}Odoo{/lat}]] التي تنتج القوائم من الدفاتر، و[[services/internal-audit/|دعم المراجعة الداخلية (التدقيق الداخلي)]]. أما المراجعة النظامية فيتولاها مراجع حسابات سعودي مرخص.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة نظامية. المواعيد والغرامات ومعايير الإعفاء يحددها نظام الشركات ولائحته وقرارات الوزارة وقد تتغير؛ فتحقق منها على موقع وزارة التجارة أو مع مستشار مرخص.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ولا يُعد استشارة نظامية. والمواعيد والغرامات ومعايير الإعفاء يحددها نظام الشركات ولائحته وقرارات الوزارة وقد تتغير، فتحقق منها على موقع وزارة التجارة أو مع مستشار مرخص.' }
     ],
     faq: [
       { q: 'ما موعد الإيداع على منصة قوائم عن سنة {lat}2026{/lat}؟', a: 'ستة أشهر بعد نهاية السنة. ولسنة تنتهي في {lat}31{/lat} ديسمبر {lat}2026{/lat} يكون {lat}30{/lat} يونيو {lat}2027{/lat}، وفق قاعدة الأشهر الستة لدى وزارة التجارة.' },

@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Chart of accounts in Odoo for Egyptian and Saudi companies: structure and numbering rules',
     metaTitle: 'Odoo Chart of Accounts for Egypt and Saudi Arabia',
-    dek: 'Odoo installs a default chart of accounts with each localization, but few companies should go live with it unchanged. This guide explains how Odoo uses codes, types and groups, the numbering rules we apply, the accounts Egyptian and Saudi companies need, and a sample structure.',
+    dek: 'Odoo installs a default chart of accounts with each localization, but few companies should go live with it unchanged. The structure settled before go-live shapes every report, VAT reconciliation and audit that follows.',
     description: 'How to structure the Odoo chart of accounts for an Egyptian or Saudi company: codes, account types, groups, analytic plans, tax accounts and a sample.',
     keywords: [
       'Odoo chart of accounts Egypt',
@@ -36,12 +36,12 @@ module.exports = {
       'Keep separate accounts for each tax and direction (input and output VAT, withholding, zakat or income tax) so the ledger reconciles to the returns.'
     ],
     body: [
-      { p: 'The chart of accounts is the backbone of every report Odoo produces: the financial statements, the VAT return reconciliation, management accounts and the trial balance your auditor tests. A poor structure does not show on day one; it shows at the first year-end, when nobody can explain what is in "other receivables". This guide sets out how Odoo treats accounts, the rules we use to design a chart for Egyptian and Saudi companies, and a sample structure you can adapt. It reflects Odoo 19.0 documentation and source code as of 8 December 2026.' },
+      { p: 'The chart of accounts is the backbone of every report Odoo produces: the financial statements, the VAT return reconciliation, management accounts and the trial balance your auditor tests. A poor structure does not show on day one. It shows at the first year-end, when nobody can explain what is in "other receivables". What follows reflects Odoo 19.0 documentation and source code as of 8 December 2026.' },
       { h2: 'What does Odoo install by default?' },
-      { p: 'When you create a company, the country you select determines the fiscal localization package Odoo installs, and that package adds a standard chart of accounts, taxes and fiscal positions. For Egypt the package is l10n_eg; for Saudi Arabia it is l10n_sa. Odoo’s documentation states that you can use the chart directly or modify it, and warns that the fiscal localization of a company cannot be modified once a journal entry has been posted.' },
+      { p: 'When you create a company, the country you select determines the fiscal localization package Odoo installs, and that package adds a standard chart of accounts, taxes and fiscal positions. For Egypt the package is l10n_eg, and for Saudi Arabia it is l10n_sa. Odoo’s documentation states that you can use the chart directly or modify it, and warns that the fiscal localization of a company cannot be modified once a journal entry has been posted.' },
       { p: 'In Odoo 19.0’s source code, both the Egyptian and Saudi templates use six-digit account codes with English and Arabic names. Their accounts are grouped by first digit: 1 for assets, 2 for liabilities, 4 for expenses and 5 for income, with an undistributed profit and loss account under 999999. In the templates we inspected, capital and reserve accounts are not provided, so you will need to add equity accounts yourself. Treat the default as a starting point, not a finished chart.' },
-      { h2: 'How does Odoo use codes, types and groups?' },
-      { p: 'Each account in Odoo has a code, a name and a type. Odoo’s documentation describes the type as critical because it determines the account’s behaviour, the country-specific legal and financial reports, the rules to close a fiscal year and the generation of opening entries. Types include Receivable, Payable, Bank and Cash, Current Assets, Non-current Assets, Prepayments, Fixed Assets, Current and Non-current Liabilities, Equity, Current Year Earnings, Income, Other Income, Expense, Depreciation and Cost of Revenue.' },
+      { h2: 'The account type drives the reports' },
+      { p: 'Each account in Odoo has a code, a name and a type. Odoo’s documentation describes the type as critical. It determines the account’s behaviour, the country-specific legal and financial reports, the rules to close a fiscal year and the generation of opening entries. Types include Receivable, Payable, Bank and Cash, Current Assets, Non-current Assets, Prepayments, Fixed Assets, Current and Non-current Liabilities, Equity, Current Year Earnings, Income, Other Income, Expense, Depreciation and Cost of Revenue.' },
       {
         ul: [
           'Groups: by default Odoo assigns accounts to groups by code prefix (Odoo’s example: account 131200 falls in group 131000), and the trial balance can show the hierarchy with subtotals.',
@@ -51,8 +51,8 @@ module.exports = {
           'Shared accounts: in a multi-company database, one account can be shared between companies.'
         ]
       },
-      { h2: 'What numbering rules should you follow?' },
-      { p: 'These rules keep the chart readable, stable and easy to report on. They are our design rules, not legal requirements; adapt them to your auditor and group reporting needs.' },
+      { h2: 'Ten numbering rules we apply' },
+      { p: 'These rules keep the chart readable, stable and easy to report on. They are our own design rules rather than legal requirements, so adapt them to your auditor and group reporting needs.' },
       {
         ol: [
           'Use one fixed length for every code. Six digits matches Odoo’s Egyptian and Saudi templates and leaves room to grow.',
@@ -67,10 +67,10 @@ module.exports = {
           'Change through a controlled process: who can create accounts, and who approves, as part of [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]].'
         ]
       },
-      { h2: 'Why use analytic accounting instead of more accounts?' },
+      { h2: 'Branches and projects belong in analytic plans' },
       { p: 'Analytic accounting lets you analyse the same ledger account by branch, department, project or product line without multiplying accounts. In Odoo, analytic accounts are grouped into analytic plans, and plans can be set as optional or mandatory when entries are created. A company with five branches then keeps one "rent expense" account and reads rent by branch from the analytic report, instead of maintaining five rent accounts that drift apart.' },
       { h2: 'Which accounts do Egyptian and Saudi companies need?' },
-      { p: 'The framework differs. Egyptian companies report under Egyptian Accounting Standards, which the IFRS Foundation describes as close to IFRS Accounting Standards but not identical. Saudi companies apply IFRS Accounting Standards as endorsed in Saudi Arabia by SOCPA, and the IFRS for SMEs Standard is required or permitted for SMEs, according to the IFRS Foundation’s jurisdiction profile. The tax accounts differ too: the standard VAT rate is 14% in Egypt (PwC) and 15% in Saudi Arabia (Odoo’s Saudi localization documentation).' },
+      { p: 'The framework differs. Egyptian companies report under Egyptian Accounting Standards, which the IFRS Foundation describes as close to IFRS Accounting Standards but not identical. Saudi companies apply IFRS Accounting Standards as endorsed in Saudi Arabia by SOCPA. The IFRS for SMEs Standard is required or permitted for SMEs, according to the IFRS Foundation’s jurisdiction profile. The tax accounts differ too: the standard VAT rate is 14% in Egypt (PwC) and 15% in Saudi Arabia (Odoo’s Saudi localization documentation).' },
       {
         table: {
           caption: 'Tax and statutory accounts to plan for (as of 8 December 2026)',
@@ -105,8 +105,8 @@ module.exports = {
         }
       },
       { p: 'Each tax account should reconcile monthly to the return and, where applicable, to the e-invoicing data held by the authority. See [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]] for the reconciliation logic.' },
-      { h2: 'What does a sample structure look like?' },
-      { p: 'The sample below shows one way to organise a six-digit chart for a trading or services company in Egypt or Saudi Arabia. It is an illustration, not a prescribed format. Note that it places revenue in class 4 and expenses in classes 5 to 7, whereas Odoo’s default templates use 4 for expenses and 5 for income; either works, because Odoo reports by account type, but choose one and keep it across all companies in the group.' },
+      { h2: 'A sample six-digit structure' },
+      { p: 'The sample below shows one way to organise the chart for a trading or services company in Egypt or Saudi Arabia. It is an illustration only. It places revenue in class 4 and expenses in classes 5 to 7, whereas Odoo’s default templates use 4 for expenses and 5 for income. Either works, because Odoo reports by account type, but choose one and keep it across all companies in the group.' },
       {
         table: {
           caption: 'Sample six-digit chart of accounts structure (illustrative)',
@@ -182,9 +182,10 @@ module.exports = {
         }
       },
       { p: 'A downloadable chart of accounts template with this structure is available on our templates page at /en/templates/, which you can adapt before importing it into Odoo.' },
-      { h2: 'When should you redesign an existing chart?' },
-      { p: 'Redesign when reports need manual adjustment every month, when the auditor repeatedly reclassifies balances, or when a group adds companies with different charts. In a live database you cannot delete used accounts, so redesign means creating the new structure, mapping old accounts to new, moving balances with a dated entry, and deprecating the old accounts. Plan it at a period end, ideally with an upgrade such as the one in [[blog/odoo-20-upgrade-plan-17-18-19/|our Odoo upgrade plan]], and follow the build sequence in [[blog/odoo-accounting-implementation-steps/|Odoo accounting implementation steps]].' },
-      { p: 'MFT’s [[services/odoo-erp/|Odoo ERP team]] designs charts of accounts with the finance team and the auditor before configuration. This guide is general information as of 8 December 2026; confirm statutory account requirements with your auditor and tax adviser.' }
+      { h2: 'Signs the current chart needs replacing' },
+      { p: 'Redesign when reports need manual adjustment every month, when the auditor repeatedly reclassifies balances, or when a group adds companies with different charts. In a live database you cannot delete used accounts. Redesign therefore means creating the new structure, mapping old accounts to new, moving balances with a dated entry, and deprecating the old accounts. Plan it at a period end, ideally with an upgrade such as the one in [[blog/odoo-20-upgrade-plan-17-18-19/|our Odoo upgrade plan]], and follow the build sequence in [[blog/odoo-accounting-implementation-steps/|Odoo accounting implementation steps]].' },
+      { p: 'MFT’s [[services/odoo-erp/|Odoo ERP team]] designs charts of accounts with the finance team and the auditor before configuration.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Confirm statutory account requirements with your auditor and tax adviser.' }
     ],
     faq: [
       { q: 'Can I use Odoo’s default chart of accounts for Egypt or Saudi Arabia?', a: 'You can start from it. Odoo’s Egyptian and Saudi templates provide six-digit accounts with Arabic names, but they rarely match a specific company and, in the templates we inspected, do not include capital and reserve accounts. Review and adapt them before the first posting.' },
@@ -214,7 +215,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'دليل الحسابات في أودو {lat}(Odoo){/lat} للشركات المصرية والسعودية: الهيكل وقواعد الترقيم',
     metaTitle: 'دليل الحسابات في أودو {lat}(Odoo){/lat} لمصر والسعودية',
-    dek: 'يثبّت أودو دليل حسابات افتراضيًا مع كل حزمة محلية، لكن قليلًا من الشركات ينبغي أن تبدأ التشغيل به دون تعديل. يشرح هذا الدليل كيف يستخدم {lat}Odoo{/lat} الأكواد والأنواع والمجموعات، وقواعد الترقيم التي نطبقها، والحسابات التي تحتاجها الشركات المصرية والسعودية، مع نموذج لهيكل الحسابات.',
+    dek: 'يثبّت أودو دليل حسابات افتراضيًا مع كل حزمة محلية، لكن قليلًا من الشركات ينبغي أن تبدأ التشغيل به دون تعديل. فالهيكل الذي يُحسم قبل التشغيل يحدد شكل كل تقرير ومطابقة ضريبية ومراجعة تأتي بعده.',
     description: 'كيف تبني دليل الحسابات (شجرة الحسابات) في أودو لشركة مصرية أو سعودية: الأكواد، وأنواع الحسابات، والمجموعات، والخطط التحليلية، وحسابات الضرائب، ونموذج هيكل.',
     keywords: [
       'دليل الحسابات في أودو',
@@ -240,12 +241,12 @@ module.exports = {
       'خصص حسابًا مستقلًا لكل ضريبة واتجاه (ضريبة المدخلات والمخرجات، والخصم أو الاستقطاع، والزكاة أو ضريبة الدخل) ليطابق الدفتر الإقرارات.'
     ],
     body: [
-      { p: 'دليل الحسابات هو العمود الفقري لكل تقرير يصدره أودو: القوائم المالية، ومطابقة إقرار ضريبة القيمة المضافة، والتقارير الإدارية، وميزان المراجعة الذي يختبره مراقب الحسابات. والهيكل الضعيف لا يظهر في اليوم الأول؛ بل يظهر في أول إقفال سنوي، حين لا يستطيع أحد تفسير ما في «أرصدة مدينة أخرى». يشرح هذا الدليل كيف يتعامل {lat}Odoo{/lat} مع الحسابات، والقواعد التي نصمم بها الدليل للشركات المصرية والسعودية، ونموذجًا للهيكل يمكنك تكييفه. ويعكس توثيق {lat}Odoo 19.0{/lat} وكوده المصدري حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'دليل الحسابات هو العمود الفقري لكل تقرير يصدره أودو: القوائم المالية، ومطابقة إقرار ضريبة القيمة المضافة، والتقارير الإدارية، وميزان المراجعة الذي يختبره مراقب الحسابات. والهيكل الضعيف لا يظهر في اليوم الأول، بل في أول إقفال سنوي، حين لا يستطيع أحد تفسير ما في «أرصدة مدينة أخرى». وما يلي مبني على توثيق {lat}Odoo 19.0{/lat} وكوده المصدري حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
       { h2: 'ماذا يثبّت أودو افتراضيًا؟' },
       { p: 'عند إنشاء شركة تحدد الدولة التي تختارها الحزمة المحلية التي يثبتها {lat}Odoo{/lat}، وتضيف هذه الحزمة دليل حسابات قياسيًا وضرائب ومراكز ضريبية. والحزمة لمصر هي {lat}l10n_eg{/lat}، وللسعودية {lat}l10n_sa{/lat}. ويذكر توثيق {lat}Odoo{/lat} أنك تستطيع استخدام الدليل مباشرة أو تعديله، ويحذّر من أن الحزمة المحلية للشركة لا يمكن تعديلها بعد ترحيل أي قيد يومية.' },
-      { p: 'وفي الكود المصدري لـ{lat}Odoo 19.0{/lat} يستخدم القالبان المصري والسعودي أكوادًا من ستة أرقام بأسماء إنجليزية وعربية، وتتوزع حساباتهما حسب الرقم الأول: {lat}1{/lat} للأصول، و{lat}2{/lat} للخصوم، و{lat}4{/lat} للمصروفات، و{lat}5{/lat} للإيرادات، مع حساب للأرباح والخسائر غير الموزعة برقم {lat}999999{/lat}. وفي القالبين اللذين فحصناهما لا توجد حسابات لرأس المال والاحتياطيات، فستحتاج إلى إضافة حسابات حقوق الملكية بنفسك. تعامل مع الدليل الافتراضي كنقطة بداية لا كدليل جاهز.' },
-      { h2: 'كيف يستخدم أودو الأكواد والأنواع والمجموعات؟' },
-      { p: 'لكل حساب في {lat}Odoo{/lat} كود واسم ونوع. ويصف توثيق {lat}Odoo{/lat} النوع بأنه حاسم لأنه يحدد سلوك الحساب، والتقارير القانونية والمالية الخاصة بالدولة، وقواعد إقفال السنة المالية، وإنشاء القيود الافتتاحية. ومن الأنواع: المدينون، والدائنون، والبنك والصندوق، والأصول المتداولة، والأصول غير المتداولة، والمدفوعات المقدمة، والأصول الثابتة، والخصوم المتداولة وغير المتداولة، وحقوق الملكية، وأرباح السنة الجارية، والإيرادات، والإيرادات الأخرى، والمصروفات، والإهلاك، وتكلفة الإيرادات.' },
+      { p: 'وفي الكود المصدري لـ{lat}Odoo 19.0{/lat} يستخدم القالبان المصري والسعودي أكوادًا من ستة أرقام بأسماء إنجليزية وعربية. وتتوزع حساباتهما حسب الرقم الأول: {lat}1{/lat} للأصول، و{lat}2{/lat} للخصوم، و{lat}4{/lat} للمصروفات، و{lat}5{/lat} للإيرادات، مع حساب للأرباح والخسائر غير الموزعة برقم {lat}999999{/lat}. وفي القالبين اللذين فحصناهما لا توجد حسابات لرأس المال والاحتياطيات، فستحتاج إلى إضافة حسابات حقوق الملكية بنفسك. تعامل مع الدليل الافتراضي كنقطة بداية لا كدليل جاهز.' },
+      { h2: 'نوع الحساب هو ما يحكم التقارير' },
+      { p: 'لكل حساب في {lat}Odoo{/lat} كود واسم ونوع. ويصف توثيق {lat}Odoo{/lat} النوع بأنه حاسم، إذ يحدد سلوك الحساب، والتقارير القانونية والمالية الخاصة بالدولة، وقواعد إقفال السنة المالية، وإنشاء القيود الافتتاحية. ومن الأنواع: المدينون، والدائنون، والبنك والصندوق، والأصول المتداولة، والأصول غير المتداولة، والمدفوعات المقدمة، والأصول الثابتة، والخصوم المتداولة وغير المتداولة، وحقوق الملكية، وأرباح السنة الجارية، والإيرادات، والإيرادات الأخرى، والمصروفات، والإهلاك، وتكلفة الإيرادات.' },
       {
         ul: [
           'المجموعات: يربط {lat}Odoo{/lat} الحسابات بالمجموعات افتراضيًا حسب بادئة الكود (مثال التوثيق: الحساب {lat}131200{/lat} يقع في المجموعة {lat}131000{/lat})، ويمكن لميزان المراجعة عرض التسلسل مع المجاميع الفرعية.',
@@ -255,8 +256,8 @@ module.exports = {
           'الحسابات المشتركة: في قاعدة بيانات متعددة الشركات يمكن مشاركة حساب واحد بين الشركات.'
         ]
       },
-      { h2: 'ما قواعد الترقيم التي تتبعها؟' },
-      { p: 'تحافظ هذه القواعد على دليل مقروء ومستقر وسهل في التقارير. وهي قواعد تصميم نعتمدها لا متطلبات قانونية؛ فكيّفها مع احتياجات مراقب الحسابات وتقارير المجموعة.' },
+      { h2: 'قواعد الترقيم التي نعتمدها' },
+      { p: 'تحافظ هذه القواعد على دليل مقروء ومستقر وسهل في التقارير. وهي قواعد تصميم من عملنا وليست متطلبات قانونية، فكيّفها مع احتياجات مراقب الحسابات وتقارير المجموعة.' },
       {
         ol: [
           'استخدم طولًا ثابتًا لكل الأكواد. ستة أرقام تطابق القالبين المصري والسعودي في {lat}Odoo{/lat} وتترك مجالًا للتوسع.',
@@ -264,17 +265,17 @@ module.exports = {
           'استخدم الرقمين الثاني والثالث للمجموعات الفرعية (مثل الأصول المتداولة ثم النقدية والبنوك)، واترك فجوات لتدخل الحسابات الجديدة دون إعادة ترقيم.',
           'حساب واحد لكل معنى. فإن كان شخصان سيرحّلان المعاملة نفسها إلى حسابين مختلفين فادمجهما.',
           'لا تنشئ حسابًا لكل عميل أو مورد أو موظف؛ فـ{lat}Odoo{/lat} يتتبعهم حسب الشريك على حسابات المدينين والدائنين.',
-          'لا تنشئ حسابًا لكل فرع أو إدارة أو مشروع؛ بل استخدم الخطط التحليلية.',
+          'لا تنشئ حسابًا لكل فرع أو إدارة أو مشروع، واستخدم الخطط التحليلية بدلًا من ذلك.',
           'افصل كل ضريبة واتجاه: ضريبة المدخلات، وضريبة المخرجات، وضريبة الخصم أو الاستقطاع المدينة والدائنة، والزكاة أو ضريبة الدخل المستحقة.',
           'حدد النوع الصحيح في {lat}Odoo{/lat} لكل حساب، واختبر الميزانية وقائمة الدخل قبل التشغيل.',
           'سمِّ الحسابات بالعربية والإنجليزية بالمعنى نفسه، لتكون التقارير صالحة للإدارة ولمراقب الحسابات معًا.',
           'غيّر عبر إجراء منضبط: من ينشئ الحسابات ومن يعتمدها، ضمن [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]].'
         ]
       },
-      { h2: 'لماذا تستخدم المحاسبة التحليلية بدلًا من زيادة الحسابات؟' },
+      { h2: 'الفروع والمشروعات مكانها الخطط التحليلية' },
       { p: 'تتيح المحاسبة التحليلية تحليل حساب الأستاذ نفسه حسب الفرع أو الإدارة أو المشروع أو خط المنتج دون مضاعفة الحسابات. وفي {lat}Odoo{/lat} تُجمع الحسابات التحليلية في خطط تحليلية، ويمكن جعل الخطة اختيارية أو إلزامية عند إنشاء القيود. فالشركة التي لديها خمسة فروع تحتفظ بحساب واحد «مصروف إيجار» وتقرأ الإيجار حسب الفرع من التقرير التحليلي، بدلًا من خمسة حسابات إيجار تتباعد مع الوقت.' },
       { h2: 'ما الحسابات التي تحتاجها الشركات المصرية والسعودية؟' },
-      { p: 'يختلف الإطار. فالشركات المصرية تُعد قوائمها وفق معايير المحاسبة المصرية، التي تصفها مؤسسة {lat}IFRS{/lat} بأنها قريبة من المعايير الدولية لكنها ليست مطابقة لها. أما الشركات السعودية فتطبق المعايير الدولية للتقرير المالي المعتمدة في المملكة من الهيئة السعودية للمراجعين والمحاسبين، ومعيار {lat}IFRS{/lat} للمنشآت الصغيرة والمتوسطة مطلوب أو مسموح به لها، وفق الملف القُطري لدى مؤسسة {lat}IFRS{/lat}. وتختلف حسابات الضرائب أيضًا: فالسعر العام لضريبة القيمة المضافة {lat}14%{/lat} في مصر {lat}(PwC){/lat} و{lat}15%{/lat} في السعودية (توثيق الحزمة السعودية في {lat}Odoo{/lat}).' },
+      { p: 'يختلف الإطار. فالشركات المصرية تُعد قوائمها وفق معايير المحاسبة المصرية، التي تصفها مؤسسة {lat}IFRS{/lat} بأنها قريبة من المعايير الدولية لكنها ليست مطابقة لها. أما الشركات السعودية فتطبق المعايير الدولية للتقرير المالي المعتمدة في المملكة من الهيئة السعودية للمراجعين والمحاسبين. ومعيار {lat}IFRS{/lat} للمنشآت الصغيرة والمتوسطة مطلوب أو مسموح به لها، وفق الملف القُطري لدى مؤسسة {lat}IFRS{/lat}. وتختلف حسابات الضرائب أيضًا: فالسعر العام لضريبة القيمة المضافة {lat}14%{/lat} في مصر {lat}(PwC){/lat} و{lat}15%{/lat} في السعودية (توثيق الحزمة السعودية في {lat}Odoo{/lat}).' },
       {
         table: {
           caption: 'حسابات الضرائب والحسابات النظامية التي تخطط لها (حتى {lat}8{/lat} ديسمبر {lat}2026{/lat})',
@@ -309,8 +310,8 @@ module.exports = {
         }
       },
       { p: 'ويجب أن يُطابق كل حساب ضريبي شهريًا مع الإقرار، ومع بيانات الفوترة الإلكترونية لدى الجهة الضريبية عند الانطباق. وانظر مقال [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]] لمنطق المطابقة.' },
-      { h2: 'كيف يبدو نموذج الهيكل؟' },
-      { p: 'يعرض النموذج التالي طريقة واحدة لتنظيم دليل من ستة أرقام لشركة تجارية أو خدمية في مصر أو السعودية. وهو للتوضيح لا شكل ملزم. ولاحظ أنه يضع الإيرادات في المجموعة {lat}4{/lat} والمصروفات في المجموعات من {lat}5{/lat} إلى {lat}7{/lat}، بينما تستخدم قوالب {lat}Odoo{/lat} الافتراضية الرقم {lat}4{/lat} للمصروفات و{lat}5{/lat} للإيرادات؛ والطريقتان تعملان لأن {lat}Odoo{/lat} يبني التقارير على نوع الحساب، لكن اختر واحدة والتزم بها في كل شركات المجموعة.' },
+      { h2: 'نموذج لهيكل من ستة أرقام' },
+      { p: 'يعرض النموذج التالي طريقة واحدة لتنظيم الدليل لشركة تجارية أو خدمية في مصر أو السعودية، وهو للتوضيح فقط. ويضع النموذج الإيرادات في المجموعة {lat}4{/lat} والمصروفات في المجموعات من {lat}5{/lat} إلى {lat}7{/lat}، بينما تستخدم قوالب {lat}Odoo{/lat} الافتراضية الرقم {lat}4{/lat} للمصروفات و{lat}5{/lat} للإيرادات. والطريقتان تعملان لأن {lat}Odoo{/lat} يبني التقارير على نوع الحساب، لكن اختر واحدة والتزم بها في كل شركات المجموعة.' },
       {
         table: {
           caption: 'نموذج لهيكل دليل حسابات من ستة أرقام (للتوضيح)',
@@ -391,9 +392,10 @@ module.exports = {
         }
       },
       { p: 'ويتوفر نموذج قابل للتنزيل لدليل الحسابات بهذا الهيكل في صفحة النماذج على موقعنا {lat}/ar/templates/{/lat}، ويمكنك تكييفه قبل استيراده إلى {lat}Odoo{/lat}.' },
-      { h2: 'متى تعيد تصميم دليل قائم؟' },
-      { p: 'أعد التصميم حين تحتاج التقارير إلى تعديل يدوي كل شهر، أو حين يعيد مراقب الحسابات تبويب الأرصدة مرة بعد مرة، أو حين تضيف المجموعة شركات بأدلة مختلفة. وفي قاعدة بيانات عاملة لا يمكن حذف الحسابات المستخدمة، فإعادة التصميم تعني إنشاء الهيكل الجديد، وربط الحسابات القديمة بالجديدة، ونقل الأرصدة بقيد مؤرخ، وإيقاف الحسابات القديمة. خطط لذلك عند نهاية فترة، ويفضَّل مع ترقية مثل تلك الواردة في [[blog/odoo-20-upgrade-plan-17-18-19/|خطة ترقية أودو]]، واتبع التسلسل في [[blog/odoo-accounting-implementation-steps/|خطوات تطبيق الحسابات على {lat}Odoo{/lat}]].' },
-      { p: 'يصمم [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat} في {lat}MFT{/lat}]] أدلة الحسابات مع الإدارة المالية ومراقب الحسابات قبل الإعداد. هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}؛ فتأكد من متطلبات الحسابات النظامية مع مراقب حساباتك ومستشارك الضريبي.' }
+      { h2: 'علامات تستدعي إعادة بناء الدليل' },
+      { p: 'أعد التصميم حين تحتاج التقارير إلى تعديل يدوي كل شهر، أو حين يعيد مراقب الحسابات تبويب الأرصدة مرة بعد مرة، أو حين تضيف المجموعة شركات بأدلة مختلفة. وفي قاعدة بيانات عاملة لا يمكن حذف الحسابات المستخدمة. لذلك تعني إعادة التصميم إنشاء الهيكل الجديد، وربط الحسابات القديمة بالجديدة، ونقل الأرصدة بقيد مؤرخ، وإيقاف الحسابات القديمة. خطط لذلك عند نهاية فترة، ويفضَّل مع ترقية مثل تلك الواردة في [[blog/odoo-20-upgrade-plan-17-18-19/|خطة ترقية أودو]]، واتبع التسلسل في [[blog/odoo-accounting-implementation-steps/|خطوات تطبيق الحسابات على {lat}Odoo{/lat}]].' },
+      { p: 'يصمم [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat} في {lat}MFT{/lat}]] أدلة الحسابات مع الإدارة المالية ومراقب الحسابات قبل الإعداد.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. تأكد من متطلبات الحسابات النظامية مع مراقب حساباتك ومستشارك الضريبي.' }
     ],
     faq: [
       { q: 'هل أستطيع استخدام دليل الحسابات الافتراضي في أودو لمصر أو السعودية؟', a: 'يمكنك البدء منه. فالقالبان المصري والسعودي في {lat}Odoo{/lat} يوفران حسابات من ستة أرقام بأسماء عربية، لكنهما نادرًا ما يطابقان شركة بعينها، ولا يتضمنان في القالبين اللذين فحصناهما حسابات لرأس المال والاحتياطيات. راجعهما وكيّفهما قبل أول قيد.' },

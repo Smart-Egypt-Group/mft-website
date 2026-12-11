@@ -30,7 +30,7 @@ module.exports = {
       'Review the policy every quarter: tools, settings and the law are all moving, as of 9 December 2026.'
     ],
     body: [
-      { p: 'A finance team does not need to be told that AI tools are useful. It needs to be told, in one page, what it may paste into which tool, how to strip the data first, who checks the answer and what to do when something goes wrong. Without that page, people use whatever is open in their browser, often on a personal account, and the company has no idea what left the building.' },
+      { p: 'A finance team does not need to be told that AI tools are useful. It needs one page that says what it may paste into which tool and how to strip the data first. The same page names who checks the answer and what to do when something goes wrong. Without that page, people use whatever is open in their browser, often on a personal account, and the company has no idea what left the building.' },
       { p: 'Our article on [[blog/ai-financial-data-privacy-egypt-saudi/|AI and personal data under Egypt’s and Saudi Arabia’s data protection laws]] explains the legal requirements: lawful basis, sensitive data, cross-border transfer and contracts with providers. A team policy sits on top of that law and turns it into rules an accountant can apply at the desk. Product terms are cited from Anthropic’s own pages as of 9 December 2026, because Claude is the tool we set up for clients. The same questions apply to any AI provider.' },
       { h2: 'Why does a finance team need an AI usage policy?' },
       { p: 'Finance holds the most sensitive data in most companies: payroll, bank accounts, customer and supplier identities, prices, margins, tax positions and, in audit and advisory firms, other companies’ books. The common failure is not a sophisticated attack. It is an accountant pasting a payroll export into a free chatbot on a personal account to fix a formula. There is no record, and the company has no way to delete the data from its side.' },
@@ -79,7 +79,7 @@ module.exports = {
         'In firms, keep each client’s data inside that client’s project, and never use one client’s files to answer for another.'
       ] },
       { p: 'Minimisation is the most effective single control. Variance commentary needs accounts, cost centres and amounts, not employee names. Our guide to [[blog/claude-for-finance-teams/|Claude for finance teams]] shows the tasks that work well on minimised data.' },
-      { h2: 'What do Egypt’s PDPL and Saudi Arabia’s PDPL mean for the policy?' },
+      { h2: 'Where Egypt’s and Saudi Arabia’s data laws enter the policy' },
       { p: 'The policy must reflect the law, at a practical level. The points below are summaries, so confirm them in the official texts and with counsel.' },
       { table: {
         caption: 'Policy implications of Egypt’s and Saudi Arabia’s data protection laws (as of 9 December 2026)',
@@ -194,7 +194,7 @@ module.exports = {
       { h2: 'قبل اللصق: ما يلتزم به كل محاسب' },
       { p: 'ثماني قواعد تتسع لها صفحة واحدة، ويوقّع عليها كل مستخدم.' },
       { ul: [
-        'حدد مستوى البيانات؛ فالبيانات المقيدة لا تدخل أي أداة ذكاء اصطناعي دون موافقة كتابية.',
+        'حدد مستوى البيانات أولًا، فالبيانات المقيدة لا تدخل أي أداة ذكاء اصطناعي دون موافقة كتابية.',
         'استخدم مساحة الشركة وحدها لبيانات العمل، وابتعد عن الحسابات الشخصية وإضافات المتصفح والتطبيقات غير المعتمدة.',
         'أرسل الحد الأدنى: الأعمدة التي تحتاجها المهمة فقط، واحذف الأسماء والهويات والبيانات البنكية والأوصاف النصية التي قد تحتويها.',
         'استبدل ما يلزم إبقاؤه برموز، ويبقى جدول المفاتيح داخل أنظمة الشركة.',

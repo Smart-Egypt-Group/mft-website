@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'IIA Topical Requirements: what the Cybersecurity and Third-Party requirements mean for internal audit',
     metaTitle: 'IIA Topical Requirements: Cybersecurity, Third-Party',
-    dek: 'The IIA now sets mandatory minimum baselines for auditing specific risk topics. The Cybersecurity requirement took effect in February 2026 and the Third-Party requirement in September 2026. Here is what they require, when they apply, and how a small internal audit function can conform.',
+    dek: 'The IIA now sets mandatory minimum baselines for auditing specific risk topics. The Cybersecurity requirement took effect in February 2026 and the Third-Party requirement in September 2026. Each applies to any assurance engagement on its topic, and conformance has to be documented requirement by requirement.',
     description: 'IIA Topical Requirements: Cybersecurity (effective February 2026) and Third-Party (September 2026), applicability, documentation and a practical plan.',
     keywords: [
       'IIA topical requirements',
@@ -30,11 +30,11 @@ module.exports = {
       'External quality assessments after the effective dates can examine conformance, so the documentation matters as much as the testing.'
     ],
     body: [
-      { p: 'For years, internal auditors had principles-based standards and a large body of recommended guidance, but no mandatory minimum for auditing specific risks. The IIA’s Topical Requirements change that. They set a baseline for what an internal audit engagement on a given topic must cover, starting with cybersecurity and third-party risk. This article explains what Topical Requirements are, what the two current requirements cover, when they apply, and a practical plan for internal audit functions in Egypt and Saudi Arabia, as of 8 December 2026.' },
+      { p: 'For years, internal auditors had principles-based standards and a large body of recommended guidance, but no mandatory minimum for auditing specific risks. The IIA’s Topical Requirements change that. They set a baseline for what an internal audit engagement on a given topic must cover, starting with cybersecurity and third-party risk.' },
       { p: 'If you are new to the function itself, [[blog/what-is-internal-audit/|what internal audit is]] and [[blog/why-internal-audit-matters/|why it matters]] give the background.' },
       { h2: 'What are IIA Topical Requirements?' },
       { p: 'The IIA describes Topical Requirements as a mandatory component of its International Professional Practices Framework (IPPF), alongside the Global Internal Audit Standards. Each sets a minimum baseline for assessing the governance, risk management and control processes of a defined risk area. They are a baseline, not a ceiling: the IIA notes that an organisation’s risk profile may require internal auditors to consider further aspects of the topic.' },
-      { p: 'Applicability is risk-based. According to the IIA, internal auditors must apply a Topical Requirement when providing assurance services on the topic, as determined by the internal audit function’s risk assessment, and it is recommended but not required for advisory services. A topic having a Topical Requirement does not make it a significant risk for every organisation; but if the topic is in an assurance engagement, the requirement applies, including for engagements added to the plan during the year.' },
+      { p: 'Applicability is risk-based. According to the IIA, internal auditors must apply a Topical Requirement when providing assurance services on the topic, as determined by the internal audit function’s risk assessment. For advisory services it is recommended but not required. A topic having a Topical Requirement does not make it a significant risk for every organisation. But if the topic is in an assurance engagement, the requirement applies, including for engagements added to the plan during the year.' },
       { table: {
         caption: 'IIA Topical Requirements: status as of 8 December 2026',
         head: ['Topical Requirement', 'Issued', 'Effective', 'Source'],
@@ -44,7 +44,7 @@ module.exports = {
           ['Organizational Behavior', 'Reported as issued', 'Reported as 15 December 2026', 'Plante Moran and KPMG commentary; confirm on theiia.org']
         ]
       } },
-      { p: 'One IIA resource page gives 6 February 2026 for the Cybersecurity effective date, while the requirement’s own page gives 5 February 2026; the difference does not change anything in practice for work performed now.' },
+      { p: 'One IIA resource page gives 6 February 2026 for the Cybersecurity effective date, while the requirement’s own page gives 5 February 2026. The difference does not change anything in practice for work performed now.' },
       { h2: 'What does the Cybersecurity Topical Requirement cover?' },
       { p: 'The requirement is organised around three areas, consistent with all Topical Requirements: governance, risk management and controls. The IIA’s user guide describes them as follows, and maps the requirements to established frameworks such as NIST and COBIT.' },
       { table: {
@@ -56,8 +56,8 @@ module.exports = {
           ['Controls', 'Management-established controls, evaluated periodically, to mitigate cyber risk, including configuration, end-user device administration, encryption, patching and user access management', 'Configuration baselines, patch reports, access reviews, encryption settings']
         ]
       } },
-      { p: 'For finance-led internal audit functions, user access management is the natural entry point, because it connects cybersecurity to the financial system. Who can access the ERP, with which rights, how access is approved and removed, and whether rights are reviewed are questions internal audit already asks; [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]] shows how this looks in practice. The data protection side is in [[blog/ai-financial-data-privacy-egypt-saudi/|financial data privacy in Egypt and Saudi Arabia]].' },
-      { h2: 'What does the Third-Party Topical Requirement cover?' },
+      { p: 'For finance-led internal audit functions, user access management is the natural entry point, because it connects cybersecurity to the financial system. Who can access the ERP, with which rights, how access is approved and removed, and whether rights are reviewed are questions internal audit already asks. [[blog/segregation-of-duties-odoo/|Segregation of duties in Odoo]] shows how this looks in practice. The data protection side is in [[blog/ai-financial-data-privacy-egypt-saudi/|financial data privacy in Egypt and Saudi Arabia]].' },
+      { h2: 'Third-party risk across the whole relationship' },
       { p: 'The Third-Party requirement applies the same three areas to the organisation’s relationships with external parties that provide goods or services. Commentary from PwC and the IIA describes it along the third-party life cycle: selection, contracting, onboarding, ongoing monitoring and offboarding. The definition of third party is broad and, in the commentary, extends to subcontractors of third parties, sometimes called fourth parties.' },
       { ul: [
         'Governance: roles and responsibilities for third-party risk, policies, and risk-ranking of third parties by criticality.',
@@ -69,8 +69,8 @@ module.exports = {
       ] },
       { p: 'Many companies in the region rely on third parties for critical finance processes: cloud ERP hosting, payroll providers, e-invoicing integrators, outsourced logistics. Internal audit work on these relationships often finds the same gaps: no complete list of third parties, contracts without security terms, and access that stays open after the relationship ends.' },
       { quote: 'A Topical Requirement does not tell you that a risk matters to your organisation. It tells you what “covered” means once you decide it does.' },
-      { h2: 'What must internal audit document?' },
-      { p: 'Documentation is where conformance is demonstrated. The IIA states that evidence that each requirement in a Topical Requirement was assessed for applicability must be retained, including a rationale explaining the exclusion of any requirement. Exclusions may be warranted, for example for sector-specific reasons, but they must be explained. Commentators such as Plante Moran note that external quality assessments carried out after the effective dates can assess whether the internal audit function conformed to applicable Topical Requirements.' },
+      { h2: 'Documentation is the proof of conformance' },
+      { p: 'The IIA states that evidence that each requirement in a Topical Requirement was assessed for applicability must be retained, including a rationale explaining the exclusion of any requirement. Exclusions may be warranted, for example for sector-specific reasons, but they must be explained. Commentators such as Plante Moran note that external quality assessments carried out after the effective dates can assess whether the internal audit function conformed to applicable Topical Requirements.' },
       { ol: [
         'Record in the annual risk assessment whether cybersecurity and third-party risk are in the assurance plan, and why.',
         'For each engagement that covers the topic, complete an applicability assessment against every requirement, using the IIA’s tools where helpful.',
@@ -79,7 +79,7 @@ module.exports = {
         'Report conclusions on governance, risk management and controls separately, so gaps are clear to the audit committee.'
       ] },
       { h2: 'How can a small internal audit function conform?' },
-      { p: 'Small functions, including outsourced ones, often lack deep cybersecurity expertise. The requirements are a baseline for what is covered, not a demand that every internal auditor become a security engineer. A practical approach combines finance-led testing with specialist support where needed.' },
+      { p: 'Small functions, including outsourced ones, often lack deep cybersecurity expertise. The requirements set a baseline for what is covered. They do not ask every internal auditor to become a security engineer. A practical approach combines finance-led testing with specialist support where needed.' },
       { table: {
         caption: 'A practical conformance plan for a small internal audit function',
         head: ['Step', 'Cybersecurity', 'Third-Party'],
@@ -93,9 +93,9 @@ module.exports = {
         ]
       } },
       { p: 'Risk-based planning is the step that makes this manageable. [[blog/ai-internal-audit-risk-assessment-planning/|AI-assisted internal audit risk assessment and planning]] shows how to build the plan, and [[blog/auditing-ai-systems-governance-frameworks/|auditing AI systems and governance frameworks]] covers a related emerging topic.' },
-      { h2: 'Do Topical Requirements affect the external auditor?' },
-      { p: 'No. Topical Requirements are part of the IIA framework for internal auditors. External auditors follow auditing standards such as the ISAs. The two meet where the external auditor considers IT general controls or uses internal audit’s work, but the obligations are separate; the distinction is in [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
-      { h2: 'Where does MFT fit?' },
+      { h2: 'No new duty for the external auditor' },
+      { p: 'Topical Requirements are part of the IIA framework for internal auditors. External auditors follow auditing standards such as the ISAs. The two meet where the external auditor considers IT general controls or uses internal audit’s work, but the obligations are separate. The distinction is in [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
+      { h2: 'Where MFT helps' },
       { p: 'MFT provides internal audit support to companies in Egypt and Saudi Arabia, including outsourced and co-sourced engagements. For Topical Requirements we help with the applicability assessments, finance-led testing of ERP access and third-party controls, and the documentation that shows conformance, bringing in specialists for technical security testing where the engagement needs it. The SEG platform reads Odoo read-only and includes access and segregation checks, which supports the user access part of a cybersecurity engagement.' }
     ],
     faq: [
@@ -125,7 +125,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'المتطلبات الموضوعية لمعهد المراجعين الداخليين: ماذا يعني متطلبا الأمن السيبراني والأطراف الخارجية للمراجعة الداخلية',
     metaTitle: 'متطلبات {lat}IIA{/lat} الموضوعية: الأمن السيبراني والأطراف الخارجية',
-    dek: 'أصبح معهد المراجعين الداخليين يضع حدًا أدنى إلزاميًا لمراجعة موضوعات خطر محددة. سرى متطلب الأمن السيبراني في فبراير {lat}2026{/lat} ومتطلب الأطراف الخارجية في سبتمبر {lat}2026{/lat}. إليك ما يشترطانه، ومتى ينطبقان، وكيف تلتزم بهما وظيفة مراجعة داخلية صغيرة.',
+    dek: 'أصبح معهد المراجعين الداخليين يضع حدًا أدنى إلزاميًا لمراجعة موضوعات خطر محددة. سرى متطلب الأمن السيبراني في فبراير {lat}2026{/lat} ومتطلب الأطراف الخارجية في سبتمبر {lat}2026{/lat}. وينطبق كل منهما على أي مهمة تأكيد تغطي موضوعه، ويجب توثيق الالتزام به متطلبًا متطلبًا.',
     description: 'المتطلبات الموضوعية لمعهد المراجعين الداخليين: الأمن السيبراني (فبراير {lat}2026{/lat}) والأطراف الخارجية (سبتمبر {lat}2026{/lat})، والانطباق، والتوثيق، وخطة عملية.',
     keywords: [
       'المتطلبات الموضوعية معهد المراجعين الداخليين',
@@ -145,11 +145,11 @@ module.exports = {
       'يجوز لتقييمات الجودة الخارجية بعد تواريخ السريان فحص الالتزام، فالتوثيق لا يقل أهمية عن الاختبار.'
     ],
     body: [
-      { p: 'ظل المراجعون الداخليون سنوات يعملون بمعايير قائمة على المبادئ وكم كبير من الإرشادات الموصى بها، دون حد أدنى إلزامي لمراجعة مخاطر بعينها. والمتطلبات الموضوعية الصادرة عن معهد المراجعين الداخليين تغير ذلك؛ فهي تحدد ما يجب أن تغطيه مهمة المراجعة الداخلية في موضوع معين، بدءًا بالأمن السيبراني ومخاطر الأطراف الخارجية. يشرح هذا المقال ماهية المتطلبات الموضوعية، وما يغطيه المتطلبان الحاليان، ومتى ينطبقان، وخطة عملية لوظائف المراجعة الداخلية في مصر والسعودية، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'ظل المراجعون الداخليون سنوات يعملون بمعايير قائمة على المبادئ وكم كبير من الإرشادات الموصى بها، دون حد أدنى إلزامي لمراجعة مخاطر بعينها. والمتطلبات الموضوعية الصادرة عن معهد المراجعين الداخليين تغير ذلك، إذ تحدد ما يجب أن تغطيه مهمة المراجعة الداخلية في موضوع معين، بدءًا بالأمن السيبراني ومخاطر الأطراف الخارجية.' },
       { p: 'وإن كانت الوظيفة نفسها جديدة عليك، فمقالا [[blog/what-is-internal-audit/|ما المراجعة الداخلية]] و[[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]] يقدمان الخلفية.' },
       { h2: 'ما المتطلبات الموضوعية لمعهد المراجعين الداخليين؟' },
-      { p: 'يصف المعهد المتطلبات الموضوعية بأنها مكون إلزامي من الإطار الدولي للممارسات المهنية، إلى جانب المعايير العالمية للمراجعة الداخلية. ويضع كل منها حدًا أدنى لتقييم عمليات الحوكمة وإدارة المخاطر والرقابة في مجال خطر محدد. وهي حد أدنى لا سقف؛ إذ يشير المعهد إلى أن ملف مخاطر المنظمة قد يتطلب من المراجعين النظر في جوانب إضافية من الموضوع.' },
-      { p: 'والانطباق قائم على المخاطر. فوفق المعهد، يجب على المراجعين تطبيق المتطلب الموضوعي عند تقديم خدمات التأكيد في الموضوع، بحسب تقييم وظيفة المراجعة الداخلية للمخاطر، وهو موصى به لا ملزم في الخدمات الاستشارية. ووجود متطلب موضوعي لموضوع ما لا يجعله خطرًا جوهريًا لكل منظمة؛ لكن إن دخل الموضوع في مهمة تأكيد انطبق المتطلب، ومن ذلك المهام المضافة إلى الخطة خلال السنة.' },
+      { p: 'يصف المعهد المتطلبات الموضوعية بأنها مكون إلزامي من الإطار الدولي للممارسات المهنية، إلى جانب المعايير العالمية للمراجعة الداخلية. ويضع كل منها حدًا أدنى لتقييم عمليات الحوكمة وإدارة المخاطر والرقابة في مجال خطر محدد. وهي حد أدنى لا سقف، إذ يشير المعهد إلى أن ملف مخاطر المنظمة قد يتطلب من المراجعين النظر في جوانب إضافية من الموضوع.' },
+      { p: 'والانطباق قائم على المخاطر. فوفق المعهد، يجب على المراجعين تطبيق المتطلب الموضوعي عند تقديم خدمات التأكيد في الموضوع، بحسب تقييم وظيفة المراجعة الداخلية للمخاطر. أما في الخدمات الاستشارية فهو موصى به وغير ملزم. ووجود متطلب موضوعي لموضوع ما لا يجعله خطرًا جوهريًا لكل منظمة. لكن إن دخل الموضوع في مهمة تأكيد انطبق المتطلب، ومن ذلك المهام المضافة إلى الخطة خلال السنة.' },
       { table: {
         caption: 'المتطلبات الموضوعية لمعهد المراجعين الداخليين: الحالة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}',
         head: ['المتطلب الموضوعي', 'الإصدار', 'السريان', 'المصدر'],
@@ -159,7 +159,7 @@ module.exports = {
           ['السلوك التنظيمي', 'أُفيد بصدوره', 'أُفيد بأنه {lat}15{/lat} ديسمبر {lat}2026{/lat}', 'تعليقات {lat}Plante Moran{/lat} و{lat}KPMG{/lat}؛ يُتحقق منه على موقع المعهد']
         ]
       } },
-      { p: 'وتذكر إحدى صفحات موارد المعهد تاريخ {lat}6{/lat} فبراير {lat}2026{/lat} لسريان متطلب الأمن السيبراني، بينما تذكر صفحة المتطلب نفسه {lat}5{/lat} فبراير {lat}2026{/lat}؛ ولا يغير هذا الفرق شيئًا عمليًا في الأعمال المنفذة الآن.' },
+      { p: 'وتذكر إحدى صفحات موارد المعهد تاريخ {lat}6{/lat} فبراير {lat}2026{/lat} لسريان متطلب الأمن السيبراني، بينما تذكر صفحة المتطلب نفسه {lat}5{/lat} فبراير {lat}2026{/lat}. ولا يغير هذا الفرق شيئًا عمليًا في الأعمال المنفذة الآن.' },
       { h2: 'ماذا يغطي متطلب الأمن السيبراني؟' },
       { p: 'ينتظم المتطلب حول ثلاثة مجالات، كسائر المتطلبات الموضوعية: الحوكمة، وإدارة المخاطر، والضوابط. ويصفها دليل المستخدم الصادر عن المعهد على النحو التالي، ويربط المتطلبات بأطر معروفة مثل {lat}NIST{/lat} و{lat}COBIT{/lat}.' },
       { table: {
@@ -171,8 +171,8 @@ module.exports = {
           ['الضوابط', 'ضوابط تضعها الإدارة وتُقيّم دوريًا للحد من الخطر السيبراني، منها الإعدادات وإدارة أجهزة المستخدمين والتشفير والتحديثات الأمنية وإدارة صلاحيات المستخدمين', 'معايير الإعدادات، وتقارير التحديثات، ومراجعات الصلاحيات، وإعدادات التشفير']
         ]
       } },
-      { p: 'وبالنسبة لوظائف المراجعة الداخلية ذات الخلفية المالية، فإن إدارة صلاحيات المستخدمين هي المدخل الطبيعي، لأنها تربط الأمن السيبراني بالنظام المالي: من يصل إلى نظام تخطيط الموارد، وبأي صلاحيات، وكيف يُعتمد الوصول ويُلغى، وهل تُراجع الصلاحيات. وهي أسئلة تطرحها المراجعة الداخلية أصلًا، ويبين مقال [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]] كيف يبدو ذلك عمليًا. وجانب حماية البيانات في [[blog/ai-financial-data-privacy-egypt-saudi/|خصوصية البيانات المالية في مصر والسعودية]].' },
-      { h2: 'ماذا يغطي متطلب الأطراف الخارجية؟' },
+      { p: 'وبالنسبة لوظائف المراجعة الداخلية ذات الخلفية المالية، فإن إدارة صلاحيات المستخدمين هي المدخل الطبيعي، لأنها تربط الأمن السيبراني بالنظام المالي. فمن يصل إلى نظام تخطيط الموارد، وبأي صلاحيات، وكيف يُعتمد الوصول ويُلغى، وهل تُراجع الصلاحيات، كلها أسئلة تطرحها المراجعة الداخلية أصلًا. ويبين مقال [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]] كيف يبدو ذلك عمليًا. وجانب حماية البيانات في [[blog/ai-financial-data-privacy-egypt-saudi/|خصوصية البيانات المالية في مصر والسعودية]].' },
+      { h2: 'الأطراف الخارجية على امتداد دورة العلاقة' },
       { p: 'يطبق متطلب الأطراف الخارجية المجالات الثلاثة نفسها على علاقات المنظمة بالجهات الخارجية التي تقدم السلع أو الخدمات. وتصفه تعليقات {lat}PwC{/lat} والمعهد على امتداد دورة حياة العلاقة: الاختيار، والتعاقد، والإدماج، والمراقبة المستمرة، وإنهاء العلاقة. وتعريف الطرف الخارجي واسع، ويمتد في التعليقات إلى المتعاقدين من الباطن مع الأطراف الخارجية، الذين يُسمون أحيانًا الأطراف الرابعة.' },
       { ul: [
         'الحوكمة: أدوار ومسؤوليات مخاطر الأطراف الخارجية، والسياسات، وتصنيف الأطراف بحسب أهميتها الحرجة.',
@@ -184,8 +184,8 @@ module.exports = {
       ] },
       { p: 'وكثير من الشركات في المنطقة تعتمد على أطراف خارجية في دورات مالية حرجة: استضافة نظام تخطيط الموارد سحابيًا، ومقدمي خدمات الرواتب، ومزودي الربط مع منظومات الفوترة الإلكترونية، والخدمات اللوجستية المُسندة. وكثيرًا ما تجد المراجعة الداخلية في هذه العلاقات الثغرات نفسها: لا قائمة كاملة بالأطراف الخارجية، وعقود بلا شروط أمنية، وصلاحيات تبقى مفتوحة بعد انتهاء العلاقة.' },
       { quote: 'المتطلب الموضوعي لا يخبرك بأن الخطر يهم منظمتك، بل يخبرك بما تعنيه «التغطية» حين تقرر أنه يهمها.' },
-      { h2: 'ما الذي يجب أن توثقه المراجعة الداخلية؟' },
-      { p: 'التوثيق هو موضع إثبات الالتزام. ينص المعهد على وجوب الاحتفاظ بدليل على تقييم انطباق كل متطلب من متطلبات المتطلب الموضوعي، بما في ذلك مبرر استبعاد أي متطلب. وقد يكون الاستبعاد مبررًا، لاعتبارات قطاعية مثلًا، لكن يجب تفسيره. ويشير معلقون مثل {lat}Plante Moran{/lat} إلى أن تقييمات الجودة الخارجية المنفذة بعد تواريخ السريان يجوز أن تقيّم التزام وظيفة المراجعة الداخلية بالمتطلبات الموضوعية المنطبقة.' },
+      { h2: 'التوثيق هو دليل الالتزام' },
+      { p: 'ينص المعهد على وجوب الاحتفاظ بدليل على تقييم انطباق كل متطلب من متطلبات المتطلب الموضوعي، بما في ذلك مبرر استبعاد أي متطلب. وقد يكون الاستبعاد مبررًا، لاعتبارات قطاعية مثلًا، لكن يجب تفسيره. ويشير معلقون مثل {lat}Plante Moran{/lat} إلى أن تقييمات الجودة الخارجية المنفذة بعد تواريخ السريان يجوز أن تقيّم التزام وظيفة المراجعة الداخلية بالمتطلبات الموضوعية المنطبقة.' },
       { ol: [
         'سجل في تقييم المخاطر السنوي هل يدخل الأمن السيبراني ومخاطر الأطراف الخارجية في خطة التأكيد، ولماذا.',
         'لكل مهمة تغطي الموضوع، أكمل تقييم انطباق مقابل كل متطلب، مستعينًا بأدوات المعهد عند الحاجة.',
@@ -194,7 +194,7 @@ module.exports = {
         'ارفع استنتاجات مستقلة عن الحوكمة وإدارة المخاطر والضوابط، حتى تتضح الثغرات للجنة المراجعة.'
       ] },
       { h2: 'كيف تلتزم وظيفة مراجعة داخلية صغيرة؟' },
-      { p: 'كثيرًا ما تفتقر الوظائف الصغيرة، ومنها المُسندة إلى جهات خارجية، إلى خبرة عميقة في الأمن السيبراني. والمتطلبات حد أدنى لما يُغطى، لا مطالبة بأن يصبح كل مراجع داخلي مهندس أمن. والنهج العملي يجمع بين الاختبار ذي الخلفية المالية والاستعانة بالمتخصصين عند الحاجة.' },
+      { p: 'كثيرًا ما تفتقر الوظائف الصغيرة، ومنها المُسندة إلى جهات خارجية، إلى خبرة عميقة في الأمن السيبراني. والمتطلبات حد أدنى لما يُغطى، ولا تطالب كل مراجع داخلي بأن يصبح مهندس أمن. والنهج العملي يجمع بين الاختبار ذي الخلفية المالية والاستعانة بالمتخصصين عند الحاجة.' },
       { table: {
         caption: 'خطة التزام عملية لوظيفة مراجعة داخلية صغيرة',
         head: ['الخطوة', 'الأمن السيبراني', 'الأطراف الخارجية'],
@@ -208,9 +208,9 @@ module.exports = {
         ]
       } },
       { p: 'والتخطيط القائم على المخاطر هو الخطوة التي تجعل ذلك ممكنًا. يبين مقال [[blog/ai-internal-audit-risk-assessment-planning/|تقييم مخاطر المراجعة الداخلية وتخطيطها بالذكاء الاصطناعي]] كيف تُبنى الخطة، ويتناول مقال [[blog/auditing-ai-systems-governance-frameworks/|مراجعة أنظمة الذكاء الاصطناعي وأطر حوكمتها]] موضوعًا ناشئًا قريبًا.' },
-      { h2: 'هل تؤثر المتطلبات الموضوعية في المراجع الخارجي؟' },
-      { p: 'لا. المتطلبات الموضوعية جزء من إطار المعهد للمراجعين الداخليين، أما المراجعون الخارجيون فيتبعون معايير المراجعة كالمعايير الدولية. ويلتقي الطرفان حين ينظر المراجع الخارجي في الضوابط العامة لتقنية المعلومات أو يستخدم عمل المراجعة الداخلية، لكن الالتزامات منفصلة؛ والفرق في [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
+      { h2: 'لا التزام جديد على المراجع الخارجي' },
+      { p: 'المتطلبات الموضوعية جزء من إطار المعهد للمراجعين الداخليين، أما المراجعون الخارجيون فيتبعون معايير المراجعة كالمعايير الدولية. ويلتقي الطرفان حين ينظر المراجع الخارجي في الضوابط العامة لتقنية المعلومات أو يستخدم عمل المراجعة الداخلية، لكن الالتزامات منفصلة. والفرق مشروح في [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
+      { h2: 'أين تساعد {lat}MFT{/lat}' },
       { p: 'تقدم {lat}MFT{/lat} دعم المراجعة الداخلية (التدقيق الداخلي) للشركات في مصر والسعودية، ومنه المهام المُسندة كليًا أو جزئيًا. وفي المتطلبات الموضوعية نساعد في تقييمات الانطباق، والاختبار ذي الخلفية المالية لصلاحيات نظام تخطيط الموارد وضوابط الأطراف الخارجية، والتوثيق الذي يثبت الالتزام، مع الاستعانة بمتخصصين لاختبارات الأمن الفنية حين تتطلبها المهمة. وتقرأ منصة {lat}SEG{/lat} نظام {lat}Odoo{/lat} للقراءة فقط وتتضمن فحوص الصلاحيات والفصل بين المهام، وهذا يدعم جزء صلاحيات المستخدمين في مهمة الأمن السيبراني.' }
     ],
     faq: [

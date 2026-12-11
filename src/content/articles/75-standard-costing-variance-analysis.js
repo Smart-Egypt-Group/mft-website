@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Standard costing and variance analysis: material, labour and overhead variances explained',
     metaTitle: 'Standard Costing and Variance Analysis Guide',
-    dek: 'A standard cost is only useful if someone reads the variances every month and acts on them. Here is how standard costing works in a factory, the formulas for material, labour and overhead variances with a worked example, what IAS 2 says about standard costs, and how to run it in Odoo.',
+    dek: 'A standard cost is only useful if someone reads the variances every month and acts on them. Split properly, each variance points to purchasing, production or idle capacity, and IAS 2 limits how far a stale standard may drift from actual cost.',
     description: 'Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.',
     keywords: [
       'standard costing and variance analysis',
@@ -26,14 +26,14 @@ module.exports = {
     takeaways: [
       'A standard cost is a target per unit: quantity of each input multiplied by a standard price, set for normal efficiency and capacity.',
       'Material variances split into price (purchasing) and usage (production); labour into rate and efficiency; fixed overhead into spending and volume.',
-      'Compute variances on the actual output, not the budgeted output, or the numbers mix volume effects with efficiency.',
+      'Compute variances on the actual output. Using budgeted output mixes volume effects with efficiency.',
       'IAS 2 permits standard costs for measuring inventory only if the result approximates cost, and requires standards to be reviewed regularly.',
-      'Large, persistent variances mean the standard is wrong or the process is out of control; both need a decision, not just a report.'
+      'Large, persistent variances mean the standard is wrong or the process is out of control, and either way management has to decide what to change.'
     ],
     body: [
-      { p: 'Manufacturers in Egypt and Saudi Arabia often set a product cost once, when the bill of materials is first built, and then leave it. Raw material prices move with the exchange rate, recipes change, machines slow down, and the cost on the system drifts away from reality. Standard costing done properly turns that drift into information: every month, the gap between standard and actual is split into variances that point to a specific cause and a specific owner. This guide explains the method, the formulas, a worked example and the accounting rules that apply, as of 9 December 2026.' },
+      { p: 'Manufacturers in Egypt and Saudi Arabia often set a product cost once, when the bill of materials is first built, and then leave it. Raw material prices move with the exchange rate, recipes change, machines slow down, and the cost on the system drifts away from reality. Standard costing done properly turns that drift into information. Every month, the gap between standard and actual is split into variances, and each one points to a specific cause and a specific owner.' },
       { h2: 'What is standard costing and variance analysis?' },
-      { p: 'A standard cost is the expected cost of one unit of product under normal conditions. It is built from the bill of materials and the routing: the standard quantity of each material multiplied by its standard price, the standard hours of labour or machine time multiplied by a standard rate, and an overhead absorption rate. The standard cost card for a product lists each of these lines.' },
+      { p: 'The building block is the expected cost of one unit of product under normal conditions, called the standard cost. It is built from the bill of materials and the routing. The standard quantity of each material is multiplied by its standard price, the standard hours of labour or machine time by a standard rate, and an overhead absorption rate is added. The standard cost card for a product lists each of these lines.' },
       { p: 'Standard costing has three uses. It values inventory and cost of sales quickly, without waiting for every actual cost to arrive. It gives sales and pricing a stable reference. And it creates the basis for variance analysis, which is where most of the management value lies.' },
       { table: {
         caption: 'Illustrative standard cost card for one unit (hypothetical figures, in currency units)',
@@ -45,11 +45,11 @@ module.exports = {
           ['Total standard cost', '', '', '145']
         ]
       } },
-      { h2: 'What does IAS 2 say about standard costs?' },
-      { p: 'IAS 2 Inventories allows techniques such as the standard cost method to be used for convenience if the results approximate cost. It adds that standard costs take into account normal levels of materials and supplies, labour, efficiency and capacity utilisation, and that they are regularly reviewed and, if necessary, revised in the light of current conditions. Egyptian Accounting Standard No. 2 is based on IAS 2; check the Egyptian text for any local differences.' },
-      { p: 'The practical consequence is that a standard cost is not a free choice. If material prices have risen and the standard has not, inventory valued at standard is understated and the variances sitting in the profit and loss account belong partly in inventory. At each reporting date, either update the standards or allocate material variances between inventory and cost of sales so that inventory approximates actual cost. Abnormal amounts, such as abnormal waste, stay in the profit and loss account; IAS 2 excludes them from inventory cost.' },
+      { h2: 'The inventory rules for standard costs' },
+      { p: 'As of 9 December 2026, IAS 2 Inventories allows techniques such as the standard cost method to be used for convenience if the results approximate cost. It adds that standard costs take into account normal levels of materials and supplies, labour, efficiency and capacity utilisation. They are regularly reviewed and, if necessary, revised in the light of current conditions. Egyptian Accounting Standard No. 2 is based on IAS 2, so check the Egyptian text for any local differences.' },
+      { p: 'The practical consequence is that a standard cost is not a free choice. If material prices have risen and the standard has not, inventory valued at standard is understated and the variances sitting in the profit and loss account belong partly in inventory. At each reporting date, either update the standards or allocate material variances between inventory and cost of sales so that inventory approximates actual cost. Abnormal amounts, such as abnormal waste, stay in the profit and loss account, because IAS 2 excludes them from inventory cost.' },
       { h2: 'How do you calculate material price and usage variances?' },
-      { p: 'Material variances answer two separate questions: did we pay the standard price, and did we use the standard quantity for what we actually produced? The formulas below use the convention that a positive result is favourable and a negative result is adverse.' },
+      { p: 'Two separate questions sit behind them: did we pay the standard price, and did we use the standard quantity for what we actually produced? The formulas below use the convention that a positive result is favourable and a negative result is adverse.' },
       { ul: [
         'Material price variance = (standard price minus actual price) multiplied by actual quantity. Owner: purchasing, plus treasury where the exchange rate drives the price.',
         'Material usage variance = (standard quantity for actual output minus actual quantity used) multiplied by standard price. Owner: production.',
@@ -57,15 +57,15 @@ module.exports = {
       ] },
       { p: 'Many companies calculate the price variance when material is purchased rather than when it is used, so that inventory is held at standard price from the start. That is the logic behind a price difference account in most ERP systems. Either way, define the point of calculation once and keep it consistent.' },
       { h2: 'How do you calculate labour rate and efficiency variances?' },
-      { p: 'Labour variances follow the same pattern, with hours instead of kilograms. The rate variance is (standard rate minus actual rate) multiplied by actual hours; it usually reflects overtime, grade mix or a pay change. The efficiency variance is (standard hours for actual output minus actual hours) multiplied by standard rate; it reflects downtime, training, poor materials or a routing that no longer matches the floor. Where machines drive the process, apply the same logic to machine hours.' },
-      { h2: 'How are overhead variances calculated?' },
+      { p: 'The pattern is the one used for materials, with hours instead of kilograms. The rate variance is (standard rate minus actual rate) multiplied by actual hours, and it usually reflects overtime, grade mix or a pay change. The efficiency variance is (standard hours for actual output minus actual hours) multiplied by standard rate. It reflects downtime, training, poor materials or a routing that no longer matches the floor. Where machines drive the process, apply the same logic to machine hours.' },
+      { h2: 'Overhead: spending and volume variances' },
       { p: 'Fixed production overhead is absorbed into products at a predetermined rate based on normal capacity. When actual overhead or actual output differ from the budget, overhead is under- or over-absorbed, and the difference splits into two variances.' },
       { ul: [
         'Fixed overhead spending (expenditure) variance = budgeted fixed overhead minus actual fixed overhead.',
         'Fixed overhead volume variance = (actual output minus budgeted output) multiplied by the standard absorption rate per unit.',
         'Variable overhead variances follow the material and labour pattern: a spending variance on the actual hours, and an efficiency variance on the hours saved or lost.'
       ] },
-      { p: 'The volume variance is where cost accounting meets IAS 2. If the budgeted output equals normal capacity and actual output falls below it, the adverse volume variance represents unallocated overhead. IAS 2 says fixed overhead allocated to each unit is not increased because of low production; the unallocated amount is expensed in the period. We cover the allocation rules in detail in [[blog/manufacturing-overhead-allocation/|overhead allocation and work in progress in manufacturing]].' },
+      { p: 'The volume variance is where cost accounting meets IAS 2. If the budgeted output equals normal capacity and actual output falls below it, the adverse volume variance represents unallocated overhead. IAS 2 says fixed overhead allocated to each unit is not increased because of low production, and the unallocated amount is expensed in the period. We cover the allocation rules in detail in [[blog/manufacturing-overhead-allocation/|overhead allocation and work in progress in manufacturing]].' },
       { h2: 'Worked example: variances for one month' },
       { p: 'Using the hypothetical standard cost card above, the factory produced 1,000 units in the month (budget 1,200). It used 2,150 kg of material bought at 42 per kg, worked 540 labour hours at 32 per hour, and incurred fixed overhead of 62,000. All figures are illustrative.' },
       { table: {
@@ -81,9 +81,9 @@ module.exports = {
           ['Total', 'Standard cost of 1,000 units 145,000 vs actual 169,580', '24,580 A']
         ]
       } },
-      { p: 'Read together, the variances tell a story. Material cost overran by 10,300, of which 6,000 came from usage, not price: the factory used 7.5 percent more material than the recipe allows, which is a production and quality question before it is a purchasing one. The largest single variance is volume: 200 units below budget left 10,000 of fixed overhead unabsorbed. If 1,200 units is the normal capacity, that 10,000 is an expense of the month and does not belong in the closing inventory.' },
+      { p: 'Read together, the variances tell a story. Material cost overran by 10,300, of which 6,000 came from usage and 4,300 from price. The factory used 7.5 percent more material than the recipe allows, which is a production and quality question before it is a purchasing one. The largest single variance is volume: 200 units below budget left 10,000 of fixed overhead unabsorbed. If 1,200 units is the normal capacity, that 10,000 is an expense of the month and does not belong in the closing inventory.' },
       { quote: 'A variance report that nobody signs off is just arithmetic. The value is in the conversation it forces between purchasing, production and finance.' },
-      { h2: 'Why do variances often mislead?' },
+      { h2: 'Five ways variances mislead' },
       { ul: [
         'Outdated standards: if the standard price is a year old, the price variance measures inflation and exchange rates, not purchasing performance.',
         'Wrong base: calculating usage on budgeted output instead of actual output mixes volume and efficiency.',
@@ -92,17 +92,17 @@ module.exports = {
         'Timing: materials issued to orders that are still open sit in work in progress, so variances appear only when orders close.'
       ] },
       { h2: 'How do you run standard costing in Odoo?' },
-      { p: 'In Odoo, the costing method is set on the product category: Standard Price, Average Cost (AVCO) or First In First Out (FIFO). Under Standard Price, products are valued at the cost on the product form. Odoo’s manufacturing documentation distinguishes the MO cost, which reflects the bill of materials configuration, from the real cost recalculated after production from actual component quantities, work order durations and hourly costs. Work centre hourly costs are set on the work centre form.' },
+      { p: 'The costing method sits on the product category: Standard Price, Average Cost (AVCO) or First In First Out (FIFO). Under Standard Price, products are valued at the cost on the product form. Odoo’s manufacturing documentation distinguishes the MO cost, which reflects the bill of materials configuration, from the real cost recalculated after production from actual component quantities, work order durations and hourly costs. Work centre hourly costs are set on the work centre form.' },
       { ol: [
-        'Decide the costing method per product category with your accountant; mixing methods across categories is allowed but must be deliberate.',
+        'Decide the costing method per product category with your accountant. Mixing methods across categories is allowed, but it must be deliberate.',
         'Keep bills of materials and routings current, including scrap allowances, so the standard reflects the real recipe.',
         'Set work centre hourly costs and employee costs to standard rates reviewed at least annually.',
         'Use the MO cost analysis to compare expected and real cost per order, and review orders with large differences.',
-        'With automated inventory valuation, configure the price difference account and review it monthly; it is where purchase price variances accumulate.',
+        'With automated inventory valuation, configure the price difference account and review it monthly, because that is where purchase price variances accumulate.',
         'At each reporting date, review standards against recent actual costs and update them, or allocate variances, so inventory approximates cost.'
       ] },
       { p: 'Field names and accounting flows differ between Odoo versions, so confirm them in the version you run. The choice between standard, AVCO and FIFO is explained in [[blog/odoo-inventory-valuation-fifo-avco/|inventory valuation in Odoo: FIFO vs AVCO]], and the newer behaviour in [[blog/odoo-20-inventory-valuation-changes/|the inventory valuation changes in Odoo 20]].' },
-      { h2: 'What should the monthly variance review cover?' },
+      { h2: 'The monthly variance review' },
       { ul: [
         'A one-page variance summary by element and by product line, with the top five variances explained by their owners.',
         'A threshold for investigation, set by management, and a log of explanations and actions.',
@@ -111,8 +111,8 @@ module.exports = {
         'A link to the margin report, so sales sees product cost at a current standard.'
       ] },
       { p: 'Manufacturing controls in Odoo are also covered in the [[blog/academy-manufacturing-quality/|Academy guide to manufacturing and quality controls]], and the close sequence in [[blog/month-end-close-checklist-odoo/|the month-end close checklist in Odoo]].' },
-      { h2: 'Where does MFT fit?' },
-      { p: 'MFT sets up product costing in Odoo Manufacturing, builds standard cost cards from your bills of materials and routings, designs the monthly variance report and reconciles work in progress and inventory to the ledger. Internal audit can test whether standards are reviewed and variances investigated. The SEG platform checks manufacturing-related controls in Odoo read-only, such as active bills of materials, work orders on manufacturing orders and a separate work-in-progress account. MFT does not sign statutory audit opinions.' }
+      { h2: 'MFT’s part in product costing' },
+      { p: 'MFT sets up product costing in Odoo Manufacturing and builds standard cost cards from your bills of materials and routings. We also design the monthly variance report and reconcile work in progress and inventory to the ledger. Internal audit can test whether standards are reviewed and variances investigated. The SEG platform checks manufacturing-related controls in Odoo read-only, such as active bills of materials, work orders on manufacturing orders and a separate work-in-progress account. MFT does not sign statutory audit opinions.' }
     ],
     faq: [
       { q: 'What is the difference between standard costing and actual costing?', a: 'Actual costing values production at the costs actually incurred, which arrive late and fluctuate. Standard costing values production at predetermined costs and records the difference as variances. Many manufacturers use standard costs for daily valuation and analyse variances monthly.' },
@@ -139,7 +139,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'التكاليف المعيارية وتحليل الانحرافات: انحرافات المواد والأجور والتكاليف غير المباشرة',
     metaTitle: 'التكاليف المعيارية وتحليل الانحرافات في المصانع',
-    dek: 'التكلفة المعيارية لا قيمة لها إن لم يقرأ أحد انحرافاتها كل شهر ويتصرف بناءً عليها. هنا طريقة عمل التكاليف المعيارية في المصنع، ومعادلات انحرافات المواد والأجور والتكاليف غير المباشرة مع مثال محسوب، وما يقوله معيار المخزون عن التكلفة المعيارية، وكيف تطبقها في {lat}Odoo{/lat}.',
+    dek: 'التكلفة المعيارية لا قيمة لها إن لم يقرأ أحد انحرافاتها كل شهر ويتصرف بناءً عليها. وحين تُقسم الانحرافات كما ينبغي يشير كل منها إلى المشتريات أو الإنتاج أو الطاقة العاطلة، ويضع معيار المخزون حدًا لابتعاد المعيار القديم عن التكلفة الفعلية.',
     description: 'التكاليف المعيارية وتحليل الانحرافات في المصانع: انحراف سعر المواد وكميتها، ومعدل الأجر والكفاءة، والتكاليف غير المباشرة، وقواعد معيار المخزون، وإعداد {lat}Odoo{/lat}.',
     keywords: [
       'التكاليف المعيارية وتحليل الانحرافات',
@@ -155,14 +155,14 @@ module.exports = {
     takeaways: [
       'التكلفة المعيارية هدف للوحدة: كمية كل عنصر مضروبة في سعر معياري، محسوبة على كفاءة وطاقة عاديتين.',
       'انحرافات المواد سعر (مسؤولية المشتريات) وكمية (مسؤولية الإنتاج)، والأجور معدل وكفاءة، والتكاليف الثابتة إنفاق وحجم.',
-      'احسب الانحرافات على الإنتاج الفعلي لا المخطط، وإلا اختلط أثر الحجم بأثر الكفاءة.',
+      'احسب الانحرافات على الإنتاج الفعلي، فحسابها على الإنتاج المخطط يخلط أثر الحجم بأثر الكفاءة.',
       'يسمح {lat}IAS 2{/lat} بالتكلفة المعيارية لقياس المخزون إن قاربت التكلفة الفعلية، ويشترط مراجعة المعايير بانتظام.',
-      'الانحراف الكبير المتكرر يعني أن المعيار خاطئ أو أن العملية خارج السيطرة، وكلاهما يحتاج قرارًا لا تقريرًا فقط.'
+      'الانحراف الكبير المتكرر يعني أن المعيار خاطئ أو أن العملية خارج السيطرة، وفي الحالتين على الإدارة أن تقرر ما يجب تغييره.'
     ],
     body: [
-      { p: 'كثير من المصانع في مصر والسعودية تحدد تكلفة المنتج مرة واحدة عند بناء قائمة المواد أول مرة، ثم تتركها. تتحرك أسعار الخامات مع سعر الصرف، وتتغير التركيبات، وتبطؤ الماكينات، فتبتعد التكلفة المسجلة في النظام عن الواقع. والتكاليف المعيارية المطبقة جيدًا تحوّل هذا الابتعاد إلى معلومة: كل شهر يُقسم الفرق بين المعياري والفعلي إلى انحرافات تشير إلى سبب محدد ومسؤول محدد. يشرح هذا الدليل الطريقة والمعادلات ومثالًا محسوبًا والقواعد المحاسبية المنطبقة، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'تضع مصانع كثيرة في مصر والسعودية تكلفة المنتج مرة واحدة عند بناء قائمة المواد أول مرة، ثم تتركها. تتحرك أسعار الخامات مع سعر الصرف، وتتغير التركيبات، وتبطؤ الماكينات، فتبتعد التكلفة المسجلة في النظام عن الواقع. والتكاليف المعيارية المطبقة جيدًا تحوّل هذا الابتعاد إلى معلومة. ففي كل شهر يُقسم الفرق بين المعياري والفعلي إلى انحرافات، يشير كل منها إلى سبب محدد ومسؤول محدد.' },
       { h2: 'ما هي التكاليف المعيارية وتحليل الانحرافات؟' },
-      { p: 'التكلفة المعيارية هي التكلفة المتوقعة لوحدة واحدة من المنتج في الظروف العادية. وتُبنى من قائمة المواد ومسار التشغيل: الكمية المعيارية لكل خامة مضروبة في سعرها المعياري، والساعات المعيارية للعمل أو الماكينة مضروبة في معدل معياري، ثم معدل تحميل للتكاليف الصناعية غير المباشرة. وبطاقة التكلفة المعيارية تعرض هذه البنود لكل منتج.' },
+      { p: 'نقطة البداية تكلفة متوقعة لوحدة واحدة من المنتج في الظروف العادية، تسمى التكلفة المعيارية. وتُبنى من قائمة المواد ومسار التشغيل: الكمية المعيارية لكل خامة مضروبة في سعرها المعياري، والساعات المعيارية للعمل أو الماكينة مضروبة في معدل معياري، ثم معدل تحميل للتكاليف الصناعية غير المباشرة. وبطاقة التكلفة المعيارية تعرض هذه البنود لكل منتج.' },
       { p: 'وللتكاليف المعيارية ثلاثة استخدامات: تقييم المخزون وتكلفة المبيعات بسرعة دون انتظار وصول كل تكلفة فعلية، وإعطاء المبيعات والتسعير مرجعًا ثابتًا، وتوفير أساس تحليل الانحرافات، وهو مصدر معظم القيمة الإدارية.' },
       { table: {
         caption: 'بطاقة تكلفة معيارية توضيحية لوحدة واحدة (أرقام افتراضية بوحدات نقدية)',
@@ -174,11 +174,11 @@ module.exports = {
           ['إجمالي التكلفة المعيارية', '', '', '{lat}145{/lat}']
         ]
       } },
-      { h2: 'ماذا يقول معيار المخزون عن التكلفة المعيارية؟' },
-      { p: 'يسمح معيار المحاسبة الدولي {lat}IAS 2{/lat} «المخزون» باستخدام أساليب مثل طريقة التكلفة المعيارية للتيسير إذا كانت النتائج تقارب التكلفة. ويضيف أن التكاليف المعيارية تأخذ في الحسبان المستويات العادية للمواد والمستلزمات والعمالة والكفاءة واستغلال الطاقة، وأنها تُراجع بانتظام وتُعدّل عند الحاجة في ضوء الظروف الجارية. ومعيار المحاسبة المصري رقم {lat}2{/lat} مبني على {lat}IAS 2{/lat}، فارجع إلى النص المصري لأي اختلاف محلي.' },
+      { h2: 'حدود التكلفة المعيارية في معيار المخزون' },
+      { p: 'حتى {lat}9{/lat} ديسمبر {lat}2026{/lat} يسمح معيار المحاسبة الدولي {lat}IAS 2{/lat} «المخزون» باستخدام أساليب مثل طريقة التكلفة المعيارية للتيسير إذا كانت النتائج تقارب التكلفة. ويضيف أن التكاليف المعيارية تأخذ في الحسبان المستويات العادية للمواد والمستلزمات والعمالة والكفاءة واستغلال الطاقة، وأنها تُراجع بانتظام وتُعدّل عند الحاجة في ضوء الظروف الجارية. ومعيار المحاسبة المصري رقم {lat}2{/lat} مبني على {lat}IAS 2{/lat}، فارجع إلى النص المصري لأي اختلاف محلي.' },
       { p: 'والنتيجة العملية أن التكلفة المعيارية ليست اختيارًا حرًا. فإن ارتفعت أسعار الخامات ولم يُحدّث المعيار، يكون المخزون المقيم بالمعياري أقل من حقيقته، وجزء من الانحرافات المسجلة في قائمة الدخل يخص المخزون. وفي كل تاريخ تقرير إما أن تحدّث المعايير أو توزع انحرافات المواد بين المخزون وتكلفة المبيعات ليقارب المخزون التكلفة الفعلية. أما المبالغ غير العادية، كالهالك غير العادي، فتبقى مصروفًا لأن المعيار يستبعدها من تكلفة المخزون.' },
       { h2: 'كيف تحسب انحراف سعر المواد وانحراف الكمية؟' },
-      { p: 'انحرافات المواد تجيب عن سؤالين منفصلين: هل دفعنا السعر المعياري؟ وهل استخدمنا الكمية المعيارية لما أنتجناه فعلًا؟ وفي المعادلات التالية تعني النتيجة الموجبة انحرافًا ملائمًا والسالبة انحرافًا غير ملائم.' },
+      { p: 'يقف وراءها سؤالان منفصلان: هل دفعنا السعر المعياري؟ وهل استخدمنا الكمية المعيارية لما أنتجناه فعلًا؟ وفي المعادلات التالية تعني النتيجة الموجبة انحرافًا ملائمًا والسالبة انحرافًا غير ملائم.' },
       { ul: [
         'انحراف سعر المواد = (السعر المعياري ناقص السعر الفعلي) مضروبًا في الكمية الفعلية. المسؤول: المشتريات، ومعها الخزينة حين يكون سعر الصرف هو المحرك.',
         'انحراف كمية المواد = (الكمية المعيارية للإنتاج الفعلي ناقص الكمية الفعلية المستخدمة) مضروبًا في السعر المعياري. المسؤول: الإنتاج.',
@@ -186,8 +186,8 @@ module.exports = {
       ] },
       { p: 'وتحسب شركات كثيرة انحراف السعر عند الشراء لا عند الاستخدام، فيُحتفظ بالمخزون بالسعر المعياري من البداية، وهذا منطق حساب فروق الأسعار في معظم أنظمة تخطيط الموارد. وأيًا كان الاختيار، حدد نقطة الاحتساب مرة واحدة والتزم بها.' },
       { h2: 'كيف تحسب انحراف معدل الأجر وانحراف الكفاءة؟' },
-      { p: 'تتبع انحرافات الأجور النمط نفسه بالساعات بدل الكيلوجرامات. انحراف المعدل = (المعدل المعياري ناقص المعدل الفعلي) مضروبًا في الساعات الفعلية، ويعكس عادة العمل الإضافي أو مزيج الدرجات الوظيفية أو تغير الأجور. وانحراف الكفاءة = (الساعات المعيارية للإنتاج الفعلي ناقص الساعات الفعلية) مضروبًا في المعدل المعياري، ويعكس التوقفات أو التدريب أو رداءة الخامات أو مسار تشغيل لم يعد يطابق أرض المصنع. وحيث تقود الماكينات العملية، طبق المنطق نفسه على ساعات الماكينة.' },
-      { h2: 'كيف تُحسب انحرافات التكاليف الصناعية غير المباشرة؟' },
+      { p: 'النمط هنا هو نمط المواد نفسه، بالساعات بدل الكيلوجرامات. انحراف المعدل = (المعدل المعياري ناقص المعدل الفعلي) مضروبًا في الساعات الفعلية، ويعكس عادة العمل الإضافي أو مزيج الدرجات الوظيفية أو تغير الأجور. وانحراف الكفاءة = (الساعات المعيارية للإنتاج الفعلي ناقص الساعات الفعلية) مضروبًا في المعدل المعياري، ويعكس التوقفات أو التدريب أو رداءة الخامات أو مسار تشغيل لم يعد يطابق أرض المصنع. وحيث تقود الماكينات العملية، طبق المنطق نفسه على ساعات الماكينة.' },
+      { h2: 'انحرافا الإنفاق والحجم في التكاليف غير المباشرة' },
       { p: 'تُحمّل التكاليف الصناعية الثابتة على المنتجات بمعدل محدد مسبقًا على أساس الطاقة العادية. وحين تختلف التكلفة الفعلية أو الإنتاج الفعلي عن الموازنة يظهر نقص أو زيادة في التحميل، ويُقسم الفرق إلى انحرافين.' },
       { ul: [
         'انحراف الإنفاق للتكاليف الثابتة = التكاليف الثابتة المخططة ناقص التكاليف الثابتة الفعلية.',
@@ -210,9 +210,9 @@ module.exports = {
           ['الإجمالي', 'التكلفة المعيارية لـ {lat}1,000{/lat} وحدة {lat}145,000{/lat} مقابل فعلي {lat}169,580{/lat}', '{lat}24,580{/lat} غ م']
         ]
       } },
-      { p: 'وحين تُقرأ الانحرافات معًا تحكي قصة. تجاوزت تكلفة المواد {lat}10,300{/lat}، منها {lat}6,000{/lat} من الكمية لا من السعر: استخدم المصنع خامة أكثر من التركيبة بنسبة {lat}7.5{/lat} في المئة، وهذا سؤال للإنتاج والجودة قبل أن يكون سؤالًا للمشتريات. وأكبر انحراف منفرد هو الحجم: نقص {lat}200{/lat} وحدة عن المخطط ترك {lat}10,000{/lat} من التكاليف الثابتة دون تحميل. وإن كانت {lat}1,200{/lat} وحدة هي الطاقة العادية، فهذه المبالغ مصروف للشهر ولا تدخل في مخزون آخر المدة.' },
+      { p: 'وحين تُقرأ الانحرافات معًا تحكي قصة. تجاوزت تكلفة المواد {lat}10,300{/lat}، منها {lat}6,000{/lat} من الكمية و{lat}4,300{/lat} من السعر. فقد استخدم المصنع خامة أكثر من التركيبة بنسبة {lat}7.5{/lat} في المئة، وهذا سؤال للإنتاج والجودة قبل أن يكون سؤالًا للمشتريات. وأكبر انحراف منفرد هو الحجم: نقص {lat}200{/lat} وحدة عن المخطط ترك {lat}10,000{/lat} من التكاليف الثابتة دون تحميل. وإن كانت {lat}1,200{/lat} وحدة هي الطاقة العادية، فهذه المبالغ مصروف للشهر ولا تدخل في مخزون آخر المدة.' },
       { quote: 'تقرير الانحرافات الذي لا يعتمده أحد مجرد عمليات حسابية؛ قيمته في الحوار الذي يفرضه بين المشتريات والإنتاج والمالية.' },
-      { h2: 'لماذا تضلل الانحرافات أحيانًا؟' },
+      { h2: 'متى تكون قراءة الانحرافات مضللة' },
       { ul: [
         'معايير قديمة: إن كان السعر المعياري عمره سنة، فانحراف السعر يقيس التضخم وسعر الصرف لا أداء المشتريات.',
         'أساس خاطئ: حساب الكمية على الإنتاج المخطط بدل الفعلي يخلط الحجم بالكفاءة.',
@@ -221,9 +221,9 @@ module.exports = {
         'التوقيت: الخامات المصروفة لأوامر ما زالت مفتوحة تبقى في الإنتاج تحت التشغيل، فلا تظهر الانحرافات إلا عند إقفال الأوامر.'
       ] },
       { h2: 'كيف تطبق التكاليف المعيارية في {lat}Odoo{/lat}؟' },
-      { p: 'في {lat}Odoo{/lat} تُحدد طريقة التكلفة على فئة المنتج: السعر المعياري أو متوسط التكلفة أو الوارد أولًا صادر أولًا. وفي السعر المعياري تُقيّم المنتجات بالتكلفة المسجلة في بطاقة المنتج. وتميز وثائق التصنيع في {lat}Odoo{/lat} بين تكلفة أمر التصنيع المبنية على إعداد قائمة المواد، والتكلفة الحقيقية التي يُعاد حسابها بعد الإنتاج من الكميات الفعلية للمكونات ومدد أوامر العمل والتكلفة بالساعة. وتُحدد التكلفة بالساعة في نموذج مركز العمل.' },
+      { p: 'تُحدد طريقة التكلفة على فئة المنتج: السعر المعياري أو متوسط التكلفة أو الوارد أولًا صادر أولًا. وفي السعر المعياري تُقيّم المنتجات بالتكلفة المسجلة في بطاقة المنتج. وتميز وثائق التصنيع في {lat}Odoo{/lat} بين تكلفة أمر التصنيع المبنية على إعداد قائمة المواد، والتكلفة الحقيقية التي يُعاد حسابها بعد الإنتاج من الكميات الفعلية للمكونات ومدد أوامر العمل والتكلفة بالساعة. وتُحدد التكلفة بالساعة في نموذج مركز العمل.' },
       { ol: [
-        'حدد طريقة التكلفة لكل فئة منتجات مع محاسبك؛ يجوز اختلاف الطرق بين الفئات لكن عن قصد.',
+        'حدد طريقة التكلفة لكل فئة منتجات مع محاسبك. ويجوز اختلاف الطرق بين الفئات إذا كان عن قصد.',
         'حافظ على قوائم المواد ومسارات التشغيل محدثة، بما فيها نسب الهالك، ليعكس المعيار التركيبة الحقيقية.',
         'اضبط تكلفة الساعة لمراكز العمل والموظفين على معدلات معيارية تُراجع سنويًا على الأقل.',
         'استخدم تحليل تكلفة أمر التصنيع لمقارنة التكلفة المتوقعة بالحقيقية لكل أمر، وراجع الأوامر ذات الفروق الكبيرة.',
@@ -231,7 +231,7 @@ module.exports = {
         'في كل تاريخ تقرير راجع المعايير مقابل التكاليف الفعلية الحديثة وحدّثها أو وزع الانحرافات، ليقارب المخزون التكلفة.'
       ] },
       { p: 'وتختلف أسماء الحقول والقيود بين إصدارات {lat}Odoo{/lat}، فتأكد منها في إصدارك. والمفاضلة بين الطرق مشروحة في [[blog/odoo-inventory-valuation-fifo-avco/|تقييم المخزون في {lat}Odoo{/lat}: الوارد أولًا ومتوسط التكلفة]]، والسلوك الأحدث في [[blog/odoo-20-inventory-valuation-changes/|تغييرات تقييم المخزون في {lat}Odoo 20{/lat}]].' },
-      { h2: 'ماذا تغطي مراجعة الانحرافات الشهرية؟' },
+      { h2: 'بنود المراجعة الشهرية للانحرافات' },
       { ul: [
         'ملخص انحرافات في صفحة واحدة حسب العنصر وخط الإنتاج، مع تفسير أكبر خمسة انحرافات من أصحابها.',
         'حد للبحث تعتمده الإدارة، وسجل للتفسيرات والإجراءات.',
@@ -240,7 +240,7 @@ module.exports = {
         'ربط بتقرير الهوامش، لترى المبيعات تكلفة المنتج بمعيار جارٍ.'
       ] },
       { p: 'وضوابط التصنيع في {lat}Odoo{/lat} مغطاة أيضًا في [[blog/academy-manufacturing-quality/|دليل الأكاديمية لضوابط التصنيع والجودة]]، وتسلسل الإقفال في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في {lat}Odoo{/lat}]].' },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
+      { h2: 'دور {lat}MFT{/lat} في تكاليف المنتجات' },
       { p: 'تُعد {lat}MFT{/lat} تكاليف المنتجات في تصنيع {lat}Odoo{/lat}، وتبني بطاقات التكلفة المعيارية من قوائم المواد ومسارات التشغيل، وتصمم تقرير الانحرافات الشهري، وتطابق الإنتاج تحت التشغيل والمخزون مع الدفاتر. ويمكن للمراجعة الداخلية أن تختبر هل تُراجع المعايير وتُبحث الانحرافات. وتفحص منصة {lat}SEG{/lat} ضوابط التصنيع في {lat}Odoo{/lat} للقراءة فقط، مثل وجود قوائم مواد نشطة وأوامر عمل على أوامر التصنيع وحساب مستقل للإنتاج تحت التشغيل. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية.' }
     ],
     faq: [

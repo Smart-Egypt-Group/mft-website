@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Inventory shrinkage in retail: causes, how to measure it, controls and accounting',
     metaTitle: 'Retail Inventory Shrinkage: Causes, Controls, Accounting',
-    dek: 'Shrinkage is the difference between the stock your system says you have and the stock on the shelf. In retail it is rarely one problem: it is receiving errors, damage, expiry, process mistakes and theft mixed together. Here is how to measure it, find where it comes from, control it and account for it, with Odoo.',
+    dek: 'Shrinkage is the difference between the stock your system says you have and the stock on the shelf. In retail it is rarely one problem: it is receiving errors, damage, expiry, process mistakes and theft mixed together. Measured at cost by store and category, it splits into causes that each have an owner and a fix.',
     description: 'Inventory shrinkage in retail: causes, how to calculate the shrink rate, controls by store and SKU, IAS 2 accounting for stock losses and Odoo adjustments.',
     keywords: [
       'retail inventory shrinkage',
@@ -28,14 +28,14 @@ module.exports = {
       'Measure the shrink rate consistently: book inventory minus physical inventory, at cost, divided by sales for the period, by store and category.',
       'Cycle counts of high-risk items, controlled receiving and monitored adjustments matter more than a once-a-year full count.',
       'IAS 2 requires all losses of inventories to be recognised as an expense in the period the loss occurs; shrink found at the count belongs to that period.',
-      'A pattern of unexplained shortages is a red flag that needs explanation and a control review, not a conclusion.'
+      'A pattern of unexplained shortages is a red flag that needs explanation and a control review before anyone draws a conclusion.'
     ],
     body: [
-      { p: 'Every retailer has shrinkage. Supermarkets, pharmacies, fashion stores and restaurants all lose some stock between the delivery bay and the till, and a margin that looks healthy on the system can disappear at the year-end count. The difficulty is that shrinkage is a single number hiding several different problems, each with a different owner and a different fix. This guide explains how to measure shrinkage, split it into causes, design controls that reduce it, and account for it correctly, as of 9 December 2026.' },
+      { p: 'Supermarkets, pharmacies, fashion stores and restaurants all lose some stock between the delivery bay and the till. A margin that looks healthy on the system can disappear at the year-end count. The difficulty is that shrinkage is a single number hiding several different problems, each with a different owner and a different fix.' },
       { h2: 'What is retail inventory shrinkage?' },
-      { p: 'Inventory shrinkage is the difference between the inventory recorded in the books and the inventory physically present, when the physical quantity is lower. It is usually discovered at a physical count or a cycle count, when counted quantities are compared with system quantities and the differences are posted as adjustments.' },
+      { p: 'It is the difference between the inventory recorded in the books and the inventory physically present, when the physical quantity is lower. It is usually discovered at a physical count or a cycle count, when counted quantities are compared with system quantities and the differences are posted as adjustments.' },
       { p: 'Not every negative difference is a real loss. A receipt recorded twice, a sale scanned under the wrong item or a unit of measure error all create apparent shrinkage in one item and an apparent gain in another. That is why shrinkage is analysed net and gross: the net number shows the financial effect, while gross gains and losses show how accurate the records are.' },
-      { h2: 'What causes inventory shrinkage?' },
+      { h2: 'Six causes, six owners' },
       { table: {
         caption: 'Main causes of shrinkage, where they show and who owns them',
         head: ['Cause', 'Typical evidence', 'Owner'],
@@ -48,7 +48,7 @@ module.exports = {
           ['Internal misconduct', 'Voids, refunds or discounts concentrated on one cashier or shift; adjustments by the same user who counts', 'Management and internal audit']
         ]
       } },
-      { p: 'The order matters. Before treating a shortage as theft, rule out receiving, recording and process causes, because they are common and fixable. Where the pattern still points to a person or a shift, treat it as a red flag that needs explanation, gather evidence and involve management; do not label it before it has been investigated.' },
+      { p: 'The order matters. Before treating a shortage as theft, rule out receiving, recording and process causes, because they are common and fixable. Where the pattern still points to a person or a shift, treat it as a red flag that needs explanation, gather evidence and involve management. Do not label it before it has been investigated.' },
       { h2: 'How do you calculate the shrinkage rate?' },
       { p: 'The most common measure is shrink as a percentage of sales: (book inventory at cost minus physical inventory at cost) divided by net sales for the same period. Some retailers measure at retail value instead of cost, and some divide by cost of sales. Any of these works if it is used consistently, with the same basis across stores and periods.' },
       { table: {
@@ -62,31 +62,31 @@ module.exports = {
           ['Shrink rate (net shrinkage divided by net sales)', '1.0%']
         ]
       } },
-      { p: 'A store-level rate is a starting point, not an answer. Break it down by category and by item, and compare it with the same store in previous periods and with similar stores. A category whose shrink jumps after a change of supplier, layout or staff tells you where to look. Do not compare your rate with published industry averages unless you know the source, the method and the year; definitions differ widely.' },
+      { p: 'A store-level rate is where the analysis starts. Break it down by category and by item, and compare it with the same store in previous periods and with similar stores. A category whose shrink jumps after a change of supplier, layout or staff tells you where to look. Do not compare your rate with published industry averages unless you know the source, the method and the year, because definitions differ widely.' },
       { h2: 'How can retailers reduce shrinkage?' },
-      { p: 'The controls that work are the ones that make losses visible quickly and identify an owner. A full count once a year shows the total loss months after it happened; frequent cycle counts on the right items show it within days.' },
+      { p: 'The controls that work are the ones that make losses visible quickly and identify an owner. A full count once a year shows the total loss months after it happened. Frequent cycle counts on the right items show it within days.' },
       { ul: [
         'Receiving: count against the purchase order at the door, record shortages before signing, and match receipts to bills. Our guide to [[blog/three-way-match-purchase-controls/|the three-way match]] covers the purchasing side.',
         'Cycle counts: count high-value, high-shrink and fast-moving items weekly or monthly, by people who did not receive or sell them, with blind counts where possible.',
         'Damage and expiry: record every write-off with a reason and approval, keep a waste log and review it against sales.',
         'Transfers: require the receiving branch to confirm transfers, and review transfers sent but not received.',
-        'Till controls: monitor voids, refunds, discounts and no-sale openings by cashier and shift; the cash side is covered in [[blog/retail-cash-controls-branches/|cash and branch controls in retail]].',
+        'Till controls: monitor voids, refunds, discounts and no-sale openings by cashier and shift. The cash side is covered in [[blog/retail-cash-controls-branches/|cash and branch controls in retail]].',
         'Adjustments: restrict who can post inventory adjustments, require a reason code, and review adjustments above a threshold.',
         'Physical security: secure high-risk items, control staff entrances and stock rooms, and align camera coverage with the items that lose most.'
       ] },
-      { h2: 'How is shrinkage accounted for?' },
-      { p: 'IAS 2 Inventories requires the amount of any write-down of inventories to net realisable value and all losses of inventories to be recognised as an expense in the period the write-down or loss occurs. Shrinkage found at a count is therefore an expense of the period in which the count is made, unless it can be traced to an earlier period, in which case the books of that earlier period may be affected. Egyptian Accounting Standard No. 2 is based on IAS 2.' },
+      { h2: 'Accounting for stock losses' },
+      { p: 'As of 9 December 2026, IAS 2 Inventories requires any write-down of inventories to net realisable value to be recognised as an expense in the period the write-down occurs. All losses of inventories are expensed the same way, in the period the loss occurs. Shrinkage found at a count is therefore an expense of the period in which the count is made. If it can be traced to an earlier period, the books of that earlier period may be affected. Egyptian Accounting Standard No. 2 is based on IAS 2.' },
       { ul: [
         'Normal, recurring shrink is usually presented within cost of sales, so that gross margin reflects the real cost of selling.',
-        'Abnormal losses, such as a fire, a flood or a major theft, are often disclosed separately; IAS 2 also excludes abnormal amounts of wasted materials from inventory cost.',
+        'Abnormal losses, such as a fire, a flood or a major theft, are often disclosed separately. IAS 2 also excludes abnormal amounts of wasted materials from inventory cost.',
         'Between counts, some retailers accrue an estimated shrink provision based on historical rates, so that monthly margins are not overstated until the count. The estimate must be reviewed against actual count results.',
-        'Insurance recoveries are recognised separately and only when recovery is virtually certain under the relevant standard; they do not reduce the recorded loss in advance.'
+        'Insurance recoveries are recognised separately and only when recovery is virtually certain under the relevant standard. They do not reduce the recorded loss in advance.'
       ] },
-      { p: 'Retailers that measure cost using the retail method, which IAS 2 permits for large numbers of rapidly changing items with similar margins where other methods are impracticable, should make sure the margin percentage is reviewed regularly, since an out-of-date percentage distorts both inventory value and the shrink figure.' },
-      { p: 'Tax treatment needs evidence. Tax authorities in Egypt and Saudi Arabia may ask how inventory losses were determined, approved and documented. Keep count sheets, write-off approvals and investigation notes for each significant adjustment; our guide to [[blog/egypt-tax-inspection-readiness/|tax inspection readiness in Egypt]] explains the file an inspector expects.' },
+      { p: 'IAS 2 permits the retail method for large numbers of rapidly changing items with similar margins where other methods are impracticable. Retailers that use it should review the margin percentage regularly, since an out-of-date percentage distorts both inventory value and the shrink figure.' },
+      { p: 'Tax treatment needs evidence. Tax authorities in Egypt and Saudi Arabia may ask how inventory losses were determined, approved and documented. Keep count sheets, write-off approvals and investigation notes for each significant adjustment. Our guide to [[blog/egypt-tax-inspection-readiness/|tax inspection readiness in Egypt]] explains the file an inspector expects.' },
       { quote: 'A shrink rate is not a cost of doing business until you know what is in it, and part of it is often a records problem, not a stock problem.' },
       { h2: 'How do you track shrinkage in Odoo?' },
-      { p: 'In recent versions of Odoo, physical and cycle counts are recorded on the Physical Inventory screen of the Inventory app: counted quantities are entered, differences reviewed and adjustments applied with a reference. Scrap orders record damaged or expired goods separately from count differences. Point of Sale sessions post sales to inventory, so mis-scans and returns flow into stock quantities. Screen names differ between versions.' },
+      { p: 'Recent versions record physical and cycle counts on the Physical Inventory screen of the Inventory app: counted quantities are entered, differences reviewed and adjustments applied with a reference. Scrap orders record damaged or expired goods separately from count differences. Point of Sale sessions post sales to inventory, so mis-scans and returns flow into stock quantities. Screen names differ between versions.' },
       { ol: [
         'Set up reason codes or separate locations for scrap, damage and expiry, so they are not mixed with unexplained count differences.',
         'Schedule cycle counts by product category and location, prioritising high-value and high-shrink items.',
@@ -95,8 +95,8 @@ module.exports = {
         'Reconcile inventory valuation to the general ledger after each count.',
         'Review POS refunds and returns against restocking and scrap records.'
       ] },
-      { p: 'The Academy explains what point-of-sale data reveals in [[blog/academy-pos-sales/|the point of sale report]], valuation choices are in [[blog/odoo-inventory-valuation-fifo-avco/|inventory valuation in Odoo: FIFO vs AVCO]], and the year-end count itself in [[blog/inventory-count-audit-program/|the inventory count audit program]].' },
-      { h2: 'What should management see every month?' },
+      { p: 'The Academy explains what point-of-sale data reveals in [[blog/academy-pos-sales/|the point of sale report]]. Valuation choices are in [[blog/odoo-inventory-valuation-fifo-avco/|inventory valuation in Odoo: FIFO vs AVCO]], and the year-end count itself in [[blog/inventory-count-audit-program/|the inventory count audit program]].' },
+      { h2: 'The monthly shrink report for management' },
       { ul: [
         'Shrink rate by store and category, against the previous periods and similar stores.',
         'Top items by shrink value and by frequency of adjustments.',
@@ -104,8 +104,8 @@ module.exports = {
         'Adjustments by user, with any user who both counts and adjusts flagged.',
         'Open items: transfers not received, receipts without bills, refunds without restocking.'
       ] },
-      { h2: 'Where does MFT fit?' },
-      { p: 'MFT designs inventory and point-of-sale controls in Odoo for retail chains, sets up cycle counting and reason codes, builds the shrink report and reconciles inventory to the ledger. Internal audit can attend counts, test receiving, adjustments and refunds, and report control weaknesses to management. The SEG platform reviews inventory and point-of-sale controls in Odoo read-only, such as sessions not closed the same day or inventory not valued automatically. MFT does not sign statutory audit opinions, and it does not conclude on fraud; findings are reported as red flags for management to investigate.' }
+      { h2: 'Where MFT helps retailers' },
+      { p: 'MFT designs inventory and point-of-sale controls in Odoo for retail chains. We set up cycle counting and reason codes, builds the shrink report and reconciles inventory to the ledger. Internal audit can attend counts, test receiving, adjustments and refunds, and report control weaknesses to management. The SEG platform reviews inventory and point-of-sale controls in Odoo read-only, such as sessions not closed the same day or inventory not valued automatically. MFT does not sign statutory audit opinions and does not conclude on fraud. Findings are reported as red flags for management to investigate.' }
     ],
     faq: [
       { q: 'What is a normal shrinkage rate in retail?', a: 'There is no single normal rate; it depends on the format, the categories and how shrink is measured. Track your own rate consistently by store and category, and compare with your own history and similar stores rather than unsourced averages.' },
@@ -131,7 +131,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'عجز المخزون في متاجر التجزئة: الأسباب وطريقة القياس والضوابط والمعالجة المحاسبية',
     metaTitle: 'عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة',
-    dek: 'عجز المخزون هو الفرق بين ما يقول النظام إنه لديك وما على الرف فعلًا. وفي التجزئة نادرًا ما يكون مشكلة واحدة: أخطاء استلام وتلف وانتهاء صلاحية وأخطاء إجرائية وسرقة مختلطة معًا. هنا كيف تقيسه، وتعرف مصدره، وتضبطه، وتعالجه محاسبيًا، مع {lat}Odoo{/lat}.',
+    dek: 'عجز المخزون هو الفرق بين ما يقول النظام إنه لديك وما على الرف فعلًا. وفي التجزئة نادرًا ما يكون مشكلة واحدة: أخطاء استلام وتلف وانتهاء صلاحية وأخطاء إجرائية وسرقة مختلطة معًا. وحين يُقاس بالتكلفة لكل فرع وفئة ينقسم إلى أسباب، لكل منها مسؤول وعلاج.',
     description: 'عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات {lat}Odoo{/lat}.',
     keywords: [
       'عجز المخزون في التجزئة',
@@ -149,14 +149,14 @@ module.exports = {
       'قِس نسبة العجز بطريقة ثابتة: الرصيد الدفتري ناقص الفعلي بالتكلفة، مقسومًا على مبيعات الفترة، لكل فرع وفئة.',
       'الجرد الدوري للأصناف عالية المخاطر والاستلام المضبوط ومراقبة التسويات أهم من جرد شامل مرة في السنة.',
       'يشترط {lat}IAS 2{/lat} الاعتراف بكل خسائر المخزون مصروفًا في الفترة التي تقع فيها، فالعجز المكتشف في الجرد يخص تلك الفترة.',
-      'نمط العجز غير المفسر مؤشر يحتاج إلى تفسير ومراجعة للضوابط، لا إلى حكم مسبق.'
+      'نمط العجز غير المفسر مؤشر يحتاج إلى تفسير ومراجعة للضوابط قبل أي حكم.'
     ],
     body: [
-      { p: 'كل متجر تجزئة لديه عجز في المخزون. السوبر ماركت والصيدليات ومتاجر الملابس والمطاعم كلها تفقد جزءًا من البضاعة بين رصيف الاستلام والكاشير، وقد يختفي هامش يبدو جيدًا في النظام عند جرد نهاية السنة. والصعوبة أن العجز رقم واحد يخفي مشكلات مختلفة، لكل منها مسؤول وعلاج مختلف. يشرح هذا الدليل كيف تقيس العجز، وتقسمه حسب أسبابه، وتصمم ضوابط تقلله، وتعالجه محاسبيًا بشكل صحيح، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'تفقد السوبر ماركت والصيدليات ومتاجر الملابس والمطاعم جزءًا من البضاعة بين رصيف الاستلام والكاشير، وقد يختفي هامش يبدو جيدًا في النظام عند جرد نهاية السنة. والصعوبة أن العجز رقم واحد يخفي مشكلات مختلفة، لكل منها مسؤول وعلاج مختلف.' },
       { h2: 'ما هو عجز المخزون في التجزئة؟' },
-      { p: 'عجز المخزون هو الفرق بين المخزون المسجل في الدفاتر والمخزون الموجود فعليًا حين تكون الكمية الفعلية أقل. ويُكتشف عادة في الجرد الفعلي أو الجرد الدوري، حين تُقارن الكميات المعدودة بكميات النظام وتُرحّل الفروق تسويات.' },
+      { p: 'يقصد به الفرق بين المخزون المسجل في الدفاتر والمخزون الموجود فعليًا حين تكون الكمية الفعلية أقل. ويُكتشف عادة في الجرد الفعلي أو الجرد الدوري، حين تُقارن الكميات المعدودة بكميات النظام وتُرحّل الفروق تسويات.' },
       { p: 'وليس كل فرق سالب خسارة حقيقية. فالاستلام المسجل مرتين، أو البيع الممسوح على صنف خاطئ، أو خطأ وحدة القياس، كلها تخلق عجزًا ظاهريًا في صنف وزيادة ظاهرية في آخر. ولهذا يُحلل العجز بالصافي وبالإجمالي: الصافي يُظهر الأثر المالي، والإجمالي (الزيادات والعجوزات كلٌّ على حدة) يُظهر دقة السجلات.' },
-      { h2: 'ما أسباب عجز المخزون؟' },
+      { h2: 'ستة أسباب، لكل منها مسؤول' },
       { table: {
         caption: 'الأسباب الرئيسية للعجز وأين تظهر ومن المسؤول عنها',
         head: ['السبب', 'الدليل المعتاد', 'المسؤول'],
@@ -183,7 +183,7 @@ module.exports = {
           ['نسبة العجز (صافي العجز ÷ صافي المبيعات)', '{lat}1.0%{/lat}']
         ]
       } },
-      { p: 'ونسبة الفرع نقطة بداية لا إجابة. قسّمها حسب الفئة والصنف، وقارنها بالفرع نفسه في الفترات السابقة وبالفروع المشابهة. فالفئة التي يقفز عجزها بعد تغيير مورد أو ترتيب أو موظفين تخبرك أين تبحث. ولا تقارن نسبتك بمتوسطات منشورة ما لم تعرف المصدر والطريقة والسنة، فالتعريفات تختلف كثيرًا.' },
+      { p: 'ونسبة الفرع هي نقطة البداية في التحليل. قسّمها حسب الفئة والصنف، وقارنها بالفرع نفسه في الفترات السابقة وبالفروع المشابهة. فالفئة التي يقفز عجزها بعد تغيير مورد أو ترتيب أو موظفين تخبرك أين تبحث. ولا تقارن نسبتك بمتوسطات منشورة ما لم تعرف المصدر والطريقة والسنة، فالتعريفات تختلف كثيرًا.' },
       { h2: 'كيف تحد متاجر التجزئة من الفاقد؟' },
       { p: 'الضوابط الفعالة هي التي تُظهر الخسارة بسرعة وتحدد مسؤولًا عنها. فالجرد الشامل مرة في السنة يُظهر إجمالي الخسارة بعد شهور من وقوعها، والجرد الدوري المتكرر للأصناف المناسبة يُظهرها خلال أيام.' },
       { ul: [
@@ -191,20 +191,20 @@ module.exports = {
         'الجرد الدوري: اجرد الأصناف عالية القيمة وعالية العجز وسريعة الحركة أسبوعيًا أو شهريًا، بأشخاص لم يستلموها ولم يبيعوها، وبالعد الأعمى قدر الإمكان.',
         'التلف وانتهاء الصلاحية: سجل كل شطب بسبب واعتماد، واحتفظ بسجل للهدر وراجعه مقابل المبيعات.',
         'التحويلات: اشترط تأكيد الفرع المستلم، وراجع التحويلات المرسلة غير المستلمة.',
-        'ضوابط الكاشير: راقب الإلغاءات والاستردادات والخصومات وفتح الدرج دون بيع لكل كاشير ووردية؛ والجانب النقدي في [[blog/retail-cash-controls-branches/|الرقابة على النقدية في فروع التجزئة]].',
+        'ضوابط الكاشير: راقب الإلغاءات والاستردادات والخصومات وفتح الدرج دون بيع لكل كاشير ووردية. والجانب النقدي في [[blog/retail-cash-controls-branches/|الرقابة على النقدية في فروع التجزئة]].',
         'التسويات: قيّد من يحق له ترحيل تسويات المخزون، واشترط رمز سبب، وراجع التسويات فوق حد معين.',
         'الأمن المادي: أمّن الأصناف عالية المخاطر، واضبط مداخل الموظفين والمخازن، ووجّه الكاميرات إلى الأصناف الأكثر فقدًا.'
       ] },
-      { h2: 'ما المعالجة المحاسبية لعجز المخزون؟' },
-      { p: 'يشترط معيار المحاسبة الدولي {lat}IAS 2{/lat} «المخزون» الاعتراف بمبلغ أي تخفيض للمخزون إلى صافي القيمة القابلة للتحقق وبكل خسائر المخزون مصروفًا في الفترة التي يقع فيها التخفيض أو الخسارة. فالعجز المكتشف في الجرد مصروف للفترة التي أُجري فيها الجرد، ما لم يمكن ربطه بفترة سابقة فقد يتأثر عندها حساب تلك الفترة. ومعيار المحاسبة المصري رقم {lat}2{/lat} مبني على {lat}IAS 2{/lat}.' },
+      { h2: 'خسائر المخزون في الدفاتر' },
+      { p: 'حتى {lat}9{/lat} ديسمبر {lat}2026{/lat} يشترط معيار المحاسبة الدولي {lat}IAS 2{/lat} «المخزون» الاعتراف بمبلغ أي تخفيض للمخزون إلى صافي القيمة القابلة للتحقق وبكل خسائر المخزون مصروفًا في الفترة التي يقع فيها التخفيض أو الخسارة. فالعجز المكتشف في الجرد مصروف للفترة التي أُجري فيها الجرد، ما لم يمكن ربطه بفترة سابقة فقد يتأثر عندها حساب تلك الفترة. ومعيار المحاسبة المصري رقم {lat}2{/lat} مبني على {lat}IAS 2{/lat}.' },
       { ul: [
         'العجز العادي المتكرر يُعرض عادة ضمن تكلفة المبيعات، ليعكس مجمل الربح التكلفة الحقيقية للبيع.',
-        'الخسائر غير العادية، كحريق أو غرق أو سرقة كبيرة، كثيرًا ما يُفصح عنها منفصلة؛ كما يستبعد المعيار المبالغ غير العادية من المواد المهدرة من تكلفة المخزون.',
+        'الخسائر غير العادية، كحريق أو غرق أو سرقة كبيرة، كثيرًا ما يُفصح عنها منفصلة. كما يستبعد المعيار المبالغ غير العادية من المواد المهدرة من تكلفة المخزون.',
         'بين عمليات الجرد، يكوّن بعض المتاجر مخصصًا تقديريًا للعجز على أساس النسب التاريخية، حتى لا تتضخم الهوامش الشهرية حتى الجرد، مع مراجعة التقدير مقابل نتائج الجرد الفعلية.',
         'تعويضات التأمين تُعترف منفصلة وفقط حين يصبح التعويض شبه مؤكد وفق المعيار المنطبق، ولا تخفض الخسارة المسجلة مسبقًا.'
       ] },
-      { p: 'والمتاجر التي تقيس التكلفة بطريقة سعر التجزئة، التي يسمح بها المعيار لأعداد كبيرة من الأصناف سريعة التغير ذات الهوامش المتقاربة حين يتعذر استخدام طرق أخرى، عليها مراجعة نسبة الهامش بانتظام، لأن النسبة القديمة تشوه قيمة المخزون ورقم العجز معًا.' },
-      { p: 'والمعالجة الضريبية تحتاج إلى أدلة. فقد تسأل مصلحة الضرائب المصرية وهيئة الزكاة والضريبة والجمارك عن طريقة تحديد خسائر المخزون واعتمادها وتوثيقها. احتفظ بأوراق الجرد واعتمادات الشطب ومذكرات البحث لكل تسوية مهمة؛ ويشرح دليلنا عن [[blog/egypt-tax-inspection-readiness/|الاستعداد للفحص الضريبي في مصر]] الملف الذي يتوقعه المأمور.' },
+      { p: 'ويسمح المعيار بطريقة سعر التجزئة لأعداد كبيرة من الأصناف سريعة التغير ذات الهوامش المتقاربة حين يتعذر استخدام طرق أخرى. والمتاجر التي تأخذ بها عليها مراجعة نسبة الهامش بانتظام، لأن النسبة القديمة تشوه قيمة المخزون ورقم العجز معًا.' },
+      { p: 'والمعالجة الضريبية تحتاج إلى أدلة. فقد تسأل مصلحة الضرائب المصرية وهيئة الزكاة والضريبة والجمارك عن طريقة تحديد خسائر المخزون واعتمادها وتوثيقها. احتفظ بأوراق الجرد واعتمادات الشطب ومذكرات البحث لكل تسوية مهمة. ويشرح دليلنا عن [[blog/egypt-tax-inspection-readiness/|الاستعداد للفحص الضريبي في مصر]] الملف الذي يتوقعه المأمور.' },
       { quote: 'نسبة العجز ليست تكلفة طبيعية للنشاط حتى تعرف ما بداخلها، وكثيرًا ما يكون جزء منها مشكلة سجلات لا مشكلة بضاعة.' },
       { h2: 'كيف تتابع عجز المخزون في {lat}Odoo{/lat}؟' },
       { p: 'في الإصدارات الحديثة من {lat}Odoo{/lat} يُسجل الجرد الفعلي والدوري في شاشة الجرد الفعلي في تطبيق المخزون: تُدخل الكميات المعدودة وتُراجع الفروق وتُطبق التسويات بمرجع. وتسجل أوامر الإتلاف البضاعة التالفة أو المنتهية منفصلة عن فروق الجرد. وترحّل جلسات نقاط البيع المبيعات إلى المخزون، فتنتقل أخطاء المسح والمرتجعات إلى الكميات. وتختلف أسماء الشاشات بين الإصدارات.' },
@@ -217,7 +217,7 @@ module.exports = {
         'راجع استردادات ومرتجعات نقاط البيع مقابل سجلات الإعادة للرف والإتلاف.'
       ] },
       { p: 'وتشرح الأكاديمية ما تكشفه بيانات نقاط البيع في [[blog/academy-pos-sales/|تقرير نقاط البيع]]، وخيارات التقييم في [[blog/odoo-inventory-valuation-fifo-avco/|تقييم المخزون في {lat}Odoo{/lat}: الوارد أولًا ومتوسط التكلفة]]، وجرد نهاية السنة في [[blog/inventory-count-audit-program/|برنامج مراجعة الجرد الفعلي للمخزون]].' },
-      { h2: 'ماذا ترى الإدارة كل شهر؟' },
+      { h2: 'تقرير العجز الشهري للإدارة' },
       { ul: [
         'نسبة العجز حسب الفرع والفئة، مقارنة بالفترات السابقة والفروع المشابهة.',
         'أعلى الأصناف عجزًا بالقيمة وبتكرار التسويات.',
@@ -225,8 +225,8 @@ module.exports = {
         'التسويات حسب المستخدم، مع إبراز أي مستخدم يجرد ويسوّي معًا.',
         'البنود المعلقة: تحويلات لم تُستلم، واستلامات دون فواتير، واستردادات دون إعادة للرف.'
       ] },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
-      { p: 'تصمم {lat}MFT{/lat} ضوابط المخزون ونقاط البيع في {lat}Odoo{/lat} لسلاسل التجزئة، وتُعد الجرد الدوري ورموز الأسباب، وتبني تقرير العجز، وتطابق المخزون مع الدفاتر. ويمكن للمراجعة الداخلية حضور الجرد واختبار الاستلام والتسويات والاستردادات ورفع نقاط ضعف الضوابط إلى الإدارة. وتراجع منصة {lat}SEG{/lat} ضوابط المخزون ونقاط البيع في {lat}Odoo{/lat} للقراءة فقط، مثل الجلسات غير المقفلة في اليوم نفسه أو المخزون غير المقيم آليًا. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية، ولا تصدر أحكامًا بالاحتيال؛ فالنتائج تُرفع مؤشرات تبحثها الإدارة.' }
+      { h2: 'كيف تساعد {lat}MFT{/lat} سلاسل التجزئة' },
+      { p: 'تصمم {lat}MFT{/lat} ضوابط المخزون ونقاط البيع في {lat}Odoo{/lat} لسلاسل التجزئة، وتُعد الجرد الدوري ورموز الأسباب، وتبني تقرير العجز، وتطابق المخزون مع الدفاتر. ويمكن للمراجعة الداخلية حضور الجرد واختبار الاستلام والتسويات والاستردادات ورفع نقاط ضعف الضوابط إلى الإدارة. وتراجع منصة {lat}SEG{/lat} ضوابط المخزون ونقاط البيع في {lat}Odoo{/lat} للقراءة فقط، مثل الجلسات غير المقفلة في اليوم نفسه أو المخزون غير المقيم آليًا. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية، ولا تصدر أحكامًا بالاحتيال، فالنتائج تُرفع مؤشرات تبحثها الإدارة.' }
     ],
     faq: [
       { q: 'ما نسبة العجز الطبيعية في التجزئة؟', a: 'لا توجد نسبة طبيعية واحدة، فهي تتوقف على نوع المتجر والفئات وطريقة القياس. تابع نسبتك بثبات حسب الفرع والفئة، وقارنها بتاريخك وبالفروع المشابهة لا بمتوسطات مجهولة المصدر.' },

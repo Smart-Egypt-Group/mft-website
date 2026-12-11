@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Withholding tax in Egypt: filing form 41 each quarter without a rejected close',
     metaTitle: 'Egypt Withholding Tax Form 41: Rates and Deadlines',
-    dek: 'Form 41 is small, quarterly and easy to get wrong. Here are the withholding rates by transaction type under the decree in force, the quarterly deadlines, the reconciliation failures that stop a quarter from closing cleanly, and how to set it up in Odoo.',
+    dek: 'Form 41 is small, quarterly and easy to get wrong. The rate follows the transaction type, the deadline is the end of the month after each quarter, and a quarter that will not close is usually a reconciliation gap in the ledger.',
     description: 'Egypt withholding tax (form 41): rates by transaction type, quarterly deadlines, why a quarter fails to close on the ETA portal, and Odoo setup.',
     keywords: [
       'Egypt withholding tax form 41',
@@ -30,8 +30,8 @@ module.exports = {
       'In Odoo, withholding is configured as a negative tax per transaction type, and the vendor master must hold a valid tax registration number for every supplier.'
     ],
     body: [
-      { p: 'Withholding under account of tax, known in Egypt as الخصم والتحصيل تحت حساب الضريبة, is one of the least glamorous filings a finance team makes, and one of the easiest to get wrong. The amounts are small, the form is quarterly, and the work is usually left to the last week. This guide sets out the rates by transaction type under the decree in force, the quarterly deadlines, the reconciliation failures that stop a quarter from closing cleanly, and how to set the process up in Odoo, as of 8 December 2026.' },
-      { p: 'Withholding tax in Egypt is an advance payment of the supplier’s income tax: the payer deducts a percentage from the amount it pays, remits it to the Egyptian Tax Authority (ETA) and reports it on form 41, and the supplier later credits it against its own annual tax. It is not an extra cost to the payer, but a payer that fails to withhold can be held liable for the amount.' },
+      { p: 'Withholding under account of tax, known in Egypt as الخصم والتحصيل تحت حساب الضريبة, is one of the least glamorous filings a finance team makes, and one of the easiest to get wrong. The amounts are small, the form is quarterly, and the work is usually left to the last week.' },
+      { p: 'Withholding tax in Egypt is an advance payment of the supplier’s income tax. The payer deducts a percentage from the amount it pays, remits it to the Egyptian Tax Authority (ETA) and reports it on form 41. The supplier later credits it against its own annual tax. It is not an extra cost to the payer, but a payer that fails to withhold can be held liable for the amount.' },
       { h2: 'What are the withholding tax rates in Egypt by transaction type?' },
       { p: 'The rates are set by the Minister of Finance under article 59 of the Income Tax Law No. 91 of 2005. The decree in force, as reported by Egyptian press when it was issued and still cited by PwC’s country summary, is Decree No. 405 of 2018. We could not retrieve the decree from the Official Gazette for this article, so confirm on the ETA portal that it has not been replaced before you rely on the table.' },
       { table: {
@@ -45,10 +45,10 @@ module.exports = {
           ['Payments of EGP 300 or less', 'No withholding', 'Article 59 applies to amounts above EGP 300']
         ]
       } },
-      { p: 'Article 59 also excludes some payments, including insurance premiums paid to insurers, and suppliers who are under the advance payments system are not subject to withholding. Practitioner guides compute the withholding on the net amount before VAT; confirm the base your adviser uses and apply it consistently, because a base difference shows up as a mismatch at the supplier’s end.' },
+      { p: 'Article 59 also excludes some payments, including insurance premiums paid to insurers, and suppliers who are under the advance payments system are not subject to withholding. Practitioner guides compute the withholding on the net amount before VAT. Confirm the base your adviser uses and apply it consistently, because a base difference shows up as a mismatch at the supplier’s end.' },
       { p: 'Professional fees paid to individuals, payments to non-residents and salaries follow different rules and different forms. Keep them out of the form 41 process, and keep payroll on its own quarterly return.' },
       { h2: 'When is form 41 due?' },
-      { p: 'Form 41 is a quarterly filing. The ETA announces it together with the quarterly payroll return, and its announcements state that the end of April is the deadline for the first quarter. The same rhythm gives the end of July, October and January for the second, third and fourth quarters. Practitioner guides tie this to the executive regulations of the Income Tax Law; treat the ETA’s announcement for each quarter as the final word, because deadlines can be extended or moved when the last day falls on a holiday.' },
+      { p: 'Form 41 is a quarterly filing. The ETA announces it together with the quarterly payroll return, and its announcements state that the end of April is the deadline for the first quarter. The same rhythm gives the end of July, October and January for the second, third and fourth quarters. Practitioner guides tie this to the executive regulations of the Income Tax Law. Treat the ETA’s announcement for each quarter as the final word, because deadlines can be extended or moved when the last day falls on a holiday.' },
       { table: {
         caption: 'Form 41 calendar for a calendar-year company (confirm each quarter’s ETA announcement)',
         head: ['Quarter', 'Period covered', 'File and pay by', 'Internal cut-off we recommend'],
@@ -59,9 +59,9 @@ module.exports = {
           ['Q4', 'October to December', 'End of January', 'Reconciliation signed off by 15 January, before year-end close work peaks']
         ]
       } },
-      { p: 'The internal cut-offs are our recommendation, not a legal requirement. They leave two weeks for the problems described below, which is usually enough.' },
-      { h2: 'Why does a quarter fail to close on the ETA portal?' },
-      { p: 'Finance teams often describe a rejected or blocked period close on the portal. The ETA does not publish a list of rejection reasons that we could verify, so the list below is not the ETA’s list: it is the checklist we use when a form 41 quarter will not close, ordered by how often each cause turns out to be the problem.' },
+      { p: 'The internal cut-offs are our own recommendation and carry no legal force. They leave two weeks for the problems described below, which is usually enough.' },
+      { h2: 'Eight reasons a quarter will not close on the portal' },
+      { p: 'Finance teams often describe a rejected or blocked period close on the portal. The ETA does not publish a list of rejection reasons that we could verify, so the list below is not the ETA’s list. It is the checklist we use when a form 41 quarter will not close, ordered by how often each cause turns out to be the problem.' },
       { ol: [
         'Supplier tax registration number missing or wrong: the line cannot be matched to a registered taxpayer. Fix the vendor master, not the form.',
         'Withheld amounts not paid, or paid without the right reference: the filing and the payment do not meet. Pay against the form and keep the payment evidence with it.',
@@ -72,11 +72,11 @@ module.exports = {
         'Credit notes and cancelled invoices: withholding was taken on an invoice that was later reduced, and nobody adjusted the next form.',
         'A previous quarter still open or amended, which affects the following one.'
       ] },
-      { p: 'Every cause on this list is a data or reconciliation problem, and every one can be found before filing with a single reconciliation: the withholding payable account in the general ledger, by supplier and by rate, against the draft form 41 lines and the payments made. If the three agree, the quarter usually closes.' },
-      { h2: 'What about withholding that customers deduct from you?' },
-      { p: 'Form 41 has a mirror image. When your customers pay you, they withhold from you and report it on their own form 41. Those amounts are a credit against your annual corporate tax, but only if the customers reported them correctly under your tax number. Reconcile the withholding receivable account against what customers filed every quarter, not once a year when the corporate return is due; a customer that withheld and did not file is a problem that is far easier to fix in the same quarter. The annual reconciliation is part of the book-to-tax work covered in our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]].' },
+      { p: 'Every cause on this list is a data or reconciliation problem. Each one can be found before filing with a single reconciliation: the withholding payable account in the general ledger, by supplier and by rate, against the draft form 41 lines and the payments made. If the three agree, the quarter usually closes.' },
+      { h2: 'Withholding your customers deduct from you' },
+      { p: 'Form 41 has a mirror image. When your customers pay you, they withhold from you and report it on their own form 41. Those amounts are a credit against your annual corporate tax, but only if the customers reported them correctly under your tax number. Reconcile the withholding receivable account against what customers filed every quarter, not once a year when the corporate return is due. A customer that withheld and did not file is a problem that is far easier to fix in the same quarter. The annual reconciliation is part of the book-to-tax work covered in our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]].' },
       { h2: 'How do you set up Egypt withholding tax in Odoo?' },
-      { p: 'Odoo’s documentation models withholding as a negative tax: a tax with a negative amount that reduces the payable to the supplier and credits a withholding payable account. The Egyptian fiscal localization provides the chart of accounts and VAT taxes; the withholding taxes are usually added or adjusted during implementation. A clean setup looks like this.' },
+      { p: 'Odoo’s documentation models withholding as a negative tax: a tax with a negative amount that reduces the payable to the supplier and credits a withholding payable account. The Egyptian fiscal localization provides the chart of accounts and VAT taxes. The withholding taxes are usually added or adjusted during implementation. A clean setup looks like this.' },
       { ol: [
         'Create one negative tax per rate and transaction type: supplies and contracting 1%, services 3%, commissions and brokerage 5%, and the 2% category if it applies to you. Name them so the transaction type is obvious on the bill.',
         'Point each tax to a withholding payable account, separated by rate if your chart of accounts allows, so the ledger reconciles to the form line by line.',
@@ -86,9 +86,9 @@ module.exports = {
         'Build a quarterly report from the withholding accounts grouped by supplier tax number and rate, and use it as the source for the form 41 upload.',
         'Lock the period in Odoo once the form is filed, so a late edit does not silently change what was reported.'
       ] },
-      { p: 'The same discipline applies to the monthly VAT return, which shares the vendor master and the purchase coding; see [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]] and the related [[blog/egypt-eta-einvoicing-odoo-mistakes/|ETA e-invoicing mistakes in Odoo]], because a supplier whose e-invoice data is wrong is usually wrong on form 41 too.' },
+      { p: 'The same discipline applies to the monthly VAT return, which shares the vendor master and the purchase coding. A supplier whose e-invoice data is wrong is usually wrong on form 41 too. See [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]] and the related [[blog/egypt-eta-einvoicing-odoo-mistakes/|ETA e-invoicing mistakes in Odoo]].' },
       { quote: 'Form 41 rarely fails because of the rate. It fails because the supplier, the payment and the ledger do not describe the same transaction.' },
-      { h2: 'What is a form 41 quarterly checklist?' },
+      { h2: 'A quarterly checklist for form 41' },
       { ul: [
         'Vendor master reviewed: tax number present and valid for every supplier paid in the quarter.',
         'Purchases above EGP 300 reviewed for missing withholding.',
@@ -99,8 +99,8 @@ module.exports = {
         'Withholding receivable from customers reconciled to what customers filed.',
         'Period locked after filing, and the filed form archived with its reconciliation.'
       ] },
-      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] sets up the Odoo configuration and runs the quarterly reconciliation with your finance team; the filing itself remains the company’s obligation. Wider changes to the Egyptian system are summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt]].' },
-      { p: 'This article is general information as of 8 December 2026, not tax advice for a specific case. Rates and deadlines are set by law and ministerial decree and can change; confirm them on the ETA portal or with your adviser.' }
+      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] sets up the Odoo configuration and runs the quarterly reconciliation with your finance team. The filing itself remains the company’s obligation. Wider changes to the Egyptian system are summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt]].' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Rates and deadlines are set by law and ministerial decree and can change. Confirm them on the ETA portal or with your adviser.' }
     ],
     faq: [
       { q: 'Is form 41 monthly or quarterly?', a: 'Quarterly. The ETA announces form 41 together with the quarterly payroll return, with deadlines at the end of April, July, October and January. Some guides describe monthly remittance; follow the ETA’s announcement for each quarter.' },
@@ -128,7 +128,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'الخصم والتحصيل تحت حساب الضريبة في مصر: نموذج {lat}41{/lat} كل ربع سنة دون رفض غلق الفترة',
     metaTitle: 'نموذج {lat}41{/lat} خصم وتحصيل: النسب والمواعيد',
-    dek: 'نموذج {lat}41{/lat} صغير وربع سنوي، والخطأ فيه سهل. نعرض هنا نسب الخصم حسب نوع التعامل وفق القرار الساري، والمواعيد الربع سنوية، وأخطاء المطابقة التي تمنع إغلاق الفترة، وطريقة الإعداد على {lat}Odoo{/lat}.',
+    dek: 'نموذج {lat}41{/lat} صغير وربع سنوي، والخطأ فيه سهل. فالنسبة تتبع نوع التعامل، والموعد نهاية الشهر التالي لكل ربع، والربع الذي يتعثر غلقه يعود في الغالب إلى فجوة في مطابقة الدفاتر.',
     description: 'الخصم والتحصيل تحت حساب الضريبة في مصر: نسب نموذج {lat}41{/lat} حسب نوع التعامل، والمواعيد الربع سنوية، وأسباب تعثر غلق الفترة على بوابة المصلحة، والإعداد على {lat}Odoo{/lat}.',
     keywords: [
       'نموذج 41 خصم وتحصيل',
@@ -148,8 +148,8 @@ module.exports = {
       'يُعَدّ الخصم على {lat}Odoo{/lat} ضريبةً سالبة لكل نوع تعامل، ويجب أن يحمل ملف كل مورد رقم تسجيل ضريبي صحيحًا.'
     ],
     body: [
-      { p: 'الخصم والتحصيل تحت حساب الضريبة من أقل الالتزامات جاذبية في عمل الإدارة المالية، ومن أسهلها خطأً. فالمبالغ صغيرة، والنموذج ربع سنوي، والعمل يُترك عادةً للأسبوع الأخير. يعرض هذا الدليل نسب الخصم حسب نوع التعامل وفق القرار الساري، والمواعيد الربع سنوية، وأخطاء المطابقة التي تمنع إغلاق الفترة بسلاسة، وطريقة إعداد العملية على {lat}Odoo{/lat}، وذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
-      { p: 'الخصم تحت حساب الضريبة دفعة مقدمة من ضريبة دخل المورد: تخصم الجهة الدافعة نسبة من المبلغ الذي تسدده، وتوردها إلى مصلحة الضرائب المصرية وتبلغ عنها على نموذج {lat}41{/lat}، ثم يخصمها المورد لاحقًا من ضريبته السنوية. فهي ليست تكلفة إضافية على الدافع، لكن الجهة التي لا تخصم قد تُسأل عن المبلغ.' },
+      { p: 'الخصم والتحصيل تحت حساب الضريبة من أقل الالتزامات جاذبية في عمل الإدارة المالية، ومن أسهلها خطأً. فالمبالغ صغيرة، والنموذج ربع سنوي، والعمل يُترك عادةً للأسبوع الأخير.' },
+      { p: 'الخصم تحت حساب الضريبة دفعة مقدمة من ضريبة دخل المورد. تقتطع الجهة الدافعة نسبة من المبلغ الذي تسدده، وتوردها إلى مصلحة الضرائب المصرية وتبلغ عنها على نموذج {lat}41{/lat}. ثم يخصمها المورد لاحقًا من ضريبته السنوية. فهي ليست تكلفة إضافية على الدافع، لكن الجهة التي لا تخصم قد تُسأل عن المبلغ.' },
       { h2: 'ما نسب الخصم تحت حساب الضريبة في مصر حسب نوع التعامل؟' },
       { p: 'يحدد وزير المالية النسب استنادًا إلى المادة {lat}59{/lat} من قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}. والقرار الساري، كما نشرته الصحافة المصرية عند صدوره وكما يذكره ملخص {lat}PwC{/lat} للدولة حتى الآن، هو القرار رقم {lat}405{/lat} لسنة {lat}2018{/lat}. ولم نتمكن من الاطلاع على نص القرار في الجريدة الرسمية عند إعداد هذا المقال، فتأكد من بوابة المصلحة أنه لم يُستبدل قبل الاعتماد على الجدول.' },
       { table: {
@@ -163,10 +163,10 @@ module.exports = {
           ['المدفوعات التي لا تزيد على {lat}300{/lat} جنيه', 'لا خصم', 'تسري المادة {lat}59{/lat} على ما يزيد على {lat}300{/lat} جنيه']
         ]
       } },
-      { p: 'وتستثني المادة {lat}59{/lat} بعض المدفوعات، منها أقساط التأمين المدفوعة لشركات التأمين، كما لا يخضع للخصم الموردون الداخلون في نظام الدفعات المقدمة. وتحسب أدلة الممارسين الخصم على صافي المبلغ قبل ضريبة القيمة المضافة؛ فتأكد من الوعاء الذي يعتمده مستشارك وطبّقه بثبات، لأن اختلاف الوعاء يظهر فرقًا عند المورد.' },
+      { p: 'وتستثني المادة {lat}59{/lat} بعض المدفوعات، منها أقساط التأمين المدفوعة لشركات التأمين، كما لا يخضع للخصم الموردون الداخلون في نظام الدفعات المقدمة. وتحسب أدلة الممارسين الخصم على صافي المبلغ قبل ضريبة القيمة المضافة. فتأكد من الوعاء الذي يعتمده مستشارك وطبّقه بثبات، لأن اختلاف الوعاء يظهر فرقًا عند المورد.' },
       { p: 'أما أتعاب المهن الحرة المدفوعة للأفراد، والمدفوعات لغير المقيمين، والمرتبات، فلها قواعد ونماذج مختلفة. أبقها خارج عملية نموذج {lat}41{/lat}، وأبقِ المرتبات على إقرارها الربع سنوي المستقل.' },
       { h2: 'متى يُقدَّم نموذج {lat}41{/lat}؟' },
-      { p: 'نموذج {lat}41{/lat} التزام ربع سنوي. تعلن عنه المصلحة مع إقرار المرتبات الربع سنوي، وتنص إعلاناتها على أن نهاية أبريل هي الأجل المحدد للربع الأول. وبالإيقاع نفسه تكون نهاية يوليو وأكتوبر ويناير للأرباع الثاني والثالث والرابع. وتربط أدلة الممارسين ذلك باللائحة التنفيذية لقانون الضريبة على الدخل؛ واعتبر إعلان المصلحة عن كل ربع هو الفيصل، لأن المواعيد قد تُمد أو تتغير إذا وافق آخر يوم عطلة رسمية.' },
+      { p: 'نموذج {lat}41{/lat} التزام ربع سنوي. تعلن عنه المصلحة مع إقرار المرتبات الربع سنوي، وتنص إعلاناتها على أن نهاية أبريل هي الأجل المحدد للربع الأول. وبالإيقاع نفسه تكون نهاية يوليو وأكتوبر ويناير للأرباع الثاني والثالث والرابع. وتربط أدلة الممارسين ذلك باللائحة التنفيذية لقانون الضريبة على الدخل. واعتبر إعلان المصلحة عن كل ربع هو الفيصل، لأن المواعيد قد تُمد أو تتغير إذا وافق آخر يوم عطلة رسمية.' },
       { table: {
         caption: 'تقويم نموذج {lat}41{/lat} لشركة سنتها المالية تقويمية (تأكد من إعلان المصلحة عن كل ربع)',
         head: ['الربع', 'الفترة', 'التقديم والسداد بحد أقصى', 'الموعد الداخلي الذي نوصي به'],
@@ -177,9 +177,9 @@ module.exports = {
           ['الرابع', 'أكتوبر إلى ديسمبر', 'نهاية يناير', 'اعتماد المطابقة بحلول {lat}15{/lat} يناير، قبل ذروة أعمال الإقفال السنوي']
         ]
       } },
-      { p: 'المواعيد الداخلية توصية منا لا التزام قانوني، وهي تترك أسبوعين لمعالجة المشكلات الموضحة أدناه، وهذا يكفي غالبًا.' },
-      { h2: 'لماذا يتعثر غلق الفترة على بوابة المصلحة؟' },
-      { p: 'كثيرًا ما تشكو الإدارات المالية من رفض غلق الفترة أو تعثره على البوابة. ولا تنشر المصلحة قائمة بأسباب الرفض أمكننا التحقق منها، لذلك فالقائمة التالية ليست قائمة المصلحة، بل هي قائمة الفحص التي نستخدمها عندما يتعثر ربع نموذج {lat}41{/lat}، مرتبة حسب تكرار كل سبب في التجربة العملية.' },
+      { p: 'المواعيد الداخلية توصية من عندنا وليس لها سند قانوني. وهي تترك أسبوعين لمعالجة المشكلات الموضحة أدناه، وهذا يكفي غالبًا.' },
+      { h2: 'ثمانية أسباب لتعثر غلق الربع على البوابة' },
+      { p: 'كثيرًا ما تشكو الإدارات المالية من رفض غلق الفترة أو تعثره على البوابة. ولا تنشر المصلحة قائمة بأسباب الرفض أمكننا التحقق منها، لذلك فالقائمة التالية ليست قائمة المصلحة. إنها قائمة الفحص التي نستخدمها عندما يتعثر ربع نموذج {lat}41{/lat}، مرتبة حسب تكرار كل سبب في التجربة العملية.' },
       { ol: [
         'رقم التسجيل الضريبي للمورد ناقص أو خاطئ: فلا يمكن ربط السطر بممول مسجل. أصلح ملف المورد، لا النموذج.',
         'مبالغ الخصم لم تُسدَّد، أو سُددت دون المرجع الصحيح: فلا يلتقي الإقرار بالسداد. سدد على النموذج واحفظ إثبات السداد معه.',
@@ -190,23 +190,23 @@ module.exports = {
         'إشعارات دائنة وفواتير ملغاة: خُصم على فاتورة خُفضت لاحقًا، ولم يعدّل أحد النموذج التالي.',
         'ربع سابق ما زال مفتوحًا أو معدّلًا، فيؤثر في الربع الذي يليه.'
       ] },
-      { p: 'كل سبب في هذه القائمة مشكلة بيانات أو مطابقة، ويمكن اكتشافها جميعًا قبل التقديم بمطابقة واحدة: حساب الخصم المستحق في الدفتر العام، حسب المورد والنسبة، مقابل سطور مسودة نموذج {lat}41{/lat} والمبالغ المسددة. فإذا اتفقت الثلاثة، أُغلق الربع عادةً.' },
-      { h2: 'وماذا عن الخصم الذي يخصمه العملاء منك؟' },
-      { p: 'لنموذج {lat}41{/lat} صورة مقابلة. فعندما يسدد لك عملاؤك، يخصمون منك ويبلغون عن ذلك على نموذج {lat}41{/lat} الخاص بهم. وهذه المبالغ رصيد دائن يُخصم من ضريبة أرباحك السنوية، بشرط أن يكون العملاء قد أبلغوا عنها صحيحًا على رقمك الضريبي. طابق حساب الخصم المدين مع ما قدمه العملاء كل ربع، لا مرة واحدة عند حلول الإقرار السنوي؛ فالعميل الذي خصم ولم يقدم النموذج مشكلة يسهل حلها في الربع نفسه أكثر بكثير. والمطابقة السنوية جزء من التسويات الضريبية التي يتناولها [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]].' },
+      { p: 'كل سبب في هذه القائمة مشكلة بيانات أو مطابقة. ويمكن اكتشافها جميعًا قبل التقديم بمطابقة واحدة: حساب الخصم المستحق في الدفتر العام، حسب المورد والنسبة، مقابل سطور مسودة نموذج {lat}41{/lat} والمبالغ المسددة. فإذا اتفقت الثلاثة، أُغلق الربع عادةً.' },
+      { h2: 'الخصم الذي يقتطعه عملاؤك منك' },
+      { p: 'لنموذج {lat}41{/lat} صورة مقابلة. فعندما يسدد لك عملاؤك، يخصمون منك ويبلغون عن ذلك على نموذج {lat}41{/lat} الخاص بهم. وهذه المبالغ رصيد دائن يُخصم من ضريبة أرباحك السنوية، بشرط أن يكون العملاء قد أبلغوا عنها صحيحًا على رقمك الضريبي. طابق حساب الخصم المدين مع ما قدمه العملاء كل ربع، لا مرة واحدة عند حلول الإقرار السنوي. فالعميل الذي خصم ولم يقدم النموذج مشكلة يسهل حلها في الربع نفسه أكثر بكثير. والمطابقة السنوية جزء من التسويات الضريبية التي يتناولها [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]].' },
       { h2: 'كيف تُعِدّ الخصم والتحصيل على {lat}Odoo{/lat}؟' },
       { p: 'تصف وثائق {lat}Odoo{/lat} الخصم بأنه ضريبة سالبة: ضريبة بمبلغ سالب تخفض المستحق للمورد وتجعل الدائن حساب خصم مستحق. وتوفر حزمة التوطين المصرية دليل الحسابات وضرائب القيمة المضافة، أما ضرائب الخصم فتُضاف أو تُضبط عادةً أثناء التنفيذ. والإعداد السليم يكون كالتالي.' },
       { ol: [
         'أنشئ ضريبة سالبة لكل نسبة ونوع تعامل: التوريدات والمقاولات {lat}1%{/lat}، والخدمات {lat}3%{/lat}، والعمولة والسمسرة {lat}5%{/lat}، وفئة {lat}2%{/lat} إن انطبقت عليك، وسمّها بحيث يظهر نوع التعامل على فاتورة المورد بوضوح.',
         'اربط كل ضريبة بحساب خصم مستحق، مفصول حسب النسبة إن سمح دليل الحسابات، لتتطابق الدفاتر مع النموذج سطرًا بسطر.',
-        'حدد ضرائب الشراء الافتراضية على المنتجات وفئات المصروفات، لتتبع النسبة طبيعة الشراء لا اختيار الموظف.',
+        'حدد ضرائب الشراء الافتراضية على المنتجات وفئات المصروفات، لتتبع النسبة طبيعة الشراء بدل أن يحددها اختيار الموظف.',
         'احفظ رقم تسجيل ضريبي صحيحًا لكل مورد، وميّز الموردين الداخلين في نظام الدفعات المقدمة حتى لا يُطبق عليهم خصم.',
         'قرر هل يُثبت الخصم عند تسجيل الفاتورة أم عند السداد، وطبّق ذلك بالطريقة نفسها دائمًا؛ فالخلط بين الطريقتين هو المصدر الرئيسي لاختلاف الفترات.',
         'أنشئ تقريرًا ربع سنوي من حسابات الخصم مجمعًا حسب الرقم الضريبي للمورد والنسبة، واجعله مصدر رفع نموذج {lat}41{/lat}.',
         'أغلق الفترة على {lat}Odoo{/lat} بعد تقديم النموذج، حتى لا يغيّر تعديل متأخر ما أُبلغ عنه دون أن يلاحظ أحد.'
       ] },
-      { p: 'والانضباط نفسه ينطبق على إقرار القيمة المضافة الشهري، الذي يشترك في ملف الموردين وترميز المشتريات؛ راجع [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]] ومقال [[blog/egypt-eta-einvoicing-odoo-mistakes/|أخطاء الفاتورة الإلكترونية على {lat}Odoo{/lat}]]، لأن المورد الذي تكون بيانات فاتورته الإلكترونية خاطئة يكون خاطئًا في نموذج {lat}41{/lat} أيضًا في الغالب.' },
+      { p: 'والانضباط نفسه ينطبق على إقرار القيمة المضافة الشهري، الذي يشترك في ملف الموردين وترميز المشتريات. والمورد الذي تكون بيانات فاتورته الإلكترونية خاطئة يكون خاطئًا في نموذج {lat}41{/lat} أيضًا في الغالب. راجع [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]] ومقال [[blog/egypt-eta-einvoicing-odoo-mistakes/|أخطاء الفاتورة الإلكترونية على {lat}Odoo{/lat}]].' },
       { quote: 'نادرًا ما يتعثر نموذج {lat}41{/lat} بسبب النسبة، بل لأن المورد والسداد والدفتر لا تصف المعاملة نفسها.' },
-      { h2: 'ما قائمة الفحص الربع سنوية لنموذج {lat}41{/lat}؟' },
+      { h2: 'قائمة فحص ربع سنوية لنموذج {lat}41{/lat}' },
       { ul: [
         'مراجعة ملف الموردين: رقم ضريبي موجود وصحيح لكل مورد سُدد له خلال الربع.',
         'مراجعة المشتريات التي تزيد على {lat}300{/lat} جنيه بحثًا عن خصم لم يُطبق.',
@@ -218,7 +218,7 @@ module.exports = {
         'إغلاق الفترة بعد التقديم، وأرشفة النموذج المقدم مع مطابقته.'
       ] },
       { p: 'يتولى [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] إعداد {lat}Odoo{/lat} وتشغيل المطابقة الربع سنوية مع إدارتك المالية، ويبقى تقديم النموذج التزامًا على الشركة. وتجد ملخص التغييرات الأوسع في النظام المصري في مقال [[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة في مصر]].' },
-      { p: 'هذا المقال معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة ضريبية لحالة بعينها. النسب والمواعيد يحددها القانون والقرارات الوزارية وقد تتغير؛ فتأكد منها على بوابة المصلحة أو مع مستشارك.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. النسب والمواعيد يحددها القانون والقرارات الوزارية وقد تتغير، فتأكد منها على بوابة المصلحة أو مع مستشارك.' }
     ],
     faq: [
       { q: 'هل نموذج {lat}41{/lat} شهري أم ربع سنوي؟', a: 'ربع سنوي. تعلن عنه المصلحة مع إقرار المرتبات الربع سنوي، ومواعيده نهاية أبريل ويوليو وأكتوبر ويناير. وبعض الأدلة تتحدث عن توريد شهري؛ فاتبع إعلان المصلحة عن كل ربع.' },
