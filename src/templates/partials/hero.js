@@ -93,18 +93,21 @@ function heroC(ctx) {
   return `<section class="hero hero-c" aria-labelledby="hero-title">
   <div class="container hero-c-inner">
     <div class="hero-copy">
-      ${h.live ? `<p class="hero-live rise" style="--i:0"><span class="live-dot" aria-hidden="true"></span>${t(h.live)}</p>` : `<p class="eyebrow rise" style="--i:0">${t(h.eyebrow)}</p>`}
+      ${h.live ? `<p class="hero-live rise" style="--i:0"><span class="live-dot" aria-hidden="true"></span>${t(h.live)}</p>` : `<p class="eyebrow hero-eyebrow rise" style="--i:0">${t(h.eyebrow)}</p>`}
       <h1 id="hero-title" class="display rise" style="--i:1">${t(h.headline)}</h1>
       <p class="subhead rise" style="--i:2">${t(h.subhead)}</p>
       <div class="cta-row rise" style="--i:3">${btn(ctx, h.cta, 'btn btn-primary btn-lg')}${btn(ctx, h.secondary, 'btn btn-ghost btn-lg')}</div>
       ${h.assurance ? `<ul class="hero-assurance rise" style="--i:4">${h.assurance.map((a) => `<li>${t(a)}</li>`).join('')}</ul>` : ''}
     </div>
+    <div class="hero-c-side">
+    ${h.liveStrip ? `<p class="hero-live rise" style="--i:1"><span class="live-dot" aria-hidden="true"></span>${t(h.liveStrip)}</p>` : ''}
     <div class="risk-panel rise" style="--i:2" role="img" aria-label="${esc(panelLabel)}">
       <div class="risk-head"><p class="risk-title">${t(r.title)}</p><span class="risk-badge">${t(r.badge)}</span></div>
       ${r.scanning ? `<div class="scan-status" aria-hidden="true"><span class="scan-label scan-running">${t(r.scanning)}</span><span class="scan-label scan-done">${t(r.done)}</span><span class="scan-track"><span class="scan-fill"></span></span></div>` : ''}
       <ul class="risk-row" aria-hidden="true">${counters}</ul>
       ${findings}
       <p class="risk-caption" aria-hidden="true">${t(r.caption)}</p>
+    </div>
     </div>
   </div>
 </section>`;

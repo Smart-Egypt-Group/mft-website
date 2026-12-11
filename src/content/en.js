@@ -166,11 +166,12 @@ module.exports = {
     // unknown risk sitting in the books.
     heroRisk: {
       // The hero hooks on the first line: a live "scanning" strip, then a question about real money, not audit jargon.
-      eyebrow: 'Financial Clarity, Delivered',
-      live: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
-      headline: 'SEG:\n{accent}the platform that audits itself{/accent}',
-      subhead: 'How many duplicate payments left your company this year without anyone noticing? SEG reads your books straight from your ERP, read-only, and shows you every finding ranked by severity, with its evidence.',
-      assurance: ['Read-only', 'We change nothing in your system', 'No number without evidence'],
+      // Company hero (Dec 2026): the home page opens on MFT itself, the platform panel stays beside it as proof.
+      eyebrow: 'Modern Financial Technology',
+      liveStrip: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
+      headline: 'MFT:\n{accent}accountants who built their own audit platform{/accent}',
+      subhead: 'One team led by a registered chartered accountant: we implement Odoo ERP, run internal audit and act as your Virtual CFO. And we built SEG, the platform that reads your books read-only and shows every finding with its evidence.',
+      assurance: ['Led by a registered chartered accountant (reg. 57986)', 'Egypt and Saudi Arabia', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
       risk: {
