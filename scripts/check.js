@@ -195,6 +195,43 @@ if (fm && fm.enabled) {
   for (const l of siteCfg.languages) if (!fs.existsSync(path.join(DIST, 'assets/img/launch', `founding-og-${l}.jpg`))) fail(`founding og:image missing for ${l} (run scripts/launch-images.js)`);
 }
 
+/* ---------- 3b. Page weight and copy habits (warnings, never a failure) ---------- */
+console.log('\nBudgets and copy habits:');
+{
+  const zlib = require('zlib');
+  const gz = (rel) => zlib.gzipSync(fs.readFileSync(path.join(DIST, rel))).length;
+  // Gzip budget per asset (bytes). Raising one is a decision, not a fix.
+  const BUDGET = { 'assets/css/main.css': 16000, 'assets/js/main.js': 9000, 'assets/js/blog.js': 3000, 'assets/js/tools.js': 5000, 'assets/js/motion.js': 3000 };
+  const over = Object.entries(BUDGET).filter(([f, max]) => fs.existsSync(path.join(DIST, f)) && gz(f) > max).map(([f, max]) => `${f} ${gz(f)} > ${max}`);
+  if (over.length) fail(`over the gzip budget: ${over.join('; ')}`); else ok('CSS/JS within gzip budgets');
+  // Search-snippet lengths: metaTitle 60, description 160 (Arabic counted without {lat} tokens).
+  const long = [];
+  const plainLen = (x) => String(x || '').replace(/\{\/?lat\}/g, '').length;
+  for (const lang of ['en', 'ar']) {
+    for (const f of ['articles', 'ai-articles', 'academy-articles']) {
+      const dir = path.join(ROOT, 'src/content', f);
+      if (!fs.existsSync(dir)) continue;
+      for (const file of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
+        const m = require(path.join(dir, file))[lang];
+        if (!m) continue;
+        if (plainLen(m.metaTitle) > 60) long.push(`${lang}/${m.slug} metaTitle ${plainLen(m.metaTitle)}`);
+        if (plainLen(m.description) > 160) long.push(`${lang}/${m.slug} description ${plainLen(m.description)}`);
+      }
+    }
+  }
+  console.log(long.length ? `  ! ${long.length} title/description over length: ${long.slice(0, 8).join(', ')}${long.length > 8 ? ' …' : ''}` : '  ✓ article titles and descriptions within length');
+  // Template tics: the roadmap opener and the ", not X." closer, counted across article bodies.
+  let roadmap = 0, contrast = 0;
+  for (const file of fs.readdirSync(path.join(ROOT, 'src/content/articles')).filter((x) => x.endsWith('.js'))) {
+    const m = require(path.join(ROOT, 'src/content/articles', file)).en;
+    if (!m) continue;
+    const text = m.body.filter((b) => b.p).map((b) => b.p);
+    if (text.slice(0, 3).some((p) => /\bThis (guide|article) (sets out|shows|explains|walks|covers|gives)/.test(p))) roadmap++;
+    contrast += text.join(' ').split(/, not [^.,;]{1,40}\./).length - 1;
+  }
+  console.log(`  i guides opening on a "This guide sets out…" line: ${roadmap}; ", not X." closers: ${contrast}`);
+}
+
 /* ---------- 4. CSS sanity ---------- */
 console.log('\nCSS:');
 if (/\[dir="rtl"\][^{]*\{[^}]*letter-spacing:\s*0/.test(CSS)) ok('RTL resets letter-spacing');

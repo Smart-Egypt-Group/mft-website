@@ -709,7 +709,7 @@ module.exports = {
       paras: [
         'MFT began as a financial audit and review practice, focused on analysing financial data, evaluating internal control systems and identifying operational and compliance risk for companies in Egypt and Saudi Arabia.',
         'Working inside those companies exposed a clear gap between what the audit found and what traditional systems could prevent. Out of that gap came smart audit: moving from reviewing what already happened to building a system that prevents errors and detects them in real time, through strong documentation cycles, defined permissions and segregation of duties, and audit requirements translated into operating rules inside the system.',
-        'That approach led MFT into ERP implementation, above all Odoo, as the platform that turns audit and control concepts into daily practice. Today the firm is led by its CEO and combines licensed accountants and auditors with certified Odoo implementers, serving Egypt and Saudi Arabia and expanding to the United States. We do not separate audit, system and decision. We treat them as one ecosystem.'
+        'That approach led MFT into ERP implementation, above all Odoo, as the platform that turns audit and control concepts into daily practice. Today the firm is led by its CEO and combines licensed accountants and auditors with Odoo implementation specialists, serving Egypt and Saudi Arabia and expanding to the United States. We do not separate audit, system and decision. We treat them as one ecosystem.'
       ]
     },
     values: {
@@ -735,7 +735,7 @@ module.exports = {
     team: {
       title: 'The team',
       intro:
-        'Behind the platform is a team that has sat inside real audit committees: chartered accountants and auditors with more than forty years of combined experience in manufacturing, trading and financial services in Egypt and Saudi Arabia, working alongside certified Odoo implementers.',
+        'Behind the platform is a team that has sat inside real audit committees: chartered accountants and auditors with more than forty years of combined experience in manufacturing, trading and financial services in Egypt and Saudi Arabia, working alongside Odoo implementation specialists.',
       points: [
         { title: 'CEO-led', body: 'The firm is run by its founding auditor, who still leads client engagements.' },
         { title: 'Two disciplines, one desk', body: 'The people who configure the ERP are the people who audit it and read its output.' },
@@ -1544,7 +1544,7 @@ module.exports = {
   ],
   aboutFaq: [
     { q: 'Where is MFT based?', a: 'The head office is on Dr. Sayed Abdel Wahed Street in Korba, Heliopolis, Cairo. Saudi engagements are delivered on site and remotely, and US clients are served remotely.' },
-    { q: 'Who is on the team?', a: 'Licensed accountants and auditors with more than forty years of combined experience in manufacturing, trading and financial services, working alongside certified Odoo implementers, led by the founding auditor.' },
+    { q: 'Who is on the team?', a: 'Licensed accountants and auditors with more than forty years of combined experience in manufacturing, trading and financial services, working alongside Odoo implementation specialists, led by the founding auditor.' },
     { q: 'What is smart audit?', a: 'MFT’s approach of building controls into the system so errors are prevented and caught as they happen: documentation cycles, permissions and segregation of duties, and audit requirements turned into operating rules inside Odoo.' }
   ],
   contactFaq: [

@@ -1,0 +1,31 @@
+# فحص كل Pull Request قبل الدمج: بناء الموقع، الفحوص الموجودة، واختبار متصفح سريع
+# للصفحات الأساسية بالعربي والإنجليزي (أخطاء JavaScript، تمرير أفقي على الموبايل،
+# البحث في المقالات، وجدول المحتويات). لا ينشر شيئًا.
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - name: Build
+        run: SITE_URL=https://www.seg-audit.com npm run build
+      - name: Check
+        run: npm run check
+      - name: Browser smoke test
+        run: |
+          npm install --no-save playwright@1.48.2
+          npx playwright install --with-deps chromium
+          node scripts/smoke.js
