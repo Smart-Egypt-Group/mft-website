@@ -56,8 +56,6 @@ module.exports = {
       { label: 'عن الشركة', href: 'about/' },
       { label: 'المقالات', href: 'blog/' },
       { label: 'الأدوات', href: 'tools/' },
-      { label: 'الوظائف', href: 'careers/' },
-      { label: 'التدريب', href: 'training/' },
       { label: 'تواصل معنا', href: 'contact/' }
     ],
     cta: { label: 'تحدث معنا', href: 'contact/' }
@@ -168,12 +166,12 @@ module.exports = {
     // الهيرو الحالي (C): سطح كحلي واحد وعداد مخاطر. الأرقام 3/7/12 توضيحية إلى أن يزوّدنا أحمد
     // بمجاميع حقيقية من تقارير فعلية (من غير اسم عميل). العنوان يحمل الخوف الحقيقي: مخاطر مجهولة في الدفاتر.
     heroRisk: {
-      // الهيرو يخطف من أول سطر: شريط «فحص مباشر» ثم سؤال عن مال حقيقي، لا مصطلح مراجعة.
-      eyebrow: 'وضوح مالي، يُسلَّم في موعده',
-      live: `فحص مباشر لدفاترك: {lat}${N(F.checks)}{/lat} فحصًا في {lat}${F.reports}{/lat} تقريرًا`,
-      headline: '{lat}Standard Enterprise Governance (SEG){/lat}: {accent}المنصة التي تراجع نفسها{/accent}',
-      subhead: 'كم دفعة مكررة خرجت من شركتك هذا العام ولم يلاحظها أحد؟ {lat}SEG{/lat} يقرأ دفاترك من نظامك بصلاحية قراءة فقط، ويُريك كل ملاحظة مرتبة حسب خطورتها، ومعها دليلها.',
-      assurance: ['قراءة فقط', 'لا نعدّل شيئًا في نظامك', 'لا رقم من غير دليل'],
+      // Customer-first hero (Dec 2026, report «آلام العملاء والقيمة المضافة»): the outcome and the feeling lead; MFT and SEG move to the proof lines.
+      eyebrow: '{lat}Modern Financial Technology{/lat}',
+      liveStrip: `فحص مباشر لدفاترك: {lat}${N(F.checks)}{/lat} فحصًا في {lat}${F.reports}{/lat} تقريرًا`,
+      headline: 'أرقامك مضبوطة.\n{accent}وبالك مرتاح.{/accent}',
+      subhead: 'نضبط نظامك المالي ونراجع دفاترك كل شهر، فتعرف أين تقف شركتك قبل أن يسألك البنك أو المراجع أو جهة الضرائب.',
+      assurance: ['بقيادة محاسب قانوني مقيّد برقم قيد {lat}57986{/lat}', 'مصر والسعودية', 'لا رقم من غير دليل'],
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
       secondary: { label: 'تعرّف على الخدمات', href: 'services/' },
       risk: {

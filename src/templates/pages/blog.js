@@ -54,11 +54,20 @@ function postMeta(ctx, post) {
   return `<p class="post-meta"><span class="topic-tag">${t(B.topics[post.topic])}</span><span>${t(B.labels.by)} ${t(a.name)}</span><time datetime="${esc(post.date)}">${date}</time><span>${minsLabel}</span></p>`;
 }
 
+// Card thumbnail: the article's own artwork (800w WebP), decorative here because the title says it all.
+function postThumb(post) {
+  if (!post.image) return '';
+  const b = `/assets/img/blog/${post.imageSlug || post.slug}`;
+  return `<picture class="post-thumb" aria-hidden="true"><source type="image/webp" srcset="${b}-800.webp"><img src="${b}-1600.jpg" alt="" width="800" height="450" loading="lazy" decoding="async"></picture>`;
+}
 function postCard(ctx, post) {
-  return `<li class="post-card" data-topic="${esc(post.topic)}" data-slug="${esc(post.slug)}">
+  return `<li class="post-card${post.image ? ' has-thumb' : ''}" data-topic="${esc(post.topic)}" data-slug="${esc(post.slug)}">
+    ${postThumb(post)}
+    <div class="post-card-body">
     ${postMeta(ctx, post)}
     <h2><a href="${url(ctx, `blog/${post.slug}/`)}">${t(post.title)}</a></h2>
     <p>${t(post.dek)}</p>
+    </div>
   </li>`;
 }
 

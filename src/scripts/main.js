@@ -18,11 +18,8 @@
       a.href = href; a.textContent = text; if (here) a.setAttribute('aria-current', 'page');
       li.appendChild(a); return li;
     };
-    var menu = document.querySelector('#site-nav > ul');
-    if (menu && !has(menu)) {
-      var contact = menu.querySelector('a[href="/' + lang + '/contact/"]');
-      menu.insertBefore(make(label), contact ? contact.parentNode : null);
-    }
+    // Top menu stays short (design review, Dec 2026): Careers and Training live in the footer only.
+    var menu = null;
     var foot = document.querySelector('.site-footer');
     if (foot && !has(foot)) {
       var after = foot.querySelector('a[href="/' + lang + '/intelligence/"]');

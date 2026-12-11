@@ -55,8 +55,6 @@ module.exports = {
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
       { label: 'Tools', href: 'tools/' },
-      { label: 'Careers', href: 'careers/' },
-      { label: 'Training', href: 'training/' },
       { label: 'Contact', href: 'contact/' }
     ],
     cta: { label: 'Talk to Us', href: 'contact/' }
@@ -168,11 +166,12 @@ module.exports = {
     // unknown risk sitting in the books.
     heroRisk: {
       // The hero hooks on the first line: a live "scanning" strip, then a question about real money, not audit jargon.
-      eyebrow: 'Financial Clarity, Delivered',
-      live: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
-      headline: 'Standard Enterprise Governance (SEG): {accent}the platform that audits itself{/accent}',
-      subhead: 'How many duplicate payments left your company this year without anyone noticing? SEG reads your books straight from your ERP, read-only, and shows you every finding ranked by severity, with its evidence.',
-      assurance: ['Read-only', 'We change nothing in your system', 'No number without evidence'],
+      // Customer-first hero (Dec 2026, customer pain and value report): the outcome and the feeling lead; MFT and SEG move to the proof lines.
+      eyebrow: 'Modern Financial Technology',
+      liveStrip: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
+      headline: 'Numbers you can trust.\n{accent}A mind at rest.{/accent}',
+      subhead: 'We set up your finance system and review your books every month, so you know where your company stands before the bank, the auditor or the tax authority asks.',
+      assurance: ['Led by a registered chartered accountant (reg. 57986)', 'Egypt and Saudi Arabia', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
       risk: {
