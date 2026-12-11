@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-10-10',
     title: 'AI demand forecasting for inventory in an ERP: a practical guide',
     metaTitle: 'AI Demand Forecasting for Inventory in an ERP',
-    dek: 'Most stock problems are forecasting problems in disguise: cash tied up in slow items, and shortages of the ones that sell. Here is how AI forecasting works, what Odoo does natively, and how to control it.',
+    dek: 'Stock problems are often forecasting problems in disguise: cash tied up in slow items, and shortages of the ones that sell. A measured forecast, honest reorder points and controls over the rules address both.',
     description: 'AI demand forecasting for inventory in an ERP: methods in plain language, reorder points, safety stock, slow-moving stock, Odoo, controls and a pilot plan.',
     keywords: [
       'AI demand forecasting for inventory',
@@ -22,36 +22,36 @@ module.exports = {
     about: ['Demand forecasting', 'Inventory management', 'Safety stock', 'IAS 2 Inventories', 'Odoo'],
     answer: 'AI demand forecasting for inventory uses sales history and other signals to predict how much of each item will be needed, then sets reorder points and order quantities in the ERP. It works best on items with steady history, needs clean product data, and must be measured for accuracy and bias. People should still approve large or unusual purchase orders and review slow-moving stock for write-downs.',
     takeaways: [
-      'Forecasting is about errors, not perfect numbers: measure accuracy and bias every month.',
-      'Reorder point equals expected demand during the lead time plus safety stock; get the lead time right first.',
-      'Odoo provides reordering rules, a replenishment dashboard and, for longer horizons, the Master Production Schedule; heavier models sit outside.',
+      'Forecasting is about managing errors: measure accuracy and bias every month.',
+      'Reorder point equals expected demand during the lead time plus safety stock. Get the lead time right first.',
+      'Odoo provides reordering rules, a replenishment dashboard and, for longer horizons, the Master Production Schedule, while heavier models sit outside.',
       'Automated replenishment needs controls: limits, approvals, a manual trigger for costly items and a log of rule changes.',
       'Slow-moving signals feed the net realisable value review under IAS 2, which stays a judgement.'
     ],
     body: [
       { p: 'Ask a warehouse manager and a finance manager about the same inventory and you often get two complaints. The warehouse says the items customers want are always out of stock. Finance says the balance sheet carries stock that has not moved in a year. Both are right, and both are symptoms of the same thing: purchasing decisions made on habit rather than on a measured forecast.' },
-      { p: 'AI demand forecasting promises to fix that. Sometimes it does. This guide explains in plain language what forecasting methods do, how reorder points and safety stock connect to them, what Odoo provides out of the box, where external models come in, and which controls keep automated replenishment from buying the wrong things quickly. For the broader picture, start with [[blog/ai-in-accounting-guide-2026/|our practical guide to AI in accounting]].' },
+      { p: 'AI demand forecasting promises to fix that, and sometimes it does. For the broader picture, start with [[blog/ai-in-accounting-guide-2026/|our practical guide to AI in accounting]].' },
       { h2: 'What is AI demand forecasting for inventory?' },
-      { p: 'AI demand forecasting for inventory is the use of statistical and machine-learning models to predict future demand for each item, from its sales history and other signals such as seasonality, promotions or price changes, so that the ERP can set reorder points and order quantities automatically. The output is a number with an error range, never a certainty.' },
-      { p: 'The value is not the forecast itself; it is the decision it improves. A good forecast lowers stock of slow items and shortages of fast ones at the same time. A bad forecast, trusted blindly, does the opposite with the speed of automation.' },
-      { h2: 'Which forecasting methods should a finance team understand?' },
-      { p: 'A finance team needs to understand four families of methods, from simplest to most complex, and one rule: start simple and only move up when the simpler method has been measured and beaten.' },
+      { p: 'It is the use of statistical and machine-learning models to predict future demand for each item, from its sales history and other signals such as seasonality, promotions or price changes. The ERP then sets reorder points and order quantities automatically. The output is a number with an error range, never a certainty.' },
+      { p: 'The value lies in the decision the forecast improves. A good forecast lowers stock of slow items and shortages of fast ones at the same time. A bad forecast, trusted blindly, does the opposite with the speed of automation.' },
+      { h2: 'Four method families, from simple to complex' },
+      { p: 'Learn them in order, along with one rule: start simple and move up only when the simpler method has been measured and beaten.' },
       { table: {
         caption: 'Forecasting methods in plain language',
         head: ['Method', 'What it does', 'Works well when', 'Watch out for'],
         rows: [
-          ['Moving average', 'Averages the last few periods of sales', 'Demand is steady with no trend', 'Reacts slowly to change; ignores seasonality'],
-          ['Exponential smoothing', 'Weights recent periods more heavily; variants add trend and seasonality', 'There is a clear trend or seasonal pattern', 'Needs enough history to estimate the season'],
-          ['Regression with drivers', 'Links demand to drivers such as price, promotions or calendar events', 'You know and record what moves demand', 'Drivers must be forecast too; garbage in, garbage out'],
-          ['Machine learning models', 'Learn patterns across many items and signals at once', 'Many items, long clean history, several signals', 'Harder to explain; can overfit; needs monitoring']
+          ['Moving average', 'Averages the last few periods of sales', 'Demand is steady with no trend', 'Reacts slowly to change and ignores seasonality'],
+          ['Exponential smoothing', 'Weights recent periods more heavily, and variants add trend and seasonality', 'There is a clear trend or seasonal pattern', 'Needs enough history to estimate the season'],
+          ['Regression with drivers', 'Links demand to drivers such as price, promotions or calendar events', 'You know and record what moves demand', 'Drivers must be forecast too. Garbage in, garbage out'],
+          ['Machine learning models', 'Learn patterns across many items and signals at once', 'Many items, long clean history, several signals', 'Harder to explain, can overfit and needs monitoring']
         ]
       } },
       { p: 'Intermittent demand, where an item sells rarely and in lumps, breaks most methods. Spare parts and project items often behave this way. For those, a simple rule (keep a minimum, order on demand) usually beats a model.' },
       { h2: 'How do reorder points and safety stock work?' },
-      { p: 'A reorder point is the stock level at which a new order must be placed so that it arrives before stock runs out. In its simplest form, reorder point equals average daily demand multiplied by the lead time in days, plus safety stock.' },
+      { p: 'The trigger is a stock level: once stock falls to it, a new order must go out so that it arrives before stock runs out. In its simplest form, that reorder point equals average daily demand multiplied by the lead time in days, plus safety stock.' },
       { p: 'Safety stock is the buffer held against two uncertainties: demand being higher than forecast, and the supplier being later than expected. A common textbook method sets it as a service-level factor multiplied by the variability of demand over the lead time. The higher the service level you want, the more buffer you hold, and the more cash it ties up. That trade-off is a management decision, not a technical setting.' },
       { ol: [
-        'Measure the real lead time per supplier from purchase order date to receipt, not the lead time on the supplier’s quotation.',
+        'Measure the real lead time per supplier from purchase order date to receipt, and ignore the lead time on the supplier’s quotation.',
         'Measure daily or weekly demand per item over a period long enough to show its pattern.',
         'Measure how much demand varies around its average, and how much the lead time varies.',
         'Agree a target service level per item class: higher for critical, fast items, lower for slow or easily substituted ones.',
@@ -59,29 +59,29 @@ module.exports = {
         'Review the numbers quarterly, or sooner when a supplier or a season changes.'
       ] },
       { p: 'Most bad reorder points we see come from the first step: a lead time typed once at setup and never compared with actual receipts.' },
-      { h2: 'What does Odoo provide natively, and what needs an external model?' },
-      { p: 'Odoo provides rule-based replenishment natively; heavier statistical or machine-learning forecasting usually sits outside it and feeds results back. Knowing the boundary prevents both over-buying software and over-trusting a setting.' },
+      { h2: 'What Odoo does natively, and where external models fit' },
+      { p: 'Rule-based replenishment is built in. Heavier statistical or machine-learning forecasting usually sits outside Odoo and feeds results back. Knowing the boundary prevents both over-buying software and over-trusting a setting.' },
       { ul: [
-        'Reordering rules. Odoo’s documentation describes min and max rules that keep forecasted stock above a minimum without exceeding a maximum. An automatic rule creates a purchase or manufacturing order when the scheduler runs (once a day by default) or when a confirmed sales order pushes the forecasted quantity below the minimum; a manual rule shows the need on the replenishment dashboard for a person to order.',
+        'Reordering rules. Odoo’s documentation describes min and max rules that keep forecasted stock above a minimum without exceeding a maximum. An automatic rule creates a purchase or manufacturing order when the scheduler runs (once a day by default), or when a confirmed sales order pushes the forecasted quantity below the minimum. A manual rule shows the need on the replenishment dashboard for a person to order.',
         'Visibility and horizon days. Odoo’s documentation explains that visibility days only add near-future demand once a reorder is already due, while horizon days look ahead and can trigger a rule earlier. Check which your version uses, because the setup differs between releases.',
-        'Lead times. Vendor lead time, days to purchase and a purchase security lead time are configured in Odoo and drive order deadlines; their exact effect varies by version, so test in a copy database.',
+        'Lead times. Vendor lead time, days to purchase and a purchase security lead time are configured in Odoo and drive order deadlines. Their exact effect varies by version, so test in a copy database.',
         'Master Production Schedule (MPS). For long lead times or seasonal items, Odoo’s MPS plans against a demand forecast you can adjust, with a tool that suggests the forecast from past demand. Odoo’s documentation states that the MPS does not create orders automatically and that reordering rules should not be applied to products in the MPS.',
         'Odoo 20. Odoo’s “Meet Odoo 20” announcement says it calculates suggested minimum and maximum stock levels from the last 30 days of sales and drafts the purchase order, and the Odoo 20 release notes add a stock ageing report in the moves analysis.'
       ] },
-      { p: 'Thirty days of sales is a short window: it will not see an annual season or a one-off spike. Treat Odoo’s suggestions as a starting point that a person reviews, and see [[blog/odoo-20-ai-features-accounting/|our map of Odoo 20’s AI features]] for how its AI consumes credits. An external model makes sense when you have many items, several years of clean history and drivers such as promotions; it should write back only suggested min and max values, never confirmed orders. The connection pattern is the one in [[blog/connect-ai-to-odoo-continuous-audit/|connecting AI to Odoo]]: a dedicated user, limited rights, every change logged.' },
-      { h2: 'How does forecasting help find slow-moving and obsolete stock?' },
-      { p: 'Forecasting helps find slow-moving and obsolete stock because an item whose forecast demand is near zero while stock is high is, by definition, a candidate for review. The same data that drives replenishment drives the year-end question of whether stock is worth what the books say.' },
+      { p: 'Thirty days of sales is a short window: it will not see an annual season or a one-off spike. Treat Odoo’s suggestions as a starting point that a person reviews, and see [[blog/odoo-20-ai-features-accounting/|our map of Odoo 20’s AI features]] for how its AI consumes credits. An external model makes sense when you have many items, several years of clean history and drivers such as promotions. It should write back suggested min and max values only, with no confirmed orders. The connection pattern is the one in [[blog/connect-ai-to-odoo-continuous-audit/|connecting AI to Odoo]]: a dedicated user, limited rights, every change logged.' },
+      { h2: 'Spotting slow-moving and obsolete stock' },
+      { p: 'An item whose forecast demand is near zero while stock is high is, by definition, a candidate for review. The same data that drives replenishment drives the year-end question of whether stock is worth what the books say.' },
       { ul: [
         'Days of cover: stock on hand divided by forecast daily demand. Very high cover is the first signal.',
-        'Age: time since the last receipt and the last sale; Odoo 20’s stock ageing report helps here.',
+        'Age: time since the last receipt and the last sale. Odoo 20’s stock ageing report helps here.',
         'Trend: falling forecast over several periods, or a product being replaced by a newer one.',
         'Condition and price: damaged goods, expiry dates and selling prices below cost.'
       ] },
-      { p: 'These signals do not set the write-down; they start the review. IAS 2 requires inventories to be measured at the lower of cost and net realisable value, usually item by item, and lists damage, obsolescence and falling selling prices among the reasons cost may not be recoverable. Our guide to [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]] shows how to document the NRV estimate so the auditor can follow it, and [[blog/odoo-20-inventory-valuation-changes/|Odoo 20 inventory valuation changes]] covers the valuation side.' },
-      { h2: 'Which controls should govern automated replenishment?' },
-      { p: 'Automated replenishment needs the same controls as any purchase, plus controls over the rules themselves, because a wrong rule buys the wrong thing every day until someone notices.' },
+      { p: 'These signals start the review and leave the write-down to a separate judgement. IAS 2 requires inventories to be measured at the lower of cost and net realisable value, usually item by item, and lists damage, obsolescence and falling selling prices among the reasons cost may not be recoverable. Our guide to [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]] shows how to document the NRV estimate so the auditor can follow it, and [[blog/odoo-20-inventory-valuation-changes/|Odoo 20 inventory valuation changes]] covers the valuation side.' },
+      { h2: 'Controls for automated replenishment' },
+      { p: 'Every purchase control still applies, plus controls over the rules themselves, because a wrong rule buys the wrong thing every day until someone notices.' },
       { ul: [
-        'Manual trigger for high-value or volatile items; automatic only for low-value, steady ones.',
+        'Manual trigger for high-value or volatile items, and automatic only for low-value, steady ones.',
         'Purchase approvals above a threshold still apply to orders created by rules or models, as set out in [[blog/odoo-20-purchase-approvals-automation/|Odoo 20 purchase approvals]].',
         'Three-way match at receipt and billing, so automated orders are checked against what arrived, as in [[blog/three-way-match-purchase-controls/|three-way match purchase controls]].',
         'Change log for min, max and lead-time values: who changed what, when and why, with the owner approving changes above an agreed size.',
@@ -89,25 +89,25 @@ module.exports = {
         'Monthly exception report: orders far above the usual quantity, items ordered while stock is already high, suppliers with large lead-time slippage.'
       ] },
       { h2: 'How do you measure forecast accuracy?' },
-      { p: 'You measure forecast accuracy by comparing each period’s forecast with actual demand, per item, and tracking both the size of the error and its direction. Size tells you how much to trust the forecast; direction tells you whether it is biased.' },
+      { p: 'Compare each period’s forecast with actual demand, per item, and track both the size of the error and its direction. Size tells you how much to trust the forecast, and direction tells you whether it is biased.' },
       { table: {
         caption: 'Forecast accuracy metrics a finance team can read',
         head: ['Metric', 'What it measures', 'How to read it'],
         rows: [
           ['MAE (mean absolute error)', 'Average size of the error in units', 'Easy to explain for a single item'],
           ['MAPE (mean absolute percentage error)', 'Average error as a percentage of actual demand', 'Misleading for items with very low or zero sales'],
-          ['WAPE (weighted absolute percentage error)', 'Total absolute error divided by total actual demand', 'Better than MAPE across many items; weights by volume'],
-          ['Bias', 'Whether forecasts are consistently above or below actual', 'Persistent positive bias builds excess stock; negative bias causes shortages']
+          ['WAPE (weighted absolute percentage error)', 'Total absolute error divided by total actual demand', 'Better than MAPE across many items, because it weights by volume'],
+          ['Bias', 'Whether forecasts are consistently above or below actual', 'Persistent positive bias builds excess stock, while negative bias causes shortages']
         ]
       } },
-      { p: 'Always compare a new model with a naive benchmark, such as “next month equals last month”. If the model does not beat the naive forecast, it is adding cost, not value.' },
+      { p: 'Always compare a new model with a naive benchmark, such as “next month equals last month”. If the model does not beat the naive forecast, it adds cost without adding value.' },
       { h2: 'What does a sensible pilot look like?' },
       { ol: [
         'Prepare data: one record per product, correct units, categories and real lead times. The checklist is in [[blog/erp-data-readiness-for-ai/|ERP data readiness for AI]].',
         'Choose scope: one warehouse and a group of items with steady history, plus a handful of slow movers to test the obsolescence signals.',
         'Set the baseline: current stock days, shortages and the naive forecast error for the same items over the last periods.',
         'Run in shadow mode: the model suggests min and max values, people keep ordering as usual, and you compare.',
-        'Switch the best items to suggested values with manual triggers; keep approvals unchanged.',
+        'Switch the best items to suggested values with manual triggers, keeping approvals unchanged.',
         'Review monthly: accuracy, bias, stock days, shortages and overrides by buyers (and why).',
         'Widen only when the pilot beats the baseline for several months and buyers trust it.'
       ] },
@@ -138,7 +138,7 @@ module.exports = {
     date: '2026-10-10',
     title: 'التنبؤ بالطلب على المخزون بالذكاء الاصطناعي في نظام {lat}ERP{/lat}: دليل عملي',
     metaTitle: 'التنبؤ بالطلب على المخزون بالذكاء الاصطناعي في {lat}ERP{/lat}',
-    dek: 'معظم مشكلات المخزون مشكلات تنبؤ متنكرة: نقد محبوس في أصناف راكدة، ونقص في الأصناف التي تُباع. هكذا يعمل التنبؤ بالذكاء الاصطناعي، وما يقدمه {lat}Odoo{/lat} جاهزًا، وكيف تضبطه.',
+    dek: 'وراء مشكلة المخزون عادةً مشكلة تنبؤ: نقد محبوس في أصناف راكدة، ونقص في الأصناف التي تُباع. والعلاج تنبؤ مقيس وحدود طلب واقعية وضوابط على القواعد.',
     description: 'التنبؤ بالطلب على المخزون بالذكاء الاصطناعي: الطرق بلغة بسيطة، وحد إعادة الطلب ومخزون الأمان، والمخزون الراكد، وما يقدمه {lat}Odoo{/lat}، والضوابط، وخطة تجربة.',
     keywords: [
       'التنبؤ بالطلب بالذكاء الاصطناعي',
@@ -151,36 +151,36 @@ module.exports = {
     about: ['التنبؤ بالطلب', 'إدارة المخزون', 'مخزون الأمان', 'معيار المحاسبة الدولي {lat}IAS 2{/lat}', '{lat}Odoo{/lat}'],
     answer: 'التنبؤ بالطلب على المخزون بالذكاء الاصطناعي يستخدم تاريخ المبيعات وإشارات أخرى لتوقع الكمية المطلوبة من كل صنف، ثم يضبط حد إعادة الطلب وكميات الشراء في النظام. ينجح أكثر مع الأصناف ذات التاريخ المستقر، ويحتاج بيانات أصناف نظيفة، ويجب قياس دقته وانحيازه. ويبقى على الإنسان اعتماد أوامر الشراء الكبيرة أو غير المعتادة ومراجعة المخزون الراكد لتخفيض قيمته.',
     takeaways: [
-      'التنبؤ يتعلق بالأخطاء لا بالأرقام الكاملة: قِس الدقة والانحياز كل شهر.',
-      'حد إعادة الطلب يساوي الطلب المتوقع خلال مدة التوريد مضافًا إليه مخزون الأمان؛ وصحّح مدة التوريد أولًا.',
-      'يقدم {lat}Odoo{/lat} قواعد إعادة الطلب ولوحة التزويد، وجدول الإنتاج الرئيسي للآفاق الأطول؛ والنماذج الأثقل تعمل خارجه.',
+      'التنبؤ إدارة للأخطاء: قِس الدقة والانحياز كل شهر.',
+      'حد إعادة الطلب يساوي الطلب المتوقع خلال مدة التوريد مضافًا إليه مخزون الأمان. وصحّح مدة التوريد أولًا.',
+      'يقدم {lat}Odoo{/lat} قواعد إعادة الطلب ولوحة التزويد، وجدول الإنتاج الرئيسي للآفاق الأطول، أما النماذج الأثقل فتعمل خارجه.',
       'التزويد الآلي يحتاج ضوابط: حدود واعتمادات وتشغيل يدوي للأصناف المكلفة وسجل لتعديلات القواعد.',
       'إشارات الركود تغذي مراجعة صافي القيمة القابلة للتحقق وفق {lat}IAS 2{/lat}، وهي تبقى حكمًا مهنيًا.'
     ],
     body: [
-      { p: 'اسأل مدير المستودع والمدير المالي عن المخزون نفسه، وستسمع غالبًا شكويين. المستودع يقول إن الأصناف التي يريدها العملاء ناقصة دائمًا، والمالية تقول إن الميزانية تحمل مخزونًا لم يتحرك منذ سنة. الاثنان على حق، والشكويان عرضان لشيء واحد: قرارات شراء تُتخذ بالعادة لا بتنبؤ مقيس.' },
-      { p: 'يعِد التنبؤ بالطلب بالذكاء الاصطناعي بإصلاح ذلك، وينجح أحيانًا. يشرح هذا الدليل بلغة بسيطة ماذا تفعل طرق التنبؤ، وكيف يرتبط بها حد إعادة الطلب ومخزون الأمان، وما يقدمه {lat}Odoo{/lat} جاهزًا، ومتى نحتاج نماذج خارجية، وما الضوابط التي تمنع التزويد الآلي من شراء الأشياء الخطأ بسرعة. وللصورة الأوسع ابدأ من [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]].' },
+      { p: 'اسأل مدير المستودع والمدير المالي عن المخزون نفسه، وستسمع غالبًا شكويين. المستودع يقول إن الأصناف التي يريدها العملاء ناقصة دائمًا، والمالية تقول إن الميزانية تحمل مخزونًا لم يتحرك منذ سنة. الاثنان على حق، والشكويان عرضان لشيء واحد: قرارات شراء تحكمها العادة بدل التنبؤ المقيس.' },
+      { p: 'يعِد التنبؤ بالطلب بالذكاء الاصطناعي بإصلاح ذلك، وينجح أحيانًا. وللصورة الأوسع ابدأ من [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]].' },
       { h2: 'ما التنبؤ بالطلب على المخزون بالذكاء الاصطناعي؟' },
-      { p: 'التنبؤ بالطلب على المخزون بالذكاء الاصطناعي هو استخدام نماذج إحصائية ونماذج تعلّم آلي لتوقع الطلب المستقبلي على كل صنف، من تاريخ مبيعاته وإشارات أخرى كالموسمية والعروض وتغيّر الأسعار، ليضبط النظام حد إعادة الطلب وكميات الشراء آليًا. والمخرج رقم له هامش خطأ، لا يقين أبدًا.' },
-      { p: 'والقيمة ليست في التنبؤ نفسه بل في القرار الذي يحسّنه. فالتنبؤ الجيد يخفّض مخزون الأصناف البطيئة ونقص الأصناف السريعة في الوقت نفسه. أما التنبؤ السيئ الذي يُوثق به دون فحص فيفعل العكس بسرعة الأتمتة.' },
-      { h2: 'ما طرق التنبؤ التي يحتاج الفريق المالي إلى فهمها؟' },
-      { p: 'يحتاج الفريق المالي إلى فهم أربع عائلات من الطرق، من الأبسط إلى الأعقد، وقاعدة واحدة: ابدأ بالبسيط، ولا تنتقل إلى الأعقد إلا بعد أن تقيس البسيط وتتفوق عليه.' },
+      { p: 'هو استخدام نماذج إحصائية ونماذج تعلّم آلي لتوقع الطلب المستقبلي على كل صنف، من تاريخ مبيعاته وإشارات أخرى كالموسمية والعروض وتغيّر الأسعار. ثم يضبط النظام حد إعادة الطلب وكميات الشراء آليًا. والمخرج رقم له هامش خطأ، ولن يكون يقينًا أبدًا.' },
+      { p: 'والقيمة في القرار الذي يحسّنه التنبؤ. فالتنبؤ الجيد يخفّض مخزون الأصناف البطيئة ونقص الأصناف السريعة في الوقت نفسه. أما التنبؤ السيئ الذي يُوثق به دون فحص فيفعل العكس بسرعة الأتمتة.' },
+      { h2: 'أربع عائلات من الطرق' },
+      { p: 'رتّبها من الأبسط إلى الأعقد، والتزم قاعدة واحدة: ابدأ بالبسيط، ولا تنتقل إلى الأعقد إلا بعد أن تقيس البسيط وتتفوق عليه.' },
       { table: {
         caption: 'طرق التنبؤ بلغة بسيطة',
         head: ['الطريقة', 'ماذا تفعل', 'تنجح حين', 'انتبه إلى'],
         rows: [
           ['المتوسط المتحرك', 'تأخذ متوسط مبيعات آخر بضع فترات', 'الطلب مستقر بلا اتجاه', 'بطيئة في التفاعل مع التغيير وتتجاهل الموسمية'],
           ['التمهيد الأُسّي', 'تعطي الفترات الأحدث وزنًا أكبر، وبعض صورها تضيف الاتجاه والموسمية', 'يوجد اتجاه أو نمط موسمي واضح', 'تحتاج تاريخًا كافيًا لتقدير الموسم'],
-          ['الانحدار مع المحركات', 'تربط الطلب بمحركات كالسعر والعروض والمناسبات', 'تعرف ما يحرك الطلب وتسجله', 'المحركات نفسها تحتاج تنبؤًا؛ والمدخل السيئ يعطي مخرجًا سيئًا'],
+          ['الانحدار مع المحركات', 'تربط الطلب بمحركات كالسعر والعروض والمناسبات', 'تعرف ما يحرك الطلب وتسجله', 'المحركات نفسها تحتاج تنبؤًا، والمدخل السيئ يعطي مخرجًا سيئًا'],
           ['نماذج التعلّم الآلي', 'تتعلم الأنماط عبر أصناف وإشارات كثيرة معًا', 'أصناف كثيرة وتاريخ طويل نظيف وإشارات متعددة', 'أصعب في التفسير، وقد تحفظ الماضي بدل أن تتعلمه، وتحتاج متابعة']
         ]
       } },
       { p: 'والطلب المتقطع، حين يُباع الصنف نادرًا وبدفعات، يُفشل معظم الطرق. وقطع الغيار وأصناف المشروعات تتصرف غالبًا هكذا، وتنجح معها قاعدة بسيطة (حد أدنى ثابت، وشراء عند الطلب) أكثر من أي نموذج.' },
       { h2: 'كيف يعمل حد إعادة الطلب ومخزون الأمان؟' },
-      { p: 'حد إعادة الطلب هو مستوى المخزون الذي يجب عنده إصدار أمر جديد ليصل قبل نفاد الصنف. وفي أبسط صوره يساوي متوسط الطلب اليومي مضروبًا في مدة التوريد بالأيام، مضافًا إليه مخزون الأمان.' },
+      { p: 'المقصود مستوى المخزون الذي يجب عنده إصدار أمر جديد ليصل قبل نفاد الصنف. وفي أبسط صوره يساوي متوسط الطلب اليومي مضروبًا في مدة التوريد بالأيام، مضافًا إليه مخزون الأمان.' },
       { p: 'ومخزون الأمان هو الاحتياطي الذي يُحتفظ به لمواجهة مصدرين لعدم اليقين: طلب أعلى من المتوقع، ومورد يتأخر عن موعده. وطريقة شائعة في المراجع تحسبه بضرب معامل مستوى الخدمة في تذبذب الطلب خلال مدة التوريد. وكلما رفعت مستوى الخدمة المطلوب زاد الاحتياطي وزاد النقد المحبوس فيه، وهذه موازنة تقررها الإدارة لا إعداد تقني.' },
       { ol: [
-        'قِس مدة التوريد الفعلية لكل مورد من تاريخ أمر الشراء إلى الاستلام، لا المدة المكتوبة في عرض السعر.',
+        'قِس مدة التوريد الفعلية لكل مورد من تاريخ أمر الشراء إلى الاستلام، وتجاهل المدة المكتوبة في عرض السعر.',
         'قِس الطلب اليومي أو الأسبوعي لكل صنف على فترة كافية لإظهار نمطه.',
         'قِس مقدار تذبذب الطلب حول متوسطه، ومقدار تذبذب مدة التوريد.',
         'اتفق على مستوى خدمة مستهدف لكل فئة: أعلى للأصناف الحرجة والسريعة، وأقل للبطيئة أو القابلة للاستبدال.',
@@ -188,8 +188,8 @@ module.exports = {
         'راجع الأرقام كل ربع سنة، أو أبكر إن تغيّر مورد أو موسم.'
       ] },
       { p: 'ومعظم حدود إعادة الطلب السيئة التي نراها تأتي من الخطوة الأولى: مدة توريد كُتبت مرة عند الإعداد ولم تُقارن أبدًا بالاستلامات الفعلية.' },
-      { h2: 'ماذا يقدم {lat}Odoo{/lat} جاهزًا، ومتى نحتاج نموذجًا خارجيًا؟' },
-      { p: 'يقدم {lat}Odoo{/lat} التزويد القائم على القواعد جاهزًا، أما التنبؤ الإحصائي أو بالتعلم الآلي الأثقل فيعمل عادة خارجه ويعيد إليه النتائج. ومعرفة هذا الحد تمنع شراء برامج لا تلزم، وتمنع الثقة الزائدة في إعداد.' },
+      { h2: 'حدود ما يقدمه {lat}Odoo{/lat} وموقع النموذج الخارجي' },
+      { p: 'التزويد القائم على القواعد جزء من النظام، أما التنبؤ الإحصائي أو بالتعلم الآلي الأثقل فيعمل عادة خارجه ويعيد إليه النتائج. ومعرفة هذا الحد تمنع شراء برامج لا تلزم، وتمنع الثقة الزائدة في إعداد.' },
       { ul: [
         'قواعد إعادة الطلب. تصف وثائق {lat}Odoo{/lat} قواعد حد أدنى وأقصى تُبقي المخزون المتوقع فوق حد أدنى دون تجاوز حد أقصى. والقاعدة الآلية تنشئ أمر شراء أو تصنيع عند تشغيل المجدول (مرة يوميًا افتراضيًا) أو حين يدفع أمر بيع مؤكد الكمية المتوقعة تحت الحد الأدنى، أما القاعدة اليدوية فتعرض الحاجة على لوحة التزويد ليصدر شخص الأمر.',
         'أيام الرؤية وأيام الأفق. توضح وثائق {lat}Odoo{/lat} أن أيام الرؤية لا تضيف طلب المستقبل القريب إلا إذا كانت إعادة الطلب مستحقة أصلًا، بينما تنظر أيام الأفق إلى الأمام وقد تشغّل القاعدة أبكر. تأكد مما يستخدمه إصدارك، فالإعداد يختلف بين الإصدارات.',
@@ -197,18 +197,18 @@ module.exports = {
         'جدول الإنتاج الرئيسي ({lat}MPS{/lat}). للأصناف طويلة التوريد أو الموسمية، يخطط {lat}MPS{/lat} مقابل تنبؤ بالطلب يمكن تعديله، مع أداة تقترح التنبؤ من الطلب السابق. وتنص وثائق {lat}Odoo{/lat} على أنه لا ينشئ أوامر آليًا، وعلى عدم تطبيق قواعد إعادة الطلب على الأصناف المضافة إليه.',
         '{lat}Odoo 20{/lat}. يقول إعلان {lat}"Meet Odoo 20"{/lat} الرسمي إنه يحسب حدودًا دنيا وقصوى مقترحة من مبيعات آخر {lat}30{/lat} يومًا ويصوغ أمر الشراء، وتضيف ملاحظات إصدار {lat}Odoo 20{/lat} تقرير أعمار المخزون ضمن تحليل الحركات.'
       ] },
-      { p: 'ومبيعات {lat}30{/lat} يومًا نافذة قصيرة لا ترى موسمًا سنويًا ولا قفزة عارضة، فاعتبر اقتراحات {lat}Odoo{/lat} نقطة بداية يراجعها شخص، وانظر [[blog/odoo-20-ai-features-accounting/|خريطتنا لخصائص الذكاء الاصطناعي في {lat}Odoo 20{/lat}]] لمعرفة كيف تستهلك أرصدته. ويصبح النموذج الخارجي منطقيًا حين تكون الأصناف كثيرة والتاريخ نظيفًا لسنوات وهناك محركات كالعروض، على أن يعيد إلى النظام قيم حد أدنى وأقصى مقترحة فقط، لا أوامر مؤكدة. ونمط الربط هو نفسه في [[blog/connect-ai-to-odoo-continuous-audit/|ربط الذكاء الاصطناعي بـ{lat}Odoo{/lat}]]: مستخدم مخصص، وصلاحيات محدودة، وكل تعديل مسجّل.' },
-      { h2: 'كيف يساعد التنبؤ في كشف المخزون الراكد والمتقادم؟' },
-      { p: 'يساعد لأن الصنف الذي يقترب طلبه المتوقع من الصفر بينما رصيده مرتفع هو بالتعريف مرشح للمراجعة. فالبيانات التي تقود التزويد هي نفسها التي تجيب عن سؤال نهاية السنة: هل يساوي المخزون ما تقوله الدفاتر؟' },
+      { p: 'ومبيعات {lat}30{/lat} يومًا نافذة قصيرة لا ترى موسمًا سنويًا ولا قفزة عارضة. فاعتبر اقتراحات {lat}Odoo{/lat} نقطة بداية يراجعها شخص، وانظر [[blog/odoo-20-ai-features-accounting/|خريطتنا لخصائص الذكاء الاصطناعي في {lat}Odoo 20{/lat}]] لمعرفة كيف تستهلك أرصدته. ويصبح النموذج الخارجي منطقيًا حين تكون الأصناف كثيرة والتاريخ نظيفًا لسنوات وهناك محركات كالعروض، على أن يعيد إلى النظام قيم حد أدنى وأقصى مقترحة فقط. ونمط الربط هو نفسه في [[blog/connect-ai-to-odoo-continuous-audit/|ربط الذكاء الاصطناعي بـ{lat}Odoo{/lat}]]: مستخدم مخصص، وصلاحيات محدودة، وكل تعديل مسجّل.' },
+      { h2: 'من التنبؤ إلى مراجعة الراكد' },
+      { p: 'الصنف الذي يقترب طلبه المتوقع من الصفر بينما رصيده مرتفع مرشح للمراجعة بالتعريف. فالبيانات التي تقود التزويد هي نفسها التي تجيب عن سؤال نهاية السنة: هل يساوي المخزون ما تقوله الدفاتر؟' },
       { ul: [
         'أيام التغطية: الرصيد مقسومًا على الطلب اليومي المتوقع، والتغطية المرتفعة جدًا هي الإشارة الأولى.',
         'العمر: المدة منذ آخر استلام وآخر بيع، ويساعد هنا تقرير أعمار المخزون في {lat}Odoo 20{/lat}.',
         'الاتجاه: تنبؤ متراجع عبر عدة فترات، أو صنف يحل محله صنف أحدث.',
         'الحالة والسعر: بضاعة تالفة، وتواريخ انتهاء، وأسعار بيع أقل من التكلفة.'
       ] },
-      { p: 'هذه الإشارات لا تحدد التخفيض، بل تبدأ المراجعة. فمعيار {lat}IAS 2{/lat} يطلب قياس المخزون بالتكلفة أو صافي القيمة القابلة للتحقق أيهما أقل، وعادة صنفًا صنفًا، ويذكر التلف والتقادم وانخفاض أسعار البيع ضمن أسباب عدم استرداد التكلفة. ويشرح دليلنا عن [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية الجردية في نهاية السنة]] كيف توثّق تقدير صافي القيمة القابلة للتحقق ليتتبعه المراجع، ويغطي مقال [[blog/odoo-20-inventory-valuation-changes/|تغييرات تقييم المخزون في {lat}Odoo 20{/lat}]] جانب التقييم.' },
-      { h2: 'ما الضوابط التي تحكم التزويد الآلي؟' },
-      { p: 'يحتاج التزويد الآلي إلى ضوابط أي عملية شراء، ومعها ضوابط على القواعد نفسها، لأن القاعدة الخاطئة تشتري الشيء الخطأ كل يوم حتى ينتبه أحد.' },
+      { p: 'هذه الإشارات تبدأ المراجعة، أما التخفيض فحكم مستقل. فمعيار {lat}IAS 2{/lat} يطلب قياس المخزون بالتكلفة أو صافي القيمة القابلة للتحقق أيهما أقل، وعادة صنفًا صنفًا، ويذكر التلف والتقادم وانخفاض أسعار البيع ضمن أسباب عدم استرداد التكلفة. ويشرح دليلنا عن [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية الجردية في نهاية السنة]] كيف توثّق تقدير صافي القيمة القابلة للتحقق ليتتبعه المراجع، ويغطي مقال [[blog/odoo-20-inventory-valuation-changes/|تغييرات تقييم المخزون في {lat}Odoo 20{/lat}]] جانب التقييم.' },
+      { h2: 'ضوابط التزويد الآلي' },
+      { p: 'تبقى ضوابط أي عملية شراء سارية، وتُضاف إليها ضوابط على القواعد نفسها، لأن القاعدة الخاطئة تشتري الشيء الخطأ كل يوم حتى ينتبه أحد.' },
       { ul: [
         'تشغيل يدوي للأصناف المرتفعة القيمة أو المتقلبة، وآلي للأصناف منخفضة القيمة والمستقرة فقط.',
         'حدود اعتماد الشراء تظل سارية على الأوامر التي تنشئها القواعد أو النماذج، كما في [[blog/odoo-20-purchase-approvals-automation/|اعتمادات الشراء في {lat}Odoo 20{/lat}]].',
@@ -218,7 +218,7 @@ module.exports = {
         'تقرير استثناءات شهري: أوامر بكميات تتجاوز المعتاد كثيرًا، وأصناف طُلبت ورصيدها مرتفع، وموردون تأخرت مددهم كثيرًا.'
       ] },
       { h2: 'كيف تقيس دقة التنبؤ؟' },
-      { p: 'تقيسها بمقارنة تنبؤ كل فترة بالطلب الفعلي لكل صنف، وتتبّع حجم الخطأ واتجاهه معًا. فالحجم يخبرك بمدى الثقة في التنبؤ، والاتجاه يخبرك هل هو منحاز.' },
+      { p: 'قارن تنبؤ كل فترة بالطلب الفعلي لكل صنف، وتتبّع حجم الخطأ واتجاهه معًا. فالحجم يخبرك بمدى الثقة في التنبؤ، والاتجاه يخبرك هل هو منحاز.' },
       { table: {
         caption: 'مقاييس دقة التنبؤ التي يستطيع الفريق المالي قراءتها',
         head: ['المقياس', 'ماذا يقيس', 'كيف تقرؤه'],
@@ -229,7 +229,7 @@ module.exports = {
           ['الانحياز ({lat}Bias{/lat})', 'هل التنبؤ أعلى أو أقل من الفعلي باستمرار', 'الانحياز الموجب المستمر يبني مخزونًا زائدًا، والسالب يسبب النقص']
         ]
       } },
-      { p: 'وقارن أي نموذج جديد دائمًا بمرجع ساذج مثل «الشهر القادم يساوي الشهر الماضي». فإن لم يتفوق النموذج عليه، فهو يضيف تكلفة لا قيمة.' },
+      { p: 'وقارن أي نموذج جديد دائمًا بمرجع ساذج مثل «الشهر القادم يساوي الشهر الماضي». فإن لم يتفوق النموذج عليه، فهو يضيف تكلفة دون قيمة.' },
       { h2: 'كيف تبدو تجربة معقولة؟' },
       { ol: [
         'جهّز البيانات: سجل واحد لكل صنف، ووحدات وفئات صحيحة، ومدد توريد حقيقية. وقائمة الفحص في [[blog/erp-data-readiness-for-ai/|جاهزية بيانات {lat}ERP{/lat} للذكاء الاصطناعي]].',
@@ -240,7 +240,7 @@ module.exports = {
         'راجع شهريًا: الدقة، والانحياز، وأيام المخزون، والنقص، وتجاوزات المشترين للاقتراح (ولماذا).',
         'لا تتوسع إلا حين تتفوق التجربة على خط الأساس عدة أشهر ويثق بها المشترون.'
       ] },
-      { p: 'ولا تعلن وفورات قبل أن تقيسها التجربة مقابل خط الأساس؛ وهذه الأمانة في قياس العائد تنطبق على الإدارة المالية كلها، كما في [[blog/ai-roadmap-finance-function-cfo/|خارطة طريق الذكاء الاصطناعي للإدارة المالية]]. ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat}]] في {lat}MFT{/lat} قواعد التزويد ومدد التوريد والضوابط حولها ضمن مشروعات المخزون.' }
+      { p: 'ولا تعلن وفورات قبل أن تقيسها التجربة مقابل خط الأساس. وهذه الأمانة في قياس العائد تنطبق على الإدارة المالية كلها، كما في [[blog/ai-roadmap-finance-function-cfo/|خارطة طريق الذكاء الاصطناعي للإدارة المالية]]. ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat}]] في {lat}MFT{/lat} قواعد التزويد ومدد التوريد والضوابط حولها ضمن مشروعات المخزون.' }
     ],
     faq: [
       { q: 'هل في {lat}Odoo{/lat} تنبؤ بالطلب بالذكاء الاصطناعي مدمج؟', a: 'يقدم {lat}Odoo{/lat} تزويدًا قائمًا على القواعد، وجدول إنتاج رئيسيًا فيه أداة تقترح التنبؤ من الطلب السابق، وفي {lat}Odoo 20{/lat} حدودًا دنيا وقصوى مقترحة من مبيعات آخر {lat}30{/lat} يومًا وفق إعلان الشركة. أما التنبؤ الإحصائي أو بالتعلم الآلي المتقدم فيعمل عادة خارج {lat}Odoo{/lat} ويعيد إليه قيمًا مقترحة.' },

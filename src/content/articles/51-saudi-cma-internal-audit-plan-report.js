@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-12-09',
     title: 'Internal audit plan and report under the CMA Corporate Governance Regulations: what listed companies in Saudi Arabia must do',
     metaTitle: 'CMA Internal Audit Plan and Report: Saudi Guide',
-    dek: 'Since 1 January 2024 the internal audit provisions of the CMA Corporate Governance Regulations are mandatory for listed companies. Here is what the rules say about the internal audit unit, the annual plan and the quarterly report, how the article numbers changed, and how to build a plan and report the audit committee can use.',
+    dek: 'Since 1 January 2024 the internal audit provisions of the CMA Corporate Governance Regulations are mandatory for listed companies. They cover the internal audit unit, the annual plan and the quarterly report, and their article numbers changed when the text was amended.',
     description: 'Internal audit plan and report under the Saudi CMA governance rules: mandatory since 2024, article numbering, and how to build a risk-based plan and report.',
     keywords: [
       'internal audit plan CMA Saudi Arabia',
@@ -23,14 +23,13 @@ module.exports = {
     answer: 'Under the CMA Corporate Governance Regulations, a listed company must have an internal audit unit that works to a comprehensive audit plan approved by the audit committee and updated annually, and that submits a written report at least quarterly to the board and the audit committee, including an assessment of the internal control system. These provisions changed from guiding to mandatory on 1 January 2024.',
     takeaways: [
       'A CMA Board resolution of 18 January 2023 made the internal audit unit, plan and report provisions mandatory for listed companies from 1 January 2024, according to the footnotes of the CMA text and the OECD Corporate Governance Factbook 2025.',
-      'The articles were numbered 76 to 79 in the earlier text and 73 to 76 in the amended text; cite the numbers from the version in force.',
+      'The articles were numbered 76 to 79 in the earlier text and 73 to 76 in the amended text. Cite the numbers from the version in force.',
       'The plan must be comprehensive, approved by the audit committee and updated every year.',
       'The report goes to the board and the audit committee at least quarterly and includes an assessment of the internal control system with conclusions and recommendations.',
-      'The CMA’s October 2026 governance consultation proposes further changes, including an independent audit committee chair; as of 8 December 2026 these are proposals.'
+      'The CMA’s October 2026 governance consultation proposes further changes, including an independent audit committee chair. As of 8 December 2026 these are proposals.'
     ],
     body: [
-      { p: 'For years many Saudi listed companies treated the internal audit articles of the Corporate Governance Regulations as good practice. That changed when the provisions became mandatory. Today the audit committee, the external auditor and the CMA can all ask the same questions: where is the approved plan, does it cover the main risks, and where are the quarterly reports and the follow-up of their findings?' },
-      { p: 'This guide explains what the Regulations require of the internal audit unit, the internal audit plan and the internal audit report, clarifies the change in article numbers, and sets out how to build a plan and a report that meet the rules and help the audit committee. It is general information as of 8 December 2026.' },
+      { p: 'For years many Saudi listed companies treated the internal audit articles of the Corporate Governance Regulations as good practice. That changed when the provisions became mandatory. Today the audit committee, the external auditor and the CMA can all ask the same questions. Where is the approved plan, does it cover the main risks, and where are the quarterly reports and the follow-up of their findings?' },
       { h2: 'What do the CMA Corporate Governance Regulations require on internal audit?' },
       { p: 'The Regulations contain four internal audit provisions in the internal control chapter. In summary, as they appear in the CMA text and governance manuals that reproduce it:' },
       { table: {
@@ -44,23 +43,23 @@ module.exports = {
         ]
       } },
       { p: 'The numbering in the table follows the 2017 text and the amended text as cited by the OECD Corporate Governance Factbook 2025 and a professional summary by CLA Saudi Arabia. We could not open the consolidated CMA text directly when preparing this article, so confirm the current numbers and the exact wording, including any retention period for reports, in the version published on the CMA website.' },
-      { h2: 'Were the proposed amendments to the internal audit articles adopted?' },
-      { p: 'Yes, in substance. In 2021 the CMA published draft amendments to the Corporate Governance Regulations for public consultation, which proposed changing the internal audit unit, plan and report articles (then Articles 76, 77 and 78) from guiding to mandatory, to strengthen listed companies’ internal controls. The footnotes of the CMA text refer to CMA Board resolution No. 8-5-2023 of 18 January 2023 and a mandatory date of 1 January 2024, and the OECD Factbook 2025 states that listed companies must now establish an internal audit unit, adopt an internal audit plan and prepare an internal audit report.' },
-      { p: 'A separate and newer process is still open. On 29 October 2026 the CMA published, for public consultation, a project to enhance the governance of listed companies and empower shareholders. According to the CMA announcement, it proposes, among other things, that the audit committee chair be an independent member and that the scope of related parties be widened. The consultation ended on 28 November 2026. As of 8 December 2026 these changes are proposed, not adopted; watch for the final text.' },
-      { p: 'Remember the scope: Baker McKenzie’s listing guide, updated in February 2026, notes that the Regulations are generally mandatory for Main Market companies, with some provisions guiding. Nomu companies and unlisted companies should check which provisions apply to them; see [[blog/saudi-nomu-listing-readiness/|Nomu listing readiness]].' },
+      { h2: 'Mandatory since 2024, with newer proposals still open' },
+      { p: 'The earlier proposals were adopted in substance. In 2021 the CMA published draft amendments to the Corporate Governance Regulations for public consultation. They proposed changing the internal audit unit, plan and report articles (then Articles 76, 77 and 78) from guiding to mandatory, to strengthen listed companies’ internal controls. The footnotes of the CMA text refer to CMA Board resolution No. 8-5-2023 of 18 January 2023 and a mandatory date of 1 January 2024. The OECD Factbook 2025 states that listed companies must now establish an internal audit unit, adopt an internal audit plan and prepare an internal audit report.' },
+      { p: 'A separate and newer process is still open. On 29 October 2026 the CMA published, for public consultation, a project to enhance the governance of listed companies and empower shareholders. According to the CMA announcement, it proposes, among other things, that the audit committee chair be an independent member and that the scope of related parties be widened. The consultation ended on 28 November 2026. As of 8 December 2026 these changes are still proposals, so watch for the final text.' },
+      { p: 'Remember the scope: Baker McKenzie’s listing guide, updated in February 2026, notes that the Regulations are generally mandatory for Main Market companies, with some provisions guiding. Nomu companies and unlisted companies should check which provisions apply to them, starting with [[blog/saudi-nomu-listing-readiness/|Nomu listing readiness]].' },
       { h2: 'How do you build a risk-based internal audit plan?' },
-      { p: 'The Regulations require a comprehensive plan approved by the audit committee and updated annually. They do not prescribe its format. We build it from the IIA’s Global Internal Audit Standards, which took effect on 9 January 2025 and expect a risk-based plan linked to the organisation’s strategy and risks. In practice the plan has six parts.' },
+      { p: 'The Regulations require a comprehensive plan approved by the audit committee and updated annually. They do not prescribe its format. We build it from the IIA’s Global Internal Audit Standards, which took effect on 9 January 2025. They expect a risk-based plan linked to the organisation’s strategy and risks. In practice the plan has six parts.' },
       { ol: [
         'Audit universe: every process, entity, system and project that could be audited, such as procure-to-pay, order-to-cash, payroll, inventory, treasury, IT general controls, zakat and VAT, related parties.',
         'Risk assessment: rate each area for impact and likelihood, using management’s risk register, prior findings, external auditor letters, regulatory changes and data analysis.',
-        'Coverage: decide which areas are audited this year, which on a cycle of two or three years, and why; high-risk areas every year.',
+        'Coverage: decide which areas are audited this year, which on a cycle of two or three years, and why. High-risk areas are covered every year.',
         'Engagements: for each audit, the objective, scope, timing, quarter and the expected days.',
         'Resources: the internal audit team’s capacity and skills, and where co-sourced or outsourced specialists are needed, for example IT or Odoo configuration reviews.',
         'Follow-up and flexibility: time reserved to follow up open findings and for special requests from the audit committee.'
       ] },
-      { p: 'Data helps the risk assessment. Testing full populations of journal entries, payments and user access, rather than samples, often shows where the plan should focus; see our guide to [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit risk assessment and planning]].' },
-      { h2: 'What should the quarterly internal audit report contain?' },
-      { p: 'The Regulations require the report at least quarterly, including an assessment of the internal control system with the unit’s conclusions and recommendations, and the board sets its scope. A report the audit committee can use in one reading usually contains the following.' },
+      { p: 'Data helps the risk assessment. Testing full populations of journal entries, payments and user access, rather than samples, often shows where the plan should focus. Our guide to [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit risk assessment and planning]] goes further.' },
+      { h2: 'A quarterly report the committee can use' },
+      { p: 'The Regulations set a minimum of one written report a quarter. It assesses the internal control system and gives the unit’s conclusions and recommendations, within a scope the board sets. A report the audit committee can use in one reading usually contains the following.' },
       { table: {
         caption: 'Contents of a quarterly internal audit report to the audit committee',
         head: ['Section', 'What it shows', 'Why the committee needs it'],
@@ -74,7 +73,7 @@ module.exports = {
         ]
       } },
       { p: 'Governance manuals of listed companies that mirror the Regulations, such as the Saudi Investment Bank’s, also provide for an annual report on the year’s audit work compared with the approved plan, with reasons for any deviation. It is a useful discipline even where your own rules do not ask for it.' },
-      { h2: 'What gaps do we look for when reviewing a Saudi internal audit function?' },
+      { h2: 'Gaps we look for in a Saudi internal audit function' },
       { ul: [
         'A plan approved by the CEO or CFO instead of the audit committee, or never updated during the year.',
         'A plan built from a list of departments rather than a documented risk assessment.',
@@ -84,11 +83,11 @@ module.exports = {
         'Working papers that cannot show what was tested, which makes the report hard to defend.'
       ] },
       { p: 'Each of these is a governance gap that needs explanation and a fix, not evidence that anything went wrong in the business.' },
-      { h2: 'Who should do the internal audit: in-house, outsourced or co-sourced?' },
+      { h2: 'Staffing the unit: in-house, outsourced or co-sourced' },
       { p: 'The Regulations require a unit with at least one internal auditor responsible to the audit committee. Many companies meet that with a small in-house team and bring in specialists for IT, data analytics or industry reviews. The trade-offs are covered in [[blog/internal-audit-in-house-outsourced-cosourced/|in-house, outsourced or co-sourced internal audit]]. For the difference between internal audit (التدقيق الداخلي) and the statutory audit, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]], and for the wider case, [[blog/why-internal-audit-matters/|why internal audit matters]].' },
-      { p: 'The audit committee charter should describe how the committee approves the plan and receives the reports; our [[blog/audit-committee-charter-template/|audit committee charter template]] includes model clauses.' },
+      { p: 'The audit committee charter should describe how the committee approves the plan and receives the reports. Our [[blog/audit-committee-charter-template/|audit committee charter template]] includes model clauses.' },
       { p: 'MFT supports Saudi companies with internal audit support and co-sourcing, readiness reviews against the CMA internal audit provisions, Odoo control reviews, and continuous control testing on the SEG Audit platform. MFT does not sign statutory audit opinions and does not act as a licensed Saudi accounting firm. Talk to our [[services/internal-audit/|internal audit team]].' },
-      { p: 'This article is general information as of 8 December 2026, not legal advice. Confirm article numbers, effective dates and the status of any CMA proposal in the CMA’s official publications.' }
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. It is not legal advice. Confirm article numbers, effective dates and the status of any CMA proposal in the CMA’s official publications.' }
     ],
     faq: [
       { q: 'Is the internal audit plan mandatory for Saudi listed companies?', a: 'Yes. According to the footnotes of the CMA text and the OECD Corporate Governance Factbook 2025, the internal audit unit, plan and report provisions became mandatory for listed companies on 1 January 2024. The plan must be comprehensive, approved by the audit committee and updated annually.' },
@@ -117,7 +116,7 @@ module.exports = {
     date: '2026-12-09',
     title: 'خطة المراجعة الداخلية (التدقيق الداخلي) وتقريرها وفق لائحة حوكمة الشركات: ما المطلوب من الشركات المدرجة في السعودية',
     metaTitle: 'خطة وتقرير المراجعة الداخلية وفق لائحة الحوكمة',
-    dek: 'منذ {lat}1{/lat} يناير {lat}2024{/lat} أصبحت أحكام المراجعة الداخلية في لائحة حوكمة الشركات إلزامية للشركات المدرجة. إليك ما تقوله اللائحة عن وحدة المراجعة الداخلية وخطتها السنوية وتقريرها الربع سنوي، وكيف تغير ترقيم المواد، وكيف تبني خطة وتقريرًا تستفيد منهما لجنة المراجعة.',
+    dek: 'منذ {lat}1{/lat} يناير {lat}2024{/lat} أصبحت أحكام المراجعة الداخلية في لائحة حوكمة الشركات إلزامية للشركات المدرجة. وتتناول هذه الأحكام وحدة المراجعة الداخلية وخطتها السنوية وتقريرها الربع سنوي، وقد تغير ترقيم موادها مع تعديل النص.',
     description: 'خطة المراجعة الداخلية (التدقيق الداخلي) وتقريرها وفق لائحة حوكمة الشركات: الإلزام منذ {lat}2024{/lat}، وترقيم المواد، وبناء خطة مبنية على المخاطر.',
     keywords: [
       'خطة المراجعة الداخلية لائحة حوكمة الشركات',
@@ -131,14 +130,13 @@ module.exports = {
     answer: 'وفق لائحة حوكمة الشركات يجب أن تكون لدى الشركة المدرجة وحدة للمراجعة الداخلية (التدقيق الداخلي) تعمل وفق خطة مراجعة شاملة تعتمدها لجنة المراجعة وتُحدَّث سنويًا، وترفع تقريرًا مكتوبًا ربع سنويًا على الأقل إلى مجلس الإدارة ولجنة المراجعة يتضمن تقييمًا لنظام الرقابة الداخلية. وقد تحولت هذه الأحكام من استرشادية إلى إلزامية في {lat}1{/lat} يناير {lat}2024{/lat}.',
     takeaways: [
       'جعل قرار لمجلس هيئة السوق المالية بتاريخ {lat}18{/lat} يناير {lat}2023{/lat} أحكام وحدة المراجعة الداخلية وخطتها وتقريرها إلزامية للشركات المدرجة اعتبارًا من {lat}1{/lat} يناير {lat}2024{/lat}، وفق حواشي نص اللائحة ودليل حوكمة الشركات لمنظمة التعاون الاقتصادي والتنمية {lat}2025{/lat}.',
-      'كانت المواد مرقمة من {lat}76{/lat} إلى {lat}79{/lat} في النص السابق، ومن {lat}73{/lat} إلى {lat}76{/lat} في النص المعدل؛ فاستشهد بأرقام النسخة السارية.',
+      'كانت المواد مرقمة من {lat}76{/lat} إلى {lat}79{/lat} في النص السابق، ومن {lat}73{/lat} إلى {lat}76{/lat} في النص المعدل، فاستشهد بأرقام النسخة السارية.',
       'يجب أن تكون الخطة شاملة، تعتمدها لجنة المراجعة، وتُحدَّث كل سنة.',
       'يُرفع التقرير إلى المجلس ولجنة المراجعة ربع سنويًا على الأقل، ويتضمن تقييمًا لنظام الرقابة الداخلية مع الخلاصات والتوصيات.',
-      'يقترح استطلاع الهيئة في أكتوبر {lat}2026{/lat} تعديلات إضافية منها استقلال رئيس لجنة المراجعة؛ وهي حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} مقترحات.'
+      'يقترح استطلاع الهيئة في أكتوبر {lat}2026{/lat} تعديلات إضافية منها استقلال رئيس لجنة المراجعة، وهي حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} مقترحات.'
     ],
     body: [
-      { p: 'تعاملت كثير من الشركات المدرجة في السعودية لسنوات مع مواد المراجعة الداخلية في لائحة حوكمة الشركات على أنها ممارسة حسنة. وتغير ذلك حين أصبحت إلزامية. فاليوم يمكن أن تطرح لجنة المراجعة ومراجع الحسابات الخارجي والهيئة الأسئلة نفسها: أين الخطة المعتمدة، وهل تغطي المخاطر الرئيسية، وأين التقارير الربع سنوية ومتابعة ملاحظاتها؟' },
-      { p: 'يشرح هذا الدليل ما تشترطه اللائحة في وحدة المراجعة الداخلية (التدقيق الداخلي) وخطتها وتقريرها، ويوضح تغير ترقيم المواد، ويعرض كيف تُبنى خطة وتقرير يستوفيان المتطلبات ويخدمان لجنة المراجعة. وهو معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'تعاملت كثير من الشركات المدرجة في السعودية لسنوات مع مواد المراجعة الداخلية في لائحة حوكمة الشركات على أنها ممارسة حسنة. وتغير ذلك حين أصبحت إلزامية. فاليوم يمكن أن تطرح لجنة المراجعة ومراجع الحسابات الخارجي والهيئة الأسئلة نفسها. أين الخطة المعتمدة، وهل تغطي المخاطر الرئيسية، وأين التقارير الربع سنوية ومتابعة ملاحظاتها؟' },
       { h2: 'ماذا تشترط لائحة حوكمة الشركات في المراجعة الداخلية؟' },
       { p: 'تتضمن اللائحة أربعة أحكام للمراجعة الداخلية في باب الرقابة الداخلية. وخلاصتها، كما ترد في نص الهيئة وفي أدلة الحوكمة التي تنقله:' },
       { table: {
@@ -152,23 +150,23 @@ module.exports = {
         ]
       } },
       { p: 'يتبع الترقيم في الجدول نص {lat}2017{/lat} والنص المعدل كما يذكره دليل حوكمة الشركات لمنظمة التعاون الاقتصادي والتنمية {lat}2025{/lat} وملخص مهني لمكتب {lat}CLA{/lat} السعودية. ولم نتمكن من فتح النص الموحد على موقع الهيئة مباشرة عند إعداد المقال، فتحقق من الأرقام الحالية والصياغة الدقيقة، بما في ذلك أي مدة لحفظ التقارير، في النسخة المنشورة على موقع الهيئة.' },
-      { h2: 'هل اعتُمدت التعديلات المقترحة على مواد المراجعة الداخلية؟' },
-      { p: 'نعم من حيث المضمون. ففي عام {lat}2021{/lat} طرحت الهيئة مشروع تعديل لائحة حوكمة الشركات لاستطلاع الآراء، واقترح تحويل مواد وحدة المراجعة الداخلية وخطتها وتقريرها (المواد {lat}76{/lat} و{lat}77{/lat} و{lat}78{/lat} آنذاك) من استرشادية إلى إلزامية لتعزيز الرقابة الداخلية في الشركات المدرجة. وتشير حواشي نص اللائحة إلى قرار مجلس الهيئة رقم {lat}8-5-2023{/lat} بتاريخ {lat}18{/lat} يناير {lat}2023{/lat} وإلى تاريخ إلزام هو {lat}1{/lat} يناير {lat}2024{/lat}، ويذكر دليل منظمة التعاون الاقتصادي والتنمية {lat}2025{/lat} أن على الشركات المدرجة الآن إنشاء وحدة للمراجعة الداخلية واعتماد خطة لها وإعداد تقرير عنها.' },
-      { p: 'وثمة مسار آخر أحدث ما زال مفتوحًا. ففي {lat}29{/lat} أكتوبر {lat}2026{/lat} طرحت الهيئة لاستطلاع الآراء مشروع تعزيز حوكمة الشركات المدرجة وتمكين المساهمين، ووفق إعلان الهيئة يقترح ضمن أمور أخرى أن يكون رئيس لجنة المراجعة عضوًا مستقلًا، وأن يتوسع نطاق الأطراف ذوي العلاقة. وانتهت مدة الاستطلاع في {lat}28{/lat} نوفمبر {lat}2026{/lat}. وهذه التعديلات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} مقترحة وليست معتمدة؛ فتابع صدور النص النهائي.' },
-      { p: 'وانتبه إلى النطاق: يذكر دليل الإدراج لدى {lat}Baker McKenzie{/lat}، المحدث في فبراير {lat}2026{/lat}، أن اللائحة إلزامية عمومًا لشركات السوق الرئيسية مع بقاء بعض الأحكام استرشادية. وعلى شركات السوق الموازية والشركات غير المدرجة التحقق مما ينطبق عليها؛ راجع [[blog/saudi-nomu-listing-readiness/|الاستعداد للإدراج في نمو]].' },
+      { h2: 'إلزام منذ {lat}2024{/lat} ومقترحات أحدث لم تُحسم' },
+      { p: 'اعتُمدت المقترحات الأقدم من حيث المضمون. ففي عام {lat}2021{/lat} طرحت الهيئة مشروع تعديل لائحة حوكمة الشركات لاستطلاع الآراء. واقترح المشروع تحويل مواد وحدة المراجعة الداخلية وخطتها وتقريرها (المواد {lat}76{/lat} و{lat}77{/lat} و{lat}78{/lat} آنذاك) من استرشادية إلى إلزامية لتعزيز الرقابة الداخلية في الشركات المدرجة. وتشير حواشي نص اللائحة إلى قرار مجلس الهيئة رقم {lat}8-5-2023{/lat} بتاريخ {lat}18{/lat} يناير {lat}2023{/lat} وإلى تاريخ إلزام هو {lat}1{/lat} يناير {lat}2024{/lat}. ويذكر دليل منظمة التعاون الاقتصادي والتنمية {lat}2025{/lat} أن على الشركات المدرجة الآن إنشاء وحدة للمراجعة الداخلية واعتماد خطة لها وإعداد تقرير عنها.' },
+      { p: 'وثمة مسار آخر أحدث ما زال مفتوحًا. ففي {lat}29{/lat} أكتوبر {lat}2026{/lat} طرحت الهيئة لاستطلاع الآراء مشروع تعزيز حوكمة الشركات المدرجة وتمكين المساهمين. ووفق إعلان الهيئة يقترح المشروع ضمن أمور أخرى أن يكون رئيس لجنة المراجعة عضوًا مستقلًا، وأن يتوسع نطاق الأطراف ذوي العلاقة. وانتهت مدة الاستطلاع في {lat}28{/lat} نوفمبر {lat}2026{/lat}. وهذه التعديلات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} ما زالت مقترحات، فتابع صدور النص النهائي.' },
+      { p: 'وانتبه إلى النطاق: يذكر دليل الإدراج لدى {lat}Baker McKenzie{/lat}، المحدث في فبراير {lat}2026{/lat}، أن اللائحة إلزامية عمومًا لشركات السوق الرئيسية مع بقاء بعض الأحكام استرشادية. وعلى شركات السوق الموازية والشركات غير المدرجة التحقق مما ينطبق عليها، والبداية من [[blog/saudi-nomu-listing-readiness/|الاستعداد للإدراج في نمو]].' },
       { h2: 'كيف تُبنى خطة مراجعة داخلية مبنية على المخاطر؟' },
-      { p: 'تشترط اللائحة خطة شاملة تعتمدها لجنة المراجعة وتُحدَّث سنويًا، دون أن تحدد شكلها. ونحن نبنيها على المعايير العالمية للتدقيق الداخلي الصادرة عن معهد المدققين الداخليين، السارية منذ {lat}9{/lat} يناير {lat}2025{/lat}، التي تتوقع خطة مبنية على المخاطر ومرتبطة باستراتيجية المنشأة ومخاطرها. وتتكون الخطة عمليًا من ستة أجزاء.' },
+      { p: 'تشترط اللائحة خطة شاملة تعتمدها لجنة المراجعة وتُحدَّث سنويًا، دون أن تحدد شكلها. ونحن نبنيها على المعايير العالمية للتدقيق الداخلي الصادرة عن معهد المدققين الداخليين، وهي سارية منذ {lat}9{/lat} يناير {lat}2025{/lat}. وتتوقع هذه المعايير خطة مبنية على المخاطر ومرتبطة باستراتيجية المنشأة ومخاطرها. وتتكون الخطة عمليًا من ستة أجزاء.' },
       { ol: [
         'نطاق المراجعة: كل إجراء أو كيان أو نظام أو مشروع قابل للمراجعة، مثل دورة الشراء والسداد، ودورة البيع والتحصيل، والرواتب، والمخزون، والخزينة، والضوابط العامة لتقنية المعلومات، والزكاة وضريبة القيمة المضافة، والأطراف ذوي العلاقة.',
         'تقييم المخاطر: تقييم كل مجال من حيث الأثر والاحتمال، اعتمادًا على سجل مخاطر الإدارة والملاحظات السابقة وخطابات مراجع الحسابات والتغيرات النظامية وتحليل البيانات.',
-        'التغطية: تحديد المجالات التي تُراجع هذه السنة، وتلك التي تُراجع كل سنتين أو ثلاث، وسبب ذلك؛ والمجالات عالية المخاطر كل سنة.',
+        'التغطية: تحديد المجالات التي تُراجع هذه السنة، وتلك التي تُراجع كل سنتين أو ثلاث، وسبب ذلك. أما المجالات عالية المخاطر فتُراجع كل سنة.',
         'المهام: لكل مهمة هدفها ونطاقها وتوقيتها والربع الذي تقع فيه والأيام المتوقعة.',
         'الموارد: طاقة فريق التدقيق الداخلي ومهاراته، ومواضع الحاجة إلى متخصصين بالمشاركة أو الإسناد، كمراجعة تقنية المعلومات أو إعدادات {lat}Odoo{/lat}.',
         'المتابعة والمرونة: وقت مخصص لمتابعة الملاحظات المفتوحة وللطلبات الخاصة من لجنة المراجعة.'
       ] },
-      { p: 'والبيانات تخدم تقييم المخاطر. فاختبار المجتمع الكامل لقيود اليومية والمدفوعات وصلاحيات المستخدمين، بدل العينات، كثيرًا ما يبين أين يجب أن تتركز الخطة؛ راجع دليلنا عن [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تقييم مخاطر المراجعة الداخلية وتخطيطها]].' },
-      { h2: 'ماذا يتضمن تقرير المراجعة الداخلية الربع سنوي؟' },
-      { p: 'تشترط اللائحة التقرير ربع سنويًا على الأقل، متضمنًا تقييم نظام الرقابة الداخلية وخلاصات الوحدة وتوصياتها، ويحدد المجلس نطاقه. والتقرير الذي تستفيد منه لجنة المراجعة في قراءة واحدة يتضمن عادة ما يلي.' },
+      { p: 'والبيانات تخدم تقييم المخاطر. فاختبار المجتمع الكامل لقيود اليومية والمدفوعات وصلاحيات المستخدمين، بدل العينات، كثيرًا ما يبين أين يجب أن تتركز الخطة. وفي دليلنا عن [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تقييم مخاطر المراجعة الداخلية وتخطيطها]] تفصيل أوسع.' },
+      { h2: 'محتوى التقرير الربع سنوي الذي تحتاجه اللجنة' },
+      { p: 'الحد الأدنى تقرير مكتوب كل ربع سنة، يشمل تقييم نظام الرقابة الداخلية وخلاصات الوحدة وتوصياتها، ويحدد المجلس نطاقه. والتقرير الذي تستفيد منه لجنة المراجعة في قراءة واحدة يتضمن عادة ما يلي.' },
       { table: {
         caption: 'محتوى تقرير المراجعة الداخلية الربع سنوي إلى لجنة المراجعة',
         head: ['القسم', 'ما يعرضه', 'لماذا تحتاجه اللجنة'],
@@ -182,7 +180,7 @@ module.exports = {
         ]
       } },
       { p: 'وتنص أدلة حوكمة لشركات مدرجة تحاكي اللائحة، مثل دليل البنك السعودي للاستثمار، على تقرير سنوي عن أعمال المراجعة خلال السنة مقارنة بالخطة المعتمدة مع أسباب أي انحراف. وهذا انضباط مفيد حتى إن لم تطلبه قواعدك.' },
-      { h2: 'ما الثغرات التي نبحث عنها عند مراجعة وظيفة التدقيق الداخلي في منشأة سعودية؟' },
+      { h2: 'ثغرات نبحث عنها في وظيفة التدقيق الداخلي بالمنشآت السعودية' },
       { ul: [
         'خطة يعتمدها الرئيس التنفيذي أو المدير المالي بدل لجنة المراجعة، أو لا تُحدَّث خلال السنة.',
         'خطة مبنية على قائمة بالإدارات بدل تقييم موثق للمخاطر.',
@@ -192,11 +190,11 @@ module.exports = {
         'أوراق عمل لا تبين ما اختُبر، مما يضعف الدفاع عن التقرير.'
       ] },
       { p: 'كل واحدة من هذه ثغرة حوكمة تحتاج إلى إيضاح ومعالجة، وليست دليلًا على وقوع خطأ في أعمال المنشأة.' },
-      { h2: 'من يتولى التدقيق الداخلي: فريق داخلي أم إسناد أم مشاركة؟' },
+      { h2: 'تشغيل الوحدة: فريق داخلي أو إسناد أو مشاركة' },
       { p: 'تشترط اللائحة وحدة تضم مراجعًا داخليًا واحدًا على الأقل مسؤولًا أمام لجنة المراجعة. وتستوفي منشآت كثيرة ذلك بفريق داخلي صغير مع الاستعانة بمتخصصين في تقنية المعلومات وتحليل البيانات أو المراجعات القطاعية. والمفاضلة مشروحة في [[blog/internal-audit-in-house-outsourced-cosourced/|المراجعة الداخلية داخل المنشأة أم بالإسناد أم بالمشاركة]]. وللفرق بين المراجعة الداخلية والمراجعة النظامية راجع [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]]، وللصورة الأشمل [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]].' },
-      { p: 'وينبغي أن تصف لائحة عمل لجنة المراجعة كيف تعتمد اللجنة الخطة وتتلقى التقارير؛ ويتضمن [[blog/audit-committee-charter-template/|نموذج لائحة عمل لجنة المراجعة]] بنودًا نموذجية لذلك.' },
+      { p: 'وينبغي أن تصف لائحة عمل لجنة المراجعة كيف تعتمد اللجنة الخطة وتتلقى التقارير. ويتضمن [[blog/audit-committee-charter-template/|نموذج لائحة عمل لجنة المراجعة]] بنودًا نموذجية لذلك.' },
       { p: 'تدعم {lat}MFT{/lat} المنشآت في السعودية بدعم التدقيق الداخلي والمشاركة فيه، ومراجعات الجاهزية مقابل أحكام المراجعة الداخلية في لائحة الحوكمة، ومراجعة الضوابط على {lat}Odoo{/lat}، والاختبار المستمر للضوابط على منصة {lat}SEG Audit{/lat}. ولا توقّع {lat}MFT{/lat} آراء المراجعة النظامية ولا تعمل بصفة مكتب محاسبة مرخص في السعودية. تحدث مع [[services/internal-audit/|فريق المراجعة الداخلية]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة نظامية. تحقق من أرقام المواد وتواريخ السريان وحالة أي مقترح في منشورات هيئة السوق المالية الرسمية.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. وهو ليس استشارة نظامية. تحقق من أرقام المواد وتواريخ السريان وحالة أي مقترح في منشورات هيئة السوق المالية الرسمية.' }
     ],
     faq: [
       { q: 'هل خطة المراجعة الداخلية إلزامية للشركات المدرجة في السعودية؟', a: 'نعم. وفق حواشي نص اللائحة ودليل منظمة التعاون الاقتصادي والتنمية {lat}2025{/lat}، أصبحت أحكام وحدة المراجعة الداخلية وخطتها وتقريرها إلزامية للشركات المدرجة في {lat}1{/lat} يناير {lat}2024{/lat}. ويجب أن تكون الخطة شاملة تعتمدها لجنة المراجعة وتُحدَّث سنويًا.' },

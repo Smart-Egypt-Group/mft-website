@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Investment incentives in Egypt: Investment Law 72 of 2017, the Golden License and what your books must show',
     metaTitle: 'Investment Incentives in Egypt and the Golden License',
-    dek: 'Egypt’s Investment Law offers tax deductions, exemptions and a single approval for strategic projects, but incentives are kept or lost in the books. This guide sets out the incentives, the Golden License, free zones versus investment zones, and the records that protect them, as of 9 December 2026.',
+    dek: 'Egypt’s Investment Law offers tax deductions, exemptions and a single approval for strategic projects. The conditions sit in Article 12, and the evidence that a company met them sits in its accounting records.',
     description: 'Investment incentives in Egypt: Law 72 of 2017, the 50% and 30% deduction, the Golden License, free zones vs investment zones, and the records that keep them.',
     keywords: [
       'investment incentives in Egypt',
@@ -32,10 +32,10 @@ module.exports = {
       'A company with incentives should keep an investment cost register, a deduction schedule by year and an asset history that proves every asset was new to the project.'
     ],
     body: [
-      { p: 'Investment incentives in Egypt are usually discussed at the start of a project, with lawyers and the investment authority. They are lost later, in the books: an asset transferred from a sister company, accounts that mix two sites, a deduction claimed beyond its cap. This guide sets out the incentives under Investment Law No. 72 of 2017, the Golden License, the difference between free zones and investment zones, and what the accounting records must show for a company to keep what it was granted, as of 9 December 2026.' },
+      { p: 'An asset transferred from a sister company, accounts that mix two sites, a deduction claimed beyond its cap. This is how investment incentives in Egypt are lost. They are discussed at the start of a project, with lawyers and the investment authority, and the damage is done later, in the books.' },
       { p: 'Investment incentives sit alongside the ordinary tax rules covered in our guides to the [[blog/egypt-corporate-tax-return-2026/|corporate tax return in Egypt]] and [[blog/egypt-new-tax-laws-2025-2026/|new tax laws for 2025 and 2026]]. Where an incentive affects stamp duty, our guide to [[blog/egypt-stamp-duty/|stamp duty in Egypt]] explains the underlying tax.' },
       { h2: 'What investment incentives does Egyptian law offer?' },
-      { p: 'Investment Law No. 72 of 2017, as amended by Law No. 141 of 2019 and Law No. 160 of 2023, groups incentives in three layers, according to the law text published by the General Authority for Investment and Free Zones (GAFI) and the investment authority’s incentives guide:' },
+      { p: 'Three layers, set by Investment Law No. 72 of 2017 as amended by Law No. 141 of 2019 and Law No. 160 of 2023. The table follows the law text published by the General Authority for Investment and Free Zones (GAFI) and the investment authority’s incentives guide.' },
       { table: {
         caption: 'Investment incentives in Egypt: the three layers (as of 9 December 2026)',
         head: ['Layer', 'Who can benefit', 'Examples verified'],
@@ -46,29 +46,29 @@ module.exports = {
         ]
       } },
       { h2: 'How does the 50% and 30% special investment incentive work?' },
-      { p: 'Under Article 11, investment projects established after the law came into force, in line with the investment map, receive an incentive deducted from their net taxable profits: 50% of investment costs for Sector A, the geographic areas most in need of development, and 30% for Sector B, which covers the rest of the country and specified activities. The text published by UNCTAD’s investment laws navigator states that the incentive may not exceed 80% of paid-in capital, and an official Egyptian investment guide states that the deduction period may not exceed seven years from the start of activity.' },
-      { p: 'The scope has been widened over time. In February 2026, Prime Minister’s Decree No. 503 of 2026 extended Article 11 to further strategic sectors, according to Daily News Egypt. Separately, Law No. 160 of 2023 introduced a cash incentive for certain industrial projects; GAFI’s chief executive has described it as allowing eligible projects to recover between 35% and 55% of the income tax paid on the industrial activity, subject to conditions, and EY notes that the activity must start within a set period after the amendment.' },
+      { p: 'Under Article 11, investment projects established after the law came into force, in line with the investment map, receive an incentive deducted from their net taxable profits. The deduction is 50% of investment costs for Sector A, the geographic areas most in need of development, and 30% for Sector B, which covers the rest of the country and specified activities. The text published by UNCTAD’s investment laws navigator states that the incentive may not exceed 80% of paid-in capital. An official Egyptian investment guide states that the deduction period may not exceed seven years from the start of activity.' },
+      { p: 'The scope has been widened over time. In February 2026, Prime Minister’s Decree No. 503 of 2026 extended Article 11 to further strategic sectors, according to Daily News Egypt. Separately, Law No. 160 of 2023 introduced a cash incentive for certain industrial projects. GAFI’s chief executive has described it as allowing eligible projects to recover between 35% and 55% of the income tax paid on the industrial activity, subject to conditions. EY notes that the activity must start within a set period after the amendment.' },
       { p: 'Before you model the incentive, confirm the sector and area classification of your project, the definition of investment cost in the executive regulations, and the start-of-activity date that the authority will accept. Each of these changes the size and the timing of the deduction.' },
-      { h2: 'What conditions must a company meet to keep the incentive?' },
+      { h2: 'Three conditions that decide whether the deduction survives' },
       { p: 'Article 12 of the Investment Law sets the conditions for special incentives. According to the text approved by Parliament and reported by Egyptian press, the company must:' },
       { ol: [
         'Be a new company or establishment created to carry out the investment project, within the period set by the law (which can be extended once by the Cabinet).',
         'Keep regular accounts, and keep separate accounts for each sector if it operates in more than one.',
         'Not use, and its partners or shareholders must not contribute, any of the physical assets of an existing company or establishment to the project, and must not liquidate an existing company in order to set up a new project that benefits from the incentive.'
       ] },
-      { p: 'The same reports state the consequence of a breach: the incentive is lost and the company must pay all the tax that would have been due. That is why the accounting records are part of the incentive, not an afterthought. Confirm the exact wording in the official text of the law and its executive regulations.' },
+      { p: 'The same reports state the consequence of a breach: the incentive is lost and the company must pay all the tax that would have been due. That is why the accounting records are part of the incentive itself. Confirm the exact wording in the official text of the law and its executive regulations.' },
       { h2: 'What is the Golden License in Egypt and who can get it?' },
-      { p: 'The Golden License is a single approval, under Article 20 of the Investment Law, to establish, operate and manage a project, including building permits and the allocation of the real estate it needs, granted by decision of the Cabinet. GAFI’s Golden License guide and the investment authority’s publications describe it as aimed at strategic or national projects, including those in public utilities, infrastructure, new and renewable energy, roads and transport, and information and communications technology, and at public-private partnership projects.' },
-      { p: 'Article 20 also allows the Golden License to include one or more of the incentives in the law. Egyptian press reported in 2026 that the government had issued further licences and targets more in the coming years. The conditions for eligibility are set in the law, a Prime Minister’s decree and GAFI’s guide; sources describe them differently, so check the current guide for the criteria your project must meet before you apply.' },
-      { p: 'A Golden License speeds up approvals; it does not relax accounting obligations. Projects that breach their conditions can have the licence or its incentives suspended after a period to correct the breach, and revoked by the Cabinet if the breach continues, according to the investment authority’s guidance as reported.' },
-      { h2: 'What is the difference between a free zone and an investment zone?' },
-      { p: 'Free zones and investment zones are often confused, but they work very differently for tax:' },
+      { p: 'It is a single approval, under Article 20 of the Investment Law, to establish, operate and manage a project, including building permits and the allocation of the real estate it needs. The Cabinet grants it by decision. GAFI’s guide and the investment authority’s publications describe it as aimed at strategic or national projects and at public-private partnership projects. The strategic projects they mention include public utilities, infrastructure, new and renewable energy, roads and transport, and information and communications technology.' },
+      { p: 'Article 20 also allows the Golden License to include one or more of the incentives in the law. Egyptian press reported in 2026 that the government had issued further licences and targets more in the coming years. The conditions for eligibility are set in the law, a Prime Minister’s decree and GAFI’s guide. Sources describe them differently, so check the current guide for the criteria your project must meet before you apply.' },
+      { p: 'A Golden License speeds up approvals and leaves the accounting obligations where they were. Projects that breach their conditions can have the licence or its incentives suspended after a period to correct the breach, and revoked by the Cabinet if the breach continues, according to the investment authority’s guidance as reported.' },
+      { h2: 'Free zone or investment zone: two different tax positions' },
+      { p: 'The two names are often confused, yet they work very differently for tax:' },
       { ul: [
         'Free zones: projects in public or private free zones are outside the ordinary tax and customs regime and pay a fee instead. For public free zones, GAFI materials and the OECD describe a fee of 2% of the value of goods on entry for storage projects and 1% of the value of goods on exit for manufacturing and assembly projects, with a revenue-based fee for activities that do not involve goods. Private free zones have their own rules. Goods sold from a free zone into the local market go through customs.',
         'Investment zones: geographic areas with their own board that handles approvals and services for the companies inside. Companies in investment zones are generally subject to the ordinary tax regime, and benefit from the incentives of the Investment Law only if they meet its conditions.'
       ] },
-      { p: 'Free zone fee rules have been described differently by different sources, including on whether some charges are based on goods value or on revenue. Confirm the fee base for your activity with GAFI before you budget. Payroll tax and social insurance obligations for employees remain to be confirmed for each case; they are not removed by choosing a zone.' },
-      { h2: 'What must the books show to keep investment incentives?' },
+      { p: 'Free zone fee rules have been described differently by different sources, including on whether some charges are based on goods value or on revenue. Confirm the fee base for your activity with GAFI before you budget. Payroll tax and social insurance obligations for employees remain to be confirmed for each case. Choosing a zone does not remove them.' },
+      { h2: 'The records an inspector will ask for' },
       { p: 'The tax inspector will test an incentive against the conditions in the law, and the evidence comes from the accounting records. A company with incentives should be able to produce, for every year:' },
       { ol: [
         'An investment cost register that ties each item of investment cost to an invoice, a payment and an asset in the fixed asset register.',
@@ -79,7 +79,8 @@ module.exports = {
         'For free zone projects, records of goods movements and revenues that support the fee computation.'
       ] },
       { p: 'An ERP system configured with separate analytic accounts or companies per site makes most of this automatic. Our guide to [[blog/odoo-chart-of-accounts-egypt-saudi/|the Odoo chart of accounts for Egypt and Saudi Arabia]] shows how to structure accounts so that each project or sector produces its own statements, and our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]] covers the annual file.' },
-      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] builds investment cost registers and deduction schedules, and our [[services/odoo-erp/|Odoo team]] sets up separate accounts per project or site. This guide is general information as of 9 December 2026, not legal or tax advice for a specific project; confirm eligibility, classification and conditions with GAFI and your legal adviser.' }
+      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] builds investment cost registers and deduction schedules, and our [[services/odoo-erp/|Odoo team]] sets up separate accounts per project or site.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. It is not legal or tax advice for a specific project. Confirm eligibility, classification and conditions with GAFI and your legal adviser.' }
     ],
     faq: [
       { q: 'What is the investment incentive deduction in Egypt?', a: 'Under Article 11 of Investment Law No. 72 of 2017, eligible new projects deduct 50% (Sector A) or 30% (Sector B) of their investment costs from net taxable profit, capped at 80% of paid-in capital, within a limited period from the start of activity. Confirm your classification with GAFI.' },
@@ -111,7 +112,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'حوافز الاستثمار في مصر: قانون الاستثمار {lat}72{/lat} لسنة {lat}2017{/lat} والرخصة الذهبية وما يجب أن تُظهره دفاترك',
     metaTitle: 'حوافز الاستثمار في مصر والرخصة الذهبية {lat}2026{/lat}',
-    dek: 'يمنح قانون الاستثمار المصري خصومات ضريبية وإعفاءات وموافقة واحدة للمشروعات الاستراتيجية، لكن الحوافز تُحفظ أو تضيع في الدفاتر. يعرض هذا الدليل الحوافز، والرخصة الذهبية، والفرق بين المناطق الحرة والاستثمارية، والسجلات التي تحميها، حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}.',
+    dek: 'يمنح قانون الاستثمار المصري خصومات ضريبية وإعفاءات وموافقة واحدة للمشروعات الاستراتيجية. وشروط الاحتفاظ بها في المادة {lat}12{/lat} من القانون، أما إثبات استيفائها ففي السجلات المحاسبية.',
     description: 'حوافز الاستثمار في مصر: القانون {lat}72{/lat} لسنة {lat}2017{/lat}، وخصم {lat}50%{/lat} و{lat}30%{/lat}، والرخصة الذهبية، والمنطقة الحرة مقابل الاستثمارية، والسجلات التي تحفظ الحافز.',
     keywords: [
       'حوافز الاستثمار في مصر',
@@ -133,10 +134,10 @@ module.exports = {
       'يجب أن تحتفظ الشركة المتمتعة بالحوافز بسجل للتكاليف الاستثمارية، وجدول سنوي للخصم، وتاريخ للأصول يثبت أن كل أصل جديد على المشروع.'
     ],
     body: [
-      { p: 'تُناقش حوافز الاستثمار في مصر عادة في بداية المشروع، مع المحامين والهيئة العامة للاستثمار. ثم تضيع لاحقًا في الدفاتر: أصل منقول من شركة شقيقة، أو حسابات تخلط بين موقعين، أو خصم يتجاوز حده الأقصى. يعرض هذا الدليل الحوافز في قانون الاستثمار رقم {lat}72{/lat} لسنة {lat}2017{/lat}، والرخصة الذهبية، والفرق بين المناطق الحرة والمناطق الاستثمارية، وما يجب أن تُظهره السجلات المحاسبية حتى تحتفظ الشركة بما مُنح لها، حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'تُناقش حوافز الاستثمار في مصر عادة في بداية المشروع، مع المحامين والهيئة العامة للاستثمار. ثم تضيع لاحقًا في الدفاتر: أصل منقول من شركة شقيقة، أو حسابات تخلط بين موقعين، أو خصم يتجاوز حده الأقصى.' },
       { p: 'وتسير حوافز الاستثمار إلى جانب القواعد الضريبية العامة التي يشرحها دليلانا عن [[blog/egypt-corporate-tax-return-2026/|إقرار ضريبة الدخل للشركات في مصر]] و[[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة {lat}2025{/lat} و{lat}2026{/lat}]]. وحيث يمس الحافز ضريبة الدمغة، يشرح دليلنا عن [[blog/egypt-stamp-duty/|ضريبة الدمغة في مصر]] الضريبة الأصلية.' },
       { h2: 'ما حوافز الاستثمار التي يمنحها القانون المصري؟' },
-      { p: 'يقسم قانون الاستثمار رقم {lat}72{/lat} لسنة {lat}2017{/lat}، المعدّل بالقانون رقم {lat}141{/lat} لسنة {lat}2019{/lat} والقانون رقم {lat}160{/lat} لسنة {lat}2023{/lat}، الحوافز إلى ثلاث طبقات، وفق نص القانون المنشور لدى الهيئة العامة للاستثمار والمناطق الحرة ودليل الحوافز الصادر عنها:' },
+      { p: 'يقسمها قانون الاستثمار رقم {lat}72{/lat} لسنة {lat}2017{/lat}، المعدّل بالقانون رقم {lat}141{/lat} لسنة {lat}2019{/lat} والقانون رقم {lat}160{/lat} لسنة {lat}2023{/lat}، إلى ثلاث طبقات. والجدول التالي مأخوذ من نص القانون المنشور لدى الهيئة العامة للاستثمار والمناطق الحرة ومن دليل الحوافز الصادر عنها.' },
       { table: {
         caption: 'حوافز الاستثمار في مصر: الطبقات الثلاث (حتى {lat}9{/lat} ديسمبر {lat}2026{/lat})',
         head: ['الطبقة', 'من يستفيد', 'أمثلة تحققنا منها'],
@@ -146,30 +147,30 @@ module.exports = {
           ['الحوافز الإضافية', 'المشروعات التي يوافق عليها مجلس الوزراء وفق القانون', 'حوافز غير ضريبية تُقرر لكل حالة، كالتيسير في الأراضي أو المرافق']
         ]
       } },
-      { h2: 'كيف يعمل الحافز الاستثماري الخاص بخصم {lat}50%{/lat} و{lat}30%{/lat}؟' },
-      { p: 'وفق المادة {lat}11{/lat}، تُمنح المشروعات الاستثمارية التي تقام بعد العمل بالقانون وفق الخريطة الاستثمارية حافزًا يُخصم من صافي أرباحها الخاضعة للضريبة: {lat}50%{/lat} من التكاليف الاستثمارية للقطاع أ، وهو المناطق الجغرافية الأكثر احتياجًا للتنمية، و{lat}30%{/lat} للقطاع ب، الذي يشمل باقي أنحاء الجمهورية وأنشطة محددة. ويذكر النص المنشور على منصة {lat}UNCTAD{/lat} لقوانين الاستثمار أن الحافز لا يجوز أن يتجاوز {lat}80%{/lat} من رأس المال المدفوع، ويذكر دليل استثمار مصري رسمي أن مدة الخصم لا تتجاوز سبع سنوات من تاريخ بدء النشاط.' },
-      { p: 'واتسع النطاق مع الوقت. ففي فبراير {lat}2026{/lat} مدّ قرار رئيس مجلس الوزراء رقم {lat}503{/lat} لسنة {lat}2026{/lat} نطاق المادة {lat}11{/lat} إلى قطاعات استراتيجية إضافية، وفق ديلي نيوز إيجيبت. ومن جهة أخرى أدخل القانون رقم {lat}160{/lat} لسنة {lat}2023{/lat} حافزًا نقديًا لبعض المشروعات الصناعية، وصفه الرئيس التنفيذي للهيئة بأنه يتيح للمشروعات المستوفية استرداد ما بين {lat}35%{/lat} و{lat}55%{/lat} من ضريبة الدخل المسددة عن النشاط الصناعي وفق شروط، وتذكر {lat}EY{/lat} أن النشاط يجب أن يبدأ خلال مدة محددة من تاريخ التعديل.' },
+      { h2: 'الحافز الخاص: خصم {lat}50%{/lat} أو {lat}30%{/lat} من التكاليف الاستثمارية' },
+      { p: 'تمنح المادة {lat}11{/lat} المشروعات الاستثمارية التي تقام بعد العمل بالقانون وفق الخريطة الاستثمارية حافزًا يُخصم من صافي أرباحها الخاضعة للضريبة. ونسبته {lat}50%{/lat} للقطاع أ، وهو المناطق الجغرافية الأكثر احتياجًا للتنمية، و{lat}30%{/lat} للقطاع ب، الذي يشمل باقي أنحاء الجمهورية وأنشطة محددة. ويذكر النص المنشور على منصة {lat}UNCTAD{/lat} لقوانين الاستثمار أن الحافز لا يجوز أن يتجاوز {lat}80%{/lat} من رأس المال المدفوع. ويذكر دليل استثمار مصري رسمي أن مدة الخصم لا تتجاوز سبع سنوات من تاريخ بدء النشاط.' },
+      { p: 'واتسع النطاق مع الوقت. ففي فبراير {lat}2026{/lat} مدّ قرار رئيس مجلس الوزراء رقم {lat}503{/lat} لسنة {lat}2026{/lat} نطاق المادة {lat}11{/lat} إلى قطاعات استراتيجية إضافية، وفق ديلي نيوز إيجيبت. ومن جهة أخرى أدخل القانون رقم {lat}160{/lat} لسنة {lat}2023{/lat} حافزًا نقديًا لبعض المشروعات الصناعية. وقد وصفه الرئيس التنفيذي للهيئة بأنه يتيح للمشروعات المستوفية استرداد ما بين {lat}35%{/lat} و{lat}55%{/lat} من ضريبة الدخل المسددة عن النشاط الصناعي وفق شروط. وتذكر {lat}EY{/lat} أن النشاط يجب أن يبدأ خلال مدة محددة من تاريخ التعديل.' },
       { p: 'وقبل أن تبني نموذجًا للحافز، تأكد من تصنيف مشروعك من حيث القطاع والمنطقة، ومن تعريف التكلفة الاستثمارية في اللائحة التنفيذية، ومن تاريخ بدء النشاط الذي ستقبله الهيئة. فكل واحد منها يغير حجم الخصم وتوقيته.' },
       { h2: 'ما شروط التمتع بالحوافز الخاصة والاحتفاظ بها؟' },
-      { p: 'تحدد المادة {lat}12{/lat} من قانون الاستثمار شروط الحوافز الخاصة. ووفق النص الذي وافق عليه مجلس النواب كما نقلته الصحافة المصرية، يجب على الشركة:' },
+      { p: 'مصدرها المادة {lat}12{/lat} من قانون الاستثمار. ووفق النص الذي وافق عليه مجلس النواب كما نقلته الصحافة المصرية، يجب على الشركة:' },
       { ol: [
         'أن تكون شركة أو منشأة جديدة تُؤسس لإقامة المشروع الاستثماري، خلال المدة التي يحددها القانون (ويجوز مدها مرة واحدة بقرار من مجلس الوزراء).',
         'أن تمسك حسابات منتظمة، وأن تكون لكل قطاع حسابات مستقلة إذا عملت في أكثر من قطاع.',
         'ألا تستخدم، وألا يقدم أي من الشركاء أو المساهمين، أيًا من الأصول المادية لشركة أو منشأة قائمة في إقامة المشروع، وألا تُصفّى شركة قائمة بغرض إنشاء مشروع جديد يتمتع بالحافز.'
       ] },
-      { p: 'وتذكر التقارير نفسها جزاء المخالفة: سقوط الحافز والتزام الشركة بسداد جميع المستحقات الضريبية. ولهذا فالسجلات المحاسبية جزء من الحافز نفسه، لا أمر لاحق. وتأكد من الصياغة الدقيقة في النص الرسمي للقانون ولائحته التنفيذية.' },
+      { p: 'وتذكر التقارير نفسها جزاء المخالفة: سقوط الحافز والتزام الشركة بسداد جميع المستحقات الضريبية. ولهذا تُعد السجلات المحاسبية جزءًا من الحافز نفسه. وتأكد من الصياغة الدقيقة في النص الرسمي للقانون ولائحته التنفيذية.' },
       { h2: 'ما الرخصة الذهبية في مصر ومن يحصل عليها؟' },
-      { p: 'الرخصة الذهبية موافقة واحدة، وفق المادة {lat}20{/lat} من قانون الاستثمار، على إقامة المشروع وتشغيله وإدارته، بما في ذلك تراخيص البناء وتخصيص العقارات اللازمة له، وتصدر بقرار من مجلس الوزراء. ويصفها دليل الرخصة الذهبية الصادر عن الهيئة ومنشوراتها بأنها موجهة للمشروعات الاستراتيجية أو القومية، ومنها مشروعات المرافق العامة والبنية التحتية والطاقة الجديدة والمتجددة والطرق والنقل وتكنولوجيا المعلومات والاتصالات، ولمشروعات المشاركة بين القطاعين العام والخاص.' },
+      { p: 'هي موافقة واحدة يصدرها مجلس الوزراء وفق المادة {lat}20{/lat} من قانون الاستثمار على إقامة المشروع وتشغيله وإدارته، بما في ذلك تراخيص البناء وتخصيص العقارات اللازمة له. ويصفها دليل الهيئة ومنشوراتها بأنها موجهة للمشروعات الاستراتيجية أو القومية ولمشروعات المشاركة بين القطاعين العام والخاص. ومن المشروعات الاستراتيجية التي تذكرها المرافق العامة والبنية التحتية والطاقة الجديدة والمتجددة والطرق والنقل وتكنولوجيا المعلومات والاتصالات.' },
       { p: 'وتجيز المادة {lat}20{/lat} أن تشمل الرخصة الذهبية حافزًا أو أكثر من حوافز القانون. ونقلت الصحافة المصرية في {lat}2026{/lat} أن الحكومة أصدرت رخصًا جديدة وتستهدف المزيد في السنوات المقبلة. وشروط الأهلية واردة في القانون وفي قرار لرئيس مجلس الوزراء وفي دليل الهيئة، والمصادر تعرضها بصيغ مختلفة، فراجع الدليل الساري لمعرفة المعايير التي يجب أن يستوفيها مشروعك قبل التقديم.' },
       { p: 'والرخصة الذهبية تسرّع الموافقات، لكنها لا تخفف الالتزامات المحاسبية. فالمشروعات التي تخالف شروطها قد يُعلق نشاطها أو حوافزها بعد مهلة لتصحيح المخالفة، وقد تُلغى الرخصة بقرار من مجلس الوزراء إذا استمرت المخالفة، وفق إرشادات الهيئة كما نُشرت.' },
-      { h2: 'ما الفرق بين المنطقة الحرة والمنطقة الاستثمارية؟' },
-      { p: 'يخلط كثيرون بين المناطق الحرة والمناطق الاستثمارية، لكنهما تعملان ضريبيًا بطريقتين مختلفتين جدًا:' },
+      { h2: 'المنطقة الحرة والمنطقة الاستثمارية: نظامان ضريبيان' },
+      { p: 'يخلط كثيرون بين الاسمين، مع أنهما تعملان ضريبيًا بطريقتين مختلفتين جدًا:' },
       { ul: [
         'المناطق الحرة: مشروعات المناطق الحرة العامة أو الخاصة خارج النظام الضريبي والجمركي المعتاد، وتؤدي رسمًا بدلًا منه. وفي المناطق الحرة العامة تصف مواد الهيئة ومنظمة التعاون الاقتصادي والتنمية رسمًا قدره {lat}2%{/lat} من قيمة البضائع عند الدخول لمشروعات التخزين، و{lat}1%{/lat} من قيمة البضائع عند الخروج لمشروعات التصنيع والتجميع، ورسمًا على الإيرادات للأنشطة التي لا تتضمن بضائع. وللمناطق الحرة الخاصة قواعدها. والبضائع المبيعة من المنطقة الحرة إلى السوق المحلية تمر بالجمارك.',
         'المناطق الاستثمارية: مناطق جغرافية لها مجلس إدارة يتولى الموافقات والخدمات للشركات داخلها. والشركات في المناطق الاستثمارية تخضع عادة للنظام الضريبي العام، ولا تستفيد من حوافز قانون الاستثمار إلا إذا استوفت شروطها.'
       ] },
       { p: 'وقد عرضت المصادر المختلفة قواعد رسوم المناطق الحرة بصيغ مختلفة، ومنها هل تُحسب بعض الرسوم على قيمة البضائع أم على الإيرادات. فتأكد من أساس الرسم لنشاطك لدى الهيئة قبل وضع الموازنة. أما التزامات ضريبة المرتبات والتأمينات الاجتماعية للعاملين فيجب التأكد منها لكل حالة، فاختيار المنطقة لا يلغيها تلقائيًا.' },
-      { h2: 'ماذا يجب أن تُظهر الدفاتر للاحتفاظ بحوافز الاستثمار؟' },
+      { h2: 'ما يطلبه الفاحص من السجلات' },
       { p: 'سيختبر الفاحص الضريبي الحافز في ضوء شروط القانون، والدليل يأتي من السجلات المحاسبية. والشركة المتمتعة بالحوافز يجب أن تستطيع أن تقدم عن كل سنة:' },
       { ol: [
         'سجلًا للتكاليف الاستثمارية يربط كل بند بفاتورة وسداد وأصل في سجل الأصول الثابتة.',
@@ -180,7 +181,8 @@ module.exports = {
         'لمشروعات المناطق الحرة: سجلات حركة البضائع والإيرادات التي تدعم حساب الرسم.'
       ] },
       { p: 'ونظام تخطيط موارد مضبوط بحسابات تحليلية أو شركات مستقلة لكل موقع يجعل معظم ذلك تلقائيًا. ويبيّن دليلنا عن [[blog/odoo-chart-of-accounts-egypt-saudi/|دليل الحسابات في {lat}Odoo{/lat} لمصر والسعودية]] كيف تُبنى الحسابات بحيث يُخرج كل مشروع أو قطاع قوائمه الخاصة، ويغطي [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] الملف السنوي.' },
-      { p: 'يبني [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] سجلات التكاليف الاستثمارية وجداول الخصم، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] حسابات مستقلة لكل مشروع أو موقع. هذا الدليل معلومات عامة حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لمشروع بعينه؛ تأكد من الأهلية والتصنيف والشروط لدى الهيئة العامة للاستثمار ومع مستشارك القانوني.' }
+      { p: 'يبني [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] سجلات التكاليف الاستثمارية وجداول الخصم، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] حسابات مستقلة لكل مشروع أو موقع.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ولا يُعد استشارة قانونية أو ضريبية لمشروع بعينه. تأكد من الأهلية والتصنيف والشروط لدى الهيئة العامة للاستثمار ومع مستشارك القانوني.' }
     ],
     faq: [
       { q: 'ما الحافز الاستثماري الخاص في مصر؟', a: 'وفق المادة {lat}11{/lat} من قانون الاستثمار رقم {lat}72{/lat} لسنة {lat}2017{/lat}، تخصم المشروعات الجديدة المستوفية للشروط {lat}50%{/lat} (القطاع أ) أو {lat}30%{/lat} (القطاع ب) من تكاليفها الاستثمارية من صافي الربح الخاضع للضريبة، بحد أقصى {lat}80%{/lat} من رأس المال المدفوع، وخلال مدة محدودة من بدء النشاط. تأكد من تصنيفك لدى الهيئة.' },

@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'ZATCA penalties and audit readiness: how to stay ready for a review',
     metaTitle: 'ZATCA Penalties and Audit Readiness Checklist',
-    dek: 'Most ZATCA penalties are not about tax rates; they are about dates, documents and reconciliations. Here are the main penalty types for VAT, zakat and e-invoicing, how a ZATCA review works, and the readiness checklist we use.',
+    dek: 'ZATCA penalties turn on dates, documents and reconciliations far more than on tax rates. The most useful defence is a monthly three-way reconciliation of the VAT return, FATOORA and the ledger.',
     description: 'ZATCA penalties for VAT, zakat, withholding tax and e-invoicing, how a ZATCA review or field visit works, records, reconciliations and a readiness checklist.',
     keywords: [
       'ZATCA penalties',
@@ -25,15 +25,15 @@ module.exports = {
     takeaways: [
       'ZATCA has stated that late VAT returns attract a penalty of 5% to 25% of the tax due, and late withholding tax payment 1% of the unpaid tax for every thirty days.',
       'Many e-invoicing violations start with a warning and escalate to fines on repetition under ZATCA’s violations framework.',
-      'ZATCA’s invoicing and records guideline sets a general VAT record retention period of six years, with longer periods for some assets; zakat and income tax assessments can reach back five years, and longer in specified cases.',
+      'ZATCA’s invoicing and records guideline sets a general VAT record retention period of six years, with longer periods for some assets. Zakat and income tax assessments can reach back five years, and longer in specified cases.',
       'The single most useful readiness control is a monthly three-way reconciliation: VAT return, FATOORA and the general ledger.',
-      'As of 8 December 2026, eligible fines can still be waived under the initiative that ends on 31 December 2026; no extension has been announced, and ZATCA says any later extension will not cover returns due after 30 June 2026.'
+      'As of 8 December 2026, eligible fines can still be waived under the initiative that ends on 31 December 2026. No extension has been announced, and ZATCA says any later extension will not cover returns due after 30 June 2026.'
     ],
     body: [
-      { p: 'Finance teams in Saudi Arabia often treat ZATCA penalties as bad luck. In our experience they are mostly predictable: a return filed a day late, an e-invoice that was rejected and never reissued, a withholding tax payment nobody owned, a ledger that cannot explain the VAT return. This article sets out the main ZATCA penalty types for VAT, zakat, withholding tax and e-invoicing, how a ZATCA review works, which records and reconciliations to keep, how voluntary correction works, and a readiness checklist, as of 30 November 2026.' },
+      { p: 'A return filed a day late, an e-invoice rejected and never reissued, a withholding tax payment nobody owned, a ledger that cannot explain the VAT return: these are where ZATCA penalties come from. Finance teams in Saudi Arabia tend to call them bad luck. In our experience they are mostly predictable, and the rules below are stated as of 30 November 2026.' },
       { p: 'It is part of a research series that starts with [[blog/saudi-zakat-tax-problems-legal-solutions/|zakat and tax problems in Saudi Arabia and their legal solutions]].' },
       { h2: 'What are the main ZATCA penalties?' },
-      { p: 'The main ZATCA penalties are fines for late registration, late filing, late payment and incorrect returns, and fines for specific violations such as e-invoicing breaches. A ZATCA penalty is a financial sanction set by law for failing a zakat or tax obligation; it is separate from, and added to, the tax itself. The table describes each type without currency amounts; the amounts and ceilings are in the laws and in ZATCA’s violations guidance.' },
+      { p: 'Fines for late registration, late filing, late payment and incorrect returns make up most of them, alongside fines for specific violations such as e-invoicing breaches. A ZATCA penalty is a financial sanction set by law for failing a zakat or tax obligation. It is separate from, and added to, the tax itself. The table describes each type without currency amounts, because the amounts and ceilings are in the laws and in ZATCA’s violations guidance.' },
       { table: {
         caption: 'Main ZATCA penalty types and how to avoid them (as of 30 November 2026)',
         head: ['Area', 'Penalty type', 'How the law describes it', 'How to avoid it'],
@@ -48,9 +48,9 @@ module.exports = {
           ['Zakat and income tax', 'Late or missing return', 'Fines under the Income Tax Law and the zakat rules, and possible estimated assessment', 'File within 120 days of year-end with reconciled workings']
         ]
       } },
-      { p: 'Penalties for tax evasion are a separate and heavier category under the VAT Law and are excluded from the fines exemption initiative. Never treat an error as evasion in your own records or correspondence; describe it accurately as an error, a difference or a disputed position.' },
+      { p: 'Penalties for tax evasion are a separate and heavier category under the VAT Law and are excluded from the fines exemption initiative. Never treat an error as evasion in your own records or correspondence. Describe it accurately as an error, a difference or a disputed position.' },
       { h2: 'How does a ZATCA review or field visit work?' },
-      { p: 'A ZATCA review usually takes one of two forms: a desk examination of filed returns, or a field visit to the business premises. ZATCA’s guideline on examination, assessment, correction and objection describes how it examines returns, requests information and issues assessments for VAT. Field visits typically check invoicing, e-invoicing and record-keeping on site.' },
+      { p: 'It usually takes one of two forms: a desk examination of filed returns, or a field visit to the business premises. ZATCA’s guideline on examination, assessment, correction and objection describes how it examines returns, requests information and issues assessments for VAT. Field visits typically check invoicing, e-invoicing and record-keeping on site.' },
       { ol: [
         'Selection: ZATCA selects a return or a business, often on risk indicators such as refunds, unusual ratios or mismatches between data sources.',
         'Information request: ZATCA asks for documents, reconciliations or explanations, with a deadline for the response.',
@@ -58,8 +58,8 @@ module.exports = {
         'Findings: ZATCA issues an assessment, a correction or a fine, or closes the review.',
         'Response: the company accepts, corrects or objects within the statutory period, following [[blog/saudi-zatca-objection-appeal-gstc/|the ZATCA objection and appeal path]].'
       ] },
-      { p: 'Assessments can reach back years. Professional summaries of the Income Tax Law describe a general period of five years from the filing deadline, extended to ten years in specified cases such as non-filing, and the VAT Law and Zakat Regulations have their own periods. Plan your records on that horizon.' },
-      { h2: 'What records must a company keep, and for how long?' },
+      { p: 'Assessments can reach back years. Professional summaries of the Income Tax Law describe a general period of five years from the filing deadline, extended to ten years in specified cases such as non-filing. The VAT Law and Zakat Regulations have their own periods. Plan your records on that horizon.' },
+      { h2: 'Six years for VAT records, longer for some assets' },
       { p: 'A company must keep the records that support every return, for at least the period the law sets. ZATCA’s Guideline for Tax Invoicing and Records under VAT Provisions sets a general retention period of six years for VAT invoices, books and records, with longer periods for records relating to capital assets and real estate. For zakat and income tax, keep the books, the audited financial statements and the workings at least as long as an assessment can still be made.' },
       { ul: [
         'Tax invoices, credit and debit notes, and the FATOORA submission records.',
@@ -70,8 +70,8 @@ module.exports = {
         'Withholding tax returns, payment evidence and residency certificates for treaty claims.',
         'Every ZATCA notice, response and decision, indexed by tax and period.'
       ] },
-      { h2: 'Which reconciliations keep a company audit-ready?' },
-      { p: 'Four reconciliations do most of the work, and each should be prepared monthly or at each period end and kept with its evidence.' },
+      { h2: 'Four reconciliations that keep you audit-ready' },
+      { p: 'They do most of the work. Prepare each one monthly or at each period end, and keep it with its evidence.' },
       { table: {
         caption: 'Reconciliations that keep a company ready for a ZATCA review',
         head: ['Reconciliation', 'What it compares', 'How often', 'What it catches'],
@@ -84,10 +84,10 @@ module.exports = {
       } },
       { p: 'If you run Odoo, the VAT three-way reconciliation starts from the steps in our [[blog/zatca-phase-two-odoo-checklist/|ZATCA Phase 2 checklist for Odoo]], and the zakat base draft fits into the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]].' },
       { h2: 'How does voluntary correction work, and does it reduce penalties?' },
-      { p: 'Voluntary correction is the mechanism in the VAT Implementing Regulations by which a registrant that discovers an error in a filed return notifies ZATCA and corrects it; ZATCA’s guideline on examination and correction describes it as a notification by the taxable person of an error in a filed return. The regulations set when an error must be notified and when it can be corrected in a later return, so read the current text before choosing a route.' },
-      { p: 'Correcting an error yourself is generally better than waiting for ZATCA to find it, because the error is then on your terms and your evidence. A correction can still carry a fine under the rules; under the fines exemption initiative, VAT return correction fines are among the categories covered for eligible periods, according to ZATCA and KPMG. As of 30 November 2026 the initiative runs to 31 December 2026, excludes fines on returns due after 30 June 2026, and requires principal tax to be paid. Recent changes are summarised in [[blog/saudi-new-laws-2025-2026-companies/|what changed for companies in 2025 and 2026]].' },
-      { h2: 'Before 31 December 2026 and after: what happens to the fines cancellation initiative?' },
-      { p: 'As of 8 December 2026, the fines cancellation initiative runs until 31 December 2026. ZATCA announced on 29 June 2026 the Minister of Finance’s decision to extend it for six months, from 1 July to 31 December 2026, for taxpayers under the tax laws ZATCA administers. No further extension had been announced as of 8 December 2026, and ZATCA has stated that if the initiative is extended beyond 31 December 2026, any later extension will not cover fines associated with any return due for submission after 30 June 2026.' },
+      { p: 'It is the mechanism in the VAT Implementing Regulations by which a registrant that discovers an error in a filed return notifies ZATCA and corrects it. ZATCA’s guideline on examination and correction describes it as a notification by the taxable person of an error in a filed return. The regulations set when an error must be notified and when it can be corrected in a later return, so read the current text before choosing a route.' },
+      { p: 'Correcting an error yourself is generally better than waiting for ZATCA to find it, because the error is then on your terms and your evidence. A correction can still carry a fine under the rules. Under the fines exemption initiative, VAT return correction fines are among the categories covered for eligible periods, according to ZATCA and KPMG. As of 30 November 2026 the initiative runs to 31 December 2026, excludes fines on returns due after 30 June 2026, and requires principal tax to be paid. Recent changes are summarised in [[blog/saudi-new-laws-2025-2026-companies/|what changed for companies in 2025 and 2026]].' },
+      { h2: 'The fines cancellation initiative, before and after 31 December 2026' },
+      { p: 'As of 8 December 2026, it runs until 31 December 2026. ZATCA announced on 29 June 2026 the Minister of Finance’s decision to extend it for six months, from 1 July to 31 December 2026, for taxpayers under the tax laws ZATCA administers. No further extension had been announced as of 8 December 2026. ZATCA has stated that if the initiative is extended beyond 31 December 2026, any later extension will not cover fines associated with any return due for submission after 30 June 2026.' },
       { table: {
         caption: 'Fines cancellation initiative: terms as published (as of 8 December 2026)',
         head: ['Point', 'What ZATCA and the Big Four report'],
@@ -108,23 +108,23 @@ module.exports = {
         'Check that the waiver has been applied on the portal after payment, and keep evidence for each period.',
         'Do not wait for an extension: even if there is one, ZATCA has said it will not cover returns due after 30 June 2026.'
       ] },
-      { p: 'After 31 December 2026, unless ZATCA announces otherwise, fines apply in full under the laws, and the only protection is the discipline described in this article: file and pay on time, reconcile monthly and correct errors yourself. If the initiative is extended again, it will help only with fines on returns that fell due by 30 June 2026. Confirm the final position on ZATCA’s news page or through its call centre before deciding.' },
+      { p: 'After 31 December 2026, unless ZATCA announces otherwise, fines apply in full under the laws. The only protection then is discipline: file and pay on time, reconcile monthly and correct errors yourself. If the initiative is extended again, it will help only with fines on returns that fell due by 30 June 2026. Confirm the final position on ZATCA’s news page or through its call centre before deciding.' },
       { quote: 'ZATCA rarely asks a question your reconciliations cannot answer. The risk is the question nobody reconciled for.' },
-      { h2: 'What is a ZATCA audit readiness checklist?' },
-      { p: 'A ZATCA audit readiness checklist is a short list of controls that, if evidenced every period, lets a company answer a ZATCA review within days instead of weeks. This is the one we use.' },
+      { h2: 'The readiness checklist we use' },
+      { p: 'It is a short list of controls. Evidenced every period, they let a company answer a ZATCA review within days instead of weeks.' },
       { ul: [
         'A compliance calendar for VAT, withholding tax, zakat, income tax, RETT and transfer pricing, with an owner and a backup for every date.',
         'VAT three-way reconciliation signed off every period.',
         'Rejected and warning e-invoices cleared daily, with the reason recorded.',
         'Input VAT reviewed by supplier and expense type against valid invoices and blocked categories.',
-        'Non-resident flag in the vendor master; WHT return reconciled to foreign payments monthly.',
+        'Non-resident flag in the vendor master, and the WHT return reconciled to foreign payments monthly.',
         'Zakat base drafted quarterly and mapped account by account.',
         'An indexed archive of invoices, contracts, returns and ZATCA correspondence, retained for the legal periods.',
         'A rule that every ZATCA notice is logged on the day it arrives, with its response deadline.',
         'A list of open errors and the decision taken on each: correct, disclose or document.'
       ] },
       { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] runs readiness reviews against this checklist for companies in Saudi Arabia.' },
-      { p: 'This article is general information as of 30 November 2026, not legal or tax advice for a specific case. Penalty amounts, retention periods and procedures are set by law and can change; confirm them in ZATCA’s current publications or with a licensed adviser.' }
+      { p: 'This article is general information as of 30 November 2026, not advice for a specific company. Penalty amounts, retention periods and procedures are set by law and can change, so confirm them in ZATCA’s current publications or with a licensed adviser.' }
     ],
     faq: [
       { q: 'Does ZATCA always fine an e-invoicing error immediately?', a: 'Not always. Under ZATCA’s violations framework, many e-invoicing violations start with a warning and a period to correct, and fines apply and rise if the violation is repeated. The classification depends on the violation, so read the notice carefully and correct within the period it gives.' },
@@ -156,8 +156,8 @@ module.exports = {
     updated: '2026-12-08',
     title: 'غرامات هيئة الزكاة والضريبة والجمارك وكيف تستعد للفحص الضريبي',
     metaTitle: 'غرامات هيئة الزكاة والضريبة والاستعداد للفحص',
-    dek: 'معظم غرامات الهيئة لا علاقة لها بنسب الضريبة، بل بالمواعيد والمستندات والمطابقات. إليك أنواع الغرامات الرئيسية في القيمة المضافة والزكاة والفوترة الإلكترونية، وكيف يجري الفحص، وقائمة الجاهزية التي نستخدمها.',
-    description: 'غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص والزيارة الميدانية، والسجلات والمطابقات، والتصحيح الطوعي، وقائمة جاهزية.',
+    dek: 'غرامات الهيئة تتعلق بالمواعيد والمستندات والمطابقات أكثر مما تتعلق بنسب الضريبة. وأنفع وقاية منها مطابقة ثلاثية شهرية بين إقرار القيمة المضافة ومنصة فاتورة والدفتر العام.',
+    description: 'غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص، والسجلات والمطابقات، وقائمة جاهزية.',
     keywords: [
       'غرامات هيئة الزكاة والضريبة والجمارك',
       'غرامات ضريبة القيمة المضافة في السعودية',
@@ -171,15 +171,15 @@ module.exports = {
     takeaways: [
       'أعلنت الهيئة أن التأخر في إقرارات القيمة المضافة يترتب عليه غرامة من {lat}5%{/lat} إلى {lat}25%{/lat} من الضريبة المستحقة، والتأخر في سداد ضريبة الاستقطاع {lat}1%{/lat} من الضريبة غير المسددة عن كل ثلاثين يومًا.',
       'كثير من مخالفات الفوترة الإلكترونية يبدأ بالتنبيه ثم يتدرج إلى الغرامة عند التكرار وفق إطار المخالفات لدى الهيئة.',
-      'يحدد دليل الهيئة للفواتير والسجلات مدة عامة للاحتفاظ بسجلات القيمة المضافة قدرها ست سنوات، ومددًا أطول لبعض الأصول؛ ويمتد الربط الزكوي والضريبي إلى خمس سنوات وأكثر في حالات محددة.',
+      'يحدد دليل الهيئة للفواتير والسجلات مدة عامة للاحتفاظ بسجلات القيمة المضافة قدرها ست سنوات، ومددًا أطول لبعض الأصول. ويمتد الربط الزكوي والضريبي إلى خمس سنوات وأكثر في حالات محددة.',
       'أنفع ضابط للجاهزية مطابقة ثلاثية شهرية: إقرار القيمة المضافة ومنصة فاتورة والدفتر العام.',
-      'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} ما زال إلغاء الغرامات المؤهلة ممكنًا ضمن المبادرة التي تنتهي في {lat}31{/lat} ديسمبر {lat}2026{/lat}؛ ولم يُعلن تمديد، وتذكر الهيئة أن أي تمديد لاحق لن يشمل الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
+      'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} ما زال إلغاء الغرامات المؤهلة ممكنًا ضمن المبادرة التي تنتهي في {lat}31{/lat} ديسمبر {lat}2026{/lat}. ولم يُعلن تمديد، وتذكر الهيئة أن أي تمديد لاحق لن يشمل الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
     ],
     body: [
-      { p: 'كثيرًا ما تتعامل الإدارات المالية في السعودية مع غرامات الهيئة كأنها سوء حظ. وتجربتنا أنها في معظمها متوقعة: إقرار قُدم متأخرًا يومًا، وفاتورة إلكترونية رُفضت ولم يُعد إصدارها، ودفعة استقطاع لم يتولها أحد، ودفاتر لا تفسر إقرار القيمة المضافة. يعرض هذا المقال أنواع غرامات الهيئة الرئيسية في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص، وأي السجلات والمطابقات يجب الاحتفاظ بها، وكيف يعمل التصحيح الطوعي، مع قائمة جاهزية، كما في {lat}30{/lat} نوفمبر {lat}2026{/lat}.' },
+      { p: 'إقرار قُدّم متأخرًا يومًا، وفاتورة إلكترونية رُفضت ولم يُعد إصدارها، ودفعة استقطاع لم يتولها أحد، ودفاتر لا تفسر إقرار القيمة المضافة. من هذه التفاصيل تأتي غرامات الهيئة في الغالب، وتجربتنا أنها متوقعة في معظمها وإن عدّتها إدارات مالية كثيرة في السعودية سوء حظ. والقواعد الواردة هنا كما في {lat}30{/lat} نوفمبر {lat}2026{/lat}.' },
       { p: 'وهو جزء من سلسلة بحثية تبدأ بمقال [[blog/saudi-zakat-tax-problems-legal-solutions/|مشاكل الزكاة والضرائب في السعودية وحلولها النظامية]].' },
       { h2: 'ما أبرز غرامات هيئة الزكاة والضريبة والجمارك؟' },
-      { p: 'أبرز غرامات الهيئة غرامات التأخر في التسجيل والتقديم والسداد وعدم صحة الإقرار، وغرامات مخالفات محددة كمخالفات الفوترة الإلكترونية. والغرامة الضريبية جزاء مالي يحدده النظام على الإخلال بالتزام زكوي أو ضريبي، وهي منفصلة عن الضريبة نفسها وتُضاف إليها. يصف الجدول كل نوع دون مبالغ نقدية؛ فالمبالغ والحدود القصوى في الأنظمة وفي أدلة المخالفات لدى الهيئة.' },
+      { p: 'تتصدرها غرامات التأخر في التسجيل والتقديم والسداد وعدم صحة الإقرار، تليها غرامات مخالفات محددة كمخالفات الفوترة الإلكترونية. والغرامة الضريبية جزاء مالي يحدده النظام على الإخلال بالتزام زكوي أو ضريبي، وهي منفصلة عن الضريبة نفسها وتُضاف إليها. ويصف الجدول كل نوع دون مبالغ نقدية، لأن المبالغ والحدود القصوى في الأنظمة وفي أدلة المخالفات لدى الهيئة.' },
       { table: {
         caption: 'أنواع غرامات الهيئة الرئيسية وكيف تتجنبها (كما في {lat}30{/lat} نوفمبر {lat}2026{/lat})',
         head: ['المجال', 'نوع الغرامة', 'كيف يصفها النظام', 'كيف تتجنبها'],
@@ -194,9 +194,9 @@ module.exports = {
           ['الزكاة وضريبة الدخل', 'التأخر في الإقرار أو عدم تقديمه', 'غرامات وفق نظام ضريبة الدخل وأحكام الزكاة، واحتمال الربط التقديري', 'التقديم خلال {lat}120{/lat} يومًا من نهاية السنة بأوراق عمل مطابقة']
         ]
       } },
-      { p: 'أما غرامات التهرب الضريبي ففئة مستقلة وأشد في نظام القيمة المضافة، ومستثناة من مبادرة إلغاء الغرامات. ولا تصف أي خطأ بأنه تهرب في سجلاتك أو مراسلاتك؛ صِفه بدقة: خطأ، أو فرق، أو مركز محل خلاف.' },
+      { p: 'أما غرامات التهرب الضريبي ففئة مستقلة وأشد في نظام القيمة المضافة، ومستثناة من مبادرة إلغاء الغرامات. ولا تصف أي خطأ بأنه تهرب في سجلاتك أو مراسلاتك، وصِفه بدقة: خطأ، أو فرق، أو مركز محل خلاف.' },
       { h2: 'كيف يجري الفحص الضريبي أو الزيارة الميدانية من الهيئة؟' },
-      { p: 'يأخذ فحص الهيئة عادة إحدى صورتين: فحص مكتبي للإقرارات المقدمة، أو زيارة ميدانية لمقر المنشأة. ويصف دليل الهيئة للفحص والربط والتصحيح والاعتراض كيف تفحص إقرارات القيمة المضافة وتطلب المعلومات وتصدر الربوط. وتتحقق الزيارات الميدانية عادة من الفواتير والفوترة الإلكترونية وحفظ السجلات في الموقع.' },
+      { p: 'يأخذ عادة إحدى صورتين: فحص مكتبي للإقرارات المقدمة، أو زيارة ميدانية لمقر المنشأة. ويصف دليل الهيئة للفحص والربط والتصحيح والاعتراض كيف تفحص إقرارات القيمة المضافة وتطلب المعلومات وتصدر الربوط. وتتحقق الزيارات الميدانية عادة من الفواتير والفوترة الإلكترونية وحفظ السجلات في الموقع.' },
       { ol: [
         'الاختيار: تختار الهيئة إقرارًا أو منشأة، غالبًا بناءً على مؤشرات خطر كطلبات الاسترداد أو النسب غير المعتادة أو عدم التطابق بين مصادر البيانات.',
         'طلب المعلومات: تطلب الهيئة مستندات أو مطابقات أو إيضاحات بمهلة للرد.',
@@ -204,9 +204,9 @@ module.exports = {
         'النتائج: تصدر الهيئة ربطًا أو تصحيحًا أو غرامة، أو تغلق الفحص.',
         'الرد: تقبل الشركة أو تصحح أو تعترض في المدة النظامية، وفق [[blog/saudi-zatca-objection-appeal-gstc/|مسار الاعتراض على قرارات الهيئة والاستئناف]].'
       ] },
-      { p: 'وقد يمتد الربط إلى سنوات سابقة. تصف ملخصات مهنية لنظام ضريبة الدخل مدة عامة قدرها خمس سنوات من الموعد النظامي للإقرار، تمتد إلى عشر سنوات في حالات محددة كعدم التقديم، ولنظام القيمة المضافة ولائحة الزكاة مددهما الخاصة. فخطط لسجلاتك على هذا الأفق.' },
+      { p: 'وقد يمتد الربط إلى سنوات سابقة. تصف ملخصات مهنية لنظام ضريبة الدخل مدة عامة قدرها خمس سنوات من الموعد النظامي للإقرار، تمتد إلى عشر سنوات في حالات محددة كعدم التقديم. ولنظام القيمة المضافة ولائحة الزكاة مددهما الخاصة. فخطط لسجلاتك على هذا الأفق.' },
       { h2: 'ما السجلات التي يجب الاحتفاظ بها، وإلى متى؟' },
-      { p: 'يجب على الشركة الاحتفاظ بالسجلات التي تسند كل إقرار، للمدة التي يحددها النظام على الأقل. ويحدد دليل الهيئة للفواتير الضريبية والسجلات وفق أحكام القيمة المضافة مدة عامة قدرها ست سنوات للفواتير والدفاتر والسجلات، ومددًا أطول للسجلات المتعلقة بالأصول الرأسمالية والعقارات. وفي الزكاة وضريبة الدخل، احتفظ بالدفاتر والقوائم المراجعة وأوراق العمل ما دام الربط ممكنًا على الأقل.' },
+      { p: 'كل إقرار يحتاج إلى سجلات تسنده، تُحفظ للمدة التي يحددها النظام على الأقل. ويحدد دليل الهيئة للفواتير الضريبية والسجلات وفق أحكام القيمة المضافة مدة عامة قدرها ست سنوات للفواتير والدفاتر والسجلات، ومددًا أطول للسجلات المتعلقة بالأصول الرأسمالية والعقارات. وفي الزكاة وضريبة الدخل، احتفظ بالدفاتر والقوائم المراجعة وأوراق العمل ما دام الربط ممكنًا على الأقل.' },
       { ul: [
         'الفواتير الضريبية والإشعارات الدائنة والمدينة وسجلات الإرسال إلى منصة فاتورة.',
         'مستندات الاستيراد والتصدير والبيانات الجمركية.',
@@ -216,8 +216,8 @@ module.exports = {
         'إقرارات الاستقطاع وإثبات السداد وشهادات الإقامة لمطالبات الاتفاقيات.',
         'كل إشعار من الهيئة وكل رد وقرار، مفهرسة حسب الضريبة والفترة.'
       ] },
-      { h2: 'ما المطابقات التي تبقي الشركة جاهزة للفحص؟' },
-      { p: 'أربع مطابقات تؤدي معظم العمل، وتُعد كل منها شهريًا أو في نهاية كل فترة وتُحفظ مع أدلتها.' },
+      { h2: 'أربع مطابقات تبقيك جاهزًا' },
+      { p: 'ومعظم العمل تؤديه هذه الأربع: تُعد كل منها شهريًا أو في نهاية كل فترة، وتُحفظ مع أدلتها.' },
       { table: {
         caption: 'المطابقات التي تبقي الشركة جاهزة لفحص الهيئة',
         head: ['المطابقة', 'ما تقارنه', 'التكرار', 'ما تكشفه'],
@@ -229,11 +229,11 @@ module.exports = {
         ]
       } },
       { p: 'إن كنت تعمل على {lat}Odoo{/lat}، فالمطابقة الثلاثية للقيمة المضافة تبدأ من خطوات [[blog/zatca-phase-two-odoo-checklist/|قائمة تحقق المرحلة الثانية من {lat}ZATCA{/lat} على {lat}Odoo{/lat}]]، ومسودة الوعاء الزكوي جزء من [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
-      { h2: 'كيف يعمل التصحيح الطوعي، وهل يخفف الغرامات؟' },
-      { p: 'التصحيح الطوعي آلية في اللائحة التنفيذية لنظام ضريبة القيمة المضافة يبلغ بها المسجل الهيئة عن خطأ اكتشفه في إقرار مقدم ويصححه؛ ويصفه دليل الهيئة للفحص والتصحيح بأنه إشعار من الخاضع للضريبة بخطأ في إقرار مقدم. وتحدد اللائحة متى يجب الإبلاغ عن الخطأ ومتى يجوز تصحيحه في إقرار لاحق، فاقرأ النص الساري قبل اختيار الطريق.' },
-      { p: 'تصحيح الخطأ بنفسك أفضل عمومًا من انتظار أن تكتشفه الهيئة، لأن الخطأ يكون حينها بشروطك وأدلتك. وقد يظل التصحيح محلًا لغرامة وفق القواعد؛ وضمن مبادرة إلغاء الغرامات تدخل غرامات تصحيح إقرارات القيمة المضافة في الفئات المشمولة للفترات المؤهلة، بحسب الهيئة و{lat}KPMG{/lat}. وحتى {lat}30{/lat} نوفمبر {lat}2026{/lat} تمتد المبادرة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}، ولا تشمل غرامات الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}، وتشترط سداد أصل الضريبة. وتجد ملخص التغييرات الأخيرة في [[blog/saudi-new-laws-2025-2026-companies/|ما الذي تغير على الشركات في {lat}2025{/lat} و{lat}2026{/lat}]].' },
-      { h2: 'قبل 31 ديسمبر 2026 وبعده: ماذا يحدث لمبادرة إلغاء الغرامات؟' },
-      { p: 'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} تستمر مبادرة إلغاء الغرامات إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}. فقد أعلنت الهيئة في {lat}29{/lat} يونيو {lat}2026{/lat} قرار وزير المالية بتمديدها ستة أشهر، من {lat}1{/lat} يوليو إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}، للمكلفين وفق الأنظمة الضريبية التي تطبقها الهيئة. ولم يُعلن أي تمديد آخر حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وذكرت الهيئة أنه إذا دعت الحاجة إلى تمديد المبادرة بعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، فلن يشمل أي تمديد لاحق الغرامات المرتبطة بأي إقرار واجب التقديم بعد {lat}30{/lat} يونيو {lat}2026{/lat}.' },
+      { h2: 'التصحيح الطوعي وأثره في الغرامات' },
+      { p: 'هو آلية في اللائحة التنفيذية لنظام ضريبة القيمة المضافة يبلغ بها المسجل الهيئة عن خطأ اكتشفه في إقرار مقدم ويصححه. ويصفه دليل الهيئة للفحص والتصحيح بأنه إشعار من الخاضع للضريبة بخطأ في إقرار مقدم. وتحدد اللائحة متى يجب الإبلاغ عن الخطأ ومتى يجوز تصحيحه في إقرار لاحق، فاقرأ النص الساري قبل اختيار الطريق.' },
+      { p: 'تصحيح الخطأ بنفسك أفضل عمومًا من انتظار أن تكتشفه الهيئة، لأن الخطأ يكون حينها بشروطك وأدلتك. وقد يظل التصحيح محلًا لغرامة وفق القواعد. لكن ضمن مبادرة إلغاء الغرامات تدخل غرامات تصحيح إقرارات القيمة المضافة في الفئات المشمولة للفترات المؤهلة، بحسب الهيئة و{lat}KPMG{/lat}. وحتى {lat}30{/lat} نوفمبر {lat}2026{/lat} تمتد المبادرة حتى {lat}31{/lat} ديسمبر {lat}2026{/lat}، ولا تشمل غرامات الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}، وتشترط سداد أصل الضريبة. وتجد ملخص التغييرات الأخيرة في [[blog/saudi-new-laws-2025-2026-companies/|ما الذي تغير على الشركات في {lat}2025{/lat} و{lat}2026{/lat}]].' },
+      { h2: 'مبادرة إلغاء الغرامات قبل {lat}31{/lat} ديسمبر {lat}2026{/lat} وبعده' },
+      { p: 'حتى {lat}8{/lat} ديسمبر {lat}2026{/lat} يستمر العمل بها إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}. فقد أعلنت الهيئة في {lat}29{/lat} يونيو {lat}2026{/lat} قرار وزير المالية بتمديدها ستة أشهر، من {lat}1{/lat} يوليو إلى {lat}31{/lat} ديسمبر {lat}2026{/lat}، للمكلفين وفق الأنظمة الضريبية التي تطبقها الهيئة. ولم يُعلن أي تمديد آخر حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. وذكرت الهيئة أنه إذا دعت الحاجة إلى تمديد المبادرة بعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، فلن يشمل أي تمديد لاحق الغرامات المرتبطة بأي إقرار واجب التقديم بعد {lat}30{/lat} يونيو {lat}2026{/lat}.' },
       { table: {
         caption: 'مبادرة إلغاء الغرامات: الشروط كما نُشرت (كما في {lat}8{/lat} ديسمبر {lat}2026{/lat})',
         head: ['البند', 'ما تذكره الهيئة ومكاتب المحاسبة الكبرى'],
@@ -254,10 +254,10 @@ module.exports = {
         'تتحقق بعد السداد من تطبيق الإلغاء على البوابة، وتحتفظ بالدليل لكل فترة.',
         'لا تنتظر التمديد: فحتى لو حدث، ذكرت الهيئة أنه لن يشمل الإقرارات المستحقة بعد {lat}30{/lat} يونيو {lat}2026{/lat}.'
       ] },
-      { p: 'وبعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، ما لم تعلن الهيئة غير ذلك، تُطبق الغرامات كاملة وفق الأنظمة، والحماية الوحيدة هي الانضباط الذي يصفه هذا المقال: التقديم والسداد في الموعد، والمطابقة الشهرية، وتصحيح الأخطاء بنفسك. وإن مُددت المبادرة مرة أخرى فلن تفيد إلا في غرامات الإقرارات التي استحقت حتى {lat}30{/lat} يونيو {lat}2026{/lat}. فتحقق من الوضع النهائي على صفحة أخبار الهيئة أو عبر مركز الاتصال قبل أن تقرر.' },
+      { p: 'وبعد {lat}31{/lat} ديسمبر {lat}2026{/lat}، ما لم تعلن الهيئة غير ذلك، تُطبق الغرامات كاملة وفق الأنظمة. وتبقى الحماية الوحيدة في الانضباط: التقديم والسداد في الموعد، والمطابقة الشهرية، وتصحيح الأخطاء بنفسك. وإن مُددت المبادرة مرة أخرى فلن تفيد إلا في غرامات الإقرارات التي استحقت حتى {lat}30{/lat} يونيو {lat}2026{/lat}. فتحقق من الوضع النهائي على صفحة أخبار الهيئة أو عبر مركز الاتصال قبل أن تقرر.' },
       { quote: 'نادرًا ما تسأل الهيئة سؤالًا لا تجيب عنه مطابقاتك. الخطر في السؤال الذي لم يطابقه أحد.' },
-      { h2: 'ما قائمة الاستعداد للفحص الضريبي؟' },
-      { p: 'قائمة الاستعداد للفحص الضريبي مجموعة قصيرة من الضوابط، إذا وُثّقت كل فترة استطاعت الشركة أن ترد على فحص الهيئة في أيام لا أسابيع. وهذه القائمة التي نستخدمها.' },
+      { h2: 'قائمة الجاهزية التي نعمل بها' },
+      { p: 'هي مجموعة قصيرة من الضوابط. فإذا وُثّقت كل فترة، استطاعت الشركة أن ترد على فحص الهيئة في أيام بدل أسابيع.' },
       { ul: [
         'تقويم امتثال للقيمة المضافة والاستقطاع والزكاة وضريبة الدخل والتصرفات العقارية وأسعار التحويل، لكل موعد مسؤول وبديل.',
         'مطابقة ثلاثية للقيمة المضافة معتمدة كل فترة.',
@@ -270,7 +270,7 @@ module.exports = {
         'قائمة بالأخطاء المفتوحة والقرار المتخذ في كل منها: تصحيح أو إفصاح أو توثيق.'
       ] },
       { p: 'يجري [[services/tax-solutions/|فريق الحلول الضريبية لدى {lat}MFT{/lat}]] مراجعات جاهزية وفق هذه القائمة للشركات في السعودية.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}30{/lat} نوفمبر {lat}2026{/lat}، وليس استشارة نظامية أو ضريبية لحالة بعينها. مبالغ الغرامات ومدد الاحتفاظ والإجراءات يحددها النظام وقد تتغير؛ فتحقق منها في الإصدارات الحالية للهيئة أو مع مستشار مرخّص.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}30{/lat} نوفمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ومبالغ الغرامات ومدد الاحتفاظ والإجراءات يحددها النظام وقد تتغير، فتحقق منها في الإصدارات الحالية للهيئة أو مع مستشار مرخّص.' }
     ],
     faq: [
       { q: 'هل تفرض الهيئة غرامة فورية على كل خطأ في الفوترة الإلكترونية؟', a: 'ليس دائمًا. وفق إطار المخالفات لدى الهيئة يبدأ كثير من مخالفات الفوترة الإلكترونية بتنبيه ومهلة للتصحيح، ثم تُطبق الغرامات وتزداد عند تكرار المخالفة. ويتوقف التصنيف على نوع المخالفة، فاقرأ الإشعار بعناية وصحح خلال المهلة الواردة فيه.' },

@@ -9,8 +9,8 @@ module.exports = {
     date: '2026-10-05',
     title: 'Year-end adjusting entries: a practical guide to getting audit-ready',
     metaTitle: 'Year-End Adjusting Entries: Get Audit-Ready',
-    dek: 'Most audit adjustments are not errors in posting. They are year-end estimates that were made late, without evidence, or not at all. Here is each adjustment, its standard, the evidence and the usual mistake.',
-    description: 'Year-end adjusting entries explained: accruals, cut-off, inventory, credit losses, provisions, end of service, tax and FX, with the evidence, PBC list and Odoo steps.',
+    dek: 'Most audit adjustments are not errors in posting. They are year-end estimates that were made late, without evidence, or not at all. Each one has a standard behind it, evidence the auditor expects and a usual mistake.',
+    description: 'Year-end adjusting entries: accruals, cut-off, inventory, credit losses, provisions, end of service, tax and FX, with the evidence, PBC list and Odoo steps.',
     keywords: [
       'year-end adjusting entries',
       'adjusting entries examples',
@@ -24,20 +24,20 @@ module.exports = {
     takeaways: [
       'Every adjusting entry needs three things: a method, a calculation and evidence.',
       'Estimates (credit losses, inventory write-downs, provisions, end of service) cause most audit adjustments.',
-      'Prepare the PBC list before fieldwork, not in response to it.',
-      'Odoo needs no entry to close income and expense accounts; only the appropriation of the year’s result, which depends on the version.',
+      'Prepare the PBC list before fieldwork starts.',
+      'Odoo needs no entry to close income and expense accounts. Only the appropriation of the year’s result is posted, and how depends on the version.',
       'Post audit adjustments before the hard lock, never in the following year.'
     ],
     body: [
       { p: 'When we review audit adjustment schedules, the pattern is consistent. Very few adjustments come from wrong postings. Most come from estimates: a credit loss allowance that was never recalculated, obsolete stock still at cost, an end-of-service liability rolled forward from last year, a lawsuit nobody told finance about. Each of them was predictable.' },
-      { p: 'This guide covers year-end adjusting entries one by one: what each is, the standard behind it, the evidence the auditor expects and the mistake we see most. The timeline, counts, confirmations and filing deadlines are in the companion [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]].' },
+      { p: 'The timeline, counts, confirmations and filing deadlines are in the companion [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]].' },
       { h2: 'What are year-end adjusting entries?' },
-      { p: 'Year-end adjusting entries are journal entries posted at the end of the fiscal year to record revenue and expenses in the period they belong to and to bring assets and liabilities to the amounts the accounting framework requires. They do not record new transactions; they correct timing and apply estimates.' },
+      { p: 'They are journal entries posted at the end of the fiscal year. Their purpose is to record revenue and expenses in the period they belong to and to bring assets and liabilities to the amounts the accounting framework requires. No new transaction is recorded. The entries correct timing and apply estimates.' },
       { p: 'In Egypt, companies apply the Egyptian Accounting Standards (EAS), issued by ministerial decision and close to IFRS but not identical. In Saudi Arabia, the Companies Law requires financial statements prepared under the accounting standards adopted in the Kingdom. Where we cite an IFRS below, check the corresponding EAS for local differences.' },
-      { h2: 'How does the year-end adjustment process differ from month-end?' },
+      { h2: 'Month-end routine, year-end estimates' },
       { p: 'At month-end you post routine accruals, deferrals and depreciation, as in our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]]. At year-end you also revisit every estimate with fresh data, document the method for the auditor, and consider events after the reporting date. If AI tools already draft parts of your monthly entries, [[blog/ai-month-end-close-financial-reporting/|our guide to AI in the month-end close]] explains why the year-end estimates still need a named human approver.' },
-      { h2: 'Which adjusting entries are needed at year-end?' },
-      { p: 'The adjusting entries needed at year-end fall into ten groups. The table gives the standard, the evidence the auditor expects and the mistake we see most often.' },
+      { h2: 'The ten groups of year-end adjustments' },
+      { p: 'For each group the table gives the standard, the evidence the auditor expects and the mistake we see most often.' },
       { table: {
         caption: 'Year-end adjusting entries: standard, evidence and common mistake',
         head: ['Adjustment', 'Standard', 'Evidence the auditor expects', 'Common mistake'],
@@ -60,17 +60,17 @@ module.exports = {
       { p: 'Inventory is measured at the lower of cost and net realisable value, so items that will sell below cost, or not at all, must be written down. Use the damaged and slow-moving notes from the count, recent selling prices and the ageing report, and document the rule you applied by category. Valuation method issues in Odoo are covered in [[blog/odoo-inventory-valuation-fifo-avco/|our article on FIFO and AVCO in Odoo]].' },
       { h3: 'Expected credit loss on receivables' },
       { p: 'Under IFRS 9 paragraph 5.5.15, an entity must measure the loss allowance at lifetime expected credit losses for trade receivables and contract assets without a significant financing component: the simplified approach. A provision matrix, with loss rates by ageing band based on historical experience and adjusted for forward-looking information, is a permitted practical expedient.' },
-      { p: 'In Egypt, EAS 47 Financial Instruments is the corresponding standard, and the Financial Regulatory Authority lists an amendment issued by Prime Ministerial Decision 4575 of 2023 adding optional exceptions on credit risk and expected credit loss measurement. Check whether it applies to your instruments.' },
+      { p: 'In Egypt, EAS 47 Financial Instruments is the corresponding standard. The Financial Regulatory Authority lists an amendment issued by Prime Ministerial Decision 4575 of 2023 adding optional exceptions on credit risk and expected credit loss measurement. Check whether it applies to your instruments.' },
       { h3: 'Depreciation and impairment review' },
       { p: 'Confirm depreciation is posted to year-end, then review useful lives and residual values, which must be reviewed at least at each year-end. Look for impairment indicators: idle assets, damage, a loss-making cash-generating unit, a market value well below carrying amount. Document the assessment even when the answer is no impairment.' },
       { h3: 'Provisions and contingencies' },
-      { p: 'IAS 37 requires a provision when there is a present obligation from a past event, an outflow is probable and the amount can be estimated reliably. If the outflow is only possible, disclose a contingent liability; if remote, do nothing. The evidence is the lawyers’ confirmation letters, claims correspondence and board minutes, so ask legal and management for a written list of disputes before year-end.' },
+      { p: 'IAS 37 requires a provision when there is a present obligation from a past event, an outflow is probable and the amount can be estimated reliably. If the outflow is only possible, disclose a contingent liability. If it is remote, do nothing. The evidence is the lawyers’ confirmation letters, claims correspondence and board minutes, so ask legal and management for a written list of disputes before year-end.' },
       { h3: 'End-of-service and employee benefits' },
-      { p: 'In Saudi Arabia, Article 84 of the Labour Law sets the end-of-service award at half a month’s wage for each of the first five years and one month’s wage for each following year, based on the last wage, with part years pro rata; entitlement on resignation is reduced. Under IAS 19 this is a defined benefit obligation, measured with the projected unit credit method, often by an actuary. Update salaries, service years and leavers before you calculate.' },
+      { p: 'In Saudi Arabia, Article 84 of the Labour Law sets the end-of-service award at half a month’s wage for each of the first five years and one month’s wage for each following year. It is based on the last wage, with part years pro rata, and entitlement on resignation is reduced. Under IAS 19 this is a defined benefit obligation, measured with the projected unit credit method, often by an actuary. Update salaries, service years and leavers before you calculate.' },
       { h3: 'Current and deferred tax, and foreign currency revaluation' },
-      { p: 'Book current tax or zakat from the year’s computation, not last year’s figure, and review temporary differences for deferred tax. Zakat and income tax follow different bases; see [[blog/zakat-vs-corporate-income-tax-saudi/|zakat vs corporate income tax in Saudi Arabia]]. Under IAS 21, retranslate foreign currency monetary items (cash, receivables, payables, loans) at the closing rate; non-monetary items such as inventory and advances for goods stay at historical rates.' },
+      { p: 'Book current tax or zakat from the year’s computation, not last year’s figure, and review temporary differences for deferred tax. Zakat and income tax follow different bases, as explained in [[blog/zakat-vs-corporate-income-tax-saudi/|zakat vs corporate income tax in Saudi Arabia]]. Under IAS 21, retranslate foreign currency monetary items (cash, receivables, payables, loans) at the closing rate. Non-monetary items such as inventory and advances for goods stay at historical rates.' },
       { h2: 'What is a PBC list and what does it contain?' },
-      { p: 'A PBC (prepared by client) list is the auditor’s list of schedules and documents the company must prepare before fieldwork. Build it at T-60 from last year’s request and this year’s changes, assign each item an owner and a date, and track it like a project.' },
+      { p: 'PBC stands for prepared by client. It is the auditor’s request for the schedules and documents the company must prepare before fieldwork. Build it at T-60 from last year’s request and this year’s changes, assign each item an owner and a date, and track it like a project.' },
       { ul: [
         'Final trial balance and lead schedules mapped to the financial statement lines.',
         'Bank reconciliations with statements and confirmation status.',
@@ -85,7 +85,7 @@ module.exports = {
       ] },
       { p: 'Auditors scale their work to [[blog/materiality-isa-320-threshold/|materiality under ISA 320]], so put the most effort into the schedules behind the material balances.' },
       { h2: 'How do you do the year-end closing in Odoo?' },
-      { p: 'Year-end closing in Odoo does not need a closing entry to transfer income and expense accounts to equity. Odoo computes the profit or loss of each fiscal year from the accounts’ types, and the following year starts with income and expense at zero automatically. What remains is posting the adjustments, appropriating the result and locking the year.' },
+      { p: 'Odoo does not need a closing entry to transfer income and expense accounts to equity. It computes the profit or loss of each fiscal year from the accounts’ types, and the following year starts with income and expense at zero automatically. What remains is posting the adjustments, appropriating the result and locking the year.' },
       { ol: [
         'Post all adjusting entries dated on the last day of the fiscal year, with the evidence attached to each entry.',
         'Reconcile the trial balance to the PBC schedules and review the balance sheet and profit and loss.',
@@ -93,8 +93,8 @@ module.exports = {
         'Set the lock date after management review, so the year cannot change by mistake.',
         'Post the audit adjustments, then set the hard lock date, which Odoo documents as irreversible.'
       ] },
-      { h2: 'What are the most common year-end adjustment mistakes?' },
-      { p: 'The most common year-end adjustment mistakes are estimates made without data and adjustments made without evidence. The ones we see most:' },
+      { h2: 'Common mistakes in year-end adjustments' },
+      { p: 'Two causes sit behind most of them: an estimate made without data, or an adjustment made without evidence. The ones we see most:' },
       { ul: [
         'Copying last year’s percentages for credit losses or obsolescence without recalculating.',
         'Posting adjustments as one combined journal entry, so the auditor cannot trace each one.',
@@ -102,7 +102,7 @@ module.exports = {
         'Recording audit adjustments in the next year because the year was already hard locked.',
         'Ignoring post year-end receipts, payments and legal news up to the signing date.'
       ] },
-      { p: 'At MFT, our [[services/internal-audit/|internal audit team]] reviews the adjusting entries and the PBC file before the external auditor arrives, so the questions are answered while the year is still open.' }
+      { p: 'Our [[services/internal-audit/|internal audit team]] at MFT reviews the adjusting entries and the PBC file ahead of external fieldwork, which leaves time to answer the questions with the year still open.' }
     ],
     faq: [
       { q: 'What is the difference between adjusting entries and closing entries?', a: 'Adjusting entries correct timing and apply estimates so that the statements follow the accrual basis. Closing entries transfer income and expense balances to equity at year-end. In Odoo, closing entries are not needed because the system computes each year’s result automatically; only the appropriation of the result is posted.' },
@@ -129,8 +129,8 @@ module.exports = {
     date: '2026-10-05',
     title: 'قيود التسوية الجردية في نهاية السنة: دليل عملي للاستعداد للمراجعة',
     metaTitle: 'قيود التسوية الجردية: كيف تستعد للمراجعة',
-    dek: 'معظم تسويات المراجع ليست أخطاء ترحيل، بل تقديرات نهاية سنة جاءت متأخرة أو بلا دليل أو لم تُعمل أصلًا. إليك كل تسوية ومعيارها والدليل المطلوب والخطأ المعتاد.',
-    description: 'شرح قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري وصافي القيمة البيعية والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة {lat}PBC{/lat} وخطوات {lat}Odoo{/lat}.',
+    dek: 'معظم تسويات المراجع ليست أخطاء ترحيل، بل تقديرات نهاية سنة جاءت متأخرة أو بلا دليل أو لم تُعمل أصلًا. ولكل تسوية معيار يحكمها ودليل يطلبه المراجع وخطأ معتاد.',
+    description: 'قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري والمخزون والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة {lat}PBC{/lat} وخطوات {lat}Odoo{/lat}.',
     keywords: [
       'قيود التسوية الجردية',
       'أمثلة على قيود التسوية في نهاية السنة',
@@ -144,20 +144,20 @@ module.exports = {
     takeaways: [
       'كل قيد تسوية يحتاج إلى ثلاثة أشياء: طريقة، وحساب، ودليل.',
       'التقديرات (الخسائر الائتمانية، وتخفيض المخزون، والمخصصات، ونهاية الخدمة) مصدر معظم تسويات المراجع.',
-      'جهّز قائمة {lat}PBC{/lat} قبل العمل الميداني، لا ردًا عليه.',
+      'جهّز قائمة {lat}PBC{/lat} قبل أن يبدأ العمل الميداني.',
       'لا يحتاج {lat}Odoo{/lat} إلى قيد لإقفال حسابات الإيرادات والمصروفات، بل فقط إلى توزيع نتيجة السنة، وتختلف طريقته حسب الإصدار.',
       'رحّل تسويات المراجع قبل القفل النهائي، لا في السنة التالية.'
     ],
     body: [
-      { p: 'عندما نراجع جداول تسويات المراجع الخارجي نرى النمط نفسه. قليل جدًا من التسويات سببه ترحيل خاطئ، ومعظمها سببه التقديرات: مخصص خسائر ائتمانية لم يُعَد حسابه، ومخزون متقادم ما زال بالتكلفة، والتزام نهاية خدمة منقول من العام الماضي، وقضية لم يُبلَّغ بها القسم المالي. وكلها كان يمكن توقعها.' },
-      { p: 'يتناول هذا الدليل قيود التسوية الجردية واحدًا واحدًا: ما هو القيد، والمعيار الذي يحكمه، والدليل الذي يتوقعه المراجع، والخطأ الذي نراه أكثر من غيره. أما الجدول الزمني والجرد والمصادقات ومواعيد التقديم فهي في المقال المكمّل [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
+      { p: 'عندما نراجع جداول تسويات المراجع الخارجي نرى النمط نفسه. قليل جدًا من التسويات سببه ترحيل خاطئ. أما أغلبها فمصدره التقديرات: مخصص خسائر ائتمانية لم يُعَد حسابه، ومخزون متقادم ما زال بالتكلفة، والتزام نهاية خدمة منقول من العام الماضي، وقضية لم يُبلَّغ بها القسم المالي. وكلها كان يمكن توقعها.' },
+      { p: 'الجدول الزمني والجرد والمصادقات ومواعيد التقديم موضوع المقال المكمّل [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
       { h2: 'ما قيود التسوية الجردية؟' },
-      { p: 'قيود التسوية الجردية هي قيود يومية تُرحَّل في نهاية السنة المالية لتسجيل الإيرادات والمصروفات في الفترة التي تخصها، ولإظهار الأصول والالتزامات بالمبالغ التي يتطلبها الإطار المحاسبي. فهي لا تسجل معاملات جديدة، بل تصحح التوقيت وتطبق التقديرات.' },
+      { p: 'هي قيود يومية تُرحَّل في نهاية السنة المالية لتسجيل الإيرادات والمصروفات في الفترة التي تخصها، ولإظهار الأصول والالتزامات بالمبالغ التي يتطلبها الإطار المحاسبي. فهي لا تسجل معاملات جديدة، بل تصحح التوقيت وتطبق التقديرات.' },
       { p: 'في مصر تطبق الشركات معايير المحاسبة المصرية الصادرة بقرار وزاري، وهي قريبة من المعايير الدولية {lat}IFRS{/lat} لكنها ليست مطابقة لها. وفي السعودية يشترط نظام الشركات إعداد القوائم المالية وفق المعايير المحاسبية المعتمدة في المملكة. وحيث نذكر معيارًا دوليًا فيما يلي، راجع المعيار المصري المقابل للفروق المحلية.' },
-      { h2: 'كيف تختلف تسويات نهاية السنة عن الإقفال الشهري؟' },
-      { p: 'في نهاية الشهر تُرحَّل المستحقات والمؤجلات والإهلاك الروتينية، كما في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في {lat}Odoo{/lat}]]. أما في نهاية السنة فتعيد أيضًا تقدير كل تقدير ببيانات جديدة، وتوثّق الطريقة للمراجع، وتنظر في الأحداث اللاحقة لتاريخ القوائم. وإذا كانت أدوات الذكاء الاصطناعي تُعد بعض قيودك الشهرية، فإن [[blog/ai-month-end-close-financial-reporting/|دليلنا للذكاء الاصطناعي في الإقفال الشهري]] يشرح لماذا تبقى تقديرات نهاية السنة بحاجة إلى معتمِد بشري مسمّى.' },
-      { h2: 'ما قيود التسوية المطلوبة في نهاية السنة؟' },
-      { p: 'قيود التسوية المطلوبة في نهاية السنة تنقسم إلى عشر مجموعات. يعرض الجدول المعيار، والدليل الذي يتوقعه المراجع، والخطأ الأكثر تكرارًا.' },
+      { h2: 'روتين الشهر وتقديرات السنة' },
+      { p: 'في نهاية الشهر تُرحَّل المستحقات والمؤجلات والإهلاك الروتينية، كما في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في {lat}Odoo{/lat}]]. أما في نهاية السنة فتُراجَع كذلك كل التقديرات ببيانات جديدة، وتُوثَّق الطريقة للمراجع، ويُنظر في الأحداث اللاحقة لتاريخ القوائم. وإذا كانت أدوات الذكاء الاصطناعي تُعد بعض قيودك الشهرية، فإن [[blog/ai-month-end-close-financial-reporting/|دليلنا للذكاء الاصطناعي في الإقفال الشهري]] يشرح لماذا تبقى تقديرات نهاية السنة بحاجة إلى معتمِد بشري مسمّى.' },
+      { h2: 'عشر مجموعات من القيود' },
+      { p: 'يعرض الجدول لكل مجموعة المعيار، والدليل الذي يتوقعه المراجع، والخطأ الأكثر تكرارًا.' },
       { table: {
         caption: 'قيود التسوية الجردية: المعيار والدليل والخطأ الشائع',
         head: ['التسوية', 'المعيار', 'الدليل الذي يتوقعه المراجع', 'الخطأ الشائع'],
@@ -180,17 +180,17 @@ module.exports = {
       { p: 'يُقاس المخزون بالتكلفة أو صافي القيمة البيعية أيهما أقل، فالأصناف التي ستُباع بأقل من تكلفتها، أو لن تُباع، يجب تخفيضها. استخدم ملاحظات الجرد عن التالف والراكد وأسعار البيع الحديثة وتقرير الأعمار، ووثّق القاعدة التي طبقتها لكل فئة. ومسائل طرق التقييم في {lat}Odoo{/lat} نشرحها في [[blog/odoo-inventory-valuation-fifo-avco/|مقالنا عن {lat}FIFO{/lat} و{lat}AVCO{/lat} في {lat}Odoo{/lat}]].' },
       { h3: 'الخسائر الائتمانية المتوقعة للمدينين' },
       { p: 'وفق الفقرة {lat}5.5.15{/lat} من معيار {lat}IFRS 9{/lat}، يجب قياس مخصص الخسارة بالخسائر الائتمانية المتوقعة على مدى العمر للمدينين التجاريين وأصول العقود التي لا تتضمن مكوّن تمويل جوهريًا، وهذا هو المنهج المبسط. ومصفوفة المخصص، بمعدلات خسارة لكل شريحة عمرية مبنية على الخبرة التاريخية ومعدّلة بمعلومات مستقبلية، وسيلة عملية مسموح بها.' },
-      { p: 'وفي مصر، المعيار المقابل هو معيار المحاسبة المصري {lat}47{/lat} «الأدوات المالية»، وتذكر الهيئة العامة للرقابة المالية تعديلًا صدر بقرار رئيس مجلس الوزراء رقم {lat}4575{/lat} لسنة {lat}2023{/lat} يضيف استثناءات اختيارية في تطبيق مخاطر الائتمان وقياس الخسائر الائتمانية المتوقعة. تحقق مما إذا كان ينطبق على أدواتك.' },
+      { p: 'وفي مصر، المعيار المقابل هو معيار المحاسبة المصري {lat}47{/lat} «الأدوات المالية». وتذكر الهيئة العامة للرقابة المالية تعديلًا صدر بقرار رئيس مجلس الوزراء رقم {lat}4575{/lat} لسنة {lat}2023{/lat} يضيف استثناءات اختيارية في تطبيق مخاطر الائتمان وقياس الخسائر الائتمانية المتوقعة. تحقق مما إذا كان ينطبق على أدواتك.' },
       { h3: 'مراجعة الإهلاك والاضمحلال' },
       { p: 'تأكد من ترحيل الإهلاك حتى نهاية السنة، ثم راجع الأعمار الإنتاجية والقيم المتبقية، وهي واجبة المراجعة في نهاية كل سنة على الأقل. وابحث عن مؤشرات الاضمحلال: أصول معطلة، أو تلف، أو وحدة توليد نقد خاسرة، أو قيمة سوقية أقل كثيرًا من القيمة الدفترية. ووثّق التقييم حتى لو كانت النتيجة عدم وجود اضمحلال.' },
       { h3: 'المخصصات والالتزامات المحتملة' },
       { p: 'يتطلب معيار {lat}IAS 37{/lat} تكوين مخصص عند وجود التزام حالي ناشئ عن حدث سابق، مع احتمال مرجّح لتدفق موارد خارجة، وإمكانية تقدير المبلغ بدرجة موثوقة. فإذا كان التدفق ممكنًا فقط، يُفصح عن التزام محتمل، وإذا كان مستبعدًا فلا شيء. والدليل هو مصادقات المحامين ومراسلات المطالبات ومحاضر المجلس، فاطلب من الإدارة القانونية والإدارة العليا قائمة مكتوبة بالنزاعات قبل نهاية السنة.' },
       { h3: 'مكافأة نهاية الخدمة ومزايا العاملين' },
-      { p: 'في السعودية تحدد المادة {lat}84{/lat} من نظام العمل مكافأة نهاية الخدمة بأجر نصف شهر عن كل سنة من السنوات الخمس الأولى، وأجر شهر عن كل سنة بعدها، على أساس الأجر الأخير، مع احتساب أجزاء السنة نسبيًا، وتنخفض المكافأة في حالة الاستقالة. ووفق معيار {lat}IAS 19{/lat} تُعد التزام منافع محددة يُقاس بطريقة وحدة الائتمان المتوقعة، وغالبًا بواسطة خبير اكتواري. حدّث الرواتب وسنوات الخدمة والمغادرين قبل الحساب.' },
+      { p: 'في السعودية تحدد المادة {lat}84{/lat} من نظام العمل مكافأة نهاية الخدمة بأجر نصف شهر عن كل سنة من السنوات الخمس الأولى، وأجر شهر عن كل سنة بعدها. وتُحسب على أساس الأجر الأخير، مع احتساب أجزاء السنة نسبيًا، وتنخفض المكافأة في حالة الاستقالة. ووفق معيار {lat}IAS 19{/lat} تُعد التزام منافع محددة يُقاس بطريقة وحدة الائتمان المتوقعة، ويتولى قياسه غالبًا خبير اكتواري. حدّث الرواتب وسنوات الخدمة والمغادرين قبل الحساب.' },
       { h3: 'الضريبة الجارية والمؤجلة وإعادة تقييم العملات' },
       { p: 'سجّل الضريبة الجارية أو الزكاة من حساب السنة نفسها لا من رقم العام الماضي، وراجع الفروق المؤقتة للضريبة المؤجلة. والزكاة وضريبة الدخل تقومان على أساسين مختلفين، كما نشرح في [[blog/zakat-vs-corporate-income-tax-saudi/|الزكاة وضريبة الدخل على الشركات في السعودية]]. ووفق معيار {lat}IAS 21{/lat} تُعاد ترجمة البنود النقدية بالعملة الأجنبية (النقدية والمدينون والدائنون والقروض) بسعر الإقفال، أما البنود غير النقدية كالمخزون والدفعات المقدمة لشراء بضاعة فتبقى بالسعر التاريخي.' },
       { h2: 'ما قائمة {lat}PBC{/lat} وماذا تتضمن؟' },
-      { p: 'قائمة {lat}PBC{/lat} (المُعدّة بواسطة العميل) هي قائمة المراجع بالكشوف والمستندات التي يجب أن تجهزها الشركة قبل العمل الميداني. ابنِها عند {lat}T-60{/lat} من طلبات العام الماضي وتغيرات هذا العام، وحدد لكل بند مسؤولًا وموعدًا، وتابعها كمشروع.' },
+      { p: 'الاختصار {lat}PBC{/lat} يعني «مُعَدّ بواسطة العميل»، والمقصود طلبات المراجع من الكشوف والمستندات التي يجب أن تجهزها الشركة قبل العمل الميداني. ابنِها عند {lat}T-60{/lat} من طلبات العام الماضي وتغيرات هذا العام، وحدد لكل بند مسؤولًا وموعدًا، وتابعها كمشروع.' },
       { ul: [
         'ميزان المراجعة النهائي والكشوف الرئيسية مربوطة ببنود القوائم المالية.',
         'التسويات البنكية مع الكشوف وحالة المصادقات.',
@@ -204,8 +204,8 @@ module.exports = {
         'قائمة بكل قيود التسوية مع المعِد والمراجِع ومرجع الدليل.'
       ] },
       { p: 'والمراجع يحدد حجم عمله وفق [[blog/materiality-isa-320-threshold/|الأهمية النسبية بمعيار {lat}ISA 320{/lat}]]، فاجعل أكبر جهدك في الكشوف التي تقف خلف الأرصدة الجوهرية.' },
-      { h2: 'كيف يتم إقفال السنة في {lat}Odoo{/lat}؟' },
-      { p: 'إقفال السنة في {lat}Odoo{/lat} لا يحتاج إلى قيد إقفال لنقل حسابات الإيرادات والمصروفات إلى حقوق الملكية. فالنظام يحسب ربح كل سنة مالية أو خسارتها من أنواع الحسابات، وتبدأ السنة التالية بإيرادات ومصروفات صفرية تلقائيًا. ويبقى ترحيل التسويات، وتوزيع نتيجة السنة، وقفل السنة.' },
+      { h2: 'إقفال السنة في {lat}Odoo{/lat} دون قيد إقفال' },
+      { p: 'لا حاجة في النظام إلى قيد ينقل حسابات الإيرادات والمصروفات إلى حقوق الملكية. فالنظام يحسب ربح كل سنة مالية أو خسارتها من أنواع الحسابات، وتبدأ السنة التالية بإيرادات ومصروفات صفرية تلقائيًا. ويبقى ترحيل التسويات، وتوزيع نتيجة السنة، وقفل السنة.' },
       { ol: [
         'رحّل كل قيود التسوية بتاريخ آخر يوم في السنة المالية، مع إرفاق الدليل بكل قيد.',
         'طابق ميزان المراجعة مع كشوف {lat}PBC{/lat} وراجع الميزانية وقائمة الدخل.',
@@ -213,8 +213,8 @@ module.exports = {
         'اضبط تاريخ القفل بعد مراجعة الإدارة، حتى لا تتغير السنة بالخطأ.',
         'رحّل تسويات المراجع، ثم اضبط تاريخ القفل النهائي، الذي توثّقه {lat}Odoo{/lat} بأنه غير قابل للتراجع.'
       ] },
-      { h2: 'ما أكثر أخطاء قيود التسوية شيوعًا؟' },
-      { p: 'أكثر أخطاء قيود التسوية شيوعًا تقديرات بلا بيانات وتسويات بلا أدلة. وأكثر ما نراه:' },
+      { h2: 'أخطاء شائعة في قيود التسوية' },
+      { p: 'يقف وراء أغلبها سببان: تقدير بلا بيانات، أو تسوية بلا دليل. وأكثر ما نراه:' },
       { ul: [
         'نسخ نسب العام الماضي للخسائر الائتمانية أو التقادم دون إعادة حساب.',
         'ترحيل التسويات في قيد واحد مجمّع، فلا يستطيع المراجع تتبع كل تسوية.',
@@ -222,7 +222,7 @@ module.exports = {
         'تسجيل تسويات المراجع في السنة التالية لأن السنة قُفلت نهائيًا.',
         'تجاهل المتحصلات والمدفوعات والمستجدات القانونية بعد نهاية السنة حتى تاريخ التوقيع.'
       ] },
-      { p: 'في {lat}MFT{/lat} يراجع [[services/internal-audit/|فريق المراجعة الداخلية]] لدينا قيود التسوية وملف {lat}PBC{/lat} قبل وصول المراجع الخارجي، فتُحسم الأسئلة والسنة ما زالت مفتوحة.' }
+      { p: 'يراجع [[services/internal-audit/|فريق المراجعة الداخلية]] في {lat}MFT{/lat} قيود التسوية وملف {lat}PBC{/lat} قبل بدء العمل الميداني الخارجي، فيبقى وقت للإجابة عن الأسئلة قبل قفل السنة.' }
     ],
     faq: [
       { q: 'ما الفرق بين قيود التسوية وقيود الإقفال؟', a: 'قيود التسوية تصحح التوقيت وتطبق التقديرات حتى تتبع القوائم أساس الاستحقاق. أما قيود الإقفال فتنقل أرصدة الإيرادات والمصروفات إلى حقوق الملكية في نهاية السنة. وفي {lat}Odoo{/lat} لا حاجة إلى قيود إقفال لأن النظام يحسب نتيجة كل سنة تلقائيًا، ولا يُرحَّل إلا توزيع النتيجة.' },

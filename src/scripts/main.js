@@ -43,14 +43,103 @@
       ul.insertBefore(cMake(), tr ? tr.parentNode : null);
     });
   })();
+  /* ---------- Faster next page: fetch a same-site page when the visitor shows intent ----------
+     Hover (after a short pause) or touch start on an internal link adds <link rel="prefetch"> once.
+     Skipped on Save-Data and slow connections. HTML only, so no tracking pixel fires early. */
+  (function () {
+    var c = navigator.connection;
+    if (c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || ''))) return;
+    var probe = document.createElement('link');
+    if (!probe.relList || !probe.relList.supports || !probe.relList.supports('prefetch')) return;
+    var done = {}, timer = null;
+    var target = function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || a.target === '_blank' || a.hasAttribute('download') || a.origin !== location.origin) return null;
+      if (a.pathname === location.pathname || /\.[a-z0-9]{2,5}$/i.test(a.pathname)) return null;
+      return a.origin + a.pathname;
+    };
+    var fetchIt = function (href) {
+      if (!href || done[href]) return;
+      done[href] = 1;
+      var l = document.createElement('link');
+      l.rel = 'prefetch'; l.href = href; l.as = 'document';
+      document.head.appendChild(l);
+    };
+    document.addEventListener('mouseover', function (e) {
+      var href = target(e); if (!href) return;
+      clearTimeout(timer); timer = setTimeout(function () { fetchIt(href); }, 80);
+    }, { passive: true });
+    document.addEventListener('mouseout', function () { clearTimeout(timer); }, { passive: true });
+    document.addEventListener('touchstart', function (e) { fetchIt(target(e)); }, { passive: true });
+  })();
+
+  /* ---------- Back to top on long pages ----------
+     Appears after about two screens. A sentinel and IntersectionObserver, so no scroll listener. */
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    if (document.documentElement.scrollHeight < window.innerHeight * 4) return;
+    var en = document.documentElement.lang === 'en';
+    var mark = document.createElement('div');
+    mark.className = 'top-sentinel'; mark.setAttribute('aria-hidden', 'true');
+    document.body.insertBefore(mark, document.body.firstChild);
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'to-top'; b.hidden = true;
+    b.setAttribute('aria-label', en ? 'Back to top' : 'العودة إلى الأعلى');
+    b.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></svg>';
+    b.addEventListener('click', function () {
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+      var main = document.getElementById('main'); if (main) main.focus({ preventScroll: true });
+    });
+    document.body.appendChild(b);
+    new IntersectionObserver(function (entries) { b.hidden = entries[0].isIntersecting; }).observe(mark);
+  })();
+
+  /* ---------- Contact form draft ----------
+     What the visitor typed survives a reload or a trip to another page in the same tab.
+     Kept in sessionStorage only; cleared when the form resets after a successful send. */
+  (function () {
+    var f = document.getElementById('lead-form');
+    if (!f) return;
+    var KEY = 'mft-draft:' + location.pathname;
+    var keep = function (el) { return el.name && /^(text|email|tel|textarea|select-one)$/.test(el.type) && el.tabIndex !== -1 && !/^(website|company_website|url)$/.test(el.name); };
+    try {
+      var saved = JSON.parse(sessionStorage.getItem(KEY) || '{}');
+      Array.prototype.forEach.call(f.elements, function (el) { if (keep(el) && !el.value && saved[el.name]) el.value = saved[el.name]; });
+      var save = function () {
+        var d = {};
+        Array.prototype.forEach.call(f.elements, function (el) { if (keep(el) && el.value) d[el.name] = el.value; });
+        sessionStorage.setItem(KEY, JSON.stringify(d));
+      };
+      f.addEventListener('input', save);
+      f.addEventListener('change', save);
+      f.addEventListener('reset', function () { sessionStorage.removeItem(KEY); });
+    } catch (e) {}
+  })();
+
   /* ---------- Mobile navigation ---------- */
   var header = document.querySelector('.site-header');
   var toggle = document.querySelector('.nav-toggle');
   if (header && toggle) {
+    var nav = document.getElementById('site-nav');
+    var focusables = function () {
+      return Array.prototype.filter.call(header.querySelectorAll('a[href], button:not([disabled])'), function (el) { return el.offsetParent !== null; });
+    };
     var setOpen = function (open) {
       header.classList.toggle('nav-open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      // The page behind the open menu does not scroll, and focus moves into the menu.
+      document.documentElement.classList.toggle('nav-locked', open);
+      if (open && nav) { var first = nav.querySelector('a[href]'); if (first) first.focus(); }
     };
+    // Keep Tab inside the header while the menu is open (brand, toggle, menu links).
+    header.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab' || !header.classList.contains('nav-open')) return;
+      var f = focusables(); if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
     toggle.addEventListener('click', function () {
       setOpen(!header.classList.contains('nav-open'));
     });
@@ -61,7 +150,7 @@
       if (header.classList.contains('nav-open') && !header.contains(e.target)) setOpen(false);
     });
     window.addEventListener('resize', function () {
-      if (window.innerWidth >= 1080) setOpen(false);
+      if (window.innerWidth >= 1080 && header.classList.contains('nav-open')) setOpen(false);
     });
   }
 

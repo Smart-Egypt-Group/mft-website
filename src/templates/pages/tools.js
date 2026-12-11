@@ -52,7 +52,7 @@ ${seeAlso(ctx, [{ label: L(ctx).hub.page.title, href: 'tools/' }, { label: ctx.c
     body,
     bodyClass: 'page-tool',
     motion: false,
-    scripts: extra.script === false ? [] : ['tools.js'],
+    scripts: extra.scripts || (extra.script === false ? [] : ['tools.js']),
     jsonld: extra.jsonld || [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: plain(tool.name), description: plain(tool.description), applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: ctx.lang === 'ar' ? 'EGP' : 'USD' }, inLanguage: ctx.lang, url: `${ctx.config.siteUrl}/${ctx.lang}/tools/${slug}/` }]
   };
 }
@@ -230,7 +230,7 @@ function glossary(ctx) {
   }).join('')}</dl>`;
   const base = `${ctx.config.siteUrl}/${ctx.lang}/tools/glossary/`;
   const jsonld = [{ '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': base, name: plain(G.name), inLanguage: ctx.lang, hasDefinedTerm: rows.map(([en, arT, defEn, defAr]) => ({ '@type': 'DefinedTerm', name: ar ? arT : en, alternateName: ar ? en : arT, description: ar ? defAr : defEn, url: `${base}#${slugOf(en)}`, inDefinedTermSet: base })) }];
-  return shell(ctx, 'glossary', inner, { script: false, jsonld });
+  return shell(ctx, 'glossary', inner, { scripts: ['blog.js'], jsonld });
 }
 
 const SLUGS = ['zatca-wave-checker', 'egypt-simplified-regime-checker', 'egypt-payroll-tax-calculator', 'zakat-base-worksheet', 'odoo-scope-estimator', 'tax-calendar-2027', 'templates', 'glossary'];

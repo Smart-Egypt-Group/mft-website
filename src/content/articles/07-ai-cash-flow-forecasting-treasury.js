@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-10-07',
     title: 'AI cash-flow forecasting: how to build, test and govern a better forecast',
     metaTitle: 'AI Cash Flow Forecasting: Methods, Accuracy, Governance',
-    dek: 'Machine learning can make a 13-week cash forecast sharper, if it learns from the right drivers and is tested against what actually happened. Here is the method, the measures and a 90-day start.',
+    dek: 'Machine learning can make a 13-week cash forecast sharper, if it learns from the right drivers and is tested against what actually happened. A first model can be trained, back-tested and run in parallel within 60 days.',
     description: 'AI cash flow forecasting: direct vs indirect methods, drivers like Ramadan and Eid, back-testing, MAPE and bias, governance and a 30-60-90 day plan.',
     keywords: [
       'AI cash flow forecasting',
@@ -30,12 +30,11 @@ module.exports = {
     ],
     body: [
       { p: 'A cash forecast is only judged on one day: the day the bank balance is lower than expected. Most forecasts we review fail the same way. Payroll, rent and tax are right, because they are fixed. Customer receipts are wrong, because they were typed in as “expected next week” and never compared with what came in. AI cash-flow forecasting is worth the effort precisely on those uncertain lines.' },
-      { p: 'This article explains how machine learning fits into a short-term cash forecast, which drivers to model, how to test accuracy honestly, and how to start in 90 days without losing control of the numbers.' },
       { h2: 'What is AI cash-flow forecasting?' },
-      { p: 'AI cash-flow forecasting is the use of machine learning models, trained on a company’s own historical receipts, payments and bank balances, to predict future cash flows by category and period, with finance reviewing the forecast, explaining the variances and owning the final numbers. The model proposes; the treasurer or finance manager decides what goes to the board and the bank.' },
-      { p: 'It builds on the weekly rolling forecast described in [[blog/thirteen-week-cash-flow-forecast/|how to build a 13-week cash flow forecast from your ledger]]. If you do not have that structure yet, build it first; AI improves a forecast, it does not create the discipline of rolling it forward each week.' },
+      { p: 'It is the use of machine learning models, trained on a company’s own historical receipts, payments and bank balances, to predict future cash flows by category and period. Finance reviews the forecast, explains the variances and owns the final numbers. The model proposes, and the treasurer or finance manager decides what goes to the board and the bank.' },
+      { p: 'It builds on the weekly rolling forecast described in [[blog/thirteen-week-cash-flow-forecast/|how to build a 13-week cash flow forecast from your ledger]]. If you do not have that structure yet, build it first. AI improves a forecast, but the discipline of rolling it forward each week has to come from the team.' },
       { h2: 'What is the difference between direct and indirect cash forecasting?' },
-      { p: 'Direct forecasting projects cash receipts and payments line by line, while indirect forecasting starts from forecast profit and adjusts for non-cash items and working capital movements. It is the same distinction IAS 7 draws for the statement of cash flows, where paragraphs 18 and 19 describe the direct and indirect methods for operating cash flows.' },
+      { p: 'One projects cash receipts and payments line by line. The other starts from forecast profit and adjusts for non-cash items and working capital movements. It is the same distinction IAS 7 draws for the statement of cash flows, where paragraphs 18 and 19 describe the direct and indirect methods for operating cash flows.' },
       { table: {
         caption: 'Direct and indirect cash forecasting compared',
         head: ['Aspect', 'Direct method', 'Indirect method'],
@@ -48,33 +47,33 @@ module.exports = {
         ]
       } },
       { p: 'For treasury decisions over the next quarter, use the direct method. Reconcile the indirect long-range plan to it at the point where the two horizons meet, so the board does not see two stories about the same cash.' },
-      { h2: 'How does machine learning improve the 13-week forecast?' },
-      { p: 'Machine learning improves the 13-week forecast by replacing manual guesses on uncertain lines with predictions learned from history, and by updating those predictions every week as new transactions post. Fixed lines stay as they are.' },
+      { h2: 'Where machine learning earns its place' },
+      { p: 'On the uncertain lines it replaces manual guesses with predictions learned from history, and it updates them every week as new transactions post. Fixed lines stay as they are.' },
       { p: 'Split the forecast into three kinds of line and treat each differently:' },
       { ul: [
-        'Contractual and fixed: payroll, rent, loan instalments, known tax payments. Use the schedule; no model needed.',
+        'Contractual and fixed: payroll, rent, loan instalments, known tax payments. Use the schedule. No model is needed.',
         'Driven by open documents: receipts from open invoices and payments on approved bills. Use predicted payment dates per invoice, the approach in [[blog/ai-accounts-receivable-collections/|AI in accounts receivable and collections]].',
         'Not yet invoiced: future sales receipts and variable purchases. Use time-series models with seasonality and calendar features, and keep sales input from the commercial team.'
       ] },
       { p: 'The gain usually comes from the second and third groups. A customer who has paid fifteen days late on every invoice for two years will probably do so again, and a model that knows it beats a spreadsheet that assumes the due date.' },
-      { h2: 'Which features should an AI cash forecast use?' },
+      { h2: 'Features a treasurer can explain' },
       { p: 'An AI cash forecast should use features that explain when cash actually moves, starting with what is already in the ledger and the bank. Each feature should have a business reason a treasurer could explain to the board.' },
       { ul: [
         'Seasonality: day of week, day of month, month-end and quarter-end patterns, and annual peaks in your sector.',
         'Payment behaviour: each major customer’s historical delay beyond terms, and your own supplier payment runs.',
-        'Public holidays and religious calendars: Ramadan, Eid al-Fitr and Eid al-Adha change sales patterns, working hours, salary advance timing and collection speed for many businesses in Egypt and Saudi Arabia. Their Gregorian dates move earlier each year because they follow the Hijri calendar, so encode them as moving events, not fixed months.',
+        'Public holidays and religious calendars: Ramadan, Eid al-Fitr and Eid al-Adha change sales patterns, working hours, salary advance timing and collection speed for many businesses in Egypt and Saudi Arabia. Their Gregorian dates move earlier each year because they follow the Hijri calendar, so encode them as moving events.',
         'Bank and settlement timing: weekends and bank holidays that push settlements, and card or wallet settlement delays.',
         'Foreign currency: receipts and payments in foreign currency, the exchange rate assumptions applied, and the timing of large import payments.',
         'Known events: tax payment dates, dividend decisions, capital expenditure approvals and loan drawdowns.'
       ] },
       { p: 'A common mistake is to model Ramadan as a fixed month in the Gregorian year. A model trained that way learns the wrong lesson from history and moves the effect to the wrong weeks.' },
       { h2: 'How do you measure cash forecast accuracy?' },
-      { p: 'You measure cash forecast accuracy by comparing each forecast with the actual cash that later moved, for the same category and period, and summarising the errors with a few standard measures. Use more than one, because each hides something.' },
+      { p: 'Compare each forecast with the actual cash that later moved, for the same category and period, and summarise the errors with a few standard measures. Use more than one, because each hides something.' },
       { table: {
         caption: 'Forecast accuracy measures and what they tell you',
         head: ['Measure', 'How it is calculated', 'What it shows', 'Watch out for'],
         rows: [
-          ['MAPE (mean absolute percentage error)', 'Average of absolute error divided by actual, across periods', 'Typical size of error in percentage terms', 'Breaks down when actuals are near zero; small weeks dominate'],
+          ['MAPE (mean absolute percentage error)', 'Average of absolute error divided by actual, across periods', 'Typical size of error in percentage terms', 'Breaks down when actuals are near zero, and small weeks dominate'],
           ['WAPE (weighted absolute percentage error)', 'Sum of absolute errors divided by sum of actuals', 'Error weighted by the size of the flows', 'Can hide poor accuracy on small but critical lines'],
           ['Bias (mean error)', 'Average of forecast minus actual', 'Whether you are consistently optimistic or pessimistic', 'Positive and negative errors cancel, so read it with MAPE or WAPE'],
           ['Balance error by week', 'Forecast closing balance minus actual closing balance', 'What the board cares about: the cash position', 'Errors accumulate over the horizon']
@@ -83,10 +82,10 @@ module.exports = {
       { p: 'A worked example without currency: if receipts in three weeks were forecast 10 percent above, 5 percent below and 15 percent above the actual amounts, MAPE is the average of 10, 5 and 15, which is 10 percent. Bias is positive, because two of three weeks were over-forecast. A forecast that is persistently optimistic on receipts is the one that surprises you.' },
       { h3: 'What is back-testing a cash forecast?' },
       { p: 'Back-testing is running the model as if you were standing at past dates, using only the data available on each date, and comparing its forecasts with what then happened. Rolling the start date forward week by week gives an honest picture of how the model would have performed. Compare it with your current method, and with a naive forecast such as “same as the same week last year”. If the model does not beat both on past data, it should not run your treasury.' },
-      { h2: 'How should an AI cash forecast be governed?' },
-      { p: 'An AI cash forecast should be governed like any other key estimate: a named owner, documented assumptions, regular comparison with actuals and clear limits on what the model can change. NIST’s AI Risk Management Framework (AI RMF 1.0, January 2023) offers a voluntary structure of four functions, govern, map, measure and manage, and ISO/IEC 42001:2023 sets requirements for an AI management system for organisations that want a certifiable approach.' },
+      { h2: 'Govern it like any key estimate' },
+      { p: 'The model needs what every key estimate needs: a named owner, documented assumptions, regular comparison with actuals and clear limits on what the model can change. NIST’s AI Risk Management Framework (AI RMF 1.0, January 2023) offers a voluntary structure of four functions: govern, map, measure and manage. ISO/IEC 42001:2023 sets requirements for an AI management system for organisations that want a certifiable approach.' },
       { ul: [
-        'Owner: the finance manager or treasurer signs the forecast; the model is a tool they use.',
+        'Owner: the finance manager or treasurer signs the forecast, and the model is a tool they use.',
         'Assumptions log: every manual override, with the reason and who made it.',
         'Weekly variance review: actual against forecast by category, with the three largest variances explained.',
         'Model change control: retraining, new features or new data sources are recorded and back-tested before use.',
@@ -98,7 +97,7 @@ module.exports = {
       { p: 'Start small and measured: build the base forecast, add a model to one uncertain line, then widen once the back-test proves the gain.' },
       { h3: 'Days 1 to 30: foundation' },
       { ol: [
-        'Reconcile bank accounts to the ledger up to date; see [[blog/odoo-20-bank-reconciliation-and-bill-payments/|bank reconciliation and bill payments in Odoo 20]].',
+        'Reconcile bank accounts to the ledger up to date. See [[blog/odoo-20-bank-reconciliation-and-bill-payments/|bank reconciliation and bill payments in Odoo 20]].',
         'Build or clean the 13-week direct forecast by category, with a weekly roll-forward routine.',
         'Extract at least two years of history: invoices with due and paid dates, bills, payroll, tax payments and bank lines.',
         'Start recording actual against forecast every week, even before any model exists.'
@@ -117,7 +116,7 @@ module.exports = {
         'Report accuracy and bias to management monthly.',
         'Choose the next line to model, and repeat.'
       ] },
-      { p: 'MFT supports finance teams with forecasting and treasury routines as part of our [[services/virtual-cfo/|Virtual CFO service]], where the forecast is reviewed weekly with the owner, not left to run on its own.' }
+      { p: 'MFT supports finance teams with forecasting and treasury routines as part of our [[services/virtual-cfo/|Virtual CFO service]], where the forecast is reviewed weekly with its owner.' }
     ],
     faq: [
       { q: 'Is machine learning better than a spreadsheet for cash forecasting?', a: 'Only on lines where history predicts the future, such as customer receipts and seasonal sales. For fixed lines like payroll and rent, a schedule is just as accurate and easier to explain. Prove the gain with a back-test before you switch.' },
@@ -142,8 +141,8 @@ module.exports = {
     date: '2026-10-07',
     title: 'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: كيف تبني تنبؤًا أدق وتختبره وتحكمه',
     metaTitle: 'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي',
-    dek: 'التعلم الآلي يجعل تنبؤ النقدية لثلاثة عشر أسبوعًا أدق، إذا تعلم من المحركات الصحيحة واختُبر مقابل ما حدث فعلًا. هذه هي الطريقة والمقاييس وخطة بداية في {lat}90{/lat} يومًا.',
-    description: 'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس {lat}MAPE{/lat} والانحياز، والحوكمة، وخطة {lat}30-60-90{/lat} يومًا.',
+    dek: 'التعلم الآلي يجعل تنبؤ النقدية لثلاثة عشر أسبوعًا أدق، إذا تعلم من المحركات الصحيحة واختُبر مقابل ما حدث فعلًا. ويمكن تدريب أول نموذج واختباره رجعيًا وتشغيله بالتوازي خلال {lat}60{/lat} يومًا.',
+    description: 'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس {lat}MAPE{/lat} والانحياز، وخطة {lat}30-60-90{/lat} يومًا.',
     keywords: [
       'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي',
       'توقع التدفق النقدي',
@@ -163,12 +162,11 @@ module.exports = {
     ],
     body: [
       { p: 'تنبؤ النقدية يُحكم عليه في يوم واحد: اليوم الذي يكون فيه الرصيد البنكي أقل من المتوقع. وأغلب التنبؤات التي نراجعها تفشل بالطريقة نفسها. الرواتب والإيجار والضرائب صحيحة لأنها ثابتة. أما تحصيلات العملاء فخاطئة، لأنها كُتبت «متوقع الأسبوع القادم» ولم تُقارن قط بما ورد فعلًا. وفي هذه البنود غير المؤكدة تحديدًا يستحق التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي الجهد.' },
-      { p: 'يشرح هذا المقال موقع التعلم الآلي في تنبؤ النقدية قصير الأجل، والمحركات التي تُنمذج، وكيف تختبر الدقة بأمانة، وكيف تبدأ في {lat}90{/lat} يومًا دون أن تفقد السيطرة على الأرقام.' },
       { h2: 'ما التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي؟' },
-      { p: 'التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي هو استخدام نماذج تعلم آلي مدربة على مقبوضات الشركة ومدفوعاتها وأرصدتها البنكية التاريخية لتوقع التدفقات النقدية المستقبلية حسب الفئة والفترة، على أن تراجع الإدارة المالية التنبؤ وتفسر الفروق وتملك الأرقام النهائية. النموذج يقترح، والمدير المالي أو أمين الخزينة يقرر ما يذهب إلى مجلس الإدارة والبنك.' },
-      { p: 'وهو يبني على التنبؤ الأسبوعي المتجدد الذي شرحناه في [[blog/thirteen-week-cash-flow-forecast/|كيف تبني تنبؤ نقدية لثلاثة عشر أسبوعًا من دفاترك]]. فإن لم يكن لديك هذا الهيكل بعد فابنه أولًا؛ فالذكاء الاصطناعي يحسّن التنبؤ ولا يصنع انضباط تحديثه كل أسبوع.' },
+      { p: 'هو استخدام نماذج تعلم آلي مدربة على مقبوضات الشركة ومدفوعاتها وأرصدتها البنكية التاريخية لتوقع التدفقات النقدية المستقبلية حسب الفئة والفترة. وتراجع الإدارة المالية التنبؤ وتفسر الفروق وتملك الأرقام النهائية. النموذج يقترح، والمدير المالي أو أمين الخزينة يقرر ما يذهب إلى مجلس الإدارة والبنك.' },
+      { p: 'وهو يبني على التنبؤ الأسبوعي المتجدد الذي شرحناه في [[blog/thirteen-week-cash-flow-forecast/|كيف تبني تنبؤ نقدية لثلاثة عشر أسبوعًا من دفاترك]]. فإن لم يكن لديك هذا الهيكل بعد فابنه أولًا. فالذكاء الاصطناعي يحسّن التنبؤ، أما انضباط تحديثه كل أسبوع فمسؤولية الفريق.' },
       { h2: 'ما الفرق بين الطريقة المباشرة وغير المباشرة في تنبؤ النقدية؟' },
-      { p: 'الطريقة المباشرة تتوقع المقبوضات والمدفوعات النقدية بندًا بندًا، أما غير المباشرة فتبدأ من الربح المتوقع وتعدله بالبنود غير النقدية وحركة رأس المال العامل. وهو التمييز نفسه الذي يضعه المعيار {lat}IAS 7{/lat} لقائمة التدفقات النقدية، إذ تصف الفقرتان {lat}18{/lat} و{lat}19{/lat} الطريقتين المباشرة وغير المباشرة للتدفقات التشغيلية.' },
+      { p: 'الأولى تتوقع المقبوضات والمدفوعات النقدية بندًا بندًا، أما الثانية فتبدأ من الربح المتوقع وتعدله بالبنود غير النقدية وحركة رأس المال العامل. وهو التمييز نفسه الذي يضعه المعيار {lat}IAS 7{/lat} لقائمة التدفقات النقدية، إذ تصف الفقرتان {lat}18{/lat} و{lat}19{/lat} الطريقتين المباشرة وغير المباشرة للتدفقات التشغيلية.' },
       { table: {
         caption: 'مقارنة بين الطريقة المباشرة وغير المباشرة في تنبؤ النقدية',
         head: ['الجانب', 'الطريقة المباشرة', 'الطريقة غير المباشرة'],
@@ -181,8 +179,8 @@ module.exports = {
         ]
       } },
       { p: 'لقرارات الخزينة في الربع القادم استخدم الطريقة المباشرة. وطابق الخطة طويلة الأجل غير المباشرة معها عند النقطة التي يلتقي فيها الأفقان، حتى لا يرى مجلس الإدارة روايتين عن النقدية نفسها.' },
-      { h2: 'كيف يحسّن التعلم الآلي تنبؤ الأسابيع الثلاثة عشر؟' },
-      { p: 'يحسّن التعلم الآلي تنبؤ الأسابيع الثلاثة عشر باستبدال التخمين اليدوي في البنود غير المؤكدة بتوقعات متعلمة من التاريخ، وبتحديث هذه التوقعات كل أسبوع مع ترحيل معاملات جديدة. أما البنود الثابتة فتبقى كما هي.' },
+      { h2: 'أين يستحق التعلم الآلي مكانه' },
+      { p: 'في البنود غير المؤكدة يحل محل التخمين اليدوي بتوقعات متعلمة من التاريخ، ويحدّثها كل أسبوع مع ترحيل معاملات جديدة. أما البنود الثابتة فتبقى كما هي.' },
       { p: 'قسّم التنبؤ إلى ثلاثة أنواع من البنود وعامل كلًا منها بطريقة مختلفة:' },
       { ul: [
         'تعاقدية وثابتة: الرواتب، والإيجار، وأقساط القروض، والمدفوعات الضريبية المعروفة. استخدم الجدول الزمني، ولا حاجة إلى نموذج.',
@@ -190,19 +188,19 @@ module.exports = {
         'لم تُفوتر بعد: تحصيلات المبيعات المستقبلية والمشتريات المتغيرة. استخدم نماذج السلاسل الزمنية مع الموسمية وخصائص التقويم، واحتفظ بمدخلات الفريق التجاري.'
       ] },
       { p: 'والمكسب يأتي غالبًا من المجموعتين الثانية والثالثة. فالعميل الذي سدد متأخرًا خمسة عشر يومًا في كل فاتورة طوال سنتين سيفعلها على الأرجح مرة أخرى، والنموذج الذي يعرف ذلك يتفوق على جدول يفترض تاريخ الاستحقاق.' },
-      { h2: 'ما الخصائص التي يستخدمها تنبؤ النقدية بالذكاء الاصطناعي؟' },
+      { h2: 'خصائص يمكن شرحها لمجلس الإدارة' },
       { p: 'يجب أن يستخدم تنبؤ النقدية بالذكاء الاصطناعي خصائص تفسر متى تتحرك النقدية فعلًا، بدءًا مما في الدفاتر والبنك. ولكل خاصية سبب تجاري يستطيع أمين الخزينة شرحه لمجلس الإدارة.' },
       { ul: [
         'الموسمية: يوم الأسبوع، ويوم الشهر، وأنماط نهاية الشهر والربع، وذروات السنة في قطاعك.',
         'سلوك السداد: تأخر كل عميل رئيسي التاريخي عن شروط السداد، ودورات سداد الموردين لديك.',
-        'العطلات الرسمية والتقويم الهجري: رمضان وعيد الفطر وعيد الأضحى تغيّر أنماط المبيعات وساعات العمل وتوقيت صرف السلف والرواتب وسرعة التحصيل لدى كثير من الشركات في مصر والسعودية. وتواريخها الميلادية تتقدم كل سنة لأنها تتبع التقويم الهجري، فعرّفها كمناسبات متحركة لا كأشهر ثابتة.',
+        'العطلات الرسمية والتقويم الهجري: رمضان وعيد الفطر وعيد الأضحى تغيّر أنماط المبيعات وساعات العمل وتوقيت صرف السلف والرواتب وسرعة التحصيل لدى كثير من الشركات في مصر والسعودية. وتواريخها الميلادية تتقدم كل سنة لأنها تتبع التقويم الهجري، فعرّفها كمناسبات متحركة.',
         'توقيت البنوك والتسويات: عطلات نهاية الأسبوع والعطلات البنكية التي تؤخر التسويات، وتأخر تسوية البطاقات والمحافظ الإلكترونية.',
         'العملات الأجنبية: المقبوضات والمدفوعات بالعملة الأجنبية، وافتراضات سعر الصرف المطبقة، وتوقيت مدفوعات الاستيراد الكبيرة.',
         'أحداث معروفة: مواعيد سداد الضرائب، وقرارات توزيع الأرباح، واعتمادات الإنفاق الرأسمالي، وسحب القروض.'
       ] },
       { p: 'ومن الأخطاء الشائعة نمذجة رمضان كشهر ثابت في السنة الميلادية. فالنموذج المدرب بهذه الطريقة يتعلم الدرس الخطأ من التاريخ وينقل الأثر إلى الأسابيع الخطأ.' },
       { h2: 'كيف تقيس دقة تنبؤ التدفقات النقدية؟' },
-      { p: 'تقيس دقة تنبؤ النقدية بمقارنة كل تنبؤ بالنقدية الفعلية التي تحركت لاحقًا، للفئة والفترة نفسيهما، ثم تلخيص الأخطاء ببضعة مقاييس معيارية. واستخدم أكثر من مقياس، لأن كلًا منها يخفي شيئًا.' },
+      { p: 'قارن كل تنبؤ بالنقدية الفعلية التي تحركت لاحقًا، للفئة والفترة نفسيهما، ثم لخّص الأخطاء ببضعة مقاييس معيارية. واستخدم أكثر من مقياس، لأن كلًا منها يخفي شيئًا.' },
       { table: {
         caption: 'مقاييس دقة التنبؤ وما يخبرك به كل منها',
         head: ['المقياس', 'طريقة الحساب', 'ما يُظهره', 'انتبه إلى'],
@@ -216,8 +214,8 @@ module.exports = {
       { p: 'مثال محسوب بلا عملات: إذا كان تنبؤ التحصيلات في ثلاثة أسابيع أعلى من الفعلي بنسبة {lat}10%{/lat}، ثم أقل بنسبة {lat}5%{/lat}، ثم أعلى بنسبة {lat}15%{/lat}، فإن {lat}MAPE{/lat} هو متوسط {lat}10{/lat} و{lat}5{/lat} و{lat}15{/lat}، أي {lat}10%{/lat}. والانحياز موجب لأن أسبوعين من ثلاثة كانا أعلى من الفعلي. والتنبؤ المتفائل باستمرار في التحصيلات هو الذي يفاجئك.' },
       { h3: 'ما الاختبار الرجعي لتنبؤ النقدية؟' },
       { p: 'الاختبار الرجعي هو تشغيل النموذج كأنك تقف في تواريخ سابقة، باستخدام البيانات المتاحة في كل تاريخ فقط، ثم مقارنة تنبؤاته بما حدث بعد ذلك. وتحريك تاريخ البداية أسبوعًا بعد أسبوع يعطي صورة أمينة لما كان سيحققه النموذج. قارنه بطريقتك الحالية، وبتنبؤ ساذج مثل «مثل الأسبوع نفسه من العام الماضي». فإن لم يتفوق النموذج على الاثنين في البيانات السابقة فلا ينبغي أن يدير خزينتك.' },
-      { h2: 'كيف يُحكم تنبؤ النقدية المبني على الذكاء الاصطناعي؟' },
-      { p: 'يُحكم تنبؤ النقدية بالذكاء الاصطناعي كأي تقدير رئيسي آخر: مالك مسمّى، وافتراضات موثقة، ومقارنة منتظمة بالفعلي، وحدود واضحة لما يستطيع النموذج تغييره. ويقدم إطار إدارة مخاطر الذكاء الاصطناعي من {lat}NIST{/lat} ({lat}AI RMF 1.0{/lat}، يناير {lat}2023{/lat}) هيكلًا طوعيًا من أربع وظائف: الحوكمة، والتحديد، والقياس، والإدارة. ويضع المعيار {lat}ISO/IEC 42001:2023{/lat} متطلبات نظام إدارة الذكاء الاصطناعي للمنشآت التي تريد مدخلًا قابلًا للاعتماد.' },
+      { h2: 'حوكمة التنبؤ كأي تقدير رئيسي' },
+      { p: 'المطلوب هنا ما يُطلب في أي تقدير مهم آخر: مالك مسمّى، وافتراضات موثقة، ومقارنة منتظمة بالفعلي، وحدود واضحة لما يستطيع النموذج تغييره. ويقدم إطار إدارة مخاطر الذكاء الاصطناعي من {lat}NIST{/lat} ({lat}AI RMF 1.0{/lat}، يناير {lat}2023{/lat}) هيكلًا طوعيًا من أربع وظائف: الحوكمة، والتحديد، والقياس، والإدارة. ويضع المعيار {lat}ISO/IEC 42001:2023{/lat} متطلبات نظام إدارة الذكاء الاصطناعي للمنشآت التي تريد مدخلًا قابلًا للاعتماد.' },
       { ul: [
         'المالك: المدير المالي أو أمين الخزينة يوقّع التنبؤ، والنموذج أداة يستخدمها.',
         'سجل الافتراضات: كل تعديل يدوي بسببه ومن أجراه.',
@@ -231,7 +229,7 @@ module.exports = {
       { p: 'ابدأ صغيرًا ومقيسًا: ابنِ التنبؤ الأساسي، وأضف نموذجًا لبند واحد غير مؤكد، ثم وسّع حين يثبت الاختبار الرجعي المكسب.' },
       { h3: 'الأيام من {lat}1{/lat} إلى {lat}30{/lat}: الأساس' },
       { ol: [
-        'سوِّ الحسابات البنكية مع الدفاتر حتى تاريخه؛ راجع [[blog/odoo-20-bank-reconciliation-and-bill-payments/|التسوية البنكية وسداد الفواتير في {lat}Odoo 20{/lat}]].',
+        'سوِّ الحسابات البنكية مع الدفاتر حتى تاريخه. راجع [[blog/odoo-20-bank-reconciliation-and-bill-payments/|التسوية البنكية وسداد الفواتير في {lat}Odoo 20{/lat}]].',
         'ابنِ تنبؤ الأسابيع الثلاثة عشر بالطريقة المباشرة حسب الفئة أو نظّفه، مع روتين تحديث أسبوعي.',
         'استخرج تاريخ سنتين على الأقل: الفواتير بتواريخ الاستحقاق والسداد، وفواتير الموردين، والرواتب، والمدفوعات الضريبية، والحركات البنكية.',
         'ابدأ تسجيل الفعلي مقابل التنبؤ كل أسبوع، حتى قبل وجود أي نموذج.'
@@ -250,7 +248,7 @@ module.exports = {
         'قدّم الدقة والانحياز للإدارة شهريًا.',
         'اختر البند التالي للنمذجة، وكرر.'
       ] },
-      { p: 'تدعم {lat}MFT{/lat} الفرق المالية في روتين التنبؤ والخزينة ضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]]، حيث يُراجع التنبؤ أسبوعيًا مع مالكه ولا يُترك يعمل وحده.' }
+      { p: 'تدعم {lat}MFT{/lat} الفرق المالية في روتين التنبؤ والخزينة ضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]]، حيث يُراجع التنبؤ أسبوعيًا مع مالكه.' }
     ],
     faq: [
       { q: 'هل التعلم الآلي أفضل من جداول البيانات في تنبؤ النقدية؟', a: 'فقط في البنود التي يتنبأ فيها التاريخ بالمستقبل، مثل تحصيلات العملاء والمبيعات الموسمية. أما البنود الثابتة كالرواتب والإيجار فالجدول الزمني دقيق بالقدر نفسه وأسهل شرحًا. أثبت المكسب باختبار رجعي قبل التحول.' },

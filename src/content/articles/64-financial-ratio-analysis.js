@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Financial ratio analysis from the trial balance: a step-by-step method with a worked example',
     metaTitle: 'Financial Ratio Analysis From the Trial Balance',
-    dek: 'Ratios are easy to compute and easy to misread. This guide shows how to go from a trial balance to liquidity, profitability, efficiency and leverage ratios, with a fully worked illustrative example and the questions each ratio should trigger.',
+    dek: 'Ratios are easy to compute and easy to misread. Starting from the trial balance, with a stable mapping and a worked example, turns each ratio into a question management has to answer.',
     description: 'Financial ratio analysis from the trial balance: liquidity, profitability, efficiency and leverage ratios, formulas and a worked illustrative example.',
     keywords: [
       'financial ratio analysis',
@@ -32,13 +32,13 @@ module.exports = {
       'Each ratio should end in a question for management, not a conclusion; an unusual ratio is a red flag that needs explanation, never proof of an error.'
     ],
     body: [
-      { p: 'Most finance managers can compute a current ratio. Fewer can explain, in one paragraph, why it moved and what the owner should do about it. That is the difference between calculating ratios and doing financial ratio analysis. This guide follows the method we use on client engagements: start from the trial balance, map it to a management view of the statements, compute four families of ratios, then turn the results into questions.' },
-      { p: 'If you only need the short list of measures an owner should watch each month, read [[blog/financial-kpis-for-business-owners/|financial KPIs for business owners]]. This article goes one level deeper.' },
-      { h2: 'Why start financial ratio analysis from the trial balance?' },
+      { p: 'Computing a current ratio takes a minute. Explaining in one paragraph why it moved, and what the owner should do about it, takes analysis. That is the difference between calculating ratios and doing financial ratio analysis. On client engagements we follow one method: start from the trial balance, map it to a management view of the statements, compute four families of ratios, then turn the results into questions.' },
+      { p: 'If you only need the short list of measures an owner should watch each month, read [[blog/financial-kpis-for-business-owners/|financial KPIs for business owners]].' },
+      { h2: 'The trial balance as the starting point' },
       { p: 'Published financial statements arrive months after year end and group balances for statutory presentation. The trial balance is available every month, at account level, straight from Odoo or any ledger. Starting there lets you see what sits inside each line: whether “other receivables” contains owner balances, whether “accruals” are real, whether cost of sales includes freight. It also lets you run the analysis monthly rather than once a year.' },
       { p: 'Before computing anything, check three things. The trial balance balances. The period is closed: bank reconciliations, accruals, depreciation and stock valuation are posted. And the balances agree with their sub-ledgers, especially receivables, payables and inventory. Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] and the guide to [[blog/academy-financial-statements-review/|reviewing financial statements]] cover these checks.' },
       { h2: 'How do you map a trial balance for ratio analysis?' },
-      { p: 'Mapping means assigning every account to one line of a simplified balance sheet and income statement. Keep it stable from month to month; changing the mapping changes the ratios.' },
+      { p: 'Mapping means assigning every account to one line of a simplified balance sheet and income statement. Keep it stable from month to month, because changing the mapping changes the ratios.' },
       { ol: [
         'Current assets: cash and bank, trade receivables, other receivables, inventory, prepayments.',
         'Non-current assets: property and equipment net of depreciation, intangibles, long-term deposits.',
@@ -48,7 +48,7 @@ module.exports = {
         'Income statement: revenue, cost of sales, operating expenses, finance costs, tax and zakat.'
       ] },
       { p: 'Two judgement calls matter most. Owner and related-party balances should be shown separately, because treating an owner withdrawal as a receivable flatters liquidity. And the current portion of long-term debt must be reclassified to current liabilities, or the current ratio will look better than it is.' },
-      { h2: 'What is the worked example? (illustrative figures)' },
+      { h2: 'A worked example (illustrative figures)' },
       { p: 'The figures below are illustrative, invented for teaching, in round thousands of currency units. They do not describe any client, industry or market. For simplicity the example ignores tax and zakat, and assumes all sales are on credit.' },
       { table: {
         caption: 'Illustrative mapped trial balance (thousands of currency units, invented for teaching)',
@@ -69,8 +69,8 @@ module.exports = {
           ['Equity', '4,000', '', '']
         ]
       } },
-      { h2: 'Which liquidity ratios should you calculate?' },
-      { p: 'Liquidity ratios ask whether short-term assets cover short-term obligations.' },
+      { h2: 'Three liquidity ratios' },
+      { p: 'They ask whether short-term assets cover short-term obligations.' },
       { ul: [
         'Current ratio = current assets divided by current liabilities. Example: 4,500 divided by 2,500 = 1.8.',
         'Quick ratio = (current assets minus inventory) divided by current liabilities. Example: (4,500 minus 1,500) divided by 2,500 = 1.2.',
@@ -86,8 +86,8 @@ module.exports = {
         'Return on equity (ROE) = net profit divided by equity. Example: 960 divided by 4,000 = 24%.'
       ] },
       { p: 'Analysts often use average balances for ROA and ROE; with one balance sheet we use closing balances, and the report should say so. The gap between gross margin (40%) and operating margin (10%) shows that operating expenses absorb three quarters of gross profit, so the cost base deserves as much attention as pricing. Our guide to [[blog/product-pricing-cost-plus/|cost-based product pricing]] picks up that thread.' },
-      { h2: 'How do efficiency ratios link profit to cash?' },
-      { p: 'Efficiency (activity) ratios measure how quickly working capital turns over. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days.' },
+      { h2: 'Efficiency ratios link profit to cash' },
+      { p: 'These activity ratios measure how quickly working capital turns over. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days.' },
       { ul: [
         'Receivable days = trade receivables divided by credit sales, times 365. Example: 2,000 divided by 12,000, times 365 = about 61 days.',
         'Inventory days = inventory divided by cost of sales, times 365. Example: 1,500 divided by 7,200, times 365 = about 76 days.',
@@ -96,7 +96,7 @@ module.exports = {
         'Asset turnover = revenue divided by total assets. Example: 12,000 divided by 8,000 = 1.5 times.'
       ] },
       { p: 'Reading: cash is tied up for about 76 days between paying suppliers and collecting from customers, driven mainly by inventory. The questions for management: is slow-moving stock building up, and are credit terms being enforced? An [[blog/academy-aging-analysis/|ageing analysis]] and an inventory ageing report answer both, and [[blog/working-capital-cash-conversion-cycle/|the cash conversion cycle guide]] covers how to release the cash.' },
-      { h2: 'Which leverage ratios show financial risk?' },
+      { h2: 'Leverage and financial risk' },
       { ul: [
         'Debt to equity = total borrowings divided by equity. Example: (800 plus 1,500) divided by 4,000 = about 0.58.',
         'Interest cover = operating profit divided by finance costs. Example: 1,200 divided by 240 = 5.0 times.',
@@ -113,11 +113,11 @@ module.exports = {
         'Check seasonality: a year-end balance sheet can flatter or penalise working capital ratios.',
         'Watch the denominators: small or negative equity makes ROE meaningless.',
         'Keep VAT consistent: receivables include VAT, revenue does not, so large VAT effects distort receivable days.',
-        'Treat an unusual ratio as a red flag that needs explanation, not as evidence of an error or wrongdoing.'
+        'Treat an unusual ratio as a red flag that needs explanation. On its own it is no evidence of an error or wrongdoing.'
       ] },
-      { h2: 'How can MFT help?' },
+      { h2: 'What MFT does with the ratios' },
       { p: 'MFT’s [[services/business-analysis/|business analysis team]] maps the trial balance, builds the ratio model once and refreshes it each month from Odoo, so management sees the trend rather than a one-off calculation. Our [[services/financial-consulting/|financial consulting team]] turns the results into questions and actions for the owner. We do not express an audit opinion on the figures. Monthly reporting of the results is covered in [[blog/monthly-management-report/|the monthly management report]].' },
-      { p: 'This article is general information as of 9 December 2026. The example figures are illustrative and invented for teaching; formulas follow standard professional definitions and may differ from definitions in a loan agreement.' }
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. The example figures are illustrative and invented for teaching. Formulas follow standard professional definitions and may differ from definitions in a loan agreement.' }
     ],
     faq: [
       { q: 'What are the four main types of financial ratios?', a: 'Liquidity, profitability, efficiency (also called activity) and leverage (also called solvency). Some analysts add valuation ratios for listed companies, which need a share price and are outside the scope of a trial balance analysis.' },
@@ -144,7 +144,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'تحليل النسب المالية من ميزان المراجعة: منهج خطوة بخطوة مع مثال محلول',
     metaTitle: 'تحليل النسب المالية من ميزان المراجعة خطوة بخطوة',
-    dek: 'حساب النسب سهل، وسوء قراءتها أسهل. يبين هذا الدليل كيف تنتقل من ميزان المراجعة إلى نسب السيولة والربحية والنشاط والمديونية، مع مثال توضيحي محلول بالكامل، والأسئلة التي يجب أن تثيرها كل نسبة.',
+    dek: 'حساب النسب سهل، وسوء قراءتها أسهل. والبدء من ميزان المراجعة، بتبويب ثابت ومثال محلول، يحوّل كل نسبة إلى سؤال على الإدارة أن تجيب عنه.',
     description: 'تحليل النسب المالية من ميزان المراجعة: نسب السيولة والربحية والنشاط والمديونية، ومعادلاتها، ومثال توضيحي محلول، وكيف تفسر النتائج.',
     keywords: [
       'تحليل النسب المالية',
@@ -166,10 +166,10 @@ module.exports = {
       'كل نسبة يجب أن تنتهي بسؤال للإدارة لا بحكم؛ والنسبة غير المعتادة مؤشر يحتاج تفسيرًا، لا دليل على خطأ.'
     ],
     body: [
-      { p: 'يستطيع معظم المديرين الماليين حساب نسبة التداول، وقليل منهم يستطيع أن يشرح في فقرة واحدة لماذا تحركت وماذا ينبغي لصاحب الشركة أن يفعل. هذا هو الفرق بين حساب النسب وتحليل النسب المالية. ويتبع هذا الدليل المنهج الذي نستخدمه في أعمالنا مع العملاء: نبدأ من ميزان المراجعة، ونبوّبه في عرض إداري للقوائم، ونحسب أربع عائلات من النسب، ثم نحوّل النتائج إلى أسئلة.' },
-      { p: 'وإن كنت تحتاج فقط القائمة القصيرة من المقاييس التي يتابعها صاحب الشركة شهريًا، فاقرأ [[blog/financial-kpis-for-business-owners/|مؤشرات الأداء المالي لأصحاب الشركات]]. أما هذا المقال فيتعمق مستوى إضافيًا.' },
-      { h2: 'لماذا يبدأ تحليل النسب المالية من ميزان المراجعة؟' },
-      { p: 'تصل القوائم المالية المنشورة بعد أشهر من نهاية السنة، وتجمع الأرصدة بحسب متطلبات العرض النظامي. أما ميزان المراجعة فمتاح كل شهر، على مستوى الحساب، مباشرة من أودو أو من أي دفتر. والبدء منه يتيح لك رؤية ما في داخل كل بند: هل تحتوي «الذمم المدينة الأخرى» أرصدة للشركاء، وهل «المستحقات» حقيقية، وهل تتضمن تكلفة المبيعات مصاريف الشحن. كما يتيح إجراء التحليل شهريًا لا مرة في السنة.' },
+      { p: 'حساب نسبة التداول يستغرق دقيقة. أما أن تشرح في فقرة واحدة لماذا تحركت، وماذا ينبغي لصاحب الشركة أن يفعل، فهذا يحتاج إلى تحليل. وهنا الفرق بين حساب النسب وتحليل النسب المالية. وفي أعمالنا مع العملاء نتبع منهجًا واحدًا: نبدأ من ميزان المراجعة، ونبوّبه في عرض إداري للقوائم، ونحسب أربع عائلات من النسب، ثم نحوّل النتائج إلى أسئلة.' },
+      { p: 'وإن كنت تحتاج فقط القائمة القصيرة من المقاييس التي يتابعها صاحب الشركة شهريًا، فاقرأ [[blog/financial-kpis-for-business-owners/|مؤشرات الأداء المالي لأصحاب الشركات]].' },
+      { h2: 'ميزان المراجعة نقطة البداية' },
+      { p: 'تصل القوائم المالية المنشورة بعد أشهر من نهاية السنة، وتجمع الأرصدة بحسب متطلبات العرض النظامي. أما ميزان المراجعة فمتاح كل شهر، على مستوى الحساب، مباشرة من أودو أو من أي دفتر. والبدء منه يتيح لك رؤية ما في داخل كل بند: هل تحتوي «الذمم المدينة الأخرى» أرصدة للشركاء، وهل «المستحقات» حقيقية، وهل تتضمن تكلفة المبيعات مصاريف الشحن. كما يتيح إجراء التحليل شهريًا بدل مرة واحدة في السنة.' },
       { p: 'قبل أي حساب تحقق من ثلاثة أمور: أن الميزان متوازن، وأن الفترة مقفلة (التسويات البنكية والمستحقات والإهلاك وتقييم المخزون مرحّلة)، وأن الأرصدة تطابق الدفاتر المساعدة، خاصة الذمم المدينة والدائنة والمخزون. وتغطي [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في أودو]] ودليل [[blog/academy-financial-statements-review/|مراجعة القوائم المالية]] هذه الفحوص.' },
       { h2: 'كيف تبوّب ميزان المراجعة لتحليل النسب؟' },
       { p: 'التبويب يعني إسناد كل حساب إلى بند واحد في قائمة مركز مالي وقائمة دخل مبسطتين. حافظ على ثباته من شهر لآخر، فتغيير التبويب يغيّر النسب.' },
@@ -181,8 +181,8 @@ module.exports = {
         'حقوق الملكية: رأس المال، والاحتياطيات، والأرباح المبقاة، ونتيجة الفترة الجارية.',
         'قائمة الدخل: الإيرادات، وتكلفة المبيعات، والمصروفات التشغيلية، وتكاليف التمويل، والضريبة والزكاة.'
       ] },
-      { p: 'وأهم قرارين تقديريين: أن تُعرض أرصدة الشركاء والأطراف ذات العلاقة منفصلة، لأن معاملة مسحوبات الشريك كذمم مدينة تجمّل السيولة؛ وأن يُعاد تبويب الجزء المتداول من القروض طويلة الأجل ضمن الخصوم المتداولة، وإلا بدت نسبة التداول أفضل من حقيقتها.' },
-      { h2: 'ما المثال المحلول؟ (أرقام توضيحية)' },
+      { p: 'وأهم قرارين تقديريين: أن تُعرض أرصدة الشركاء والأطراف ذات العلاقة منفصلة، لأن معاملة مسحوبات الشريك كذمم مدينة تجمّل السيولة. والثاني أن يُعاد تبويب الجزء المتداول من القروض طويلة الأجل ضمن الخصوم المتداولة، وإلا بدت نسبة التداول أفضل من حقيقتها.' },
+      { h2: 'مثال محلول (أرقام توضيحية)' },
       { p: 'الأرقام التالية توضيحية مختلقة لأغراض التعليم، بآلاف الوحدات النقدية وبأرقام مقربة. ولا تصف أي عميل أو قطاع أو سوق. وللتبسيط يتجاهل المثال الضريبة والزكاة، ويفترض أن المبيعات كلها آجلة.' },
       { table: {
         caption: 'ميزان مراجعة مبوّب توضيحي (بآلاف الوحدات النقدية، مختلق لأغراض التعليم)',
@@ -203,8 +203,8 @@ module.exports = {
           ['حقوق الملكية', '{lat}4,000{/lat}', '', '']
         ]
       } },
-      { h2: 'ما نسب السيولة التي تحسبها؟' },
-      { p: 'تسأل نسب السيولة: هل تغطي الأصول قصيرة الأجل الالتزامات قصيرة الأجل؟' },
+      { h2: 'ثلاث نسب للسيولة' },
+      { p: 'والسؤال الذي تطرحه: هل تغطي الأصول قصيرة الأجل الالتزامات قصيرة الأجل؟' },
       { ul: [
         'نسبة التداول = الأصول المتداولة ÷ الخصوم المتداولة. في المثال: {lat}4,500 ÷ 2,500 = 1.8{/lat} مرة.',
         'نسبة السيولة السريعة = (الأصول المتداولة ناقص المخزون) ÷ الخصوم المتداولة. في المثال: ({lat}4,500{/lat} ناقص {lat}1,500{/lat}) ÷ {lat}2,500 = 1.2{/lat} مرة.',
@@ -220,8 +220,8 @@ module.exports = {
         'العائد على حقوق الملكية = صافي الربح ÷ حقوق الملكية. في المثال: {lat}960 ÷ 4,000 = 24%{/lat}.'
       ] },
       { p: 'كثيرًا ما يستخدم المحللون متوسط الأرصدة في العائد على الأصول وحقوق الملكية؛ ولأن لدينا مركزًا ماليًا واحدًا استخدمنا أرصدة آخر المدة، ويجب أن يذكر التقرير ذلك. والفجوة بين هامش الربح الإجمالي ({lat}40%{/lat}) والهامش التشغيلي ({lat}10%{/lat}) تبين أن المصروفات التشغيلية تستهلك ثلاثة أرباع مجمل الربح، فهيكل التكاليف يستحق اهتمامًا لا يقل عن التسعير. ويتابع دليلنا عن [[blog/product-pricing-cost-plus/|تسعير المنتجات على أساس التكلفة]] هذا الخيط.' },
-      { h2: 'كيف تربط نسب النشاط بين الربح والنقدية؟' },
-      { p: 'تقيس نسب النشاط (الكفاءة) سرعة دوران رأس المال العامل. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد.' },
+      { h2: 'نسب النشاط تصل الربح بالنقدية' },
+      { p: 'تقيس هذه النسب، وتسمى أيضًا نسب الكفاءة، سرعة دوران رأس المال العامل. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد.' },
       { ul: [
         'أيام التحصيل = الذمم المدينة التجارية ÷ المبيعات الآجلة × {lat}365{/lat}. في المثال: {lat}2,000 ÷ 12,000 × 365{/lat} = نحو {lat}61{/lat} يومًا.',
         'أيام المخزون = المخزون ÷ تكلفة المبيعات × {lat}365{/lat}. في المثال: {lat}1,500 ÷ 7,200 × 365{/lat} = نحو {lat}76{/lat} يومًا.',
@@ -230,7 +230,7 @@ module.exports = {
         'معدل دوران الأصول = الإيرادات ÷ إجمالي الأصول. في المثال: {lat}12,000 ÷ 8,000 = 1.5{/lat} مرة.'
       ] },
       { p: 'القراءة: النقدية محتجزة نحو {lat}76{/lat} يومًا بين السداد للموردين والتحصيل من العملاء، ومصدر ذلك أساسًا المخزون. وأسئلة الإدارة: هل يتراكم مخزون بطيء الحركة؟ وهل تُطبَّق شروط الائتمان؟ ويجيب عن السؤالين [[blog/academy-aging-analysis/|تحليل أعمار الذمم]] وتقرير أعمار المخزون، ويشرح [[blog/working-capital-cash-conversion-cycle/|دليل دورة التحويل النقدي]] كيف تحرر النقدية.' },
-      { h2: 'أي نسب المديونية تكشف المخاطر المالية؟' },
+      { h2: 'المديونية والمخاطر المالية' },
       { ul: [
         'نسبة الدين إلى حقوق الملكية = إجمالي القروض ÷ حقوق الملكية. في المثال: ({lat}800{/lat} زائد {lat}1,500{/lat}) ÷ {lat}4,000{/lat} = نحو {lat}0.58{/lat}.',
         'تغطية الفوائد = الربح التشغيلي ÷ تكاليف التمويل. في المثال: {lat}1,200 ÷ 240 = 5.0{/lat} مرات.',
@@ -247,11 +247,11 @@ module.exports = {
         'انتبه للموسمية: مركز مالي في نهاية السنة قد يجمّل نسب رأس المال العامل أو يظلمها.',
         'راقب المقامات: حقوق ملكية صغيرة أو سالبة تجعل العائد عليها بلا معنى.',
         'وحّد أساس ضريبة القيمة المضافة: الذمم تشملها والإيرادات لا تشملها، فتأثيرها الكبير يشوه أيام التحصيل.',
-        'تعامل مع النسبة غير المعتادة كمؤشر يحتاج تفسيرًا، لا كدليل على خطأ أو مخالفة.'
+        'تعامل مع النسبة غير المعتادة كمؤشر يحتاج تفسيرًا، فهي وحدها ليست دليلًا على خطأ أو مخالفة.'
       ] },
-      { h2: 'كيف تساعدك {lat}MFT{/lat}؟' },
-      { p: 'يبوّب [[services/business-analysis/|فريق تحليل الأعمال]] في {lat}MFT{/lat} ميزان المراجعة، ويبني نموذج النسب مرة واحدة ويحدّثه كل شهر من أودو، فترى الإدارة الاتجاه لا حسابًا منفردًا. ويحوّل [[services/financial-consulting/|فريق الاستشارات المالية]] النتائج إلى أسئلة وإجراءات لصاحب الشركة. ولا نبدي رأي مراجعة على الأرقام. أما عرض النتائج شهريًا فمشروح في [[blog/monthly-management-report/|التقرير المالي الشهري]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}. أرقام المثال توضيحية مختلقة لأغراض التعليم، والمعادلات تتبع التعريفات المهنية القياسية وقد تختلف عن تعريفاتها في اتفاقيات القروض.' }
+      { h2: 'ما تفعله {lat}MFT{/lat} بالنسب' },
+      { p: 'يبوّب [[services/business-analysis/|فريق تحليل الأعمال]] في {lat}MFT{/lat} ميزان المراجعة، ويبني نموذج النسب مرة واحدة ويحدّثه كل شهر من أودو، فترى الإدارة الاتجاه بدل حساب منفرد. ويحوّل [[services/financial-consulting/|فريق الاستشارات المالية]] النتائج إلى أسئلة وإجراءات لصاحب الشركة. ولا نبدي رأي مراجعة على الأرقام. أما عرض النتائج شهريًا فمشروح في [[blog/monthly-management-report/|التقرير المالي الشهري]].' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. أرقام المثال توضيحية مختلقة لأغراض التعليم، والمعادلات تتبع التعريفات المهنية القياسية وقد تختلف عن تعريفاتها في اتفاقيات القروض.' }
     ],
     faq: [
       { q: 'ما أنواع النسب المالية الأربعة الرئيسية؟', a: 'نسب السيولة، ونسب الربحية، ونسب النشاط (الكفاءة)، ونسب المديونية (الملاءة). ويضيف بعض المحللين نسب التقييم للشركات المدرجة، وهي تحتاج سعر السهم وتقع خارج نطاق تحليل ميزان المراجعة.' },

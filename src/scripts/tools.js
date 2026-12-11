@@ -11,14 +11,68 @@
     var out = box.querySelector('.tool-result-text');
     if (isHtml) out.innerHTML = text; else out.textContent = text;
     box.hidden = false;
-    box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    actions(form, box);
+    box.scrollIntoView({ behavior: window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+  }
+  /* After a result: the inputs go into the address bar (nothing is sent anywhere), so the same
+     calculation can be reopened or shared, and the result can be printed with its sources. */
+  var EN = document.documentElement.lang === 'en';
+  function fields(form) {
+    return Array.prototype.filter.call(form.elements, function (el) { return el.name && /^(INPUT|SELECT)$/.test(el.tagName) && el.type !== 'hidden'; });
+  }
+  function actions(form, box) {
+    try {
+      var p = new URLSearchParams();
+      fields(form).forEach(function (el) {
+        if (el.type === 'radio' || el.type === 'checkbox') { if (el.checked) p.append(el.name, el.value); }
+        else if (el.value !== '') p.set(el.name, el.value);
+      });
+      history.replaceState(null, '', location.pathname + '?' + p.toString());
+    } catch (e) { return; }
+    if (box.querySelector('.tool-actions')) return;
+    var row = document.createElement('p');
+    row.className = 'tool-actions';
+    var mk = function (label, fn) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'btn btn-link'; b.textContent = label;
+      b.addEventListener('click', function () { fn(b); });
+      row.appendChild(b); return b;
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      mk(EN ? 'Copy a link to this result' : 'انسخ رابط هذه النتيجة', function (b) {
+        navigator.clipboard.writeText(location.href).then(function () {
+          var old = b.textContent; b.textContent = EN ? 'Link copied' : 'تم نسخ الرابط';
+          setTimeout(function () { b.textContent = old; }, 2000);
+        }, function () {});
+      });
+    }
+    mk(EN ? 'Print' : 'اطبع', function () { window.print(); });
+    box.appendChild(row);
+  }
+  function restore(form) {
+    var p;
+    try { p = new URLSearchParams(location.search); } catch (e) { return; }
+    var any = false;
+    fields(form).forEach(function (el) {
+      var all = p.getAll(el.name);
+      if (!all.length) return;
+      any = true;
+      if (el.type === 'radio' || el.type === 'checkbox') el.checked = all.indexOf(el.value) !== -1;
+      else el.value = all[0];
+    });
+    if (any) setTimeout(function () {
+      if (form.requestSubmit) form.requestSubmit(); else form.dispatchEvent(new Event('submit', { cancelable: true }));
+    }, 0);
   }
   function val(form, name) {
     var el = form.querySelector('[name="' + name + '"]:checked') || form.querySelector('[name="' + name + '"]');
     return el ? el.value : '';
   }
   function reset(form) {
-    form.addEventListener('reset', function () { var b = form.querySelector('.tool-result'); if (b) b.hidden = true; });
+    form.addEventListener('reset', function () {
+      var b = form.querySelector('.tool-result'); if (b) b.hidden = true;
+      try { history.replaceState(null, '', location.pathname); } catch (e) {}
+    });
   }
   function track(name) {
     try { window.dispatchEvent(new CustomEvent('mft:tool', { detail: { tool: name } })); } catch (e) { /* old browser */ }
@@ -183,4 +237,5 @@
       if (navigator.clipboard) navigator.clipboard.writeText(lastText).then(function () { b.textContent = O.copied; });
     });
   }
+  Array.prototype.forEach.call(document.querySelectorAll('form[data-tool]'), restore);
 })();

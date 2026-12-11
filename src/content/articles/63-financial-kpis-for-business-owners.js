@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Financial KPIs for business owners: the 12 to track and how to calculate them from your books',
     metaTitle: 'Financial KPIs for Business Owners: 12 to Track',
-    dek: 'Most owners get either one profit number or a dashboard of forty charts. Neither helps. Here are the twelve financial KPIs we put in front of owners in Egypt and Saudi Arabia, the formula for each, and where each number comes from in Odoo or the general ledger.',
+    dek: 'Most owners get either one profit number or a dashboard of forty charts. Neither helps. What does help is twelve KPIs, each defined once and computed the same way every month from Odoo or the general ledger.',
     description: 'The 12 financial KPIs every business owner should track monthly: formulas, where to find each figure in Odoo or the ledger, and how to read the results.',
     keywords: [
       'financial KPIs',
@@ -31,12 +31,12 @@ module.exports = {
       'In Odoo, almost every figure comes from four standard reports: Profit and Loss, Balance Sheet, aged receivables and aged payables, plus analytic accounts for branches or product lines.'
     ],
     body: [
-      { p: 'Ask ten owners in Cairo or Riyadh how the business did last month and most will answer with sales, or with the cash balance in the bank. Both matter, and neither is enough. Sales can rise while margin falls; the bank balance can look healthy because suppliers have not been paid yet. A short, stable set of financial KPIs fixes this, provided each one is defined once, computed the same way every month and read against a comparison.' },
-      { p: 'This guide gives the twelve financial KPIs we use with owners and finance managers, the formula for each, and the exact place in Odoo or the general ledger where each input lives. It is written for management use, not for statutory reporting. If you want the full analytic method behind the ratios, read our companion guide to [[blog/financial-ratio-analysis/|financial ratio analysis from the trial balance]].' },
+      { p: 'Ask ten owners in Cairo or Riyadh how the business did last month and most will answer with sales, or with the cash balance in the bank. Both matter, and neither is enough. Sales can rise while margin falls. The bank balance can look healthy because suppliers have not been paid yet. A short, stable set of financial KPIs fixes this, provided each one is defined once, computed the same way every month and read against a comparison.' },
+      { p: 'The set below is the one we use with owners and finance managers in Egypt and Saudi Arabia. It is built for management use, and statutory reporting follows its own rules. If you want the full analytic method behind the ratios, read our companion guide to [[blog/financial-ratio-analysis/|financial ratio analysis from the trial balance]].' },
       { h2: 'What are financial KPIs, and how are they different from ratios?' },
-      { p: 'A financial KPI (key performance indicator) is a measure the owner has chosen to steer the business by, with a target and an owner. A ratio is a calculation. Every financial KPI is built from ratios or amounts, but not every ratio deserves to be a KPI. CFA Institute’s reading on financial analysis techniques groups ratios into activity, liquidity, solvency and profitability measures, and notes that a ratio means little without a basis for comparison, either over time or against peers. A KPI adds the decision: what number is acceptable, who is accountable, and what happens when it moves.' },
+      { p: 'A financial KPI (key performance indicator) is a measure the owner has chosen to steer the business by, with a target and an owner. A ratio is a calculation. Every financial KPI is built from ratios or amounts, but not every ratio deserves to be a KPI. CFA Institute’s reading on financial analysis techniques groups ratios into activity, liquidity, solvency and profitability measures. It notes that a ratio means little without a basis for comparison, either over time or against peers. A KPI adds the decision: what number is acceptable, who is accountable, and what happens when it moves.' },
       { h2: 'Which 12 financial KPIs should a business owner track?' },
-      { p: 'The table lists the twelve, grouped by the question each one answers. The formulas follow standard textbook definitions used by CFA Institute and ACCA; where a company uses a variant (for example, average rather than closing balances), it should say so in the report and keep it consistent.' },
+      { p: 'The table lists the twelve, grouped by the question each one answers. The formulas follow standard textbook definitions used by CFA Institute and ACCA. Where a company uses a variant (for example, average rather than closing balances), it should say so in the report and keep it consistent.' },
       { table: {
         caption: 'Twelve financial KPIs for business owners: formula and source in the books',
         head: ['#', 'KPI', 'Formula', 'Where the inputs come from'],
@@ -56,19 +56,19 @@ module.exports = {
         ]
       } },
       { p: 'Service companies with no stock drop inventory days and read the cash conversion cycle as receivable days minus payable days. Companies without debt replace debt service cover with a simple leverage measure, such as total borrowings divided by equity, so the slot is still used to watch financial risk.' },
-      { h2: 'How do you calculate each KPI from Odoo or the general ledger?' },
-      { p: 'The rule is simple: compute from a closed and reconciled period, from standard reports, with the same accounts every month. In Odoo the main sources are the Profit and Loss and Balance Sheet reports, the aged receivable and aged payable reports, and the analytic reports when you need the KPIs by branch, project or product line. Odoo’s documentation describes analytic accounting as the way to track costs and revenues by project, department or service, which is what makes a KPI by branch possible without duplicating accounts.' },
+      { h2: 'Computing each KPI from Odoo or the ledger' },
+      { p: 'The rule is simple: a closed and reconciled period, standard reports, and the same accounts every month. In Odoo the main sources are the Profit and Loss and Balance Sheet reports, the aged receivable and aged payable reports, and the analytic reports when you need the KPIs by branch, project or product line. Odoo’s documentation describes analytic accounting as the way to track costs and revenues by project, department or service, which is what makes a KPI by branch possible without duplicating accounts.' },
       { ol: [
-        'Fix the account mapping once. Decide which accounts are revenue, cost of sales, operating expenses, finance costs, trade receivables, trade payables and inventory. A clean chart of accounts makes this a one-time task; see [[blog/odoo-chart-of-accounts-egypt-saudi/|the chart of accounts in Odoo for Egypt and Saudi Arabia]].',
-        'Close the month first. Bank reconciliations, accruals, stock valuation and cut-off must be done before a KPI is computed; our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] lists the steps.',
+        'Fix the account mapping once. Decide which accounts are revenue, cost of sales, operating expenses, finance costs, trade receivables, trade payables and inventory. A clean chart of accounts makes this a one-time task, as explained in [[blog/odoo-chart-of-accounts-egypt-saudi/|the chart of accounts in Odoo for Egypt and Saudi Arabia]].',
+        'Close the month first. Bank reconciliations, accruals, stock valuation and cut-off must be done before a KPI is computed. Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] lists the steps.',
         'Export the Profit and Loss and Balance Sheet with comparison columns (budget, prior month, same month last year).',
         'Split revenue into credit and cash sales if both exist, because receivable days should use credit sales only.',
         'Use the aged receivable and aged payable reports to check that the ledger balances match the sub-ledgers before you compute the day counts.',
         'Compute the KPIs in one controlled sheet or a dashboard that reads from Odoo, with the formula written next to each number.',
         'Store the result each month so the twelve-month trend builds automatically.'
       ] },
-      { h2: 'How should an owner read profit KPIs against cash KPIs?' },
-      { p: 'The most common surprise for owners is a profitable month with less cash at the end of it. The working capital KPIs explain why. If receivable days rise from 45 to 60, a quarter more of each month’s sales is sitting with customers. If inventory days rise, cash is sitting in the warehouse. If payable days fall, the company is paying suppliers faster. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days, and notes that the longer the cycle, the more resources are tied up in working capital. Our guide to [[blog/working-capital-cash-conversion-cycle/|the cash conversion cycle]] shows how to shorten it.' },
+      { h2: 'Profit KPIs against cash KPIs' },
+      { p: 'The most common surprise for owners is a profitable month with less cash at the end of it. The working capital KPIs explain why. If receivable days rise from 45 to 60, a quarter more of each month’s sales is sitting with customers. If inventory days rise, cash is sitting in the warehouse. If payable days fall, the company is paying suppliers faster. ACCA’s working capital article defines the cash operating cycle as inventory days plus receivable days minus payable days. It notes that the longer the cycle, the more resources are tied up in working capital. Our guide to [[blog/working-capital-cash-conversion-cycle/|the cash conversion cycle]] shows how to shorten it.' },
       { p: 'Read the KPIs in pairs rather than one by one:' },
       { ul: [
         'Revenue growth with gross margin: growth bought with discounts shows as rising revenue and falling margin.',
@@ -78,18 +78,18 @@ module.exports = {
         'Debt service cover with the cash forecast: cover is a backward-looking number; the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]] shows whether next quarter’s instalments are covered.'
       ] },
       { h2: 'What is a good value for each financial KPI?' },
-      { p: 'There is no universal good value, and we do not publish benchmarks we cannot source. A gross margin that is healthy for a distributor would be alarming for a software company; receivable days that are normal for government contractors would be dangerous for a retailer. Set targets from three references: your own history, your budget, and, where reliable data exist, published figures for comparable companies. CFA Institute’s reading makes the same point: industry context determines which ratios matter and what level is normal.' },
+      { p: 'There is no universal good value, and we do not publish benchmarks we cannot source. A gross margin that is healthy for a distributor would be alarming for a software company. Receivable days that are normal for government contractors would be dangerous for a retailer. Set targets from three references: your own history, your budget, and, where reliable data exist, published figures for comparable companies. CFA Institute’s reading makes the same point: industry context determines which ratios matter and what level is normal.' },
       { p: 'Instead of a single target, many owners find a range more useful: a green band, an amber band that needs explanation, and a red band that triggers action. Bands also reduce false alarms from normal seasonality, such as Ramadan, summer or year-end peaks.' },
-      { h2: 'How do you build a KPI dashboard in Odoo?' },
-      { p: 'You do not need a separate business intelligence tool to start. Odoo’s accounting documentation lists management reports, including an executive summary, budget reports and analytic reports, and its budget feature compares actual results with the budget by account or analytic account. A practical first dashboard has one page: the twelve KPIs for the month, the same month last year, the budget, and a twelve-month sparkline for each.' },
+      { h2: 'A first KPI dashboard in Odoo' },
+      { p: 'You do not need a separate business intelligence tool to start. Odoo’s accounting documentation lists management reports, including an executive summary, budget reports and analytic reports. Its budget feature compares actual results with the budget by account or analytic account. A practical first dashboard has one page: the twelve KPIs for the month, the same month last year, the budget, and a twelve-month sparkline for each.' },
       { ul: [
         'Use analytic plans for branches, projects or product lines so KPIs can be filtered without extra accounts.',
-        'Enter the annual budget in Odoo so each KPI shows its variance; our guide on [[blog/how-to-prepare-annual-budget/|how to prepare an annual budget]] covers the build.',
+        'Enter the annual budget in Odoo so each KPI shows its variance. Our guide on [[blog/how-to-prepare-annual-budget/|how to prepare an annual budget]] covers the build.',
         'Lock the period after closing so the KPIs do not change after they are reported.',
         'Keep a short definitions sheet: formula, accounts used, data owner, and the date the definition last changed.'
       ] },
       { quote: 'A KPI that changes after it was reported is not a KPI. Close, lock, then compute.' },
-      { h2: 'Which KPI mistakes do we see most often?' },
+      { h2: 'The KPI mistakes we see most often' },
       { ul: [
         'Computing receivable days on total sales, including cash sales, which makes collection look faster than it is.',
         'Mixing VAT-inclusive receivables with VAT-exclusive revenue in the same ratio. Use consistent bases, or adjust one side.',
@@ -98,9 +98,9 @@ module.exports = {
         'Tracking too many measures. Forty charts get looked at once; twelve numbers get discussed every month.'
       ] },
       { p: 'If the numbers behind your KPIs are themselves doubtful, fix that first: [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]] lists the warning signs.' },
-      { h2: 'How can MFT help?' },
-      { p: 'MFT’s [[services/business-analysis/|business analysis team]] defines the KPI set with the owner, maps each KPI to the chart of accounts, and builds the monthly dashboard in Odoo or in a controlled workbook. Our [[services/financial-consulting/|financial consulting team]] then reviews the results with management each month. We work from your books and your data; we do not sign audit opinions. The monthly pack that carries these KPIs is described in [[blog/monthly-management-report/|the monthly management report]].' },
-      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Formulas follow standard professional definitions; confirm any lender or covenant definition in your facility agreement, because banks often define ratios such as debt service cover in their own terms.' }
+      { h2: 'Where MFT comes in' },
+      { p: 'MFT’s [[services/business-analysis/|business analysis team]] defines the KPI set with the owner, maps each KPI to the chart of accounts, and builds the monthly dashboard in Odoo or in a controlled workbook. Our [[services/financial-consulting/|financial consulting team]] then reviews the results with management each month. We work from your books and your data, and we do not sign audit opinions. The monthly pack that carries these KPIs is described in [[blog/monthly-management-report/|the monthly management report]].' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Formulas follow standard professional definitions. Confirm any lender or covenant definition in your facility agreement, because banks often define ratios such as debt service cover in their own terms.' }
     ],
     faq: [
       { q: 'What are the most important financial KPIs for a small business?', a: 'For most small and mid-sized companies: revenue growth, gross margin, net margin, operating cash flow, cash runway, receivable days and the current ratio. Add inventory and payable days if you hold stock or buy on credit, and debt service cover if you have loans.' },
@@ -129,7 +129,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'مؤشرات الأداء المالي لأصحاب الشركات: {lat}12{/lat} مؤشرًا وكيف تحسبها من دفاترك',
     metaTitle: 'مؤشرات الأداء المالي لأصحاب الشركات: {lat}12{/lat} مؤشرًا',
-    dek: 'يحصل معظم أصحاب الشركات إما على رقم ربح واحد أو على لوحة من أربعين رسمًا بيانيًا، ولا يفيد أي منهما. إليك مؤشرات الأداء المالي الاثني عشر التي نعرضها على أصحاب الشركات في مصر والسعودية، ومعادلة كل مؤشر، ومصدر كل رقم في أودو أو في الدفتر العام.',
+    dek: 'يحصل معظم أصحاب الشركات إما على رقم ربح واحد أو على لوحة من أربعين رسمًا بيانيًا، ولا يفيد أي منهما. والذي يفيد اثنا عشر مؤشرًا يُعرَّف كل منها مرة واحدة ويُحسب بالطريقة نفسها كل شهر من أودو أو من الدفتر العام.',
     description: 'مؤشرات الأداء المالي الاثنا عشر التي يحتاجها صاحب الشركة شهريًا: معادلة كل مؤشر، ومصدر أرقامه في أودو أو الدفتر العام، وكيف تقرأ النتائج.',
     keywords: [
       'مؤشرات الأداء المالي',
@@ -151,11 +151,11 @@ module.exports = {
     ],
     body: [
       { p: 'اسأل عشرة من أصحاب الشركات في القاهرة أو الرياض عن أداء الشهر الماضي، وسيجيب أغلبهم بالمبيعات أو برصيد البنك. كلاهما مهم، ولا يكفي أي منهما. فقد ترتفع المبيعات وينخفض الهامش، وقد يبدو رصيد البنك مريحًا لأن الموردين لم يُسدَّد لهم بعد. والحل مجموعة قصيرة وثابتة من مؤشرات الأداء المالي، بشرط أن يُعرَّف كل مؤشر مرة واحدة، ويُحسب بالطريقة نفسها كل شهر، ويُقرأ مقابل أساس مقارنة.' },
-      { p: 'يعرض هذا الدليل مؤشرات الأداء المالي الاثني عشر التي نستخدمها مع أصحاب الشركات والمديرين الماليين، ومعادلة كل منها، والموضع الدقيق لكل مُدخل في أودو أو في الدفتر العام. وهو مكتوب للاستخدام الإداري لا للتقارير النظامية. وإن أردت المنهج التحليلي الكامل وراء النسب فاقرأ الدليل المرافق عن [[blog/financial-ratio-analysis/|تحليل النسب المالية من ميزان المراجعة]].' },
+      { p: 'والمجموعة التالية هي التي نستخدمها مع أصحاب الشركات والمديرين الماليين في مصر والسعودية. وهي مبنية للاستخدام الإداري، أما التقارير النظامية فلها قواعدها. وإن أردت المنهج التحليلي الكامل وراء النسب فاقرأ الدليل المرافق عن [[blog/financial-ratio-analysis/|تحليل النسب المالية من ميزان المراجعة]].' },
       { h2: 'ما مؤشرات الأداء المالي، وبماذا تختلف عن النسب المالية؟' },
-      { p: 'مؤشر الأداء المالي الرئيسي {lat}(KPI){/lat} مقياس اختاره صاحب الشركة لتوجيه النشاط به، وله مستهدف ومسؤول. أما النسبة فعملية حسابية. كل مؤشر أداء مالي مبني على نسب أو مبالغ، لكن ليست كل نسبة جديرة بأن تصبح مؤشرًا. ويقسّم معهد {lat}CFA{/lat} في قراءته عن أساليب التحليل المالي النسب إلى نسب النشاط والسيولة والملاءة والربحية، ويشير إلى أن النسبة لا معنى لها دون أساس للمقارنة، عبر الزمن أو مع شركات مماثلة. والمؤشر يضيف القرار: ما الرقم المقبول، ومن المسؤول، وماذا يحدث إذا تحرك.' },
+      { p: 'مؤشر الأداء المالي الرئيسي {lat}(KPI){/lat} مقياس اختاره صاحب الشركة لتوجيه النشاط به، وله مستهدف ومسؤول. أما النسبة فعملية حسابية. كل مؤشر أداء مالي مبني على نسب أو مبالغ، لكن ليست كل نسبة جديرة بأن تصبح مؤشرًا. ويقسّم معهد {lat}CFA{/lat} في قراءته عن أساليب التحليل المالي النسب إلى نسب النشاط والسيولة والملاءة والربحية. ويشير كذلك إلى أن النسبة لا معنى لها دون أساس للمقارنة، عبر الزمن أو مع شركات مماثلة. والمؤشر يضيف القرار: ما الرقم المقبول، ومن المسؤول، وماذا يحدث إذا تحرك.' },
       { h2: 'ما مؤشرات الأداء المالي الاثنا عشر التي يتابعها صاحب الشركة؟' },
-      { p: 'يعرض الجدول المؤشرات الاثني عشر مجمعة حسب السؤال الذي يجيب عنه كل منها. والمعادلات تتبع التعريفات القياسية لدى معهد {lat}CFA{/lat} وجمعية {lat}ACCA{/lat}؛ وإذا استخدمت الشركة صيغة بديلة (كمتوسط الأرصدة بدلًا من رصيد آخر المدة) فلتذكر ذلك في التقرير وتلتزم به.' },
+      { p: 'يعرض الجدول المؤشرات الاثني عشر مجمعة حسب السؤال الذي يجيب عنه كل منها. والمعادلات تتبع التعريفات القياسية لدى معهد {lat}CFA{/lat} وجمعية {lat}ACCA{/lat}. وإذا استخدمت الشركة صيغة بديلة (كمتوسط الأرصدة بدلًا من رصيد آخر المدة) فلتذكر ذلك في التقرير وتلتزم به.' },
       { table: {
         caption: 'اثنا عشر مؤشرًا للأداء المالي لأصحاب الشركات: المعادلة ومصدرها في الدفاتر',
         head: ['#', 'المؤشر', 'المعادلة', 'مصدر المدخلات'],
@@ -175,20 +175,20 @@ module.exports = {
         ]
       } },
       { p: 'منشآت الخدمات التي لا تحتفظ بمخزون تحذف أيام المخزون، وتقرأ دورة التحويل النقدي على أنها أيام التحصيل ناقص أيام السداد. والشركات التي لا تقترض تضع مكان تغطية خدمة الدين مقياسًا بسيطًا للرفع المالي، كإجمالي القروض مقسومًا على حقوق الملكية، حتى تبقى خانة المخاطر المالية مستخدمة.' },
-      { h2: 'كيف تحسب كل مؤشر من أودو أو من الدفتر العام؟' },
-      { p: 'القاعدة بسيطة: احسب من فترة مقفلة ومطابقة، ومن تقارير قياسية، وبالحسابات نفسها كل شهر. والمصادر الرئيسية في أودو هي تقريرا قائمة الدخل والمركز المالي، وتقريرا أعمار الذمم المدينة والدائنة، والتقارير التحليلية حين تحتاج المؤشرات حسب الفرع أو المشروع أو خط المنتجات. ويصف توثيق {lat}Odoo{/lat} المحاسبة التحليلية بأنها وسيلة تتبع التكاليف والإيرادات حسب المشروع أو الإدارة أو الخدمة، وهذا ما يتيح مؤشرًا لكل فرع دون تكرار الحسابات.' },
+      { h2: 'حساب المؤشرات من أودو أو من الدفتر العام' },
+      { p: 'القاعدة بسيطة: فترة مقفلة ومطابقة، وتقارير قياسية، والحسابات نفسها كل شهر. والمصادر الرئيسية في أودو هي تقريرا قائمة الدخل والمركز المالي، وتقريرا أعمار الذمم المدينة والدائنة، والتقارير التحليلية حين تحتاج المؤشرات حسب الفرع أو المشروع أو خط المنتجات. ويصف توثيق {lat}Odoo{/lat} المحاسبة التحليلية بأنها وسيلة تتبع التكاليف والإيرادات حسب المشروع أو الإدارة أو الخدمة، وهذا ما يتيح مؤشرًا لكل فرع دون تكرار الحسابات.' },
       { ol: [
-        'ثبّت ربط الحسابات مرة واحدة: حدد أي الحسابات إيرادات، وتكلفة مبيعات، ومصروفات تشغيل، وتكاليف تمويل، وذمم مدينة تجارية، وذمم دائنة تجارية، ومخزون. ودليل الحسابات المنظم يجعل ذلك مهمة تُنجز مرة واحدة؛ راجع [[blog/odoo-chart-of-accounts-egypt-saudi/|دليل الحسابات في أودو لمصر والسعودية]].',
-        'أقفل الشهر أولًا: التسويات البنكية والمستحقات وتقييم المخزون وفصل الفترات تسبق حساب أي مؤشر؛ وتعرض [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في أودو]] الخطوات.',
+        'ثبّت ربط الحسابات مرة واحدة: حدد أي الحسابات إيرادات، وتكلفة مبيعات، ومصروفات تشغيل، وتكاليف تمويل، وذمم مدينة تجارية، وذمم دائنة تجارية، ومخزون. ودليل الحسابات المنظم يجعل ذلك مهمة تُنجز مرة واحدة، كما يوضح مقال [[blog/odoo-chart-of-accounts-egypt-saudi/|دليل الحسابات في أودو لمصر والسعودية]].',
+        'أقفل الشهر أولًا: التسويات البنكية والمستحقات وتقييم المخزون وفصل الفترات تسبق حساب أي مؤشر. وتعرض [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في أودو]] الخطوات.',
         'استخرج قائمة الدخل والمركز المالي مع أعمدة المقارنة (الموازنة، والشهر السابق، والشهر نفسه من العام السابق).',
         'افصل الإيرادات إلى مبيعات آجلة ونقدية إن وُجد النوعان، لأن أيام التحصيل تُحسب على المبيعات الآجلة وحدها.',
         'استخدم تقريري أعمار الذمم المدينة والدائنة للتأكد من تطابق أرصدة الدفتر العام مع الدفاتر المساعدة قبل حساب الأيام.',
         'احسب المؤشرات في ملف واحد مضبوط أو في لوحة تقرأ من أودو، مع كتابة المعادلة بجوار كل رقم.',
         'احفظ النتيجة كل شهر ليتكوّن اتجاه الاثني عشر شهرًا تلقائيًا.'
       ] },
-      { h2: 'كيف يقرأ صاحب الشركة مؤشرات الربح مقابل مؤشرات النقدية؟' },
-      { p: 'أكثر ما يفاجئ أصحاب الشركات شهر رابح ينتهي بنقدية أقل. ومؤشرات رأس المال العامل تفسر السبب. فإذا ارتفعت أيام التحصيل من {lat}45{/lat} إلى {lat}60{/lat} يومًا، فهذا يعني أن ربعًا إضافيًا من مبيعات كل شهر ما زال لدى العملاء. وإذا ارتفعت أيام المخزون فالنقدية جالسة في المستودع. وإذا انخفضت أيام السداد فالشركة تسدد لمورديها أسرع. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد، وتشير إلى أنه كلما طالت الدورة زادت الموارد المحتجزة في رأس المال العامل. ويبين دليلنا عن [[blog/working-capital-cash-conversion-cycle/|دورة التحويل النقدي]] كيف تختصرها.' },
-      { p: 'اقرأ المؤشرات أزواجًا لا فرادى:' },
+      { h2: 'مؤشرات الربح في مقابل مؤشرات النقدية' },
+      { p: 'أكثر ما يفاجئ أصحاب الشركات شهر رابح ينتهي بنقدية أقل. ومؤشرات رأس المال العامل تفسر السبب. فإذا ارتفعت أيام التحصيل من {lat}45{/lat} إلى {lat}60{/lat} يومًا، فهذا يعني أن ربعًا إضافيًا من مبيعات كل شهر ما زال لدى العملاء. وإذا ارتفعت أيام المخزون فالنقدية جالسة في المستودع. وإذا انخفضت أيام السداد فالشركة تسدد لمورديها أسرع. وتعرّف مقالة {lat}ACCA{/lat} عن إدارة رأس المال العامل الدورة النقدية التشغيلية بأنها أيام المخزون زائد أيام التحصيل ناقص أيام السداد. وتشير إلى أنه كلما طالت الدورة زادت الموارد المحتجزة في رأس المال العامل. ويبين دليلنا عن [[blog/working-capital-cash-conversion-cycle/|دورة التحويل النقدي]] كيف تختصرها.' },
+      { p: 'اقرأ المؤشرات أزواجًا:' },
       { ul: [
         'نمو الإيرادات مع هامش الربح الإجمالي: النمو المشترى بالخصومات يظهر إيرادات ترتفع وهامشًا ينخفض.',
         'هامش صافي الربح مع التدفق النقدي التشغيلي: ربح بلا نقدية يشير إلى رأس المال العامل لا إلى الأداء.',
@@ -199,16 +199,16 @@ module.exports = {
       { h2: 'ما القيمة الجيدة لكل مؤشر أداء مالي؟' },
       { p: 'لا توجد قيمة جيدة عامة، ولا ننشر معدلات مرجعية لا نملك لها مصدرًا. فهامش الربح الإجمالي المريح لموزع قد يكون مقلقًا لشركة برمجيات، وأيام التحصيل المعتادة لمقاولي الجهات الحكومية قد تكون خطرة على منشأة تجزئة. ضع المستهدفات من ثلاثة مراجع: تاريخك أنت، وموازنتك، وحيث تتوافر بيانات موثوقة، الأرقام المنشورة لشركات مماثلة. وتؤكد قراءة معهد {lat}CFA{/lat} المعنى نفسه: سياق القطاع يحدد أي النسب مهم وما المستوى الطبيعي لها.' },
       { p: 'وبدلًا من مستهدف واحد يجد كثير من أصحاب الشركات النطاق أنفع: نطاق أخضر، ونطاق أصفر يحتاج تفسيرًا، ونطاق أحمر يستدعي إجراء. والنطاقات تقلل الإنذارات الكاذبة الناتجة عن الموسمية المعتادة، كرمضان والصيف وذروة نهاية العام.' },
-      { h2: 'كيف تبني لوحة مؤشرات الأداء في أودو؟' },
-      { p: 'لا تحتاج أداة ذكاء أعمال مستقلة لتبدأ. فتوثيق المحاسبة في {lat}Odoo{/lat} يذكر تقارير إدارية منها الملخص التنفيذي وتقارير الموازنة والتقارير التحليلية، وخاصية الموازنات فيه تقارن النتائج الفعلية بالموازنة حسب الحساب أو الحساب التحليلي. واللوحة العملية الأولى صفحة واحدة: المؤشرات الاثنا عشر للشهر، والشهر نفسه من العام السابق، والموازنة، وخط اتجاه صغير لاثني عشر شهرًا لكل مؤشر.' },
+      { h2: 'لوحة مؤشرات أولى في أودو' },
+      { p: 'لا تحتاج أداة ذكاء أعمال مستقلة لتبدأ. فتوثيق المحاسبة في {lat}Odoo{/lat} يذكر تقارير إدارية منها الملخص التنفيذي وتقارير الموازنة والتقارير التحليلية. وخاصية الموازنات فيه تقارن النتائج الفعلية بالموازنة حسب الحساب أو الحساب التحليلي. واللوحة العملية الأولى صفحة واحدة: المؤشرات الاثنا عشر للشهر، والشهر نفسه من العام السابق، والموازنة، وخط اتجاه صغير لاثني عشر شهرًا لكل مؤشر.' },
       { ul: [
         'استخدم الخطط التحليلية للفروع أو المشروعات أو خطوط المنتجات لتصفية المؤشرات دون حسابات إضافية.',
-        'أدخل الموازنة السنوية في أودو ليظهر انحراف كل مؤشر؛ ويشرح دليلنا عن [[blog/how-to-prepare-annual-budget/|إعداد الموازنة التقديرية]] طريقة بنائها.',
+        'أدخل الموازنة السنوية في أودو ليظهر انحراف كل مؤشر. ويشرح دليلنا عن [[blog/how-to-prepare-annual-budget/|إعداد الموازنة التقديرية]] طريقة بنائها.',
         'أغلق الفترة بعد الإقفال حتى لا تتغير المؤشرات بعد عرضها.',
         'احتفظ بورقة تعريفات قصيرة: المعادلة، والحسابات المستخدمة، ومسؤول البيانات، وتاريخ آخر تعديل للتعريف.'
       ] },
       { quote: 'المؤشر الذي يتغير بعد عرضه ليس مؤشرًا. أقفل، ثم أغلق الفترة، ثم احسب.' },
-      { h2: 'ما أكثر الأخطاء شيوعًا في مؤشرات الأداء المالي؟' },
+      { h2: 'أخطاء في المؤشرات نراها كثيرًا' },
       { ul: [
         'حساب أيام التحصيل على إجمالي المبيعات بما فيها النقدية، فيبدو التحصيل أسرع من حقيقته.',
         'خلط ذمم مدينة شاملة ضريبة القيمة المضافة بإيرادات غير شاملة لها في النسبة نفسها. وحّد الأساس أو عدّل أحد الطرفين.',
@@ -217,9 +217,9 @@ module.exports = {
         'متابعة مقاييس كثيرة جدًا: أربعون رسمًا يُنظر إليها مرة، واثنا عشر رقمًا تُناقش كل شهر.'
       ] },
       { p: 'وإن كانت الأرقام وراء مؤشراتك نفسها موضع شك فابدأ بإصلاحها: يعرض مقال [[blog/signs-company-accounts-unreliable/|علامات عدم موثوقية حسابات شركتك]] إشارات التحذير.' },
-      { h2: 'كيف تساعدك {lat}MFT{/lat}؟' },
+      { h2: 'أين يأتي دور {lat}MFT{/lat}' },
       { p: 'يحدد [[services/business-analysis/|فريق تحليل الأعمال]] في {lat}MFT{/lat} مجموعة المؤشرات مع صاحب الشركة، ويربط كل مؤشر بدليل الحسابات، ويبني اللوحة الشهرية في أودو أو في ملف عمل مضبوط. ثم يراجع [[services/financial-consulting/|فريق الاستشارات المالية]] النتائج مع الإدارة كل شهر. نعمل من دفاترك وبياناتك، ولا نوقّع آراء مراجعة. ويصف مقال [[blog/monthly-management-report/|التقرير المالي الشهري]] الحزمة الشهرية التي تحمل هذه المؤشرات.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والمعادلات تتبع التعريفات المهنية القياسية؛ وتحقق من تعريف أي نسبة في اتفاقية التسهيلات البنكية، لأن البنوك كثيرًا ما تعرّف نسبًا مثل تغطية خدمة الدين بشروطها الخاصة.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والمعادلات تتبع التعريفات المهنية القياسية. وتحقق من تعريف أي نسبة في اتفاقية التسهيلات البنكية، لأن البنوك كثيرًا ما تعرّف نسبًا مثل تغطية خدمة الدين بشروطها الخاصة.' }
     ],
     faq: [
       { q: 'ما أهم مؤشرات الأداء المالي للشركات الصغيرة؟', a: 'لمعظم الشركات الصغيرة والمتوسطة: نمو الإيرادات، وهامش الربح الإجمالي، وهامش صافي الربح، والتدفق النقدي التشغيلي، ومدة كفاية النقدية، وأيام التحصيل، ونسبة التداول. وأضف أيام المخزون والسداد إن كنت تحتفظ بمخزون أو تشتري بالآجل، وتغطية خدمة الدين إن كانت لديك قروض.' },

@@ -25,17 +25,17 @@ module.exports = {
     takeaways: [
       'Law No. 151 of 2026, part of the second tax facilitation package published on 28 July 2026, repealed Article 18 of the Income Tax Law.',
       'The ETA head described Article 18 as the legislative cover for net profit ratios and estimated (lump-sum) assessment.',
-      'Instructions issued under Article 18 continue to apply to the 2027 tax period and earlier; the shift to data-based assessment bites from the 2028 tax period.',
+      'Instructions issued under Article 18 continue to apply to the 2027 tax period and earlier. The shift to data-based assessment bites from the 2028 tax period.',
       'Law No. 150 of 2026 requires bookkeeping regardless of turnover, according to PwC, so “too small to keep books” is no longer a position.',
       'Andersen notes the change does not necessarily lower tax: it rewards businesses that can prove their real costs and revenues.',
       'Books for 2028 start on 1 January 2028, which means the system, chart of accounts and opening balances should be ready during 2027.'
     ],
     body: [
-      { p: 'For decades, many Egyptian small businesses never had their profit calculated from their own books. The Tax Authority applied a net profit ratio to an estimated turnover, or reached an estimated (lump-sum) assessment, and the dispute was about the ratio rather than the ledger. Law No. 151 of 2026 removes the legal basis for that approach. This guide explains what was repealed, when it takes effect, who is affected and what a business should build during 2027, as of 8 December 2026.' },
+      { p: 'For decades, many Egyptian small businesses never had their profit calculated from their own books. The Tax Authority applied a net profit ratio to an estimated turnover, or reached an estimated (lump-sum) assessment, and the dispute was about the ratio rather than the ledger. Law No. 151 of 2026 removes the legal basis for that approach.' },
       { p: 'Estimated assessment, in Egyptian practice, means determining taxable profit from ratios, comparisons or the inspector’s estimate instead of from the taxpayer’s accounting records. It was common for individual traders, craftsmen and professionals who kept no books or whose books were not accepted. It is a method of assessment, not a penalty, and it says nothing about anyone’s good faith.' },
       { h2: 'What did Law 151 of 2026 change?' },
-      { p: 'Law No. 151 of 2026 amends Income Tax Law No. 91 of 2005. It was published in the Official Gazette on 28 July 2026 as part of the second tax facilitation package (Laws No. 148 to 155 of 2026), which KPMG and PwC report as generally effective from 29 July 2026. According to Andersen, it repeals Article 18 of the Income Tax Law together with several other provisions, including Articles 39 bis, 46 bis (5), 46 bis (7) and 49 bis, and Article 7 of Law No. 30 of 2023.' },
-      { p: 'In September 2026 the head of the Egyptian Tax Authority announced the repeal of Article 18 and described it as the legislative cover for the instructions on net profit ratios and for estimated and lump-sum assessment, as reported by the ETA and the Egyptian press. The same law also changed the bad-debt rules: the period of legal recovery steps needed to deduct a bad debt falls from 18 to 12 months, according to EY and PwC, as covered in [[blog/egypt-new-tax-laws-2025-2026/|our summary of new tax laws in Egypt]].' },
+      { p: 'It amends Income Tax Law No. 91 of 2005, and it was published in the Official Gazette on 28 July 2026 as part of the second tax facilitation package (Laws No. 148 to 155 of 2026), which KPMG and PwC report as generally effective from 29 July 2026. According to Andersen, it repeals Article 18 of the Income Tax Law together with several other provisions, including Articles 39 bis, 46 bis (5), 46 bis (7) and 49 bis, and Article 7 of Law No. 30 of 2023.' },
+      { p: 'In September 2026 the head of the Egyptian Tax Authority announced the repeal of Article 18. She described it as the legislative cover for the instructions on net profit ratios and for estimated and lump-sum assessment, as reported by the ETA and the Egyptian press. The same law also changed the bad-debt rules. The period of legal recovery steps needed to deduct a bad debt falls from 18 to 12 months, according to EY and PwC, as covered in [[blog/egypt-new-tax-laws-2025-2026/|our summary of new tax laws in Egypt]].' },
       { h2: 'When does the end of estimated assessment take effect: 2027 or 2028?' },
       { p: 'The repeal is in force, but its practical effect starts with the 2028 tax period. Andersen reports that Law No. 151 of 2026 expressly keeps the rules, principles and procedures issued under Article 18 in force for the 2027 tax period and prior periods. ETA statements in September 2026 describe the move to data-based inspection from the 2028 tax period. The table sets out what that means in practice.' },
       { table: {
@@ -49,15 +49,15 @@ module.exports = {
         ]
       } },
       { p: 'The executive regulations and ETA instructions for the new approach had not been issued in final form when we checked. Confirm the transitional wording in the Official Gazette text of Law No. 151 of 2026 and any implementing instructions before relying on a specific date for your business.' },
-      { h2: 'Who is affected by the repeal of Article 18?' },
-      { p: 'The businesses most affected are those whose tax has been set by ratio rather than by books: sole traders, small partnerships, craftsmen, shops and professionals who did not keep regular accounts. Companies that already keep full books are affected less directly, but they gain a stronger position, because a reliable ledger is now the main evidence in any inspection.' },
+      { h2: 'Businesses taxed by ratio feel it most' },
+      { p: 'Sole traders, small partnerships, craftsmen, shops and professionals who did not keep regular accounts have had their tax set by ratio, and they carry most of the change. Companies that already keep full books are affected less directly, but they gain a stronger position, because a reliable ledger is now the main evidence in any inspection.' },
       { ul: [
         'Individual businesses and small partnerships that relied on net profit ratios: the main group affected.',
         'Businesses whose books were previously rejected and estimated: the fallback they faced is narrowing, so the quality of the books matters more.',
         'Companies under the simplified regime of Law No. 6 of 2025: Andersen notes the repeal does not abolish that regime, which has its own rules and record requirements, explained in [[blog/egypt-simplified-tax-regime-law-6-2025/|our guide to the simplified regime]].',
         'Companies with full books: little changes in law, but the inspection will lean even more on reconciliations and e-documents.'
       ] },
-      { p: 'Whether the Authority keeps any power to estimate in specific cases, for example when books are missing or are found unreliable, depends on the Unified Tax Procedures Law No. 206 of 2020 as amended by Law No. 150 of 2026 and on the executive rules. Ask your adviser how that applies to your case rather than assuming estimation has disappeared entirely.' },
+      { p: 'Whether the Authority keeps any power to estimate in specific cases, for example when books are missing or are found unreliable, depends on the Unified Tax Procedures Law No. 206 of 2020 as amended by Law No. 150 of 2026 and on the executive rules. Ask your adviser how that applies to your case before assuming estimation has disappeared entirely.' },
       { h2: 'Does a small business now have to keep books?' },
       { p: 'Yes, in practice. According to PwC’s summary of the second package, Law No. 150 of 2026 requires bookkeeping regardless of turnover. Combined with the end of ratio-based assessment, a business without books has no reliable way to show its real profit. Since the income tax amendments of Law No. 30 of 2023, costs also need an accepted e-invoice, and an e-receipt where required, to be deductible, so the documents and the books now have to agree.' },
       { p: 'Proper books, in this context, mean records that a third party can follow from the source document to the return. For a small business that usually means:' },
@@ -70,10 +70,10 @@ module.exports = {
         'A fixed asset register with cost, date and depreciation, kept separately for accounting and tax.'
       ] },
       { h2: 'Will the repeal raise or lower my tax?' },
-      { p: 'It depends on your real margins. Andersen points out that moving from presumptive to data-based assessment will not necessarily lower tax in every case. A business whose real profit was above the ratio that used to apply may pay more; a business with genuinely thin margins and good evidence may pay less. What changes for everyone is that the argument moves from the ratio to the evidence.' },
-      { p: 'Run the comparison during 2027. Prepare 2027 accounts from proper books even though the old rules still apply to that year, compare the profit they show with the ratio-based result, and decide early whether the simplified regime is a better fit, since that choice carries its own lock-in.' },
-      { h2: 'What should a business do during 2027?' },
-      { p: 'A business should use 2027 as a dress rehearsal, so that 1 January 2028 is a normal working day rather than a project start. A practical sequence:' },
+      { p: 'It depends on your real margins. Andersen points out that moving from presumptive to data-based assessment will not necessarily lower tax in every case. A business whose real profit was above the ratio that used to apply may pay more. A business with genuinely thin margins and good evidence may pay less. What changes for everyone is that the argument moves from the ratio to the evidence.' },
+      { p: 'Run the comparison during 2027. Prepare 2027 accounts from proper books even though the old rules still apply to that year. Then compare the profit they show with the ratio-based result, and decide early whether the simplified regime is a better fit, since that choice carries its own lock-in.' },
+      { h2: 'A 2027 dress rehearsal, quarter by quarter' },
+      { p: 'The aim is for 1 January 2028 to be a normal working day. A practical sequence:' },
       { ol: [
         'January to March 2027: choose the accounting system and confirm it can submit e-invoices and e-receipts to the ETA, or integrate with your existing provider.',
         'April to June 2027: build the chart of accounts, load customers, suppliers and items with their tax codes, and define who records, who approves and who reconciles.',
@@ -81,11 +81,11 @@ module.exports = {
         'October to December 2027: clean up balances, count stock, prepare the fixed asset register, and close 2027 with a trial balance that ties to the bank, the e-invoice portal and the VAT returns.',
         '1 January 2028: open the first tax period under the new approach with verified opening balances.'
       ] },
-      { p: 'Common e-invoice problems that later break the books, such as wrong item codes or unreconciled cancellations, are covered in [[blog/egypt-eta-einvoicing-odoo-mistakes/|common ETA e-invoicing mistakes in Odoo]]. And because the next inspection will rely on the books, the year-end file in [[blog/egypt-tax-inspection-readiness/|our tax inspection readiness guide]] becomes the standard, not the exception.' },
-      { h2: 'How does Odoo help a small business meet the new standard?' },
-      { p: 'Odoo helps because it records the e-document and the accounting entry as one transaction. Odoo’s official Egyptian localization documents the ETA e-invoicing integration, so a sale posted in Odoo can be submitted to the ETA and the same record drives revenue, VAT and the customer balance. Bank reconciliation, inventory valuation and fixed asset depreciation sit in the same ledger, which is what an inspector will ask to trace.' },
-      { p: 'A system alone does not make books reliable. The configuration decisions (tax codes, item codes, approval rights, closing routine) are accounting decisions. MFT’s [[services/odoo-erp/|Odoo team]] is led by accountants for that reason, and our [[services/virtual-cfo/|monthly finance service]] prepares the books, reconciliations and month-end pack for businesses that do not have a full accounting department. We prepare the books and the evidence; statutory audit opinions remain with the company’s licensed external auditor.' },
-      { p: 'This guide is general information as of 8 December 2026, not legal or tax advice for a specific case. The implementing instructions for the repeal of Article 18 were still being issued; confirm the final text in the Official Gazette and on the ETA portal with your tax adviser before acting.' }
+      { p: 'Common e-invoice problems that later break the books, such as wrong item codes or unreconciled cancellations, are covered in [[blog/egypt-eta-einvoicing-odoo-mistakes/|common ETA e-invoicing mistakes in Odoo]]. And because the next inspection will rely on the books, the year-end file in [[blog/egypt-tax-inspection-readiness/|our tax inspection readiness guide]] becomes the standard for every year.' },
+      { h2: 'Where Odoo fits' },
+      { p: 'The system records the e-document and the accounting entry as one transaction. Odoo’s official Egyptian localization documents the ETA e-invoicing integration, so a sale posted in Odoo can be submitted to the ETA and the same record drives revenue, VAT and the customer balance. Bank reconciliation, inventory valuation and fixed asset depreciation sit in the same ledger, which is what an inspector will ask to trace.' },
+      { p: 'A system alone does not make books reliable. The configuration decisions (tax codes, item codes, approval rights, closing routine) are accounting decisions. MFT’s [[services/odoo-erp/|Odoo team]] is led by accountants for that reason, and our [[services/virtual-cfo/|monthly finance service]] prepares the books, reconciliations and month-end pack for businesses that do not have a full accounting department. We prepare the books and the evidence. Statutory audit opinions remain with the company’s licensed external auditor.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. The implementing instructions for the repeal of Article 18 were still being issued, so confirm the final text in the Official Gazette and on the ETA portal with your tax adviser before acting.' }
     ],
     faq: [
       { q: 'Is estimated tax assessment abolished in Egypt?', a: 'Law No. 151 of 2026 repealed Article 18 of the Income Tax Law, which the ETA describes as the basis for net profit ratios and estimated assessment. Rules issued under it still apply to the 2027 tax period and earlier, so the practical end comes with the 2028 tax period.' },
@@ -135,10 +135,10 @@ module.exports = {
       'دفاتر {lat}2028{/lat} تبدأ في {lat}1{/lat} يناير {lat}2028{/lat}، أي أن النظام ودليل الحسابات والأرصدة الافتتاحية يجب أن تكون جاهزة خلال {lat}2027{/lat}.'
     ],
     body: [
-      { p: 'لم تُحسب أرباح كثير من المنشآت الصغيرة في مصر من دفاترها الخاصة لعقود طويلة. كانت المصلحة تطبّق نسبة صافي ربح على رقم أعمال مقدَّر، أو تنتهي إلى محاسبة جزافية، فيدور الخلاف حول النسبة لا حول الدفتر. والقانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} ينزع السند التشريعي عن هذا الأسلوب. يشرح هذا الدليل ما الذي أُلغي، ومتى يسري، ومن يتأثر، وما الذي ينبغي أن تبنيه المنشأة خلال {lat}2027{/lat}، وذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'لم تُحسب أرباح كثير من المنشآت الصغيرة في مصر من دفاترها الخاصة لعقود طويلة. كانت المصلحة تطبّق نسبة صافي ربح على رقم أعمال مقدَّر، أو تنتهي إلى محاسبة جزافية، فيدور الخلاف حول النسبة لا حول الدفتر. والقانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} ينزع السند التشريعي عن هذا الأسلوب.' },
       { p: 'المحاسبة التقديرية في الممارسة المصرية هي تحديد الربح الخاضع للضريبة بالنسب أو المقارنة أو تقدير المأمورية، بدلًا من السجلات المحاسبية للممول. وقد شاعت مع التجار الأفراد والحرفيين وأصحاب المهن الذين لا يمسكون دفاتر أو لم تُقبل دفاترهم. وهي طريقة للربط، لا عقوبة، ولا تحمل حكمًا على حسن نية أحد.' },
       { h2: 'ما الذي غيّره القانون {lat}151{/lat} لسنة {lat}2026{/lat}؟' },
-      { p: 'يعدّل القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}. ونُشر في الجريدة الرسمية في {lat}28{/lat} يوليو {lat}2026{/lat} ضمن حزمة التسهيلات الضريبية الثانية (القوانين من {lat}148{/lat} إلى {lat}155{/lat} لسنة {lat}2026{/lat})، التي تذكر {lat}KPMG{/lat} و{lat}PwC{/lat} أنها تسري بوجه عام من {lat}29{/lat} يوليو {lat}2026{/lat}. ووفق {lat}Andersen{/lat} يلغي القانون المادة {lat}18{/lat} من قانون الضريبة على الدخل مع أحكام أخرى، منها المواد {lat}39{/lat} مكررًا و{lat}46{/lat} مكررًا {lat}(5){/lat} و{lat}46{/lat} مكررًا {lat}(7){/lat} و{lat}49{/lat} مكررًا، والمادة {lat}7{/lat} من القانون رقم {lat}30{/lat} لسنة {lat}2023{/lat}.' },
+      { p: 'جاء هذا القانون معدِّلًا لقانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}. ونُشر في الجريدة الرسمية في {lat}28{/lat} يوليو {lat}2026{/lat} ضمن حزمة التسهيلات الضريبية الثانية (القوانين من {lat}148{/lat} إلى {lat}155{/lat} لسنة {lat}2026{/lat})، التي تذكر {lat}KPMG{/lat} و{lat}PwC{/lat} أنها تسري بوجه عام من {lat}29{/lat} يوليو {lat}2026{/lat}. ووفق {lat}Andersen{/lat} يلغي القانون المادة {lat}18{/lat} من قانون الضريبة على الدخل مع أحكام أخرى، منها المواد {lat}39{/lat} مكررًا و{lat}46{/lat} مكررًا {lat}(5){/lat} و{lat}46{/lat} مكررًا {lat}(7){/lat} و{lat}49{/lat} مكررًا، والمادة {lat}7{/lat} من القانون رقم {lat}30{/lat} لسنة {lat}2023{/lat}.' },
       { p: 'وفي سبتمبر {lat}2026{/lat} أعلنت رئيسة مصلحة الضرائب المصرية إلغاء المادة {lat}18{/lat}، ووصفتها بأنها الغطاء التشريعي لتعليمات نسب صافي الربح والمحاسبة التقديرية والجزافية، كما نشرت المصلحة والصحافة المصرية. وغيّر القانون نفسه قواعد الديون المعدومة: تنخفض مدة إجراءات التحصيل القانونية اللازمة لخصم الدين المعدوم من {lat}18{/lat} إلى {lat}12{/lat} شهرًا، وفق {lat}EY{/lat} و{lat}PwC{/lat}، كما في [[blog/egypt-new-tax-laws-2025-2026/|ملخصنا للتعديلات الضريبية الجديدة في مصر]].' },
       { h2: 'متى تنتهي المحاسبة التقديرية فعليًا: {lat}2027{/lat} أم {lat}2028{/lat}؟' },
       { p: 'الإلغاء ساري، لكن أثره العملي يبدأ مع الفترة الضريبية {lat}2028{/lat}. فتذكر {lat}Andersen{/lat} أن القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} ينص صراحةً على استمرار القواعد والمبادئ والإجراءات الصادرة استنادًا إلى المادة {lat}18{/lat} على الفترة الضريبية {lat}2027{/lat} والفترات السابقة عليها. وتتحدث تصريحات المصلحة في سبتمبر {lat}2026{/lat} عن الانتقال إلى الفحص القائم على البيانات من الفترة الضريبية {lat}2028{/lat}. ويوضح الجدول ما يعنيه ذلك عمليًا.' },
@@ -153,8 +153,8 @@ module.exports = {
         ]
       } },
       { p: 'لم تكن اللائحة التنفيذية وتعليمات المصلحة الخاصة بالأسلوب الجديد قد صدرت في صورتها النهائية عند مراجعتنا. فتأكد من الصياغة الانتقالية في نص القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} المنشور في الجريدة الرسمية ومن أي تعليمات تنفيذية قبل الاعتماد على تاريخ بعينه لمنشأتك.' },
-      { h2: 'من يتأثر بإلغاء المادة {lat}18{/lat}؟' },
-      { p: 'أكثر المتأثرين هم من كانت ضريبتهم تُحدَّد بالنسبة لا بالدفاتر: التجار الأفراد، وشركات الأشخاص الصغيرة، والحرفيون، والمحال، وأصحاب المهن الذين لا يمسكون حسابات منتظمة. أما الشركات التي تمسك دفاتر كاملة فتأثرها أقل مباشرة، لكن موقفها يقوى، لأن الدفتر الموثوق أصبح الدليل الرئيسي في أي فحص.' },
+      { h2: 'الأكثر تأثرًا: من حُسبت ضريبته بالنسبة' },
+      { p: 'التجار الأفراد، وشركات الأشخاص الصغيرة، والحرفيون، والمحال، وأصحاب المهن الذين لا يمسكون حسابات منتظمة: هؤلاء كانت ضريبتهم تُحدَّد بنسبة الربح، وعليهم يقع معظم التغيير. أما الشركات التي تمسك دفاتر كاملة فتأثرها أقل مباشرة، لكن موقفها يقوى، لأن الدفتر الموثوق أصبح الدليل الرئيسي في أي فحص.' },
       { ul: [
         'المنشآت الفردية وشركات الأشخاص الصغيرة التي اعتمدت على نسب صافي الربح: الفئة الأكثر تأثرًا.',
         'المنشآت التي رُفضت دفاترها سابقًا وقُدّرت أرباحها: يضيق البديل الذي كانت تواجهه، فتزداد أهمية جودة الدفاتر.',
@@ -173,11 +173,11 @@ module.exports = {
         'سجلات مخزون، أو على الأقل جرد في نهاية السنة مطابق للدفاتر، لكل منشأة تحتفظ ببضاعة.',
         'سجل أصول ثابتة بالتكلفة والتاريخ والإهلاك، مع فصل الإهلاك المحاسبي عن الضريبي.'
       ] },
-      { h2: 'هل يرفع الإلغاء ضريبتي أم يخفضها؟' },
+      { h2: 'أثر الإلغاء في مبلغ الضريبة' },
       { p: 'يتوقف ذلك على هوامشك الحقيقية. تشير {lat}Andersen{/lat} إلى أن الانتقال من الربط الافتراضي إلى الربط القائم على البيانات لن يؤدي بالضرورة إلى ضريبة أقل في كل حالة. فالمنشأة التي كان ربحها الحقيقي أعلى من النسبة المطبقة قد تدفع أكثر، والمنشأة ذات الهوامش الضيقة فعلًا والأدلة الجيدة قد تدفع أقل. والثابت للجميع أن الحجة تنتقل من النسبة إلى الدليل.' },
-      { p: 'أجرِ المقارنة خلال {lat}2027{/lat}. أعدّ حسابات {lat}2027{/lat} من دفاتر منتظمة رغم أن القواعد القديمة ما زالت تنطبق على تلك السنة، وقارن الربح الذي تظهره بنتيجة النسبة، وقرر مبكرًا هل النظام المبسط أنسب لك، لأن هذا الاختيار له مدة التزام خاصة به.' },
-      { h2: 'ماذا تفعل المنشأة خلال {lat}2027{/lat}؟' },
-      { p: 'على المنشأة أن تجعل {lat}2027{/lat} بروفة كاملة، بحيث يكون {lat}1{/lat} يناير {lat}2028{/lat} يوم عمل عاديًا لا بداية مشروع. وهذا تسلسل عملي:' },
+      { p: 'أجرِ المقارنة خلال {lat}2027{/lat}. أعدّ حسابات {lat}2027{/lat} من دفاتر منتظمة رغم أن القواعد القديمة ما زالت تنطبق على تلك السنة. ثم قارن الربح الذي تظهره بنتيجة النسبة، وقرر مبكرًا هل النظام المبسط أنسب لك، لأن هذا الاختيار له مدة التزام خاصة به.' },
+      { h2: '{lat}2027{/lat} سنة تجربة كاملة' },
+      { p: 'الهدف أن يمر {lat}1{/lat} يناير {lat}2028{/lat} كأي يوم عمل عادي. وهذا تسلسل عملي:' },
       { ol: [
         'من يناير إلى مارس {lat}2027{/lat}: اختيار النظام المحاسبي والتأكد من قدرته على إرسال الفواتير والإيصالات الإلكترونية للمصلحة، أو ربطه بمزودك الحالي.',
         'من أبريل إلى يونيو {lat}2027{/lat}: بناء دليل الحسابات، وتحميل العملاء والموردين والأصناف بأكواد الضريبة، وتحديد من يسجل ومن يعتمد ومن يطابق.',
@@ -185,11 +185,11 @@ module.exports = {
         'من أكتوبر إلى ديسمبر {lat}2027{/lat}: تنقية الأرصدة، وجرد المخزون، وإعداد سجل الأصول، وإقفال {lat}2027{/lat} بميزان مراجعة يطابق البنك وبوابة الفاتورة الإلكترونية وإقرارات القيمة المضافة.',
         '{lat}1{/lat} يناير {lat}2028{/lat}: افتتاح أول فترة ضريبية وفق الأسلوب الجديد بأرصدة افتتاحية متحقق منها.'
       ] },
-      { p: 'وأخطاء الفاتورة الإلكترونية التي تُفسد الدفاتر لاحقًا، كأكواد الأصناف الخاطئة أو الإلغاءات غير المطابقة، نشرحها في [[blog/egypt-eta-einvoicing-odoo-mistakes/|الأخطاء الشائعة في ربط {lat}Odoo{/lat} بمنظومة الفاتورة الإلكترونية]]. ولأن الفحص القادم سيعتمد على الدفاتر، يصبح ملف نهاية السنة الوارد في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] هو القاعدة لا الاستثناء.' },
-      { h2: 'كيف يساعد {lat}Odoo{/lat} المنشأة الصغيرة على بلوغ المعيار الجديد؟' },
-      { p: 'يساعد {lat}Odoo{/lat} لأنه يسجل المستند الإلكتروني والقيد المحاسبي كمعاملة واحدة. فالتوطين المصري الرسمي في {lat}Odoo{/lat} يوثّق الربط مع منظومة الفاتورة الإلكترونية، فيُرسل البيع المرحَّل في {lat}Odoo{/lat} إلى المصلحة، ويحرك السجل نفسه الإيراد والقيمة المضافة ورصيد العميل. والمطابقة البنكية وتقييم المخزون وإهلاك الأصول في الدفتر نفسه، وهو ما سيطلب الفاحص تتبعه.' },
+      { p: 'وأخطاء الفاتورة الإلكترونية التي تُفسد الدفاتر لاحقًا، كأكواد الأصناف الخاطئة أو الإلغاءات غير المطابقة، نشرحها في [[blog/egypt-eta-einvoicing-odoo-mistakes/|الأخطاء الشائعة في ربط {lat}Odoo{/lat} بمنظومة الفاتورة الإلكترونية]]. ولأن الفحص القادم سيعتمد على الدفاتر، يصبح ملف نهاية السنة الوارد في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] هو القاعدة في كل سنة.' },
+      { h2: 'دور {lat}Odoo{/lat} في الدفاتر الجديدة' },
+      { p: 'يسجل النظام المستند الإلكتروني والقيد المحاسبي كمعاملة واحدة. فالتوطين المصري الرسمي في {lat}Odoo{/lat} يوثّق الربط مع منظومة الفاتورة الإلكترونية، فيُرسل البيع المرحَّل في {lat}Odoo{/lat} إلى المصلحة، ويحرك السجل نفسه الإيراد والقيمة المضافة ورصيد العميل. والمطابقة البنكية وتقييم المخزون وإهلاك الأصول في الدفتر نفسه، وهو ما سيطلب الفاحص تتبعه.' },
       { p: 'لكن النظام وحده لا يجعل الدفاتر موثوقة. فقرارات الإعداد (أكواد الضريبة، وأكواد الأصناف، وصلاحيات الاعتماد، وروتين الإقفال) قرارات محاسبية. ولهذا يقود محاسبون [[services/odoo-erp/|فريق {lat}Odoo{/lat} في {lat}MFT{/lat}]]، ويعدّ [[services/virtual-cfo/|فريق الخدمة المالية الشهرية لدينا]] الدفاتر والمطابقات وحزمة نهاية الشهر للمنشآت التي لا تملك إدارة حسابات كاملة. نحن نعدّ الدفاتر والأدلة، أما رأي المراجعة القانونية فيبقى لمراقب حسابات الشركة المرخّص.' },
-      { p: 'هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لحالة بعينها. وكانت التعليمات التنفيذية لإلغاء المادة {lat}18{/lat} ما زالت تصدر، فتأكد من النص النهائي في الجريدة الرسمية وعلى بوابة مصلحة الضرائب مع مستشارك الضريبي قبل التصرف.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. وكانت التعليمات التنفيذية لإلغاء المادة {lat}18{/lat} ما زالت تصدر، فتأكد من النص النهائي في الجريدة الرسمية وعلى بوابة مصلحة الضرائب مع مستشارك الضريبي قبل التصرف.' }
     ],
     faq: [
       { q: 'هل أُلغيت المحاسبة التقديرية في مصر؟', a: 'ألغى القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} المادة {lat}18{/lat} من قانون الضريبة على الدخل، وهي ما تصفه المصلحة بأنه سند نسب صافي الربح والمحاسبة التقديرية. وتظل القواعد الصادرة استنادًا إليها سارية على الفترة الضريبية {lat}2027{/lat} وما قبلها، فتأتي النهاية العملية مع الفترة الضريبية {lat}2028{/lat}.' },

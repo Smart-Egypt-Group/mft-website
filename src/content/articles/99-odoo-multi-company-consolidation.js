@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Odoo multi-company consolidation: inter-company transactions, eliminations and consolidated statements',
     metaTitle: 'Odoo Multi-Company Consolidation: A Practical Guide',
-    dek: 'Odoo can run a whole group in one database, mirror inter-company invoices and show a combined balance sheet. It does not decide what to eliminate. Here is what Odoo does natively, what stays a consolidation process, and the monthly routine that makes group statements reliable.',
+    dek: 'Odoo can run a whole group in one database, mirror inter-company invoices and show a combined balance sheet. It does not decide what to eliminate. Eliminations, unrealised profit and non-controlling interests stay a consolidation process you design and post every month.',
     description: 'Odoo multi-company consolidation: inter-company transactions, clearing, account mapping, multi-ledgers, currency translation, eliminations and the group close.',
     keywords: [
       'Odoo multi-company consolidation',
@@ -26,19 +26,19 @@ module.exports = {
     takeaways: [
       'As documented in Odoo 19 and 20 documentation as of 9 December 2026, inter-company transactions can automatically create the counterpart vendor bill, sales order or purchase order in the other company, as draft or validated.',
       'Odoo’s consolidation tools are account mapping, multi-ledgers, the multi-company selector, horizontal groups and currency translation at historical, average and closing rates.',
-      'The documentation does not describe automatic elimination of inter-company balances; you post eliminations in a consolidation adjustments journal that only the consolidation ledger includes.',
+      'The documentation does not describe automatic elimination of inter-company balances. You post eliminations in a consolidation adjustments journal that only the consolidation ledger includes.',
       'Use separate inter-company receivable and payable accounts per counterparty, and reconcile them every month before anyone looks at the consolidated figures.',
-      'Odoo notes that enabling multi-company on a Standard plan moves the subscription to the Custom plan; check this before you design the group structure.',
-      'Consolidated statements follow IFRS 10 in Saudi Arabia (IFRS as endorsed by SOCPA) and Egyptian Accounting Standard No. 42 in Egypt; Odoo produces the numbers, the standard decides the treatment.'
+      'Odoo notes that enabling multi-company on a Standard plan moves the subscription to the Custom plan. Check this before you design the group structure.',
+      'Consolidated statements follow IFRS 10 in Saudi Arabia (IFRS as endorsed by SOCPA) and Egyptian Accounting Standard No. 42 in Egypt. Odoo produces the numbers and the standard decides the treatment.'
     ],
     body: [
-      { p: 'Groups in Egypt and Saudi Arabia often grow by adding a company at a time: a trading company, then a factory, then a Saudi branch or subsidiary, then a holding company above them. Each has its own books, tax registration and auditor, and the owner wants one set of figures for the group. This guide explains what Odoo multi-company consolidation does natively, as documented in Odoo 19 and 20 documentation as of 9 December 2026, what remains a consolidation process outside the software’s automation, and the routine we use for a monthly group close.' },
+      { p: 'A trading company comes first, then a factory, then a Saudi branch or subsidiary, then a holding company above them. Groups in Egypt and Saudi Arabia often grow this way, one company at a time. Each has its own books, tax registration and auditor, and the owner wants one set of figures for the group. What Odoo does natively is described here from Odoo 19 and 20 documentation as of 9 December 2026.' },
       { h2: 'What is multi-company in Odoo, and when do you need it?' },
-      { p: 'Multi-company in Odoo means several companies configured in one database, each with its own journals, taxes, fiscal localisation and documents, while some data, such as products and contacts, can be shared. Users can be given access to one or more companies and switch between them with the company selector.' },
-      { p: 'Use separate companies for separate legal entities. Odoo’s documentation distinguishes them from branches, which are subdivisions of one legal entity sharing its journals, taxes and accounts, and which are not consolidated in the same way. A new product line or a department that is not a legal entity is usually better handled with analytic accounting; our guide to [[blog/odoo-analytic-accounting-budgets/|analytic accounting and budgets in Odoo]] covers that route.' },
-      { p: 'Two design points matter from day one. Products are shared by default but their cost is company-specific, so the same item can carry a different cost in the factory and in the trading company. And Odoo’s documentation warns that enabling multi-company on a Standard plan triggers a move to the Custom plan; check the current terms on Odoo’s pricing page before you commit to the structure. The [[tools/odoo-scope-estimator/|Odoo scope estimator]] treats each extra entity as a cost driver.' },
+      { p: 'It means several companies configured in one database, each with its own journals, taxes, fiscal localisation and documents, while some data, such as products and contacts, can be shared. Users can be given access to one or more companies and switch between them with the company selector.' },
+      { p: 'Use separate companies for separate legal entities. Odoo’s documentation distinguishes them from branches, which are subdivisions of one legal entity sharing its journals, taxes and accounts, and which are not consolidated in the same way. A new product line or a department that is not a legal entity is usually better handled with analytic accounting. Our guide to [[blog/odoo-analytic-accounting-budgets/|analytic accounting and budgets in Odoo]] covers that route.' },
+      { p: 'Two design points matter from day one. Products are shared by default but their cost is company-specific, so the same item can carry a different cost in the factory and in the trading company. And Odoo’s documentation warns that enabling multi-company on a Standard plan triggers a move to the Custom plan. Check the current terms on Odoo’s pricing page before you commit to the structure. The [[tools/odoo-scope-estimator/|Odoo scope estimator]] treats each extra entity as a cost driver.' },
       { h2: 'How do inter-company transactions work in Odoo?' },
-      { p: 'Inter-company transactions in Odoo let one company in the database sell to or buy from another, with the counterpart document created automatically. You enable Inter-Company Transactions per company in the settings and choose which counterparts Odoo creates.' },
+      { p: 'One company in the database sells to or buys from another, and Odoo creates the counterpart document automatically. You enable Inter-Company Transactions per company in the settings and choose which counterparts Odoo creates.' },
       { table: {
         caption: 'Odoo inter-company options, as documented in Odoo 19 and 20 documentation as of 9 December 2026',
         head: ['Option', 'What Odoo does', 'Control to add'],
@@ -51,9 +51,9 @@ module.exports = {
           ['Intercompany clearing (Odoo 20)', 'When one company receives a payment for another company’s invoice, Odoo settles the customer and books balancing inter-company claims', 'Dedicated non-trade clearing accounts, reconciled monthly']
         ]
       } },
-      { p: 'Fiscal positions and taxes must be right in both companies, as Odoo’s documentation stresses. An Egyptian company invoicing its Saudi affiliate is an export for VAT purposes on one side and an import on the other; the automation creates the documents, it does not decide the tax. Cross-border inter-company charges may also fall under transfer pricing rules, which MFT documents for review but does not certify.' },
-      { h2: 'How does Odoo prepare consolidated financial statements?' },
-      { p: 'Odoo prepares consolidated financial statements by combining five tools that its documentation describes, rather than through a separate consolidation module.' },
+      { p: 'Fiscal positions and taxes must be right in both companies, as Odoo’s documentation stresses. An Egyptian company invoicing its Saudi affiliate is an export for VAT purposes on one side and an import on the other. The automation creates the documents and leaves the tax decision to you. Cross-border inter-company charges may also fall under transfer pricing rules, which MFT documents for review but does not certify.' },
+      { h2: 'Consolidated statements come from five tools working together' },
+      { p: 'Odoo has no separate consolidation module. Its documentation describes these five, each doing one job.' },
       { ol: [
         'Account mapping: accounts in one company are mapped to codes in another, so that, for example, five revenue accounts in a subsidiary report on one revenue line of the parent when the report is grouped by account code.',
         'Multi-ledgers: each company keeps a regular ledger that excludes its consolidation adjustment journals, while the consolidating company has a multi-ledger that includes all of them.',
@@ -62,7 +62,7 @@ module.exports = {
         'Currency translation: equity at historical rates, P&L at the weighted average rate and other balance sheet accounts at the closing rate, using the rates of the company selected.'
       ] },
       { p: 'Odoo also offers a merge tool to turn similar accounts in several companies into one shared account. It is optional, and merged history cannot be fully unmerged, so decide deliberately. Our guide to [[blog/odoo-chart-of-accounts-egypt-saudi/|the Odoo chart of accounts for Egypt and Saudi Arabia]] explains how to design one group chart that maps cleanly to both localisations.' },
-      { h2: 'What does Odoo not do for consolidation?' },
+      { h2: 'Eliminations and the other entries Odoo leaves to you' },
       { p: 'Odoo’s documentation describes where consolidation adjustments live, but not automatic rules that generate them. In practice, the following remain your consolidation process, posted as entries in the consolidation adjustments journal:' },
       { ul: [
         'Eliminating inter-company receivables and payables, and inter-company revenue and cost of sales.',
@@ -73,10 +73,10 @@ module.exports = {
         'Aligning accounting policies across the group where subsidiaries differ, as IFRS 10 requires uniform policies.',
         'Disclosures: segment information, related parties and the notes the standard requires.'
       ] },
-      { p: 'The standard sets the treatment. Saudi companies apply IFRS as endorsed by SOCPA, including IFRS 10 on consolidated financial statements; Egyptian companies apply Egyptian Accounting Standard No. 42, published by the Financial Regulatory Authority; check the FRA site for the current amended text. Saudi groups preparing for IFRS 18 should also read [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 for Saudi companies on Odoo]], because the new income statement categories affect how the consolidated P&L is presented.' },
+      { p: 'The standard sets the treatment. Saudi companies apply IFRS as endorsed by SOCPA, including IFRS 10 on consolidated financial statements. Egyptian companies apply Egyptian Accounting Standard No. 42, published by the Financial Regulatory Authority. Check the FRA site for the current amended text. Saudi groups preparing for IFRS 18 should also read [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 for Saudi companies on Odoo]], because the new income statement categories affect how the consolidated P&L is presented.' },
       { quote: 'Odoo can add three companies together in a second. Whether the total means anything depends on the eliminations you post.' },
-      { h2: 'What does a monthly group close in Odoo look like?' },
-      { p: 'A group close in Odoo is the single-company close, done in every entity, followed by an inter-company step and a consolidation step. Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] covers the entity part; this is the group layer we add.' },
+      { h2: 'The monthly group close, step by step' },
+      { p: 'It is the single-company close, done in every entity, followed by an inter-company step and a consolidation step. Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] covers the entity part. This is the group layer we add.' },
       { ol: [
         'Set a common cut-off date and a rule that inter-company invoices dated in the month are posted on both sides by day two of the next month.',
         'Run the inter-company reconciliation: for every pair of companies, receivable equals payable, revenue equals cost or asset, loan equals loan. Investigate every difference above an agreed threshold.',
@@ -94,8 +94,8 @@ module.exports = {
         'Access rights that stop a user in one company from posting in another without approval.',
         'A monthly sign-off on the inter-company reconciliation by both finance leads.'
       ] },
-      { p: 'MFT’s [[services/odoo-erp/|Odoo team]] designs multi-company structures, inter-company flows and consolidation workpapers for groups in Egypt, and supports Saudi groups with Odoo configuration and readiness reviews. We prepare the reconciliations and the elimination schedules; the group’s statutory auditor signs the opinion.' },
-      { p: 'This article is general information as of 9 December 2026. Odoo features vary by version and edition, and accounting treatment depends on the facts; confirm both with your partner and your auditor.' }
+      { p: 'MFT’s [[services/odoo-erp/|Odoo team]] designs multi-company structures, inter-company flows and consolidation workpapers for groups in Egypt, and supports Saudi groups with Odoo configuration and readiness reviews. We prepare the reconciliations and the elimination schedules, and the group’s statutory auditor signs the opinion.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Odoo features vary by version and edition, and accounting treatment depends on the facts. Confirm both with your partner and your auditor.' }
     ],
     faq: [
       { q: 'Does Odoo support consolidated financial statements?', a: 'Yes, through account mapping, multi-ledgers, the multi-company selector, horizontal groups and currency translation, as documented in Odoo 19 and 20 documentation. Elimination entries, unrealised profit and non-controlling interests still need to be computed and posted as consolidation adjustments.' },
@@ -125,7 +125,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'القوائم المالية الموحدة في أودو: تعدد الشركات والمعاملات البينية وقيود الاستبعاد',
     metaTitle: 'القوائم المالية الموحدة في أودو وتعدد الشركات',
-    dek: 'يستطيع {lat}Odoo{/lat} إدارة مجموعة كاملة في قاعدة بيانات واحدة، وإنشاء الفاتورة المقابلة بين الشركات تلقائيًا، وعرض ميزانية مجمعة. لكنه لا يقرر ما يُستبعد. نشرح ما يفعله النظام مباشرة، وما يبقى إجراء تجميع عليك تصميمه، والروتين الشهري الذي يجعل قوائم المجموعة موثوقة.',
+    dek: 'يستطيع {lat}Odoo{/lat} إدارة مجموعة كاملة في قاعدة بيانات واحدة، وإنشاء الفاتورة المقابلة بين الشركات تلقائيًا، وعرض ميزانية مجمعة. لكنه لا يقرر ما يُستبعد. فالاستبعادات والأرباح غير المحققة وحقوق الأقلية تبقى إجراء تجميع تصممه وترحّله كل شهر.',
     description: 'القوائم المالية الموحدة في أودو: تعدد الشركات، والمعاملات البينية، وربط الحسابات، والدفاتر المتعددة، وترجمة العملات، وقيود الاستبعاد، وإقفال المجموعة.',
     keywords: [
       'القوائم المالية الموحدة في أودو',
@@ -141,19 +141,19 @@ module.exports = {
     takeaways: [
       'وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، تنشئ خاصية المعاملات بين الشركات فاتورة المورد أو أمر البيع أو أمر الشراء المقابل في الشركة الأخرى تلقائيًا، كمسودة أو معتمدًا.',
       'أدوات التجميع في {lat}Odoo{/lat} هي ربط الحسابات، والدفاتر المتعددة، ومحدد الشركات، والمجموعات الأفقية، وترجمة العملات بالأسعار التاريخية والمتوسطة وسعر الإقفال.',
-      'لا يصف التوثيق استبعادًا تلقائيًا للأرصدة البينية؛ فقيود الاستبعاد تُرحّل في يومية تسويات تجميع لا يضمها إلا دفتر التجميع.',
+      'لا يصف التوثيق استبعادًا تلقائيًا للأرصدة البينية. تُرحّل قيود الاستبعاد في يومية تسويات تجميع لا يضمها إلا دفتر التجميع.',
       'استخدم حسابات مدينة ودائنة بينية مستقلة لكل شركة مقابلة، وطابقها كل شهر قبل أن ينظر أحد إلى الأرقام الموحدة.',
-      'يذكر {lat}Odoo{/lat} أن تفعيل تعدد الشركات في الخطة القياسية {lat}(Standard){/lat} ينقل الاشتراك إلى الخطة المخصصة {lat}(Custom){/lat}؛ تحقق من ذلك قبل تصميم هيكل المجموعة.',
-      'تُعد القوائم الموحدة في السعودية وفق المعيار الدولي {lat}10{/lat} كما اعتمدته الهيئة السعودية للمراجعين والمحاسبين، وفي مصر وفق معيار المحاسبة المصري رقم {lat}42{/lat}؛ النظام يُخرج الأرقام والمعيار يحدد المعالجة.'
+      'يذكر {lat}Odoo{/lat} أن تفعيل تعدد الشركات في الخطة القياسية {lat}(Standard){/lat} ينقل الاشتراك إلى الخطة المخصصة {lat}(Custom){/lat}. تحقق من ذلك قبل تصميم هيكل المجموعة.',
+      'تُعد القوائم الموحدة في السعودية وفق المعيار الدولي {lat}10{/lat} كما اعتمدته الهيئة السعودية للمراجعين والمحاسبين، وفي مصر وفق معيار المحاسبة المصري رقم {lat}42{/lat}. يُخرج النظام الأرقام ويحدد المعيار المعالجة.'
     ],
     body: [
-      { p: 'تنمو المجموعات في مصر والسعودية غالبًا بإضافة شركة تلو أخرى: شركة تجارية، ثم مصنع، ثم فرع أو شركة تابعة في السعودية، ثم شركة قابضة فوقها. لكل منها دفاترها وتسجيلها الضريبي ومراجع حساباتها، والمالك يريد مجموعة أرقام واحدة للمجموعة. يشرح هذا الدليل ما تفعله القوائم المالية الموحدة في أودو مباشرة وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وما يبقى إجراء تجميع خارج الأتمتة، والروتين الذي نستخدمه للإقفال الشهري للمجموعة.' },
+      { p: 'تنمو المجموعات في مصر والسعودية غالبًا بإضافة شركة تلو أخرى: شركة تجارية، ثم مصنع، ثم فرع أو شركة تابعة في السعودية، ثم شركة قابضة فوقها. لكل منها دفاترها وتسجيلها الضريبي ومراجع حساباتها، والمالك يريد مجموعة أرقام واحدة للمجموعة. ونصف هنا ما يفعله النظام مباشرة وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
       { h2: 'ما تعدد الشركات في أودو ومتى تحتاجه؟' },
-      { p: 'تعدد الشركات في {lat}Odoo{/lat} يعني إعداد عدة شركات في قاعدة بيانات واحدة، لكل منها يومياتها وضرائبها وحزمتها المحلية ومستنداتها، مع إمكانية مشاركة بعض البيانات مثل الأصناف وجهات الاتصال. ويمكن منح المستخدم صلاحية على شركة أو أكثر والتنقل بينها من محدد الشركات.' },
+      { p: 'هو إعداد عدة شركات في قاعدة بيانات واحدة، لكل منها يومياتها وضرائبها وحزمتها المحلية ومستنداتها، مع إمكانية مشاركة بعض البيانات مثل الأصناف وجهات الاتصال. ويمكن منح المستخدم صلاحية على شركة أو أكثر والتنقل بينها من محدد الشركات.' },
       { p: 'خصص شركة مستقلة لكل كيان قانوني مستقل. ويميز التوثيق بين الشركات والفروع، فالفرع جزء من كيان قانوني واحد يشاركه اليوميات والضرائب والحسابات، ولا يُجمع بالطريقة نفسها. أما خط إنتاج جديد أو إدارة لا تمثل كيانًا قانونيًا فالأنسب لها غالبًا المحاسبة التحليلية، ويشرح دليل [[blog/odoo-analytic-accounting-budgets/|المحاسبة التحليلية والموازنات في أودو]] هذا الطريق.' },
-      { p: 'وتهم نقطتا تصميم من اليوم الأول. الأصناف مشتركة افتراضيًا لكن تكلفتها خاصة بكل شركة، فقد يحمل الصنف نفسه تكلفة مختلفة في المصنع وفي الشركة التجارية. ويحذر التوثيق من أن تفعيل تعدد الشركات في الخطة القياسية ينقل الاشتراك إلى الخطة المخصصة؛ فراجع الشروط الحالية في صفحة أسعار {lat}Odoo{/lat} قبل اعتماد الهيكل. وتعامل [[tools/odoo-scope-estimator/|أداة تقدير نطاق مشروع أودو]] كل كيان إضافي كمحرك للتكلفة.' },
-      { h2: 'كيف تعمل المعاملات بين الشركات في أودو؟' },
-      { p: 'تتيح المعاملات بين الشركات في {lat}Odoo{/lat} لشركة في قاعدة البيانات أن تبيع لشركة أخرى أو تشتري منها، مع إنشاء المستند المقابل تلقائيًا. تُفعَّل الخاصية لكل شركة من الإعدادات، وتختار المستندات المقابلة التي ينشئها النظام.' },
+      { p: 'وتهم نقطتا تصميم من اليوم الأول. الأصناف مشتركة افتراضيًا لكن تكلفتها خاصة بكل شركة، فقد يحمل الصنف نفسه تكلفة مختلفة في المصنع وفي الشركة التجارية. ويحذر التوثيق من أن تفعيل تعدد الشركات في الخطة القياسية ينقل الاشتراك إلى الخطة المخصصة، فراجع الشروط الحالية في صفحة أسعار {lat}Odoo{/lat} قبل اعتماد الهيكل. وتعامل [[tools/odoo-scope-estimator/|أداة تقدير نطاق مشروع أودو]] كل كيان إضافي كمحرك للتكلفة.' },
+      { h2: 'المعاملات بين الشركات وضوابطها' },
+      { p: 'تبيع شركة في قاعدة البيانات لشركة أخرى أو تشتري منها، فينشئ {lat}Odoo{/lat} المستند المقابل تلقائيًا. تُفعَّل الخاصية لكل شركة من الإعدادات، وتختار المستندات المقابلة التي ينشئها النظام.' },
       { table: {
         caption: 'خيارات المعاملات بين الشركات في {lat}Odoo{/lat}، وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat} كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}',
         head: ['الخيار', 'ما يفعله النظام', 'الضابط الواجب إضافته'],
@@ -166,9 +166,9 @@ module.exports = {
           ['المقاصة بين الشركات ({lat}Odoo 20{/lat})', 'عندما تتحصل شركة دفعة عن فاتورة شركة أخرى، يسوّي النظام حساب العميل ويثبت مطالبات متقابلة بين الشركتين', 'حسابات مقاصة غير تجارية مخصصة تُطابق شهريًا']
         ]
       } },
-      { p: 'ويؤكد التوثيق ضرورة ضبط المراكز الضريبية والضرائب في الشركتين. فالشركة المصرية التي تصدر فاتورة لشقيقتها السعودية تسجل تصديرًا لأغراض ضريبة القيمة المضافة، والطرف الآخر يسجل استيرادًا؛ الأتمتة تنشئ المستندات ولا تقرر الضريبة. وقد تخضع الرسوم البينية العابرة للحدود لقواعد أسعار التحويل، وMFT تعد مستنداتها للمراجعة ولا تعتمدها.' },
+      { p: 'ويؤكد التوثيق ضرورة ضبط المراكز الضريبية والضرائب في الشركتين. فالشركة المصرية التي تصدر فاتورة لشقيقتها السعودية تسجل تصديرًا لأغراض ضريبة القيمة المضافة، والطرف الآخر يسجل استيرادًا. تنشئ الأتمتة المستندات ولا تقرر الضريبة. وقد تخضع الرسوم البينية العابرة للحدود لقواعد أسعار التحويل، وتعد {lat}MFT{/lat} مستنداتها للمراجعة ولا تعتمدها.' },
       { h2: 'كيف يعد أودو القوائم المالية الموحدة؟' },
-      { p: 'يعد {lat}Odoo{/lat} القوائم المالية الموحدة بالجمع بين خمس أدوات يصفها التوثيق، لا من خلال وحدة تجميع مستقلة.' },
+      { p: 'لا توجد في النظام وحدة تجميع مستقلة. يصف التوثيق خمس أدوات تعمل معًا، ولكل منها وظيفة واحدة.' },
       { ol: [
         'ربط الحسابات: تُربط حسابات شركة بأكواد في شركة أخرى، فتظهر مثلًا خمسة حسابات إيراد في الشركة التابعة في سطر إيراد واحد لدى الشركة الأم عند تجميع التقرير حسب كود الحساب.',
         'الدفاتر المتعددة: لكل شركة دفتر عادي يستبعد يوميات تسويات التجميع الخاصة بها، وللشركة القائمة بالتجميع دفتر متعدد يضمها جميعًا.',
@@ -177,7 +177,7 @@ module.exports = {
         'ترجمة العملات: حقوق الملكية بالأسعار التاريخية، وقائمة الدخل بالسعر المتوسط المرجح، وبقية بنود الميزانية بسعر الإقفال، بأسعار الشركة المختارة.'
       ] },
       { p: 'ويوفر النظام أداة دمج تحول الحسابات المتشابهة في عدة شركات إلى حساب مشترك واحد. وهي اختيارية، وسجل التغييرات بعد الدمج لا يُفصل بالكامل، فقرر عن وعي. ويشرح دليل [[blog/odoo-chart-of-accounts-egypt-saudi/|شجرة الحسابات في أودو لمصر والسعودية]] كيف تصمم دليلًا موحدًا للمجموعة يرتبط بالحزمتين المحليتين بسلاسة.' },
-      { h2: 'ما الذي لا يفعله أودو في التجميع؟' },
+      { h2: 'ما يبقى خارج الأتمتة: الاستبعادات وما يتبعها' },
       { p: 'يصف التوثيق أين تُحفظ تسويات التجميع، لكنه لا يصف قواعد تلقائية تولّدها. وعمليًا تبقى البنود التالية إجراء تجميع عليك، تُرحّل كقيود في يومية تسويات التجميع:' },
       { ul: [
         'استبعاد الأرصدة المدينة والدائنة البينية، والإيرادات وتكلفة المبيعات البينية.',
@@ -188,10 +188,10 @@ module.exports = {
         'توحيد السياسات المحاسبية حين تختلف بين الشركات التابعة، إذ يشترط المعيار الدولي {lat}10{/lat} سياسات موحدة.',
         'الإفصاحات: القطاعات والأطراف ذات العلاقة والإيضاحات التي يتطلبها المعيار.'
       ] },
-      { p: 'والمعيار هو الذي يحدد المعالجة. فالمنشآت السعودية تطبق المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، ومنها المعيار الدولي {lat}10{/lat} للقوائم الموحدة، والشركات المصرية تطبق معيار المحاسبة المصري رقم {lat}42{/lat} الذي تنشره الهيئة العامة للرقابة المالية؛ وراجع موقع الهيئة للاطلاع على النص المعدل الساري. وعلى المجموعات السعودية التي تستعد للمعيار الدولي {lat}18{/lat} قراءة مقال [[blog/ifrs-18-saudi-companies-odoo/|المعيار الدولي 18 للمنشآت السعودية على أودو]]، لأن فئات قائمة الدخل الجديدة تؤثر في عرض قائمة الدخل الموحدة.' },
+      { p: 'والمعيار هو الذي يحدد المعالجة. فالمنشآت السعودية تطبق المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، ومنها المعيار الدولي {lat}10{/lat} للقوائم الموحدة. والشركات المصرية تطبق معيار المحاسبة المصري رقم {lat}42{/lat} الذي تنشره الهيئة العامة للرقابة المالية. وراجع موقع الهيئة للاطلاع على النص المعدل الساري. وعلى المجموعات السعودية التي تستعد للمعيار الدولي {lat}18{/lat} قراءة مقال [[blog/ifrs-18-saudi-companies-odoo/|المعيار الدولي 18 للمنشآت السعودية على أودو]]، لأن فئات قائمة الدخل الجديدة تؤثر في عرض قائمة الدخل الموحدة.' },
       { quote: 'يجمع {lat}Odoo{/lat} ثلاث شركات في ثانية. أما أن يكون للإجمالي معنى فيتوقف على قيود الاستبعاد التي ترحّلها.' },
-      { h2: 'كيف يبدو الإقفال الشهري للمجموعة على أودو؟' },
-      { p: 'إقفال المجموعة على {lat}Odoo{/lat} هو إقفال الشركة الواحدة منفذًا في كل كيان، تتبعه خطوة للمعاملات البينية وخطوة للتجميع. وتغطي [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في أودو]] جزء الكيان، وهذه طبقة المجموعة التي نضيفها:' },
+      { h2: 'الإقفال الشهري للمجموعة في سبع خطوات' },
+      { p: 'يبدأ بإقفال الشركة الواحدة منفذًا في كل كيان، تتبعه خطوة للمعاملات البينية وخطوة للتجميع. وتغطي [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري في أودو]] جزء الكيان، وهذه طبقة المجموعة التي نضيفها:' },
       { ol: [
         'حدد تاريخ قطع موحدًا وقاعدة تقضي بترحيل الفواتير البينية المؤرخة في الشهر في الطرفين بحلول اليوم الثاني من الشهر التالي.',
         'نفّذ مطابقة المعاملات البينية: لكل زوج من الشركات، المدين يساوي الدائن، والإيراد يساوي التكلفة أو الأصل، والقرض يساوي القرض. وافحص كل فرق يتجاوز حدًا متفقًا عليه.',
@@ -210,7 +210,7 @@ module.exports = {
         'اعتماد شهري لمطابقة المعاملات البينية من المسؤولَين الماليين في الطرفين.'
       ] },
       { p: 'يصمم [[services/odoo-erp/|فريق أودو في MFT]] هياكل تعدد الشركات والمعاملات البينية وأوراق عمل التجميع للمجموعات في مصر، ويدعم المجموعات السعودية في إعداد {lat}Odoo{/lat} ومراجعات الجاهزية. نحن نعد المطابقات وجداول الاستبعاد، ومراجع الحسابات القانوني للمجموعة هو من يوقّع الرأي.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}. تختلف خصائص {lat}Odoo{/lat} بحسب الإصدار ونوع الاشتراك، والمعالجة المحاسبية تتوقف على الوقائع؛ فتحقق من الأمرين مع شريكك ومراجع حساباتك.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. تختلف خصائص {lat}Odoo{/lat} بحسب الإصدار ونوع الاشتراك، والمعالجة المحاسبية تتوقف على الوقائع، فتحقق من الأمرين مع شريكك ومراجع حساباتك.' }
     ],
     faq: [
       { q: 'هل يدعم أودو القوائم المالية الموحدة؟', a: 'نعم، من خلال ربط الحسابات والدفاتر المتعددة ومحدد الشركات والمجموعات الأفقية وترجمة العملات، وفق توثيق {lat}Odoo 19{/lat} و{lat}20{/lat}. ويبقى حساب قيود الاستبعاد والأرباح غير المحققة وحقوق الأقلية وترحيلها كتسويات تجميع.' },

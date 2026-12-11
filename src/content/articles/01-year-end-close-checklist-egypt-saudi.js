@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-11-21',
     title: 'Year-end close checklist for Egypt and Saudi Arabia: from T-60 to filing',
     metaTitle: 'Year-End Close Checklist: Egypt and Saudi Arabia',
-    dek: 'A year-end close is not twelve month-end closes in a row. It adds counts, confirmations, e-invoice reconciliations, the auditor and statutory deadlines. Here is the timeline, task by task.',
+    dek: 'A year-end close is not twelve month-end closes in a row. It adds counts, confirmations, e-invoice reconciliations, the auditor and statutory deadlines, and the work starts about 60 days before year-end.',
     description: 'A year-end close checklist for Egypt and Saudi Arabia: a T-60 to filing timeline, owners, stock and cash counts, confirmations, e-invoicing and deadlines.',
     keywords: [
       'year-end close checklist',
@@ -22,19 +22,19 @@ module.exports = {
     about: ['Year-end close', 'Zakat, Tax and Customs Authority (ZATCA)', 'Egyptian Tax Authority (ETA)', 'ISA 501 and ISA 505', 'Odoo'],
     answer: 'A year-end close checklist sequences the work from about 60 days before year-end to the filing of the audited accounts and tax returns: plan with the auditor, clean master data, count stock and cash on the year-end date, send confirmations, reconcile every subledger, e-invoice portal and VAT account to the ledger, post adjustments, lock the year in the ERP, then hand a complete file to the auditor.',
     takeaways: [
-      'Start at T-60: most year-end problems are visible in October and November, not in January.',
+      'Start at T-60: most year-end problems are already visible in October and November.',
       'The stock count and cash count happen on the year-end date and cannot be redone later.',
-      'Reconcile ETA and ZATCA e-invoice data to the ledger for the full year, not only December.',
+      'Reconcile ETA and ZATCA e-invoice data to the ledger for the full year, because December alone misses earlier cancelled or rejected documents.',
       'Use a soft lock after your own review and a hard lock only after the auditor signs.',
-      'In Saudi Arabia, the zakat or income tax return is due within 120 days of year-end; plan backwards from it.'
+      'In Saudi Arabia, the zakat or income tax return is due within 120 days of year-end, so plan backwards from it.'
     ],
     body: [
-      { p: 'Every January we meet the same finance team twice. Once on the first working day, confident that the year is nearly closed, and again in the third week, chasing a stock difference, a bank confirmation that never arrived and an e-invoice total that does not match revenue. None of these problems started in January. They were all visible in the ledger in October.' },
-      { p: 'This year-end close checklist is the timeline we use for companies in Egypt and Saudi Arabia, from 60 days before year-end to filing. It covers who does what, when, and what the auditor will look for. The accounting adjustments themselves (accruals, expected credit losses, provisions, end of service) are covered in the companion article on [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries and getting audit-ready]].' },
+      { p: 'Every January we meet the same finance team twice. Once on the first working day, confident that the year is nearly closed. Again in the third week, chasing a stock difference, a bank confirmation that never arrived and an e-invoice total that does not match revenue. None of these problems started in January. They were all visible in the ledger in October.' },
+      { p: 'The timeline below is the one we use with companies in Egypt and Saudi Arabia, from 60 days before year-end to filing. The accounting adjustments themselves (accruals, expected credit losses, provisions, end of service) have a companion article on [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries and getting audit-ready]].' },
       { h2: 'What is a year-end close?' },
-      { p: 'A year-end close is the set of procedures that finalises a company’s accounting records for a full fiscal year, so that statutory financial statements can be prepared, audited, filed and used as the basis for the corporate income tax or zakat return. It ends with the year locked in the ERP and the auditor’s report signed.' },
-      { h2: 'How is a year-end close different from a month-end close?' },
-      { p: 'A year-end close repeats the month-end routine and adds work that only happens once a year, with an external party watching. A good [[blog/month-end-close-checklist-odoo/|month-end close checklist in Odoo]] is the foundation: if the first eleven months were closed properly, December is a normal month plus the items below.' },
+      { p: 'It is the set of procedures that finalises a company’s accounting records for a full fiscal year. Statutory financial statements can then be prepared, audited, filed and used as the basis for the corporate income tax or zakat return. It ends with the year locked in the ERP and the auditor’s report signed.' },
+      { h2: 'Year-end close vs month-end close' },
+      { p: 'December repeats the monthly routine and adds work that only happens once a year, with an external party watching. A good [[blog/month-end-close-checklist-odoo/|month-end close checklist in Odoo]] is the foundation: if the first eleven months were closed properly, December is a normal month plus the items below.' },
       { table: {
         caption: 'Month-end close compared with year-end close',
         head: ['Area', 'Month-end close', 'Year-end close'],
@@ -49,8 +49,8 @@ module.exports = {
         ]
       } },
       { p: 'Teams that already automate parts of the monthly routine can see where AI fits, and where it does not, in [[blog/ai-month-end-close-financial-reporting/|our guide to AI in the month-end close and financial reporting]]. The year-end items in the third column still need people on site and professional judgement.' },
-      { h2: 'What is the year-end close timeline from T-60 to filing?' },
-      { p: 'The year-end close timeline starts about 60 days before year-end and ends when the last statutory return is filed. T is the year-end date. The dates are a planning frame, not a rule; shorten them if your audit is earlier.' },
+      { h2: 'The timeline, from T-60 to filing' },
+      { p: 'The work starts about 60 days before year-end and ends when the last statutory return is filed. T is the year-end date. Treat the dates as a planning frame and shorten them if your audit is earlier.' },
       { table: {
         caption: 'Year-end close timeline (T = fiscal year-end date)',
         head: ['When', 'Main tasks', 'Owner'],
@@ -65,7 +65,7 @@ module.exports = {
           ['Filing', 'Approve and sign the statements; file the tax or zakat return and the financial statements by the statutory deadlines; set the hard lock date', 'Board, CFO, tax adviser']
         ]
       } },
-      { h2: 'Who owns what in a year-end close?' },
+      { h2: 'Responsibilities by role' },
       { p: 'Every year-end task needs one named owner and one named reviewer, written on the close calendar. Shared ownership is how confirmations go unanswered and reconciliations go unsigned.' },
       { ul: [
         'CFO or finance manager: the calendar, the auditor relationship, estimates and the final sign-off.',
@@ -76,23 +76,23 @@ module.exports = {
         'Tax adviser: the corporate income tax or zakat computation and the filing.',
         'Internal audit, where it exists: independent review of the counts, cut-off testing and the close itself.'
       ] },
-      { h2: 'How do you run the physical inventory count and cash count?' },
-      { p: 'The stock count and cash count are performed on the year-end date, or as close to it as possible with a documented roll-forward, because they cannot be repeated later. When inventory is material, ISA 501 requires the external auditor to attend the physical count unless that is impracticable, so agree the date and locations with the auditor at T-60.' },
+      { h2: 'The physical inventory count and the cash count' },
+      { p: 'Both are performed on the year-end date, or as close to it as possible with a documented roll-forward, because they cannot be repeated later. When inventory is material, ISA 501 requires the external auditor to attend the physical count unless that is impracticable, so agree the date and locations with the auditor at T-60.' },
       { ol: [
         'Issue written count instructions: teams of two, counters independent of the storekeeper, pre-numbered count sheets or scanner sessions, and how to treat damaged, consigned and third-party stock.',
         'Stop receipts and deliveries during the count, or segregate them physically and in Odoo.',
         'Count blind (without the system quantity), then recount every difference above a threshold you set in advance.',
-        'Record damaged, expired and slow-moving items separately; they feed the net realisable value review.',
-        'Count cash in every cash box and safe in the presence of the custodian and a second person; both sign the count sheet.',
+        'Record damaged, expired and slow-moving items separately, because they feed the net realisable value review.',
+        'Count cash in every cash box and safe in the presence of the custodian and a second person. Both sign the count sheet.',
         'Post the count adjustments in Odoo with a reference to the signed sheets, and keep the sheets for the auditor.'
       ] },
-      { h2: 'Which confirmations and reconciliations does the auditor expect?' },
-      { p: 'The auditor expects third-party confirmations for banks and significant balances, and a reconciliation of every subledger to the general ledger at the year-end date. Under ISA 505 the auditor controls the confirmation requests, so your job is to provide accurate lists and addresses early and to chase the counterparties.' },
+      { h2: 'Confirmations and reconciliations for the auditor' },
+      { p: 'Expect requests for third-party evidence on banks and significant balances, and for a reconciliation of every subledger to the general ledger at the year-end date. Under ISA 505 the auditor controls the confirmation requests, so your job is to provide accurate lists and addresses early and to chase the counterparties.' },
       { ul: [
         'Banks: every account, including dormant and closed accounts, loans, guarantees and letters of credit.',
         'Customers and suppliers: balances selected by the auditor, with a reconciliation of each reply that does not agree.',
         'Fixed asset register: additions supported by invoices, disposals approved, assets physically verified, the register agreed to cost and accumulated depreciation.',
-        'Intercompany: balances and transactions agreed in writing with each related company before T, with differences explained, not netted.',
+        'Intercompany: balances and transactions agreed in writing with each related company before T, with every difference explained and none netted off.',
         'Cut-off: the last goods receipt, delivery note and invoice numbers before and after T, tested against the period in which they were posted.',
         'Payroll, social insurance and withholding tax accounts reconciled to the filed returns.'
       ] },
@@ -100,10 +100,10 @@ module.exports = {
       { p: 'At year-end, reconcile the e-invoice data held by the tax authority to the revenue, purchases and VAT accounts in your ledger for the full year. In Egypt, compare the documents on the ETA portal (issued and received, valid, cancelled and rejected) with posted invoices and credit notes. In Saudi Arabia, compare the standard tax invoices cleared and the simplified invoices reported through ZATCA’s FATOORA platform with the ledger.' },
       { p: 'The usual differences are invoices cancelled or rejected on the portal but still posted in the ledger, credit notes issued in the ERP but not submitted, and December invoices submitted in January. Then reconcile the VAT returns filed for the year to the VAT accounts in the general ledger, and explain every difference before the auditor asks. The common configuration errors behind these differences are described in [[blog/egypt-eta-einvoicing-odoo-mistakes/|our article on Egypt ETA e-invoicing mistakes in Odoo]].' },
       { h2: 'How do you lock the fiscal year in Odoo?' },
-      { p: 'Lock the year in two steps. After your own review, set the lock date so that no entry can be posted into the closed year by mistake. After the audit is signed and the audit adjustments are posted, set the hard lock date, which Odoo documents as irreversible: it cannot be changed or overridden, regardless of access rights.' },
+      { p: 'Do it in two steps. After your own review, set the lock date so that no entry can be posted into the closed year by mistake. After the audit is signed and the audit adjustments are posted, set the hard lock date, which Odoo documents as irreversible: it cannot be changed or overridden, regardless of access rights.' },
       { p: 'Restrict who can change lock dates to one or two people, and record every change. The Odoo-specific steps for the earnings of the year, and why no manual entry is needed to close income and expense accounts, are explained in the companion article on [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]].' },
       { h2: 'What are the statutory year-end deadlines in Egypt and Saudi Arabia?' },
-      { p: 'The statutory year-end deadlines are the tax or zakat return and, where required, the filing of the financial statements. The table lists only what we verified on an official source; for anything else, confirm the date in force for your fiscal year with your tax adviser.' },
+      { p: 'Two filings set the calendar, the tax or zakat return and, where required, the financial statements. The table lists only what we verified on an official source. For anything else, confirm the date in force for your fiscal year with your tax adviser.' },
       { table: {
         caption: 'Year-end filing obligations (verified November 2026)',
         head: ['Obligation', 'Country', 'Deadline', 'Source'],
@@ -115,8 +115,8 @@ module.exports = {
         ]
       } },
       { p: 'For a December year-end in Saudi Arabia, 120 days lands at the end of April, which means the audited statements, or at least a reliable zakat base, must be ready by early April. Plan the audit backwards from that date, not forwards from January. The difference between the two regimes is explained in [[blog/zakat-vs-corporate-income-tax-saudi/|zakat vs corporate income tax in Saudi Arabia]].' },
-      { h2: 'What are the most common year-end close mistakes?' },
-      { p: 'The most common year-end close mistakes are timing mistakes: work that should have started in October is done in January under pressure. The patterns we see most often:' },
+      { h2: 'Common year-end close mistakes' },
+      { p: 'Timing is behind most of them: work that should have started in October is done in January under pressure. The patterns we see most often:' },
       { ul: [
         'Counting stock a week after year-end with no roll-forward of the movements in between.',
         'Sending confirmation lists late, so replies arrive after the audit opinion is due.',
@@ -126,9 +126,9 @@ module.exports = {
         'Setting the hard lock before audit adjustments are posted, then having to book them in the next year.',
         'Giving the auditor a trial balance without supporting schedules, which turns fieldwork into a reconstruction exercise.'
       ] },
-      { h2: 'What should the auditor receive on day one?' },
-      { p: 'The auditor should receive a complete, indexed file on the first day of fieldwork: the final trial balance, a lead schedule for each balance, every reconciliation signed by its preparer and reviewer, the count sheets, confirmation status and the list of adjustments with their support. Auditors scale their testing to [[blog/materiality-isa-320-threshold/|materiality under ISA 320]], so a clean file on the material balances shortens fieldwork the most.' },
-      { p: 'At MFT we run this calendar with our clients from T-60, and our [[services/internal-audit/|internal audit service]] tests the count, the cut-off and the reconciliations before the external auditor arrives, so findings are fixed while the year is still open.' }
+      { h2: 'The auditor’s file on day one' },
+      { p: 'Hand over a complete, indexed pack when fieldwork starts. It holds the final trial balance, a lead schedule for each balance, every reconciliation signed by its preparer and reviewer, the count sheets, confirmation status and the list of adjustments with their support. Auditors scale their testing to [[blog/materiality-isa-320-threshold/|materiality under ISA 320]], so a clean file on the material balances shortens fieldwork the most.' },
+      { p: 'At MFT we run this calendar with our clients from T-60. Our [[services/internal-audit/|internal audit service]] tests the count, the cut-off and the reconciliations before the external auditor arrives, so findings are fixed while the year is still open.' }
     ],
     faq: [
       { q: 'When should a company start preparing for year-end close?', a: 'About 60 days before the fiscal year-end. That leaves time to agree the audit timetable, clean master data, reconcile e-invoices year to date and plan the stock count. Starting after year-end turns preventable issues into audit findings.' },
@@ -155,8 +155,8 @@ module.exports = {
     date: '2026-11-21',
     title: 'قائمة إقفال السنة المالية في مصر والسعودية: من {lat}T-60{/lat} حتى تقديم الإقرارات',
     metaTitle: 'إقفال السنة المالية: قائمة مراجعة لمصر والسعودية',
-    dek: 'إقفال السنة المالية ليس اثني عشر إقفالًا شهريًا متتاليًا. فهو يضيف الجرد الفعلي والمصادقات ومطابقة الفواتير الإلكترونية والمراجع الخارجي والمواعيد النظامية. إليك الجدول الزمني مهمة بمهمة.',
-    description: 'قائمة عملية لإقفال السنة المالية في مصر والسعودية: جدول زمني من {lat}T-60{/lat} حتى التقديم، والمسؤوليات، وجرد المخزون والنقدية، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.',
+    dek: 'إقفال السنة المالية ليس اثني عشر إقفالًا شهريًا متتاليًا. فهو يضيف الجرد الفعلي والمصادقات ومطابقة الفواتير الإلكترونية والمراجع الخارجي والمواعيد النظامية، ويبدأ العمل فيه قبل نهاية السنة بنحو {lat}60{/lat} يومًا.',
+    description: 'قائمة إقفال السنة المالية في مصر والسعودية: جدول زمني من {lat}T-60{/lat} حتى التقديم، والمسؤوليات، والجرد، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.',
     keywords: [
       'إقفال السنة المالية',
       'خطوات إقفال السنة المالية',
@@ -168,19 +168,19 @@ module.exports = {
     about: ['إقفال السنة المالية', 'هيئة الزكاة والضريبة والجمارك', 'مصلحة الضرائب المصرية', 'معياري المراجعة {lat}ISA 501{/lat} و{lat}ISA 505{/lat}', '{lat}Odoo{/lat}'],
     answer: 'قائمة إقفال السنة المالية ترتّب العمل من نحو {lat}60{/lat} يومًا قبل نهاية السنة حتى تقديم القوائم المراجَعة والإقرارات: التخطيط مع المراجع الخارجي، وتنظيف البيانات الأساسية، وجرد المخزون والنقدية في تاريخ نهاية السنة، وإرسال المصادقات، ومطابقة كل دفتر مساعد وبوابة فواتير إلكترونية وحساب ضريبة قيمة مضافة مع الأستاذ العام، ثم قيود التسوية، وقفل السنة في النظام، وتسليم ملف مكتمل للمراجع.',
     takeaways: [
-      'ابدأ عند {lat}T-60{/lat}: معظم مشكلات نهاية السنة تظهر في أكتوبر ونوفمبر، لا في يناير.',
+      'ابدأ عند {lat}T-60{/lat}: مشكلات نهاية السنة تظهر في الدفاتر منذ أكتوبر ونوفمبر.',
       'جرد المخزون وجرد النقدية يتمّان في تاريخ نهاية السنة ولا يمكن إعادتهما لاحقًا.',
-      'طابق بيانات الفواتير الإلكترونية لدى مصلحة الضرائب أو هيئة الزكاة مع الدفاتر عن السنة كاملة، لا عن ديسمبر وحده.',
+      'طابق بيانات الفواتير الإلكترونية لدى مصلحة الضرائب أو هيئة الزكاة مع الدفاتر عن السنة كاملة، فمطابقة ديسمبر وحده تترك مستندات ملغاة أو مرفوضة من أشهر سابقة.',
       'استخدم تاريخ القفل بعد مراجعتك الداخلية، والقفل النهائي فقط بعد توقيع المراجع.',
       'في السعودية يُقدَّم الإقرار الزكوي أو الضريبي خلال {lat}120{/lat} يومًا من نهاية السنة، فخطّط بالعكس من هذا الموعد.'
     ],
     body: [
       { p: 'في كل يناير نلتقي بالفريق المالي نفسه مرتين. الأولى في أول يوم عمل، والجميع واثق أن السنة أوشكت على الإقفال. والثانية في الأسبوع الثالث، والفريق يطارد فرق جرد، ومصادقة بنكية لم تصل، وإجمالي فواتير إلكترونية لا يطابق الإيرادات. لم تبدأ أي من هذه المشكلات في يناير، فقد كانت كلها ظاهرة في الدفاتر منذ أكتوبر.' },
-      { p: 'هذه قائمة إقفال السنة المالية التي نعمل بها مع الشركات في مصر والسعودية، من {lat}60{/lat} يومًا قبل نهاية السنة حتى تقديم الإقرارات: من يفعل ماذا، ومتى، وما الذي سيبحث عنه المراجع الخارجي. أما قيود التسوية نفسها (المستحقات، والخسائر الائتمانية المتوقعة، والمخصصات، ومكافأة نهاية الخدمة) فنتناولها في المقال المكمّل عن [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية الجردية والاستعداد للمراجعة]].' },
+      { p: 'الجدول الزمني التالي هو ما نعمل به مع الشركات في مصر والسعودية. يبدأ قبل نهاية السنة بنحو {lat}60{/lat} يومًا وينتهي بتقديم الإقرارات. أما قيود التسوية نفسها (المستحقات، والخسائر الائتمانية المتوقعة، والمخصصات، ومكافأة نهاية الخدمة) فلها مقال مكمّل عن [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية الجردية والاستعداد للمراجعة]].' },
       { h2: 'ما المقصود بإقفال السنة المالية؟' },
-      { p: 'إقفال السنة المالية هو مجموعة الإجراءات التي تُنهي السجلات المحاسبية للشركة عن سنة مالية كاملة، حتى يمكن إعداد القوائم المالية النظامية ومراجعتها وإيداعها، واستخدامها أساسًا لإقرار ضريبة الدخل أو الإقرار الزكوي. وينتهي الإقفال بقفل السنة في نظام تخطيط الموارد وتوقيع تقرير المراجع.' },
-      { h2: 'ما الفرق بين إقفال السنة المالية والإقفال الشهري؟' },
-      { p: 'إقفال السنة المالية يكرر روتين الإقفال الشهري ويضيف إليه أعمالًا لا تحدث إلا مرة في السنة، وبحضور طرف خارجي. وأساس ذلك [[blog/month-end-close-checklist-odoo/|قائمة إقفال شهري منضبطة في {lat}Odoo{/lat}]]: فإذا أُقفلت الأشهر الأحد عشر الأولى كما يجب، يصبح ديسمبر شهرًا عاديًا مضافًا إليه البنود التالية.' },
+      { p: 'هو مجموعة الإجراءات التي تُنهي السجلات المحاسبية للشركة عن سنة مالية كاملة. بعدها يمكن إعداد القوائم المالية النظامية ومراجعتها وإيداعها، واستخدامها أساسًا لإقرار ضريبة الدخل أو الإقرار الزكوي. وينتهي الإقفال بقفل السنة في نظام تخطيط الموارد وتوقيع تقرير المراجع.' },
+      { h2: 'ما يزيده إقفال السنة على الإقفال الشهري' },
+      { p: 'يتكرر في ديسمبر الروتين الشهري نفسه، وتُضاف إليه أعمال لا تحدث إلا مرة في السنة وبحضور طرف خارجي. وأساس ذلك [[blog/month-end-close-checklist-odoo/|قائمة إقفال شهري منضبطة في {lat}Odoo{/lat}]]: فإذا أُقفلت الأشهر الأحد عشر الأولى كما يجب، يصبح ديسمبر شهرًا عاديًا مضافًا إليه البنود التالية.' },
       { table: {
         caption: 'الإقفال الشهري مقارنة بإقفال السنة المالية',
         head: ['المجال', 'الإقفال الشهري', 'إقفال السنة المالية'],
@@ -195,8 +195,8 @@ module.exports = {
         ]
       } },
       { p: 'والفرق التي بدأت أتمتة أجزاء من الروتين الشهري يمكنها أن ترى أين يفيد الذكاء الاصطناعي وأين لا يفيد في [[blog/ai-month-end-close-financial-reporting/|دليلنا للذكاء الاصطناعي في الإقفال الشهري والتقارير المالية]]. أما بنود العمود الثالث فما زالت تحتاج إلى حضور ميداني وحكم مهني.' },
-      { h2: 'ما الجدول الزمني لإقفال السنة المالية من {lat}T-60{/lat} حتى التقديم؟' },
-      { p: 'يبدأ الجدول الزمني لإقفال السنة المالية قبل نهاية السنة بنحو {lat}60{/lat} يومًا وينتهي بتقديم آخر إقرار نظامي. الرمز {lat}T{/lat} هو تاريخ نهاية السنة. التواريخ إطار للتخطيط لا قاعدة ملزمة، فاختصرها إذا كانت مراجعتك أبكر.' },
+      { h2: 'الجدول الزمني من {lat}T-60{/lat} حتى التقديم' },
+      { p: 'يبدأ العمل قبل نهاية السنة بنحو {lat}60{/lat} يومًا وينتهي بتقديم آخر إقرار نظامي. الرمز {lat}T{/lat} هو تاريخ نهاية السنة. والتواريخ إطار للتخطيط، فاختصرها إذا كانت مراجعتك أبكر.' },
       { table: {
         caption: 'الجدول الزمني لإقفال السنة المالية ({lat}T{/lat} = تاريخ نهاية السنة)',
         head: ['التوقيت', 'المهام الرئيسية', 'المسؤول'],
@@ -211,8 +211,8 @@ module.exports = {
           ['التقديم', 'اعتماد القوائم وتوقيعها؛ تقديم الإقرار الضريبي أو الزكوي وإيداع القوائم في المواعيد النظامية؛ ضبط تاريخ القفل النهائي', 'مجلس الإدارة والمدير المالي والمستشار الضريبي']
         ]
       } },
-      { h2: 'من المسؤول عن كل مهمة في إقفال السنة؟' },
-      { p: 'كل مهمة في إقفال السنة تحتاج إلى مسؤول واحد مسمّى ومراجِع واحد مسمّى، مكتوبين في جدول الإقفال. فالمسؤولية المشتركة هي الطريق المعتاد إلى مصادقات بلا رد ومطابقات بلا توقيع.' },
+      { h2: 'توزيع المسؤوليات' },
+      { p: 'يُكتب في جدول الإقفال أمام كل مهمة اسمان: من ينفّذها ومن يراجعها. فالمسؤولية المشتركة هي الطريق المعتاد إلى مصادقات بلا رد ومطابقات بلا توقيع.' },
       { ul: [
         'المدير المالي: جدول الإقفال، والعلاقة مع المراجع، والتقديرات، والاعتماد النهائي.',
         'رئيس الحسابات: المطابقات، وقيود التسوية، وميزان المراجعة، والكشوف المؤيدة.',
@@ -223,7 +223,7 @@ module.exports = {
         'المراجعة الداخلية إن وجدت: فحص مستقل للجرد واختبار الفصل الدوري ومراجعة الإقفال نفسه.'
       ] },
       { h2: 'كيف يُنفَّذ الجرد الفعلي للمخزون وجرد النقدية؟' },
-      { p: 'يُنفَّذ جرد المخزون وجرد النقدية في تاريخ نهاية السنة، أو في أقرب تاريخ ممكن مع تسوية موثقة للحركات بينهما، لأنهما لا يمكن تكرارهما لاحقًا. وعندما يكون المخزون جوهريًا، يُلزم معيار المراجعة {lat}ISA 501{/lat} المراجع الخارجي بحضور الجرد الفعلي ما لم يكن ذلك غير عملي، فاتفق معه على التاريخ والمواقع عند {lat}T-60{/lat}.' },
+      { p: 'موعدهما تاريخ نهاية السنة، أو أقرب تاريخ ممكن مع تسوية موثقة للحركات بينهما، لأن أيًّا منهما لا يمكن تكراره لاحقًا. وعندما يكون المخزون جوهريًا، يُلزم معيار المراجعة {lat}ISA 501{/lat} المراجع الخارجي بحضور الجرد الفعلي ما لم يكن ذلك غير عملي، فاتفق معه على التاريخ والمواقع عند {lat}T-60{/lat}.' },
       { ol: [
         'أصدر تعليمات جرد مكتوبة: فرق من شخصين، وعدّادون مستقلون عن أمين المخزن، وقوائم جرد مرقمة مسبقًا أو جلسات مسح ضوئي، وطريقة معالجة التالف والبضاعة لدى الغير أو للغير.',
         'أوقف الاستلام والصرف أثناء الجرد، أو افصلهما فعليًا وفي {lat}Odoo{/lat}.',
@@ -232,24 +232,24 @@ module.exports = {
         'اجرد النقدية في كل خزينة بحضور أمينها وشخص ثانٍ، ويوقّع الاثنان محضر الجرد.',
         'رحّل تسويات الجرد في {lat}Odoo{/lat} مع الإشارة إلى المحاضر الموقعة، واحتفظ بها للمراجع.'
       ] },
-      { h2: 'ما المصادقات والمطابقات التي يتوقعها المراجع الخارجي؟' },
-      { p: 'يتوقع المراجع مصادقات من الغير للبنوك والأرصدة المهمة، ومطابقة كل دفتر مساعد مع الأستاذ العام في تاريخ نهاية السنة. ووفق معيار {lat}ISA 505{/lat} يتحكم المراجع في إرسال طلبات المصادقة، فمهمتك تقديم قوائم وعناوين دقيقة مبكرًا ومتابعة الأطراف حتى ترد.' },
+      { h2: 'ما ينتظره المراجع الخارجي من مصادقات ومطابقات' },
+      { p: 'سيطلب المراجع تأييدًا من الغير لأرصدة البنوك والأرصدة المهمة، ومطابقة كل دفتر مساعد مع الأستاذ العام في تاريخ نهاية السنة. ووفق معيار {lat}ISA 505{/lat} يتحكم المراجع في إرسال طلبات المصادقة، فمهمتك تقديم قوائم وعناوين دقيقة مبكرًا ومتابعة الأطراف حتى ترد.' },
       { ul: [
         'البنوك: كل الحسابات بما فيها الخاملة والمغلقة، والقروض، وخطابات الضمان، والاعتمادات المستندية.',
         'العملاء والموردون: الأرصدة التي يختارها المراجع، مع تسوية كل رد لا يتطابق.',
         'سجل الأصول الثابتة: إضافات مؤيدة بفواتير، واستبعادات معتمدة، وأصول مفحوصة فعليًا، والسجل مطابق للتكلفة ومجمع الإهلاك.',
-        'الشركات الشقيقة: أرصدة ومعاملات متفق عليها كتابيًا مع كل شركة قبل نهاية السنة، والفروق مفسَّرة لا مُقاصّة.',
+        'الشركات الشقيقة: أرصدة ومعاملات متفق عليها كتابيًا مع كل شركة قبل نهاية السنة، وكل فرق مفسَّر دون مقاصّة.',
         'الفصل الدوري: آخر أرقام أذون الاستلام والصرف والفواتير قبل نهاية السنة وبعدها، مختبرة مقابل الفترة التي رُحّلت فيها.',
         'حسابات الرواتب والتأمينات الاجتماعية وضريبة الخصم مطابقة مع الإقرارات المقدمة.'
       ] },
-      { h2: 'كيف تطابق الفواتير الإلكترونية وضريبة القيمة المضافة في نهاية السنة؟' },
-      { p: 'في نهاية السنة طابق بيانات الفواتير الإلكترونية المسجلة لدى الجهة الضريبية مع حسابات الإيرادات والمشتريات وضريبة القيمة المضافة في دفاترك عن السنة كاملة. في مصر، قارن المستندات على منظومة مصلحة الضرائب (الصادرة والواردة، والصحيحة والملغاة والمرفوضة) بالفواتير والإشعارات المرحّلة. وفي السعودية، قارن الفواتير الضريبية المعتمدة والفواتير المبسطة المبلَّغ عنها عبر منصة {lat}FATOORA{/lat} لدى هيئة الزكاة والضريبة والجمارك بالدفاتر.' },
+      { h2: 'مطابقة الفواتير الإلكترونية وضريبة القيمة المضافة عن السنة كاملة' },
+      { p: 'قارن ما سجّلته الجهة الضريبية من فواتير إلكترونية بحسابات الإيرادات والمشتريات وضريبة القيمة المضافة في دفاترك، عن الاثني عشر شهرًا كلها. في مصر، قارن المستندات على منظومة مصلحة الضرائب (الصادرة والواردة، والصحيحة والملغاة والمرفوضة) بالفواتير والإشعارات المرحّلة. وفي السعودية، قارن الفواتير الضريبية المعتمدة والفواتير المبسطة المبلَّغ عنها عبر منصة {lat}FATOORA{/lat} لدى هيئة الزكاة والضريبة والجمارك بالدفاتر.' },
       { p: 'وأكثر الفروق شيوعًا: فواتير ملغاة أو مرفوضة على المنظومة ما زالت مرحّلة في الدفاتر، وإشعارات دائنة صدرت في النظام ولم تُرسل، وفواتير ديسمبر التي أُرسلت في يناير. بعد ذلك طابق إقرارات القيمة المضافة المقدمة عن السنة مع حسابات الضريبة في الأستاذ العام، وفسّر كل فرق قبل أن يسأل المراجع. والأخطاء الإعدادية التي تقف وراء هذه الفروق شرحناها في [[blog/egypt-eta-einvoicing-odoo-mistakes/|مقالنا عن أخطاء الفاتورة الإلكترونية المصرية في {lat}Odoo{/lat}]].' },
       { h2: 'كيف تقفل السنة المالية في {lat}Odoo{/lat}؟' },
-      { p: 'اقفل السنة على خطوتين. بعد مراجعتك الداخلية اضبط تاريخ القفل حتى لا يُرحَّل أي قيد إلى السنة المقفلة بالخطأ. وبعد توقيع تقرير المراجعة وترحيل تسويات المراجع اضبط تاريخ القفل النهائي ({lat}Hard lock date{/lat})، الذي توثّقه {lat}Odoo{/lat} بأنه نهائي لا يمكن تغييره أو تجاوزه أيًا كانت الصلاحيات.' },
+      { p: 'يجري القفل على خطوتين. بعد مراجعتك الداخلية اضبط تاريخ القفل حتى لا يُرحَّل أي قيد إلى السنة المقفلة بالخطأ. وبعد توقيع تقرير المراجعة وترحيل تسويات المراجع اضبط تاريخ القفل النهائي ({lat}Hard lock date{/lat})، الذي توثّقه {lat}Odoo{/lat} بأنه نهائي لا يمكن تغييره أو تجاوزه أيًا كانت الصلاحيات.' },
       { p: 'اقصر صلاحية تغيير تواريخ القفل على شخص أو اثنين، وسجّل كل تغيير. أما معالجة أرباح السنة في {lat}Odoo{/lat}، ولماذا لا تحتاج إلى قيد يدوي لإقفال حسابات الإيرادات والمصروفات، فنشرحها في المقال المكمّل عن [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية الجردية]].' },
       { h2: 'ما المواعيد النظامية لنهاية السنة في مصر والسعودية؟' },
-      { p: 'المواعيد النظامية لنهاية السنة هي موعد الإقرار الضريبي أو الزكوي، وموعد إيداع القوائم المالية حيث يكون مطلوبًا. لا يعرض الجدول إلا ما تحققنا منه من مصدر رسمي، وما عداه تأكد من الموعد الساري لسنتك المالية مع مستشارك الضريبي.' },
+      { p: 'موعدان يحكمان الجدول: موعد الإقرار الضريبي أو الزكوي، وموعد إيداع القوائم المالية حيث يكون مطلوبًا. لا يعرض الجدول إلا ما تحققنا منه من مصدر رسمي، وما عداه تأكد من الموعد الساري لسنتك المالية مع مستشارك الضريبي.' },
       { table: {
         caption: 'التزامات التقديم في نهاية السنة (تم التحقق في نوفمبر {lat}2026{/lat})',
         head: ['الالتزام', 'الدولة', 'الموعد', 'المصدر'],
@@ -261,8 +261,8 @@ module.exports = {
         ]
       } },
       { p: 'لشركة سعودية تنتهي سنتها في ديسمبر، تنتهي مهلة {lat}120{/lat} يومًا في أواخر أبريل، أي أن القوائم المراجَعة، أو على الأقل وعاءً زكويًا موثوقًا، يجب أن تكون جاهزة في أوائل أبريل. خطّط للمراجعة بالعكس من هذا الموعد، لا إلى الأمام من يناير. والفرق بين النظامين نشرحه في [[blog/zakat-vs-corporate-income-tax-saudi/|الزكاة وضريبة الدخل على الشركات في السعودية]].' },
-      { h2: 'ما أكثر أخطاء إقفال السنة المالية شيوعًا؟' },
-      { p: 'أكثر أخطاء إقفال السنة المالية شيوعًا أخطاء توقيت: عمل كان يجب أن يبدأ في أكتوبر يُنجز في يناير تحت الضغط. والأنماط التي نراها أكثر من غيرها:' },
+      { h2: 'أخطاء الإقفال الشائعة أخطاء توقيت' },
+      { p: 'عمل كان يجب أن يبدأ في أكتوبر يُنجز في يناير تحت الضغط. وهذه الأنماط التي نراها أكثر من غيرها:' },
       { ul: [
         'جرد المخزون بعد نهاية السنة بأسبوع دون تسوية الحركات التي وقعت بينهما.',
         'إرسال قوائم المصادقات متأخرة، فتصل الردود بعد موعد رأي المراجع.',
@@ -272,8 +272,8 @@ module.exports = {
         'ضبط القفل النهائي قبل ترحيل تسويات المراجع، ثم الاضطرار إلى قيدها في السنة التالية.',
         'تسليم المراجع ميزان مراجعة بلا كشوف مؤيدة، فيتحول العمل الميداني إلى إعادة بناء للحسابات.'
       ] },
-      { h2: 'ماذا يجب أن يستلم المراجع في اليوم الأول؟' },
-      { p: 'يجب أن يستلم المراجع في أول يوم من العمل الميداني ملفًا مكتملًا ومفهرسًا: ميزان المراجعة النهائي، وكشفًا رئيسيًا لكل رصيد، وكل مطابقة موقعة من معدّها ومراجعها، ومحاضر الجرد، وحالة المصادقات، وقائمة قيود التسوية بمستنداتها. والمراجع يحدد حجم اختباراته وفق [[blog/materiality-isa-320-threshold/|الأهمية النسبية بمعيار {lat}ISA 320{/lat}]]، لذا فإن ملفًا نظيفًا للأرصدة الجوهرية هو أكثر ما يختصر العمل الميداني.' },
+      { h2: 'ملف المراجع في اليوم الأول' },
+      { p: 'سلّم مع بداية العمل الميداني حزمة مكتملة ومفهرسة. تضم ميزان المراجعة النهائي، وكشفًا رئيسيًا لكل رصيد، وكل مطابقة موقعة من معدّها ومراجعها، ومحاضر الجرد، وحالة المصادقات، وقائمة قيود التسوية بمستنداتها. والمراجع يحدد حجم اختباراته وفق [[blog/materiality-isa-320-threshold/|الأهمية النسبية بمعيار {lat}ISA 320{/lat}]]، لذا فإن ملفًا نظيفًا للأرصدة الجوهرية هو أكثر ما يختصر العمل الميداني.' },
       { p: 'في {lat}MFT{/lat} نبدأ هذا الجدول مع عملائنا من {lat}T-60{/lat}، وتختبر [[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا الجرد والفصل الدوري والمطابقات قبل وصول المراجع الخارجي، فتُعالَج الملاحظات والسنة ما زالت مفتوحة.' }
     ],
     faq: [

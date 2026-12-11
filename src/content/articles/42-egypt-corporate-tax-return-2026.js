@@ -25,14 +25,14 @@ module.exports = {
     takeaways: [
       'The return is due four months after year end: 30 April 2027 for calendar-year 2026, following the pattern the ETA announced for 2025 returns (30 April 2026).',
       'E-filing on the ETA website is mandatory, and the taxpayer and the tax adviser both sign off before submission, according to PwC.',
-      'The standard corporate rate is 22.5% of taxable profit; the balance is payable with the return after advance payments and withholding credits.',
+      'The standard corporate rate is 22.5% of taxable profit. The balance is payable with the return after advance payments and withholding credits.',
       'Changes affecting 2026: the shorter bad-debt period and the new debt-to-equity ratio under Law No. 151 of 2026, and deductibility of the health insurance contribution under Law No. 155 of 2026.',
       'Transfer pricing documentation follows the return: the local file is generally due two months after the return deadline, according to Andersen.',
       'Work backwards from 30 April: close by mid-February, audit by end of March, compute and review in April.'
     ],
     body: [
-      { p: 'The corporate income tax return is the one document that brings the whole year together: the closed ledger, the audit adjustments, the payroll, the VAT, the withholding credits and the book-tax adjustments. Most problems found later in an inspection were visible, and fixable, in the weeks before filing. This guide gives a working sequence from the trial balance to the filed return for the 2026 financial year, the changes that affect 2026, and the file to keep, as of 8 December 2026.' },
-      { p: 'The corporate income tax return, in Egypt, is the annual return a legal person files with the Egyptian Tax Authority declaring its taxable profit and the tax due under Income Tax Law No. 91 of 2005, under the procedures of the Unified Tax Procedures Law No. 206 of 2020. Filing the return is also the taxpayer’s first statement of position if the year is later inspected.' },
+      { p: 'The corporate income tax return is the one document that brings the whole year together: the closed ledger, the audit adjustments, the payroll, the VAT, the withholding credits and the book-tax adjustments. Most problems found later in an inspection were visible, and fixable, in the weeks before filing. The rules described here are as of 8 December 2026.' },
+      { p: 'Formally, it is the annual return a legal person files with the Egyptian Tax Authority (ETA), declaring its taxable profit and the tax due. The tax is set by Income Tax Law No. 91 of 2005, and filing follows the procedures of the Unified Tax Procedures Law No. 206 of 2020. Filing the return is also the taxpayer’s first statement of position if the year is later inspected.' },
       { h2: 'When is the 2026 corporate tax return due in Egypt?' },
       { p: 'For a company whose financial year ends on 31 December 2026, the return is due by 30 April 2027, four months after year end. The ETA announced 30 April 2026 as the deadline for 2025 returns of legal persons, as reported by the Egyptian press in April 2026, and professional summaries describe the same four-month rule. Companies with a different year end file within four months of their own year end.' },
       { p: 'Confirm the date on the ETA portal in April 2027, including any announced extension and how a deadline falling on a weekend or holiday is treated. Do not plan to file on the last day: portal load and signature issues are common in the final week.' },
@@ -40,7 +40,7 @@ module.exports = {
         caption: 'Working backwards from the deadline (calendar-year company, illustrative plan)',
         head: ['By', 'Milestone', 'Owner'],
         rows: [
-          ['31 January 2027', 'Payroll annual settlement filed; December VAT return filed; ledger closed for December', 'Chief accountant'],
+          ['31 January 2027', 'Payroll annual settlement filed, December VAT return filed, ledger closed for December', 'Chief accountant'],
           ['15 February 2027', 'Trial balance closed, reconciliations signed, draft financial statements', 'Finance manager'],
           ['31 March 2027', 'External audit completed; audit adjustments posted', 'CFO with external auditor'],
           ['15 April 2027', 'Book-tax bridge, tax depreciation and credits schedule reviewed', 'Tax adviser'],
@@ -48,56 +48,57 @@ module.exports = {
           ['30 April 2027', 'Statutory deadline (confirm on the ETA portal)', '']
         ]
       } },
-      { h2: 'What changed for the 2026 return?' },
+      { h2: 'Law 151 and Law 155: what moved in 2026' },
       { p: 'Three 2026 changes affect most corporate computations for the 2026 year. Check the effective dates against your year, because the second facilitation package took effect mid-year, on 29 July 2026 for most laws, according to KPMG and PwC.' },
       { ul: [
         'Bad debts: Law No. 151 of 2026 reduced the legal recovery period needed before deducting a bad debt from 18 to 12 months from maturity, according to EY and PwC.',
-        'Interest: according to PwC, Law No. 151 of 2026 introduced a general debt-to-equity ratio of 2:1 for interest deductibility, with a higher ratio for certain national infrastructure projects; confirm how it applies to your 2026 year.',
+        'Interest: according to PwC, Law No. 151 of 2026 introduced a general debt-to-equity ratio of 2:1 for interest deductibility, with a higher ratio for certain national infrastructure projects. Confirm how it applies to your 2026 year.',
         'Health insurance contribution: Law No. 155 of 2026 made the comprehensive health insurance contribution of 0.25% of revenues a deductible cost, effective 3 August 2026, according to KPMG and PwC.',
-        'Estimated assessment: the repeal of Article 18 by Law No. 151 of 2026 does not change the 2026 return for companies with books, and the old rules continue for tax periods up to 2027; see [[blog/egypt-law-151-2026-end-of-estimated-assessment/|our guide to Law 151 of 2026]].'
+        'Estimated assessment: the repeal of Article 18 by Law No. 151 of 2026 does not change the 2026 return for companies with books, and the old rules continue for tax periods up to 2027. See [[blog/egypt-law-151-2026-end-of-estimated-assessment/|our guide to Law 151 of 2026]].'
       ] },
       { h2: 'How do you get from the trial balance to the corporate tax return?' },
-      { p: 'You get there in a fixed sequence, where each step is reconciled before the next starts. Skipping a reconciliation usually means the return is filed on figures that cannot be defended.' },
+      { p: 'Work in a fixed sequence, where each step is reconciled before the next starts. Skipping a reconciliation usually means the return is filed on figures that cannot be defended.' },
       { ol: [
         'Close the ledger: post accruals, prepayments, inventory, depreciation and provisions, and reconcile every bank account, as in [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]].',
         'Reconcile the subsidiary ledgers: receivables, payables, inventory and fixed assets agree with the general ledger.',
         'Reconcile the tax accounts: VAT payable to the monthly returns, salary tax to the payroll filings and the annual settlement, withholding tax to the quarterly forms.',
         'Reconcile revenue to the e-invoice and e-receipt portals, and list expenses without an accepted e-document.',
-        'Finalise the audited financial statements and post the audit adjustments; the profit before tax in the return must match the audited figure.',
+        'Finalise the audited financial statements and post the audit adjustments. The profit before tax in the return must match the audited figure.',
         'Prepare the book-tax bridge: tax depreciation, provisions, non-deductible items, donations, bad debts and interest, as explained in [[blog/egypt-book-tax-adjustments/|book-tax adjustments in Egypt]].',
         'Apply losses carried forward (up to five years, according to PwC and Deloitte) and compute tax at 22.5%.',
         'Deduct credits: advance payments made and amounts withheld from the company under the withholding system, supported by the withholding certificates or portal statements.',
         'Review, sign off with the tax adviser, submit on the ETA portal and pay the balance.'
       ] },
-      { h2: 'Which reconciliations does the ETA expect to tie?' },
-      { p: 'The ETA now holds electronic data on most of a company’s transactions, so the return is read against that data. These are the reconciliations that should tie before filing:' },
+      { h2: 'Reconciliations to tie before filing' },
+      { p: 'The ETA now holds electronic data on most of a company’s transactions, so the return is read against that data. Five sets of figures should agree with their source before you submit:' },
       { table: {
         caption: 'Pre-filing reconciliations for the 2026 corporate return',
         head: ['Return figure', 'Must agree with', 'Common break'],
         rows: [
-          ['Revenue', 'Accepted e-invoices and e-receipts for the year, net of credit notes', 'Cancelled or rejected documents still in the ledger; December cut-off'],
-          ['Revenue and purchases', 'The twelve monthly VAT returns', 'Late-posted invoices; exempt and zero-rated sales coded wrongly'],
+          ['Revenue', 'Accepted e-invoices and e-receipts for the year, net of credit notes', 'Cancelled or rejected documents still in the ledger, December cut-off'],
+          ['Revenue and purchases', 'The twelve monthly VAT returns', 'Late-posted invoices, exempt and zero-rated sales coded wrongly'],
           ['Salaries', 'Payroll system and the annual payroll settlement (form 6)', 'Bonuses paid outside payroll'],
           ['Withholding credits', 'Withholding statements from customers and the ETA portal', 'Credits claimed without supporting forms'],
           ['Deductible costs', 'Supplier e-invoices accepted on the portal', 'Costs from suppliers who did not issue e-invoices']
         ]
       } },
-      { p: 'The VAT reconciliation is set out in [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]], the payroll side in [[blog/egypt-payroll-tax-2026/|Egypt payroll tax 2026]], and the e-invoice breaks in [[blog/egypt-eta-einvoicing-odoo-mistakes/|common ETA e-invoicing mistakes in Odoo]].' },
-      { h2: 'What should accompany the return?' },
-      { p: 'The return is submitted electronically on the ETA portal, and the portal sets out the attachments required for each type of taxpayer. In practice a company should have ready, and normally attach or upload, the following; confirm the current list on the portal:' },
+      { p: 'The VAT reconciliation is set out in [[blog/egypt-vat-return-odoo/|preparing the Egypt VAT return from Odoo]]. The payroll side is in [[blog/egypt-payroll-tax-2026/|Egypt payroll tax 2026]], and the e-invoice breaks are in [[blog/egypt-eta-einvoicing-odoo-mistakes/|common ETA e-invoicing mistakes in Odoo]].' },
+      { h2: 'Attachments and sign-off' },
+      { p: 'The return is submitted electronically on the ETA portal, and the portal sets out the attachments required for each type of taxpayer. In practice a company should have the following ready, and normally attach or upload it. Confirm the current list on the portal.' },
       { ul: [
         'The financial statements for the year and, where the company is subject to audit, the auditor’s report.',
         'The book-tax reconciliation and its supporting schedules.',
         'The schedule of tax depreciation and the fixed asset movements.',
         'The schedule of advance payments and withholding credits claimed.',
-        'Related-party transaction information where applicable; Andersen reports that the transfer pricing local file is generally due two months after the return deadline, which would be 30 June 2027 for a calendar-year company.'
+        'Related-party transaction information where applicable. Andersen reports that the transfer pricing local file is generally due two months after the return deadline, which would be 30 June 2027 for a calendar-year company.'
       ] },
-      { p: 'PwC reports that e-filing is mandatory and that both the taxpayer and the tax adviser must sign off before submission, and that the tax balance is payable on the date the return is submitted after deducting advance payments. Keep the submission receipt and the payment confirmation in the tax file.' },
+      { p: 'PwC reports that e-filing is mandatory and that both the taxpayer and the tax adviser must sign off before submission. It also reports that the tax balance is payable on the date the return is submitted, after deducting advance payments. Keep the submission receipt and the payment confirmation in the tax file.' },
       { h2: 'What happens if the return is late or wrong?' },
-      { p: 'A late or incorrect return exposes the company to penalties under the Unified Tax Procedures Law No. 206 of 2020 and to delay charges on unpaid tax. Since Law No. 7 of 2025, delay charges and additional tax are capped at 100% of the original tax, according to KPMG and EY. More important in practice, a weak return invites inspection and makes the defence harder, because the company’s own figures are the starting point. If an assessment does follow, the objection route is in [[blog/egypt-tax-disputes-objection-appeal/|tax disputes and appeals in Egypt]].' },
-      { h2: 'How do you keep the return defensible for an inspection?' },
-      { p: 'Keep one indexed tax file for the year, built while preparing the return, not after a notice arrives. The structure in [[blog/egypt-tax-inspection-readiness/|our tax inspection readiness guide]] works for this: trial balance, audited statements, the bridge, each reconciliation above, and the evidence behind each adjustment. A company that can produce this file in a day usually has a short inspection.' },
-      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] prepares the reconciliations, the book-tax bridge and the return file with the company and its tax adviser, and our [[services/odoo-erp/|Odoo team]] sets up the ledger so that VAT, payroll and e-invoice reconciliations come out of the system. Statutory audit opinions remain with the company’s licensed external auditor. This guide is general information as of 8 December 2026, not legal or tax advice for a specific case; confirm the deadline, forms and attachments on the ETA portal with your adviser.' }
+      { p: 'The company is exposed to penalties under the Unified Tax Procedures Law No. 206 of 2020 and to delay charges on unpaid tax. Since Law No. 7 of 2025, delay charges and additional tax are capped at 100% of the original tax, according to KPMG and EY. More important in practice, a weak return invites inspection and makes the defence harder, because the company’s own figures are the starting point. If an assessment does follow, the objection route is in [[blog/egypt-tax-disputes-objection-appeal/|tax disputes and appeals in Egypt]].' },
+      { h2: 'A file that stands up in an inspection' },
+      { p: 'Keep one indexed tax file for the year and build it while preparing the return, before any notice arrives. The structure in [[blog/egypt-tax-inspection-readiness/|our tax inspection readiness guide]] works for this: trial balance, audited statements, the bridge, each reconciliation above, and the evidence behind each adjustment. A company that can produce this file in a day usually has a short inspection.' },
+      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] prepares the reconciliations, the book-tax bridge and the return file with the company and its tax adviser. Our [[services/odoo-erp/|Odoo team]] sets up the ledger so that VAT, payroll and e-invoice reconciliations come out of the system. Statutory audit opinions remain with the company’s licensed external auditor.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. It does not replace legal or tax advice on a specific case. Confirm the deadline, forms and attachments on the ETA portal with your adviser.' }
     ],
     faq: [
       { q: 'When is the 2026 corporate tax return due in Egypt?', a: 'For a 31 December 2026 year end, by 30 April 2027, four months after year end. Companies with other year ends file within four months of their own year end. Confirm on the ETA portal in case of an extension.' },
@@ -147,8 +148,8 @@ module.exports = {
       'اعمل بالعكس من {lat}30{/lat} أبريل: إقفال بحلول منتصف فبراير، ومراجعة بنهاية مارس، وحساب ومراجعة ضريبية في أبريل.'
     ],
     body: [
-      { p: 'إقرار ضريبة الشركات هو المستند الوحيد الذي يجمع السنة كلها: الدفاتر المقفلة، وتسويات المراجعة، والمرتبات، والقيمة المضافة، وأرصدة الخصم تحت حساب الضريبة، والتسويات الضريبية. ومعظم ما يُكتشف لاحقًا في الفحص كان ظاهرًا، وقابلًا للإصلاح، في الأسابيع السابقة على التقديم. يقدم هذا الدليل تسلسلًا عمليًا من ميزان المراجعة إلى الإقرار المقدَّم عن سنة {lat}2026{/lat}، والتعديلات التي تمسها، والملف الواجب الاحتفاظ به، وذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
-      { p: 'إقرار ضريبة الأشخاص الاعتبارية في مصر هو الإقرار السنوي الذي يقدمه الشخص الاعتباري لمصلحة الضرائب بالربح الخاضع والضريبة المستحقة وفق قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}، وبإجراءات قانون الإجراءات الضريبية الموحد رقم {lat}206{/lat} لسنة {lat}2020{/lat}. وتقديم الإقرار هو كذلك أول بيان لموقف الممول إن فُحصت السنة لاحقًا.' },
+      { p: 'إقرار ضريبة الشركات هو المستند الوحيد الذي يجمع السنة كلها: الدفاتر المقفلة، وتسويات المراجعة، والمرتبات، والقيمة المضافة، وأرصدة الخصم تحت حساب الضريبة، والتسويات الضريبية. ومعظم ما يُكتشف لاحقًا في الفحص كان ظاهرًا، وقابلًا للإصلاح، في الأسابيع السابقة على التقديم. والأحكام الواردة هنا كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'واسمه الرسمي إقرار ضريبة الأشخاص الاعتبارية، وهو الإقرار السنوي الذي يقدمه الشخص الاعتباري لمصلحة الضرائب المصرية بالربح الخاضع والضريبة المستحقة. تُحدَّد الضريبة وفق قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}، ويجري التقديم بإجراءات قانون الإجراءات الضريبية الموحد رقم {lat}206{/lat} لسنة {lat}2020{/lat}. وتقديم الإقرار هو كذلك أول بيان لموقف الممول إن فُحصت السنة لاحقًا.' },
       { h2: 'متى يُستحق إقرار ضريبة الشركات عن {lat}2026{/lat} في مصر؟' },
       { p: 'للشركة التي تنتهي سنتها المالية في {lat}31{/lat} ديسمبر {lat}2026{/lat}، يُستحق الإقرار حتى {lat}30{/lat} أبريل {lat}2027{/lat}، أي خلال أربعة أشهر من نهاية السنة. وقد أعلنت المصلحة {lat}30{/lat} أبريل {lat}2026{/lat} موعدًا نهائيًا لإقرارات الأشخاص الاعتبارية عن {lat}2025{/lat}، كما نشرت الصحافة المصرية في أبريل {lat}2026{/lat}، وتصف الملخصات المهنية قاعدة الأشهر الأربعة نفسها. أما الشركات ذات السنة المالية المختلفة فتقدم خلال أربعة أشهر من نهاية سنتها.' },
       { p: 'تأكد من التاريخ على بوابة المصلحة في أبريل {lat}2027{/lat}، بما في ذلك أي مد معلن ومعاملة الميعاد إذا وافق عطلة. ولا تخطط للتقديم في اليوم الأخير: فضغط البوابة ومشكلات التوقيع شائعة في الأسبوع الأخير.' },
@@ -164,56 +165,57 @@ module.exports = {
           ['{lat}30{/lat} أبريل {lat}2027{/lat}', 'الميعاد القانوني (تأكد على بوابة المصلحة)', '']
         ]
       } },
-      { h2: 'ما الذي تغيّر في إقرار {lat}2026{/lat}؟' },
+      { h2: 'تعديلات القانونين {lat}151{/lat} و{lat}155{/lat} في حسابات السنة' },
       { p: 'تمس ثلاثة تعديلات في {lat}2026{/lat} معظم حسابات ضريبة الشركات لهذه السنة. راجع تواريخ السريان على سنتك، لأن حزمة التسهيلات الثانية سرت في منتصف السنة، في {lat}29{/lat} يوليو {lat}2026{/lat} لمعظم القوانين، وفق {lat}KPMG{/lat} و{lat}PwC{/lat}.' },
       { ul: [
         'الديون المعدومة: خفّض القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} مدة إجراءات التحصيل القانونية اللازمة قبل خصم الدين المعدوم من {lat}18{/lat} إلى {lat}12{/lat} شهرًا من الاستحقاق، وفق {lat}EY{/lat} و{lat}PwC{/lat}.',
-        'الفوائد: وفق {lat}PwC{/lat}، أدخل القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} نسبة عامة للقروض إلى حقوق الملكية قدرها {lat}2{/lat} إلى {lat}1{/lat} لخصم الفوائد، مع نسبة أعلى لبعض مشروعات البنية التحتية القومية؛ تأكد من انطباقها على سنة {lat}2026{/lat} لديك.',
+        'الفوائد: وفق {lat}PwC{/lat}، أدخل القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} نسبة عامة للقروض إلى حقوق الملكية قدرها {lat}2{/lat} إلى {lat}1{/lat} لخصم الفوائد، مع نسبة أعلى لبعض مشروعات البنية التحتية القومية. تأكد من انطباقها على سنة {lat}2026{/lat} لديك.',
         'مساهمة التأمين الصحي: جعل القانون رقم {lat}155{/lat} لسنة {lat}2026{/lat} مساهمة التأمين الصحي الشامل بنسبة {lat}0.25%{/lat} من الإيرادات تكلفة واجبة الخصم اعتبارًا من {lat}3{/lat} أغسطس {lat}2026{/lat}، وفق {lat}KPMG{/lat} و{lat}PwC{/lat}.',
-        'المحاسبة التقديرية: إلغاء المادة {lat}18{/lat} بالقانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} لا يغير إقرار {lat}2026{/lat} للشركات التي تمسك دفاتر، وتستمر القواعد القديمة حتى الفترة الضريبية {lat}2027{/lat}؛ راجع [[blog/egypt-law-151-2026-end-of-estimated-assessment/|دليلنا عن القانون {lat}151{/lat} لسنة {lat}2026{/lat}]].'
+        'المحاسبة التقديرية: إلغاء المادة {lat}18{/lat} بالقانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} لا يغير إقرار {lat}2026{/lat} للشركات التي تمسك دفاتر، وتستمر القواعد القديمة حتى الفترة الضريبية {lat}2027{/lat}. راجع [[blog/egypt-law-151-2026-end-of-estimated-assessment/|دليلنا عن القانون {lat}151{/lat} لسنة {lat}2026{/lat}]].'
       ] },
       { h2: 'كيف تنتقل من ميزان المراجعة إلى إقرار ضريبة الشركات؟' },
-      { p: 'تنتقل بتسلسل ثابت، تُطابَق فيه كل خطوة قبل أن تبدأ التالية. وتخطي المطابقة يعني عادةً تقديم الإقرار على أرقام لا يمكن الدفاع عنها.' },
+      { p: 'اعمل بتسلسل ثابت، تُطابَق فيه كل خطوة قبل أن تبدأ التالية. وتخطي المطابقة يعني عادةً تقديم الإقرار على أرقام لا يمكن الدفاع عنها.' },
       { ol: [
         'إقفال الدفاتر: ترحيل المستحقات والمقدمات والمخزون والإهلاك والمخصصات، ومطابقة كل حساب بنكي، كما في [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة]].',
         'مطابقة الدفاتر المساعدة: العملاء والموردون والمخزون والأصول الثابتة مع دفتر الأستاذ العام.',
         'مطابقة الحسابات الضريبية: القيمة المضافة المستحقة مع الإقرارات الشهرية، وضريبة المرتبات مع نماذجها والتسوية السنوية، والخصم تحت حساب الضريبة مع النماذج الربع سنوية.',
         'مطابقة الإيرادات مع بوابتي الفاتورة والإيصال الإلكتروني، وحصر المصروفات التي بلا مستند إلكتروني مقبول.',
-        'اعتماد القوائم المالية المراجعة وترحيل تسويات المراجعة؛ فالربح قبل الضريبة في الإقرار يجب أن يطابق الرقم المراجع.',
+        'اعتماد القوائم المالية المراجعة وترحيل تسويات المراجعة. فالربح قبل الضريبة في الإقرار يجب أن يطابق الرقم المراجع.',
         'إعداد جسر التسوية الضريبية: الإهلاك الضريبي، والمخصصات، والبنود غير واجبة الخصم، والتبرعات، والديون المعدومة، والفوائد، كما نشرح في [[blog/egypt-book-tax-adjustments/|التسويات الضريبية في مصر]].',
         'استنزال الخسائر المرحلة (لمدة أقصاها خمس سنوات، وفق {lat}PwC{/lat} و{lat}Deloitte{/lat}) وحساب الضريبة بسعر {lat}22.5%{/lat}.',
         'خصم الأرصدة الدائنة: الدفعات المقدمة المسددة، والمبالغ المخصومة من الشركة وفق نظام الخصم تحت حساب الضريبة، مؤيدة بالنماذج أو كشوف البوابة.',
         'المراجعة والاعتماد مع المستشار الضريبي، والتقديم على بوابة المصلحة، وسداد الرصيد.'
       ] },
-      { h2: 'ما المطابقات التي تتوقع المصلحة أن تتطابق؟' },
-      { p: 'تملك المصلحة الآن بيانات إلكترونية عن معظم معاملات الشركة، فيُقرأ الإقرار في ضوئها. وهذه المطابقات التي يجب أن تتطابق قبل التقديم:' },
+      { h2: 'مطابقات تُغلق قبل التقديم' },
+      { p: 'تملك المصلحة الآن بيانات إلكترونية عن معظم معاملات الشركة، فيُقرأ الإقرار في ضوئها. ولذلك ينبغي أن تتفق خمس مجموعات من الأرقام مع مصادرها أولًا:' },
       { table: {
         caption: 'مطابقات ما قبل تقديم إقرار الشركات عن {lat}2026{/lat}',
         head: ['رقم الإقرار', 'يجب أن يطابق', 'الخلل الشائع'],
         rows: [
-          ['الإيرادات', 'الفواتير والإيصالات الإلكترونية المقبولة عن السنة، بعد الإشعارات الدائنة', 'مستندات ملغاة أو مرفوضة ما زالت في الدفاتر؛ فصل ديسمبر'],
-          ['الإيرادات والمشتريات', 'إقرارات القيمة المضافة الاثنا عشر', 'فواتير مُرحَّلة متأخرة؛ مبيعات معفاة أو بسعر صفر مكوّدة خطأً'],
+          ['الإيرادات', 'الفواتير والإيصالات الإلكترونية المقبولة عن السنة، بعد الإشعارات الدائنة', 'مستندات ملغاة أو مرفوضة ما زالت في الدفاتر، وفصل ديسمبر'],
+          ['الإيرادات والمشتريات', 'إقرارات القيمة المضافة الاثنا عشر', 'فواتير مُرحَّلة متأخرة، ومبيعات معفاة أو بسعر صفر مكوّدة خطأً'],
           ['الأجور', 'نظام المرتبات والتسوية السنوية (النموذج {lat}6{/lat})', 'مكافآت صُرفت خارج كشف المرتبات'],
           ['أرصدة الخصم تحت حساب الضريبة', 'كشوف الخصم من العملاء وبوابة المصلحة', 'أرصدة مطالب بها بلا نماذج مؤيدة'],
           ['التكاليف واجبة الخصم', 'فواتير الموردين الإلكترونية المقبولة على البوابة', 'تكاليف من موردين لم يصدروا فواتير إلكترونية']
         ]
       } },
-      { p: 'تجد مطابقة القيمة المضافة في [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]]، وجانب المرتبات في [[blog/egypt-payroll-tax-2026/|ضريبة المرتبات في مصر {lat}2026{/lat}]]، وأخطاء الفاتورة الإلكترونية في [[blog/egypt-eta-einvoicing-odoo-mistakes/|الأخطاء الشائعة في ربط {lat}Odoo{/lat} بمنظومة الفاتورة الإلكترونية]].' },
-      { h2: 'ما الذي يرافق الإقرار؟' },
-      { p: 'يُقدَّم الإقرار إلكترونيًا على بوابة المصلحة، وتحدد البوابة المرفقات المطلوبة لكل نوع من الممولين. وعمليًا ينبغي أن تُعدّ الشركة ما يلي وترفقه أو ترفعه عادةً؛ تأكد من القائمة السارية على البوابة:' },
+      { p: 'تجد مطابقة القيمة المضافة في [[blog/egypt-vat-return-odoo/|إعداد إقرار القيمة المضافة من {lat}Odoo{/lat}]]، وجانب المرتبات في [[blog/egypt-payroll-tax-2026/|ضريبة المرتبات في مصر {lat}2026{/lat}]]. أما أخطاء الفاتورة الإلكترونية ففي [[blog/egypt-eta-einvoicing-odoo-mistakes/|الأخطاء الشائعة في ربط {lat}Odoo{/lat} بمنظومة الفاتورة الإلكترونية]].' },
+      { h2: 'المرفقات واعتماد الإقرار' },
+      { p: 'يُقدَّم الإقرار إلكترونيًا على بوابة المصلحة، وتحدد البوابة المرفقات المطلوبة لكل نوع من الممولين. وعمليًا ينبغي أن تُعدّ الشركة ما يلي وترفقه أو ترفعه عادةً، مع التأكد من القائمة السارية على البوابة:' },
       { ul: [
         'القوائم المالية للسنة، وتقرير مراقب الحسابات إذا كانت الشركة خاضعة للمراجعة.',
         'جسر التسوية الضريبية وكشوفه المؤيدة.',
         'كشف الإهلاك الضريبي وحركة الأصول الثابتة.',
         'كشف الدفعات المقدمة وأرصدة الخصم المطالب بها.',
-        'بيانات معاملات الأطراف ذات العلاقة عند الانطباق؛ وتذكر {lat}Andersen{/lat} أن الملف المحلي لأسعار التحويل مستحق عادةً بعد شهرين من ميعاد الإقرار، أي {lat}30{/lat} يونيو {lat}2027{/lat} للشركة ذات السنة التقويمية.'
+        'بيانات معاملات الأطراف ذات العلاقة عند الانطباق. وتذكر {lat}Andersen{/lat} أن الملف المحلي لأسعار التحويل مستحق عادةً بعد شهرين من ميعاد الإقرار، أي {lat}30{/lat} يونيو {lat}2027{/lat} للشركة ذات السنة التقويمية.'
       ] },
       { p: 'وتذكر {lat}PwC{/lat} أن التقديم الإلكتروني إلزامي، وأن الممول والمستشار الضريبي يعتمدان الإقرار قبل تقديمه، وأن رصيد الضريبة يُسدَّد في تاريخ تقديم الإقرار بعد خصم الدفعات المقدمة. احتفظ بإيصال التقديم وتأكيد السداد في الملف الضريبي.' },
       { h2: 'ماذا يحدث إذا تأخر الإقرار أو كان خاطئًا؟' },
-      { p: 'يعرّض الإقرار المتأخر أو غير الصحيح الشركةَ للعقوبات الواردة في قانون الإجراءات الضريبية الموحد رقم {lat}206{/lat} لسنة {lat}2020{/lat}، ولمقابل التأخير على الضريبة غير المسددة. ومنذ القانون رقم {lat}7{/lat} لسنة {lat}2025{/lat} أصبح لمقابل التأخير والضريبة الإضافية حد أقصى قدره {lat}100%{/lat} من أصل الضريبة، وفق {lat}KPMG{/lat} و{lat}EY{/lat}. والأهم عمليًا أن الإقرار الضعيف يستدعي الفحص ويصعّب الدفاع، لأن أرقام الشركة نفسها هي نقطة البداية. وإن صدر نموذج ربط، فمسار الطعن في [[blog/egypt-tax-disputes-objection-appeal/|الطعن الضريبي في مصر]].' },
-      { h2: 'كيف تحافظ على قابلية الإقرار للدفاع أمام الفحص؟' },
-      { p: 'احتفظ بملف ضريبي واحد مفهرس للسنة، يُبنى أثناء إعداد الإقرار لا بعد وصول الإخطار. والهيكل الوارد في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] يصلح لذلك: ميزان المراجعة، والقوائم المراجعة، والجسر، وكل مطابقة مما سبق، والدليل وراء كل تسوية. والشركة التي تستطيع تقديم هذا الملف في يوم واحد يكون فحصها قصيرًا في الغالب.' },
-      { p: 'يعدّ [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المطابقات وجسر التسوية وملف الإقرار مع الشركة ومستشارها الضريبي، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] الدفاتر بحيث تخرج مطابقات القيمة المضافة والمرتبات والفاتورة الإلكترونية من النظام. أما رأي المراجعة القانونية فيبقى لمراقب حسابات الشركة المرخّص. هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لحالة بعينها؛ فتأكد من الميعاد والنماذج والمرفقات على بوابة المصلحة مع مستشارك.' }
+      { p: 'تتعرض الشركة للعقوبات الواردة في قانون الإجراءات الضريبية الموحد رقم {lat}206{/lat} لسنة {lat}2020{/lat}، ولمقابل التأخير على الضريبة غير المسددة. ومنذ القانون رقم {lat}7{/lat} لسنة {lat}2025{/lat} أصبح لمقابل التأخير والضريبة الإضافية حد أقصى قدره {lat}100%{/lat} من أصل الضريبة، وفق {lat}KPMG{/lat} و{lat}EY{/lat}. والأهم عمليًا أن الإقرار الضعيف يستدعي الفحص ويصعّب الدفاع، لأن أرقام الشركة نفسها هي نقطة البداية. وإن صدر نموذج ربط، فمسار الطعن في [[blog/egypt-tax-disputes-objection-appeal/|الطعن الضريبي في مصر]].' },
+      { h2: 'حين يأتي الفحص' },
+      { p: 'احتفظ بملف ضريبي واحد مفهرس للسنة، وابنِه أثناء إعداد الإقرار قبل أن يصل أي إخطار. والهيكل الوارد في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] يصلح لذلك: ميزان المراجعة، والقوائم المراجعة، والجسر، وكل مطابقة مما سبق، والدليل وراء كل تسوية. والشركة التي تستطيع تقديم هذا الملف في يوم واحد يكون فحصها قصيرًا في الغالب.' },
+      { p: 'يعدّ [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المطابقات وجسر التسوية وملف الإقرار مع الشركة ومستشارها الضريبي، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] الدفاتر بحيث تخرج مطابقات القيمة المضافة والمرتبات والفاتورة الإلكترونية من النظام. أما رأي المراجعة القانونية فيبقى لمراقب حسابات الشركة المرخّص.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. وهو لا يغني عن الاستشارة القانونية أو الضريبية في حالة محددة. فتأكد من الميعاد والنماذج والمرفقات على بوابة المصلحة مع مستشارك.' }
     ],
     faq: [
       { q: 'متى يُستحق إقرار ضريبة الشركات عن {lat}2026{/lat} في مصر؟', a: 'للسنة المنتهية في {lat}31{/lat} ديسمبر {lat}2026{/lat}، حتى {lat}30{/lat} أبريل {lat}2027{/lat}، أي خلال أربعة أشهر من نهاية السنة. والشركات ذات السنوات المالية الأخرى تقدم خلال أربعة أشهر من نهاية سنتها. تأكد على بوابة المصلحة تحسبًا لأي مد.' },

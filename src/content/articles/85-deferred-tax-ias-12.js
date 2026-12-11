@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Deferred tax under IAS 12 and EAS 24: temporary differences, the usual Egyptian and Saudi sources, and where zakat fits',
     metaTitle: 'Deferred Tax Under IAS 12 and EAS 24: Practical Guide',
-    dek: 'Deferred tax is where the tax computation and the balance sheet meet. This guide explains temporary differences under IAS 12 and Egypt’s EAS 24, the sources we see most in Egyptian and Saudi ledgers, a worked illustration, and why Saudi zakat is generally not treated as an income tax for deferred tax purposes.',
+    dek: 'Deferred tax is where the tax computation and the balance sheet meet. In Egyptian and Saudi ledgers it comes mostly from tax depreciation, provisions and tax losses, while Saudi zakat is generally not treated as an income tax for deferred tax purposes.',
     description: 'Deferred tax under IAS 12 and EAS 24: temporary differences, deferred tax assets and liabilities, Egyptian and Saudi examples, and the zakat question.',
     keywords: [
       'deferred tax IAS 12',
@@ -22,23 +22,23 @@ module.exports = {
       'tax base of an asset'
     ],
     about: ['IAS 12 Income Taxes', 'Egyptian Accounting Standard No. 24 Income Taxes', 'Egyptian Income Tax Law No. 91 of 2005', 'Zakat, Tax and Customs Authority (ZATCA)', 'Saudi Organization for Chartered and Professional Accountants (SOCPA)'],
-    answer: 'Deferred tax under IAS 12 is the income tax payable or recoverable in future periods because an asset or liability has a carrying amount in the books that differs from its tax base. Taxable temporary differences create deferred tax liabilities; deductible differences and unused tax losses create deferred tax assets, recognised only if future taxable profit is probable. Egypt’s EAS 24 follows the same approach.',
+    answer: 'Deferred tax under IAS 12 is the income tax payable or recoverable in future periods because an asset or liability has a carrying amount in the books that differs from its tax base. Taxable temporary differences create deferred tax liabilities. Deductible differences and unused tax losses create deferred tax assets, recognised only if future taxable profit is probable. Egypt’s EAS 24 follows the same approach.',
     takeaways: [
       'Deferred tax is a balance sheet calculation: carrying amount minus tax base, multiplied by the enacted or substantively enacted rate expected to apply.',
-      'Permanent items, such as non-deductible fines, never create deferred tax; timing differences between the books and the return do.',
-      'A deferred tax asset is recognised only to the extent that future taxable profit is probable; the evidence must be documented each year.',
+      'Permanent items, such as non-deductible fines, never create deferred tax. Timing differences between the books and the return do.',
+      'A deferred tax asset is recognised only to the extent that future taxable profit is probable, and the evidence must be documented each year.',
       'Typical Egyptian sources are tax depreciation, non-deductible provisions and allowances, and tax losses, which can be carried forward for up to five years.',
-      'In Saudi Arabia deferred tax relates to income tax, which applies to the non-Saudi and non-GCC share; zakat is accounted for under SOCPA’s zakat standard outside IAS 12, so deferred zakat is not normally recognised. Confirm the position with your auditor.'
+      'In Saudi Arabia deferred tax relates to income tax, which applies to the non-Saudi and non-GCC share. Zakat is accounted for under SOCPA’s zakat standard outside IAS 12, so deferred zakat is not normally recognised. Confirm the position with your auditor.'
     ],
     body: [
-      { p: 'Deferred tax is often the last line prepared in the year-end file and the first one the auditor questions. The reason is simple: it depends on everything else. If the fixed asset register, the provisions, the leases and the tax computation are not right, the deferred tax will not be right either. This guide explains deferred tax under IAS 12 and Egyptian Accounting Standard No. 24 for companies in Egypt and Saudi Arabia, as of 9 December 2026.' },
+      { p: 'In the year-end file, deferred tax is often the last line prepared and the first one the auditor questions. It depends on everything else. If the fixed asset register, the provisions, the leases and the tax computation are not right, the deferred tax will not be right either.' },
       { h2: 'What is deferred tax under IAS 12?' },
-      { p: 'IAS 12 Income Taxes, issued by the IASB, prescribes the accounting for current and deferred income taxes. Current tax is what is payable on this year’s taxable profit. Deferred tax is the future tax effect of differences between the carrying amount of an asset or liability in the statement of financial position and its tax base, the amount attributed to it for tax purposes. Saudi companies apply IAS 12 as part of IFRS as endorsed by SOCPA; Egyptian companies apply EAS 24 Income Taxes, which is built on the same balance sheet approach.' },
+      { p: 'IAS 12 Income Taxes, issued by the IASB, prescribes the accounting for current and deferred income taxes. Current tax is what is payable on this year’s taxable profit. Deferred tax is the future tax effect of differences between the carrying amount of an asset or liability in the statement of financial position and its tax base. The tax base is the amount attributed to it for tax purposes. Saudi companies apply IAS 12 as part of IFRS as endorsed by SOCPA. Egyptian companies apply EAS 24 Income Taxes, which is built on the same balance sheet approach.' },
       { p: 'Deferred tax is not a reserve and not an estimate of a future tax audit. It is a mechanical consequence of recognising income and expenses in the books in a different period from the return. If an expense is deducted for tax before it is charged in the books, tax is lower now and higher later: a deferred tax liability. If it is charged in the books first and deducted later, the reverse: a deferred tax asset.' },
       { h2: 'What are temporary differences?' },
-      { p: 'A temporary difference is the difference between the carrying amount of an asset or liability and its tax base. Taxable temporary differences will increase taxable profit when the asset is recovered or the liability settled, and give rise to deferred tax liabilities. Deductible temporary differences will reduce taxable profit and give rise to deferred tax assets, together with unused tax losses and unused tax credits.' },
+      { p: 'Each one is the gap between the carrying amount of an asset or liability and its tax base. Taxable temporary differences will increase taxable profit when the asset is recovered or the liability settled, and give rise to deferred tax liabilities. Deductible temporary differences will reduce taxable profit and give rise to deferred tax assets, together with unused tax losses and unused tax credits.' },
       { p: 'Differences that never reverse are permanent and have no deferred tax: a non-deductible fine, an expense disallowed for lack of a valid e-invoice, or exempt income. Our article on [[blog/egypt-book-tax-adjustments/|Egypt book-tax adjustments]] lists which common adjustments are permanent and which are timing.' },
-      { h2: 'What are the typical sources of deferred tax in Egypt?' },
+      { h2: 'Typical sources of deferred tax in Egypt' },
       { table: {
         caption: 'Common temporary differences for an Egyptian company (as of 9 December 2026)',
         head: ['Item', 'Book treatment', 'Tax treatment', 'Usual effect'],
@@ -51,10 +51,10 @@ module.exports = {
           ['Unrealised FX differences', 'Profit or loss (EAS 13)', 'Depends on the tax treatment applied to FX differences', 'Asset or liability']
         ]
       } },
-      { p: 'The corporate income tax rate generally used for Egyptian companies is 22.5%, according to Deloitte’s Egypt tax highlights for 2026; some activities have different rates. Deferred tax is measured at the rate expected to apply when the difference reverses, based on rates enacted or substantively enacted at the reporting date.' },
-      { h2: 'Where does Saudi zakat fit, and what is the Saudi deferred tax base?' },
-      { p: 'In Saudi Arabia, income tax applies to the share of profit attributable to non-Saudi and non-GCC owners, at a headline rate of 20% according to PwC’s Saudi tax summary, while zakat at 2.5% applies to the zakat base attributable to Saudi and GCC owners. A company owned partly by each pays both, proportionately. Deferred tax under IAS 12 therefore relates only to the income tax share.' },
-      { p: 'Zakat is a different matter. SOCPA issues its own zakat accounting standard for matters not covered by IFRS, which EY reported was amended to apply for fiscal years beginning on or after 1 January 2017, and IFRS Foundation staff papers presented with SOCPA in 2026 describe zakat as outside the scope of IAS 12. On that basis Saudi companies generally recognise zakat as it is assessed each year and do not recognise deferred zakat. We have not read the current SOCPA zakat standard text itself, so confirm the policy with your auditor. How zakat is presented under IFRS 18 is still being discussed, as explained in our [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 guide]].' },
+      { p: 'The corporate income tax rate generally used for Egyptian companies is 22.5%, according to Deloitte’s Egypt tax highlights for 2026. Some activities have different rates. Deferred tax is measured at the rate expected to apply when the difference reverses, based on rates enacted or substantively enacted at the reporting date.' },
+      { h2: 'Saudi Arabia: the income tax share only, with zakat outside IAS 12' },
+      { p: 'Saudi income tax applies to the share of profit attributable to non-Saudi and non-GCC owners, at a headline rate of 20% according to PwC’s Saudi tax summary. Zakat at 2.5% applies to the zakat base attributable to Saudi and GCC owners. A company owned partly by each pays both, proportionately. Deferred tax under IAS 12 therefore relates only to the income tax share.' },
+      { p: 'Zakat is a different matter. SOCPA issues its own zakat accounting standard for matters not covered by IFRS, which EY reported was amended to apply for fiscal years beginning on or after 1 January 2017. IFRS Foundation staff papers presented with SOCPA in 2026 describe zakat as outside the scope of IAS 12. On that basis Saudi companies generally recognise zakat as it is assessed each year and do not recognise deferred zakat. We have not read the current SOCPA zakat standard text itself, so confirm the policy with your auditor. How zakat is presented under IFRS 18 is still being discussed, as explained in our [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 guide]].' },
       { h2: 'Illustrative example: computing deferred tax' },
       { p: 'The figures below are illustrative only and do not describe any real company. They assume an Egyptian company with a 22.5% rate and, separately, a Saudi company owned 60% by Saudi shareholders and 40% by a foreign shareholder.' },
       { table: {
@@ -69,17 +69,17 @@ module.exports = {
       } },
       { p: 'The entry for the Egyptian company, if no deferred tax existed before: Dr Deferred tax asset 72,000, Cr Deferred tax income 72,000 in profit or loss. Items recognised in other comprehensive income or equity, such as a revaluation surplus, carry their deferred tax to the same place. Deferred tax assets and liabilities can be offset only when the conditions in IAS 12 are met, broadly the same tax authority and a legally enforceable right of set-off.' },
       { h2: 'When can a deferred tax asset be recognised?' },
-      { p: 'A deferred tax asset is recognised to the extent that it is probable that taxable profit will be available against which the deductible difference or tax loss can be used. This is where most judgement, and most audit challenge, sits.' },
+      { p: 'Only to the extent that it is probable that taxable profit will be available against which the deductible difference or tax loss can be used. This is where most judgement, and most audit challenge, sits.' },
       { ul: [
-        'Start with taxable temporary differences that will reverse in the same periods; they support recognition without forecasts.',
+        'Start with taxable temporary differences that will reverse in the same periods. They support recognition without forecasts.',
         'For the rest, use forecasts of taxable profit consistent with the budget and the going concern assessment.',
         'A history of recent losses is strong evidence against recognition unless there is convincing other evidence.',
         'For Egyptian tax losses, compare the forecast with the five-year carry-forward limit, loss year by loss year.',
-        'Reassess unrecognised assets at each reporting date; they may become recognisable.'
+        'Reassess unrecognised assets at each reporting date, because they may become recognisable.'
       ] },
-      { h2: 'How do you build a deferred tax schedule that survives the audit?' },
+      { h2: 'A deferred tax schedule that survives the audit' },
       { ol: [
-        'Start from the trial balance after all [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]], not before.',
+        'Start from the trial balance once all [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]] have been posted.',
         'List every balance sheet line with a possible difference and record its tax base with the evidence: tax fixed asset register, provisions roll-forward, loss schedule.',
         'Classify each difference as taxable or deductible, and separate permanent items.',
         'Apply the right rate: enacted or substantively enacted, and for Saudi mixed-ownership companies the foreign ownership share.',
@@ -89,8 +89,8 @@ module.exports = {
       ] },
       { p: 'Deferred tax touches nearly every other estimate: [[blog/ifrs-16-leases/|IFRS 16 leases]], [[blog/ifrs-9-expected-credit-loss/|expected credit losses]] and inventory write-downs all create temporary differences. If the effective tax rate reconciliation does not close, a temporary difference is usually missing.' },
       { quote: 'Deferred tax does not create new tax. It makes the timing of tax visible.' },
-      { p: 'MFT prepares tax fixed asset registers, provisions roll-forwards and deferred tax schedules for Egyptian companies, and supports Saudi companies with readiness reviews and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions or tax returns on behalf of clients; policies are agreed with your licensed external auditor and tax adviser.' },
-      { p: 'This article is general information as of 9 December 2026, not tax or accounting advice for a specific company.' }
+      { p: 'For Egyptian companies, MFT builds the tax fixed asset register, the provisions roll-forward and the deferred tax schedule. Saudi companies get readiness reviews and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions or tax returns on behalf of clients. Policies are agreed with your licensed external auditor and tax adviser.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company.' }
     ],
     faq: [
       { q: 'What is the difference between a permanent and a temporary difference?', a: 'A permanent difference never reverses, such as a non-deductible fine, and has no deferred tax. A temporary difference reverses over time, such as faster tax depreciation, and creates a deferred tax asset or liability.' },
@@ -122,7 +122,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'الضريبة المؤجلة وفق معيار المحاسبة المصري {lat}24{/lat} والمعيار الدولي {lat}IAS 12{/lat}: الفروق المؤقتة ومصادرها في مصر والسعودية وموقع الزكاة',
     metaTitle: 'الضريبة المؤجلة: معيار المحاسبة المصري {lat}24{/lat} و {lat}IAS 12{/lat}',
-    dek: 'الضريبة المؤجلة هي نقطة التقاء الإقرار الضريبي بقائمة المركز المالي. نشرح الفروق المؤقتة وفق {lat}IAS 12{/lat} ومعيار المحاسبة المصري {lat}24{/lat}، وأكثر مصادرها شيوعًا في دفاتر الشركات المصرية والمنشآت السعودية، مع مثال محسوب، ولماذا لا تُعامل الزكاة عمومًا كضريبة دخل لأغراض الضريبة المؤجلة.',
+    dek: 'الضريبة المؤجلة هي نقطة التقاء الإقرار الضريبي بقائمة المركز المالي. وتأتي في دفاتر الشركات المصرية والمنشآت السعودية أساسًا من الإهلاك الضريبي والمخصصات والخسائر الضريبية، أما الزكاة السعودية فلا تُعامل عمومًا كضريبة دخل لأغراض الضريبة المؤجلة.',
     description: 'الضريبة المؤجلة وفق معيار المحاسبة المصري {lat}24{/lat} و {lat}IAS 12{/lat}: الفروق المؤقتة والأصل والالتزام الضريبي المؤجل، مع أمثلة من مصر والسعودية وموقع الزكاة.',
     keywords: [
       'الضريبة المؤجلة معيار المحاسبة المصري 24',
@@ -143,14 +143,14 @@ module.exports = {
       'في السعودية تتعلق الضريبة المؤجلة بضريبة الدخل على حصة الملاك غير السعوديين وغير الخليجيين، أما الزكاة فتُعالج وفق معيار الزكاة الصادر عن الهيئة السعودية للمراجعين والمحاسبين خارج نطاق {lat}IAS 12{/lat}، فلا يُعترف عادة بزكاة مؤجلة. تأكد من الموقف مع مراجعك.'
     ],
     body: [
-      { p: 'كثيرًا ما تكون الضريبة المؤجلة آخر سطر يُعد في ملف نهاية السنة وأول سطر يسأل عنه المراجع. والسبب بسيط: إنها تعتمد على كل ما عداها. فإن لم يكن سجل الأصول الثابتة والمخصصات وعقود الإيجار والحساب الضريبي سليمًا، لن تكون الضريبة المؤجلة سليمة. يشرح هذا الدليل الضريبة المؤجلة وفق {lat}IAS 12{/lat} ومعيار المحاسبة المصري رقم {lat}24{/lat} للشركات في مصر والمنشآت في السعودية، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'في ملف نهاية السنة تأتي الضريبة المؤجلة عادةً آخر سطر يُعد، ثم تكون أول سطر يسأل عنه المراجع. فهي تعتمد على كل ما عداها، وإن لم يكن سجل الأصول الثابتة والمخصصات وعقود الإيجار والحساب الضريبي سليمًا فلن تسلم هي أيضًا.' },
       { h2: 'ما الضريبة المؤجلة وفق {lat}IAS 12{/lat}؟' },
-      { p: 'يحدد المعيار الدولي {lat}IAS 12{/lat} "ضرائب الدخل"، الصادر عن مجلس معايير المحاسبة الدولية، المحاسبة عن ضريبة الدخل الجارية والمؤجلة. فالضريبة الجارية هي المستحقة على الربح الضريبي لهذه السنة. والضريبة المؤجلة هي الأثر الضريبي المستقبلي للفروق بين القيمة الدفترية لأصل أو التزام في قائمة المركز المالي وأساسه الضريبي، أي المبلغ المنسوب إليه لأغراض الضريبة. وتطبق المنشآت السعودية {lat}IAS 12{/lat} ضمن المعايير الدولية المعتمدة من الهيئة السعودية للمراجعين والمحاسبين، بينما تطبق الشركات المصرية معيار المحاسبة المصري {lat}24{/lat} "ضرائب الدخل" القائم على المدخل نفسه.' },
+      { p: 'يحدد المعيار الدولي {lat}IAS 12{/lat} "ضرائب الدخل"، الصادر عن مجلس معايير المحاسبة الدولية، المحاسبة عن ضريبة الدخل الجارية والمؤجلة. فالضريبة الجارية هي المستحقة على الربح الضريبي لهذه السنة. والضريبة المؤجلة هي الأثر الضريبي المستقبلي للفروق بين القيمة الدفترية لأصل أو التزام في قائمة المركز المالي وأساسه الضريبي، أي المبلغ المنسوب إليه لأغراض الضريبة. وتطبق المنشآت السعودية {lat}IAS 12{/lat} ضمن المعايير الدولية المعتمدة من الهيئة السعودية للمراجعين والمحاسبين. أما الشركات المصرية فتطبق معيار المحاسبة المصري {lat}24{/lat} "ضرائب الدخل" القائم على المدخل نفسه.' },
       { p: 'الضريبة المؤجلة ليست احتياطيًا ولا تقديرًا لفحص ضريبي قادم، بل نتيجة آلية للاعتراف بالإيرادات والمصروفات في الدفاتر في فترة تختلف عن الإقرار. فإذا خُصم مصروف ضريبيًا قبل تحميله في الدفاتر، تنخفض الضريبة الآن وترتفع لاحقًا: التزام ضريبي مؤجل. وإذا حُمّل في الدفاتر أولًا وخُصم لاحقًا، فالعكس: أصل ضريبي مؤجل.' },
       { h2: 'ما الفروق المؤقتة؟' },
-      { p: 'الفرق المؤقت هو الفرق بين القيمة الدفترية لأصل أو التزام وأساسه الضريبي. الفروق المؤقتة الخاضعة ستزيد الربح الضريبي عند استرداد الأصل أو تسوية الالتزام، وتنشأ عنها التزامات ضريبية مؤجلة. والفروق المؤقتة القابلة للخصم ستخفض الربح الضريبي، وتنشأ عنها أصول ضريبية مؤجلة، ومعها الخسائر الضريبية المرحلة والإعفاءات الضريبية غير المستخدمة.' },
+      { p: 'كل فرق منها هو المسافة بين القيمة الدفترية لأصل أو التزام وأساسه الضريبي. الفروق المؤقتة الخاضعة ستزيد الربح الضريبي عند استرداد الأصل أو تسوية الالتزام، وتنشأ عنها التزامات ضريبية مؤجلة. والفروق المؤقتة القابلة للخصم ستخفض الربح الضريبي، وتنشأ عنها أصول ضريبية مؤجلة، ومعها الخسائر الضريبية المرحلة والإعفاءات الضريبية غير المستخدمة.' },
       { p: 'أما الفروق التي لا تنعكس أبدًا فهي دائمة ولا ضريبة مؤجلة عليها: غرامة غير قابلة للخصم، أو مصروف مرفوض لعدم وجود فاتورة إلكترونية صحيحة، أو إيراد معفى. ويحدد مقالنا عن [[blog/egypt-book-tax-adjustments/|التسويات الضريبية في مصر]] أي التسويات الشائعة دائم وأيها مؤقت.' },
-      { h2: 'ما المصادر المعتادة للضريبة المؤجلة في مصر؟' },
+      { h2: 'من أين تأتي الضريبة المؤجلة في دفاتر الشركات المصرية' },
       { table: {
         caption: 'فروق مؤقتة شائعة لشركة مصرية (كما في {lat}9{/lat} ديسمبر {lat}2026{/lat})',
         head: ['البند', 'المعالجة الدفترية', 'المعالجة الضريبية', 'الأثر المعتاد'],
@@ -164,9 +164,9 @@ module.exports = {
         ]
       } },
       { p: 'وسعر ضريبة الدخل المستخدم عادة للشركات المصرية {lat}22.5%{/lat} وفق ملخص {lat}Deloitte{/lat} لمصر لعام {lat}2026{/lat}، ولبعض الأنشطة أسعار مختلفة. وتُقاس الضريبة المؤجلة بالسعر المتوقع تطبيقه عند انعكاس الفرق، بناءً على الأسعار الصادرة أو الصادرة فعليًا في تاريخ القوائم.' },
-      { h2: 'أين تقع الزكاة السعودية، وما أساس الضريبة المؤجلة في المملكة؟' },
+      { h2: 'في السعودية: حصة ضريبة الدخل وحدها، والزكاة خارج المعيار' },
       { p: 'في السعودية تُفرض ضريبة الدخل على حصة الربح العائدة للملاك غير السعوديين وغير الخليجيين، بسعر أساسي {lat}20%{/lat} وفق ملخص {lat}PwC{/lat} الضريبي للمملكة، بينما تُفرض الزكاة بنسبة {lat}2.5%{/lat} على الوعاء الزكوي العائد للملاك السعوديين والخليجيين. والمنشأة المملوكة للفئتين تدفع الاثنين بالتناسب. لذا تتعلق الضريبة المؤجلة وفق {lat}IAS 12{/lat} بحصة ضريبة الدخل فقط.' },
-      { p: 'أما الزكاة فأمر مختلف. تصدر الهيئة السعودية للمراجعين والمحاسبين معيارها الخاص لمحاسبة الزكاة للمسائل التي لا تغطيها المعايير الدولية، وقد نشرت {lat}EY{/lat} أنه عُدل ليسري على السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2017{/lat} أو بعده، كما تصف أوراق موظفي مؤسسة المعايير الدولية المعروضة مع الهيئة في {lat}2026{/lat} الزكاة بأنها خارج نطاق {lat}IAS 12{/lat}. وعلى هذا الأساس تعترف المنشآت السعودية عمومًا بالزكاة كما تُحتسب كل سنة ولا تعترف بزكاة مؤجلة. ولم نطلع على النص الحالي لمعيار الزكاة نفسه، فتأكد من السياسة مع مراجعك. وما زال عرض الزكاة وفق {lat}IFRS 18{/lat} محل نقاش، كما نشرح في [[blog/ifrs-18-saudi-companies-odoo/|دليل {lat}IFRS 18{/lat}]].' },
+      { p: 'أما الزكاة فأمر مختلف. تصدر الهيئة السعودية للمراجعين والمحاسبين معيارها الخاص لمحاسبة الزكاة للمسائل التي لا تغطيها المعايير الدولية، وقد نشرت {lat}EY{/lat} أنه عُدل ليسري على السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2017{/lat} أو بعده. وتصف أوراق موظفي مؤسسة المعايير الدولية المعروضة مع الهيئة في {lat}2026{/lat} الزكاة بأنها خارج نطاق {lat}IAS 12{/lat}. وعلى هذا الأساس تعترف المنشآت السعودية عمومًا بالزكاة كما تُحتسب كل سنة ولا تعترف بزكاة مؤجلة. ولم نطلع على النص الحالي لمعيار الزكاة نفسه، فتأكد من السياسة مع مراجعك. وما زال عرض الزكاة وفق {lat}IFRS 18{/lat} محل نقاش، كما نشرح في [[blog/ifrs-18-saudi-companies-odoo/|دليل {lat}IFRS 18{/lat}]].' },
       { h2: 'مثال توضيحي: احتساب الضريبة المؤجلة' },
       { p: 'الأرقام التالية توضيحية فقط ولا تصف أي شركة حقيقية. تفترض شركة مصرية بسعر {lat}22.5%{/lat}، وبشكل منفصل منشأة سعودية مملوكة بنسبة {lat}60%{/lat} لمساهمين سعوديين و{lat}40%{/lat} لمساهم أجنبي.' },
       { table: {
@@ -181,7 +181,7 @@ module.exports = {
       } },
       { p: 'قيد الشركة المصرية، إن لم تكن هناك ضريبة مؤجلة سابقة: من ح/ أصل ضريبي مؤجل {lat}72,000{/lat} إلى ح/ إيراد ضريبة مؤجلة {lat}72,000{/lat} في الأرباح أو الخسائر. والبنود المعترف بها في الدخل الشامل الآخر أو حقوق الملكية، كفائض إعادة التقييم، تحمل ضريبتها المؤجلة إلى الموضع نفسه. ولا يجوز مقاصة الأصول والالتزامات الضريبية المؤجلة إلا باستيفاء شروط {lat}IAS 12{/lat}، وأهمها وحدة الجهة الضريبية ووجود حق قانوني نافذ في المقاصة.' },
       { h2: 'متى يُعترف بالأصل الضريبي المؤجل؟' },
-      { p: 'يُعترف بالأصل الضريبي المؤجل بقدر ما يكون مرجحًا توافر ربح ضريبي يمكن استخدام الفرق القابل للخصم أو الخسارة الضريبية مقابله. وهنا يقع معظم التقدير ومعظم اعتراضات المراجعة.' },
+      { p: 'بالقدر الذي يُرجَّح فيه توافر ربح ضريبي يُستخدم مقابله الفرق القابل للخصم أو الخسارة الضريبية. وهنا يقع معظم التقدير ومعظم اعتراضات المراجعة.' },
       { ul: [
         'ابدأ بالفروق المؤقتة الخاضعة التي تنعكس في الفترات نفسها، فهي تدعم الاعتراف دون توقعات.',
         'للباقي استخدم توقعات للربح الضريبي متسقة مع الموازنة وتقييم الاستمرارية.',
@@ -189,9 +189,9 @@ module.exports = {
         'للخسائر الضريبية المصرية قارن التوقعات بحد الترحيل البالغ خمس سنوات، لكل سنة خسارة على حدة.',
         'أعد تقييم الأصول غير المعترف بها في تاريخ كل قوائم، فقد تصبح قابلة للاعتراف.'
       ] },
-      { h2: 'كيف تبني جدول ضريبة مؤجلة يصمد أمام المراجعة؟' },
+      { h2: 'جدول ضريبة مؤجلة يقنع المراجع' },
       { ol: [
-        'ابدأ من ميزان المراجعة بعد كل [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة]] لا قبلها.',
+        'ابدأ من ميزان المراجعة بعد ترحيل كل [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة]].',
         'حصر كل بند في قائمة المركز المالي قد يكون له فرق، وسجّل أساسه الضريبي بالدليل: سجل الأصول الضريبي، وحركة المخصصات، وجدول الخسائر.',
         'صنّف كل فرق إلى خاضع أو قابل للخصم، وافصل البنود الدائمة.',
         'طبّق السعر الصحيح: الصادر أو الصادر فعليًا، وللمنشآت السعودية مختلطة الملكية حصة الملكية الأجنبية.',
@@ -201,8 +201,8 @@ module.exports = {
       ] },
       { p: 'تلمس الضريبة المؤجلة كل التقديرات الأخرى تقريبًا: [[blog/ifrs-16-leases/|عقود الإيجار وفق {lat}IFRS 16{/lat}]] و[[blog/ifrs-9-expected-credit-loss/|الخسائر الائتمانية المتوقعة]] وتخفيض المخزون، كلها تنشئ فروقًا مؤقتة. وإن لم تغلق مطابقة السعر الفعلي فغالبًا هناك فرق مؤقت مفقود.' },
       { quote: 'الضريبة المؤجلة لا تنشئ ضريبة جديدة، بل تُظهر توقيت الضريبة.' },
-      { p: 'تُعد {lat}MFT{/lat} سجلات الأصول الضريبية وحركة المخصصات وجداول الضريبة المؤجلة للشركات المصرية، وتدعم المنشآت السعودية بمراجعات الجاهزية وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة ولا إقرارات ضريبية نيابة عن العملاء، والسياسات يُتفق عليها مع مراجعك الخارجي المرخص ومستشارك الضريبي.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة ضريبية أو محاسبية لشركة بعينها.' }
+      { p: 'تبني {lat}MFT{/lat} للشركات المصرية سجل الأصول الضريبي وحركة المخصصات وجدول الضريبة المؤجلة. وللمنشآت السعودية نقدم مراجعات الجاهزية وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة ولا إقرارات ضريبية نيابة عن العملاء، فالسياسات تتفق عليها الشركة مع مراجعها الخارجي المرخص ومستشارها الضريبي.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها.' }
     ],
     faq: [
       { q: 'ما الفرق بين الفرق الدائم والفرق المؤقت؟', a: 'الفرق الدائم لا ينعكس أبدًا، كالغرامة غير القابلة للخصم، ولا ضريبة مؤجلة عليه. والفرق المؤقت ينعكس مع الوقت، كالإهلاك الضريبي الأسرع، وينشأ عنه أصل أو التزام ضريبي مؤجل.' },

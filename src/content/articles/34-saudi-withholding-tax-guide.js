@@ -26,18 +26,18 @@ module.exports = {
       'The payer withholds: a resident company or a permanent establishment paying a non-resident for income sourced in Saudi Arabia.',
       'Rates under ZATCA’s published table: 20% management fees; 15% royalties and other payments; 5% rent, technical and consulting services, dividends, loan charges, insurance premiums, international air tickets and freight, and international telecommunication services.',
       'Technical and consulting services have been taxed at 5% whether paid to a related or unrelated party since a 2023 amendment, as reported by PwC and DLA Piper.',
-      'The monthly return and payment are due within the first ten days of the following month; ZATCA states a late payment penalty of 1% of the unpaid tax for every 30 days.',
+      'The monthly return and payment are due within the first ten days of the following month. ZATCA states a late payment penalty of 1% of the unpaid tax for every 30 days.',
       'A tax treaty can reduce the rate, but only with the documents ZATCA requires, starting with the beneficiary’s tax residency certificate.',
       'ZATCA published a second version of its General Guideline for Withholding Tax in May 2026; its updated explanations apply to transactions after the publication date.'
     ],
     body: [
-      { p: 'Withholding tax is the Saudi tax that finance teams most often discover late. A software subscription paid to a foreign vendor, a consultant abroad, a dividend to a foreign shareholder, a loan from a parent company: each can carry withholding tax that the Saudi payer must deduct, report and pay, even if the invoice does not mention it. If the payer does not withhold, it generally remains liable for the tax. This guide sets out who must withhold, the rate table, the monthly return, penalties and treaties, and what changed with ZATCA’s May 2026 guideline, as of 8 December 2026.' },
+      { p: 'A software subscription paid to a foreign vendor, a consultant abroad, a dividend to a foreign shareholder, a loan from a parent company. Each can carry withholding tax that the Saudi payer must deduct, report and pay, even if the invoice does not mention it. Finance teams tend to discover this tax late, and a payer that does not withhold generally remains liable for it.' },
       { h2: 'Who must withhold tax in Saudi Arabia?' },
-      { p: 'Withholding tax is a tax deducted at source by the payer from amounts paid to a non-resident for income from a source in the Kingdom. The obligation sits with the payer: a resident person (including companies subject to zakat only) or a permanent establishment in the Kingdom of a non-resident, as described in ZATCA’s withholding tax guidance and KPMG’s summary. The payer withholds, pays the tax to ZATCA, files the monthly return and keeps the evidence.' },
+      { p: 'The payer does: a resident person (including companies subject to zakat only) or a permanent establishment in the Kingdom of a non-resident, as described in ZATCA’s withholding tax guidance and KPMG’s summary. The tax is deducted at source from amounts paid to a non-resident for income from a source in the Kingdom. The payer withholds, pays the tax to ZATCA, files the monthly return and keeps the evidence.' },
       { p: 'Three practical consequences follow:' },
       { ul: [
-        'Withholding is due when the amount is paid (or credited), so the trigger is in accounts payable and treasury, not in the tax department.',
-        'A zakat-only Saudi company is still a withholding agent; paying zakat rather than income tax does not remove the obligation.',
+        'Withholding is due when the amount is paid (or credited), so the trigger sits in accounts payable and treasury, before the tax department sees the payment.',
+        'A zakat-only Saudi company is still a withholding agent. Paying zakat rather than income tax does not remove the obligation.',
         'If tax was not withheld, ZATCA can collect it from the payer with penalties, and grossing up after the fact increases the cost.'
       ] },
       { h2: 'What are the withholding tax rates?' },
@@ -58,19 +58,19 @@ module.exports = {
           ['Any other payments', '15%', 'The residual rate; most unclassified services land here']
         ]
       } },
-      { p: 'Two cautions. First, some secondary tables still show 15% for related-party technical services; that was the position before the 2023 amendment, according to DLA Piper. Second, classification decides the rate, and classification is where most disputes start. Keep the contract and a short note explaining why each recurring foreign payment was classified as it was.' },
-      { h2: 'When is the withholding tax return due?' },
-      { p: 'The monthly withholding tax return and payment are due within the first ten days of the month following the month of payment. ZATCA’s own reminders follow this pattern, for example urging establishments to submit their forms for May 2026 by 10 June 2026. KPMG also notes that the payer files an annual withholding tax return in addition to the monthly returns.' },
+      { p: 'Two cautions. First, some secondary tables still show 15% for related-party technical services. That was the position before the 2023 amendment, according to DLA Piper. Second, classification decides the rate, and classification is where most disputes start. Keep the contract and a short note explaining why each recurring foreign payment was classified as it was.' },
+      { h2: 'The monthly return and its deadline' },
+      { p: 'Filing and payment are both due within the first ten days of the month following the month of payment. ZATCA’s own reminders follow this pattern, for example urging establishments to submit their forms for May 2026 by 10 June 2026. KPMG also notes that the payer files an annual withholding tax return in addition to the monthly returns.' },
       { ol: [
-        'During the month: tag each payment to a non-resident with its payment type and rate when the bill is approved, not when it is paid.',
+        'During the month: tag each payment to a non-resident with its payment type and rate when the bill is approved, ahead of payment.',
         'At payment: pay the supplier the net amount (or gross up, if the contract says the Saudi side bears the tax) and record the withholding tax payable.',
         'By the 10th of the following month: file the return on ZATCA’s portal and pay the tax.',
         'Every month: reconcile the return to the ledger, foreign payments in the bank and the withholding tax payable account.',
         'After year-end: file the annual return and keep the supporting schedule with the zakat or tax file.'
       ] },
       { p: 'Late payment carries a penalty of 1% of the unpaid tax for every 30 days of delay, according to ZATCA. The penalty types and how to stay ready for a review are covered in [[blog/saudi-zatca-penalties-audit-readiness/|ZATCA penalties and audit readiness]].' },
-      { h2: 'How do tax treaties reduce withholding tax?' },
-      { p: 'Saudi Arabia has double taxation agreements with many countries, and a treaty can reduce or remove withholding tax on some payments, depending on the payee’s country and the type of income. ZATCA’s circular on implementing withholding tax under double taxation agreements sets the procedure. In practice, treaty relief depends on documents held before the payment, not after:' },
+      { h2: 'Treaty relief and the documents behind it' },
+      { p: 'Saudi Arabia has double taxation agreements with many countries. A treaty can reduce or remove withholding tax on some payments, depending on the payee’s country and the type of income. ZATCA’s circular on implementing withholding tax under double taxation agreements sets the procedure. Relief depends on documents held before the payment is made:' },
       { ul: [
         'A valid tax residency certificate of the beneficiary, issued by the tax authority of its country, covering the period of the payment.',
         'The treaty forms ZATCA requires, completed and signed as its circular specifies.',
@@ -79,9 +79,9 @@ module.exports = {
       ] },
       { p: 'If the documents are not in place at payment, the safer route is usually to withhold at the domestic rate and claim a refund later under the procedure ZATCA sets. Read the current circular before applying a reduced rate, and keep the file for each payee updated yearly.' },
       { h2: 'What changed in ZATCA’s May 2026 guideline?' },
-      { p: 'ZATCA published a second version of its General Guideline for Withholding Tax in accordance with the Income Tax Law and its Implementing Regulations in May 2026. The guideline states that the Arabic version prevails over the English one, and its amendment log states that the updated explanatory treatment applies to transactions after the date the updated version is published on ZATCA’s website. We have not reproduced its section-by-section changes here; read the amendment log in the guideline itself and review whether any of your recurring payment types are affected for payments made after publication.' },
+      { p: 'ZATCA published a second version of its General Guideline for Withholding Tax in accordance with the Income Tax Law and its Implementing Regulations in May 2026. The guideline states that the Arabic version prevails over the English one. Its amendment log states that the updated explanatory treatment applies to transactions after the date the updated version is published on ZATCA’s website. We have not reproduced its section-by-section changes here. Read the amendment log in the guideline itself and review whether any of your recurring payment types are affected for payments made after publication.' },
       { quote: 'Withholding tax is decided in accounts payable. By the time it reaches the tax return, it is either right or a penalty.' },
-      { h2: 'How do you set up withholding tax in Odoo?' },
+      { h2: 'Withholding tax setup in Odoo' },
       { p: 'An ERP will not decide classification for you, but it can make sure nothing is missed. In Odoo, the usual setup is:' },
       { ul: [
         'A non-resident flag (or fiscal position) on foreign vendors, so every bill from them is reviewed for withholding tax.',
@@ -89,9 +89,9 @@ module.exports = {
         'Default tax on vendor or product records for recurring payment types (for example management fees or royalties), reviewed when contracts change.',
         'A monthly report of foreign payments and withholding tax posted, used to prepare the return and to reconcile it.'
       ] },
-      { p: 'Configuration steps for Saudi tax setup are in the [[blog/academy-saudi-tax-compliance/|SEG Academy guide to Saudi tax compliance]], and the review approach for automated tax checks is in [[blog/ai-tax-compliance-vat-einvoicing-review/|AI for tax compliance and e-invoicing review]]. For groups with foreign related parties, withholding tax and transfer pricing touch the same payments; see [[blog/saudi-transfer-pricing-zakat-payers-2027/|transfer pricing for zakat payers from 2027]].' },
+      { p: 'Configuration steps for Saudi tax setup are in the [[blog/academy-saudi-tax-compliance/|SEG Academy guide to Saudi tax compliance]], and the review approach for automated tax checks is in [[blog/ai-tax-compliance-vat-einvoicing-review/|AI for tax compliance and e-invoicing review]]. For groups with foreign related parties, withholding tax and transfer pricing touch the same payments. See [[blog/saudi-transfer-pricing-zakat-payers-2027/|transfer pricing for zakat payers from 2027]].' },
       { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] runs withholding tax reviews for companies in Saudi Arabia: classifying recurring foreign payments, checking treaty files and reconciling returns to the ledger, alongside the licensed adviser where an opinion is needed.' },
-      { p: 'This article is general information as of 8 December 2026, not legal or tax advice for a specific case. Rates, procedures and treaty conditions are set by law and ZATCA and can change; confirm them in ZATCA’s current publications or with a licensed adviser.' }
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Rates, procedures and treaty conditions are set by law and ZATCA and can change. Confirm them in ZATCA’s current publications or with a licensed adviser.' }
     ],
     faq: [
       { q: 'We pay a foreign software company a monthly subscription. Is withholding tax due?', a: 'Often yes, but the rate depends on classification: a royalty is taxed at 15%, a technical service at 5%, and other payments at 15%. Classification depends on what the contract grants. Document the analysis, and ask your adviser if the amounts are significant.' },
@@ -142,17 +142,17 @@ module.exports = {
       'أصدرت الهيئة الإصدار الثاني من الدليل الإرشادي العام لضريبة الاستقطاع في مايو {lat}2026{/lat}، وتسري معالجاته المحدثة على المعاملات التالية لتاريخ نشره.'
     ],
     body: [
-      { p: 'ضريبة الاستقطاع هي الضريبة السعودية التي تكتشفها الإدارات المالية متأخرة في الغالب. اشتراك برنامج لمورد أجنبي، أو مستشار في الخارج، أو أرباح لمساهم أجنبي، أو قرض من الشركة الأم: لكل منها ضريبة استقطاع قد يلزم الدافع السعودي باستقطاعها والإقرار عنها وسدادها، ولو لم تذكرها الفاتورة. وإن لم يستقطعها الدافع فإنه يظل مسؤولًا عنها في الغالب. يعرض هذا الدليل من يلتزم بالاستقطاع، وجدول النسب، والإقرار الشهري، والغرامات، والاتفاقيات، وما الذي أتى به دليل الهيئة في مايو {lat}2026{/lat}، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'قد تحمل الفاتورة الأجنبية ضريبة لا تذكرها. فاشتراك برنامج لمورد أجنبي، أو أتعاب مستشار في الخارج، أو أرباح لمساهم أجنبي، أو قرض من الشركة الأم، كلها مدفوعات قد يلزم الدافع السعودي أن يستقطع ضريبتها ويقر عنها ويسددها. وتكتشف الإدارات المالية ذلك متأخرة في الغالب، والدافع الذي لم يستقطع يظل مسؤولًا عن الضريبة في الغالب.' },
       { h2: 'من يلتزم باستقطاع الضريبة في السعودية؟' },
-      { p: 'ضريبة الاستقطاع ضريبة يقتطعها الدافع من المنبع من المبالغ التي يدفعها لغير مقيم مقابل دخل مصدره المملكة. والالتزام على الدافع: الشخص المقيم (ومنه الشركات الخاضعة للزكاة فقط) أو المنشأة الدائمة في المملكة لغير المقيم، كما تصفه أدلة الهيئة وملخص {lat}KPMG{/lat}. فالدافع يستقطع، ويسدد الضريبة للهيئة، ويقدم الإقرار الشهري، ويحتفظ بالأدلة.' },
+      { p: 'الدافع هو الملتزم: الشخص المقيم (ومنه الشركات الخاضعة للزكاة فقط) أو المنشأة الدائمة في المملكة لغير المقيم، كما تصفه أدلة الهيئة وملخص {lat}KPMG{/lat}. وتُقتطع الضريبة من المنبع من المبالغ المدفوعة لغير مقيم مقابل دخل مصدره المملكة. فالدافع يستقطع، ويسدد الضريبة للهيئة، ويقدم الإقرار الشهري، ويحتفظ بالأدلة.' },
       { p: 'ويترتب على ذلك ثلاث نتائج عملية:' },
       { ul: [
-        'يستحق الاستقطاع عند دفع المبلغ (أو قيده لحساب المستفيد)، فنقطة البداية في الحسابات الدائنة والخزينة لا في الإدارة الضريبية.',
-        'الشركة السعودية الخاضعة للزكاة فقط ملزمة بالاستقطاع كذلك؛ فسداد الزكاة بدل ضريبة الدخل لا يُسقط الالتزام.',
+        'يستحق الاستقطاع عند دفع المبلغ (أو قيده لحساب المستفيد)، فنقطة البداية في الحسابات الدائنة والخزينة، قبل أن تصل الدفعة إلى الإدارة الضريبية.',
+        'الشركة السعودية الخاضعة للزكاة فقط ملزمة بالاستقطاع كذلك، فسداد الزكاة بدل ضريبة الدخل لا يُسقط الالتزام.',
         'إن لم تُستقطع الضريبة فللهيئة تحصيلها من الدافع مع الغرامات، وتحمّلها لاحقًا عن المستفيد يرفع التكلفة.'
       ] },
-      { h2: 'ما نسب ضريبة الاستقطاع؟' },
-      { p: 'تتبع النسبة نوع الدفعة. ويستند الجدول إلى جدول نسب الاستقطاع المنشور لدى الهيئة (في تعميمها عن تطبيق الاستقطاع وفق اتفاقيات تجنب الازدواج وفي أدلتها)، مع تعديل {lat}2023{/lat} للخدمات الفنية كما نقلته {lat}PwC{/lat} و{lat}DLA Piper{/lat}.' },
+      { h2: 'جدول النسب بحسب نوع الدفعة' },
+      { p: 'يستند الجدول التالي إلى جدول نسب الاستقطاع المنشور لدى الهيئة (في تعميمها عن تطبيق الاستقطاع وفق اتفاقيات تجنب الازدواج وفي أدلتها)، مع تعديل {lat}2023{/lat} للخدمات الفنية كما نقلته {lat}PwC{/lat} و{lat}DLA Piper{/lat}.' },
       { table: {
         caption: 'نسب ضريبة الاستقطاع على المدفوعات لغير المقيمين (كما تنشرها الهيئة، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat})',
         head: ['نوع الدفعة', 'النسبة', 'ملاحظة عملية'],
@@ -171,17 +171,17 @@ module.exports = {
       } },
       { p: 'وتنبيهان. الأول: ما زالت بعض الجداول الثانوية تعرض {lat}15%{/lat} للخدمات الفنية بين الأطراف ذات العلاقة، وهو الوضع السابق لتعديل {lat}2023{/lat} بحسب {lat}DLA Piper{/lat}. والثاني: التصنيف يحدد النسبة، ومنه تبدأ معظم الخلافات. فاحتفظ بالعقد ومذكرة قصيرة تشرح سبب تصنيف كل دفعة خارجية متكررة.' },
       { h2: 'متى يُقدم إقرار ضريبة الاستقطاع؟' },
-      { p: 'يُقدم إقرار الاستقطاع الشهري وتُسدد الضريبة خلال الأيام العشرة الأولى من الشهر التالي لشهر الدفع. وتسير تذكيرات الهيئة على هذا النمط، ومنها حثها المنشآت على تقديم نماذج شهر مايو {lat}2026{/lat} قبل {lat}10{/lat} يونيو {lat}2026{/lat}. وتذكر {lat}KPMG{/lat} أن الدافع يقدم كذلك إقرارًا سنويًا للاستقطاع إلى جانب الإقرارات الشهرية.' },
+      { p: 'الموعد هو الأيام العشرة الأولى من الشهر التالي لشهر الدفع، للإقرار الشهري وللسداد معًا. وتسير تذكيرات الهيئة على هذا النمط، ومنها حثها المنشآت على تقديم نماذج شهر مايو {lat}2026{/lat} قبل {lat}10{/lat} يونيو {lat}2026{/lat}. وتذكر {lat}KPMG{/lat} أن الدافع يقدم كذلك إقرارًا سنويًا للاستقطاع إلى جانب الإقرارات الشهرية.' },
       { ol: [
-        'خلال الشهر: صنّف كل دفعة لغير مقيم بنوعها ونسبتها عند اعتماد الفاتورة لا عند سدادها.',
+        'خلال الشهر: صنّف كل دفعة لغير مقيم بنوعها ونسبتها عند اعتماد الفاتورة، قبل موعد سدادها.',
         'عند السداد: ادفع للمورد الصافي (أو تحمّل الضريبة إن نص العقد على تحمل الجانب السعودي لها)، وسجل ضريبة الاستقطاع المستحقة.',
         'قبل يوم {lat}10{/lat} من الشهر التالي: قدم الإقرار على بوابة الهيئة وسدد الضريبة.',
         'كل شهر: طابق الإقرار مع الدفاتر والمدفوعات الخارجية في البنك وحساب ضريبة الاستقطاع المستحقة.',
         'بعد نهاية السنة: قدم الإقرار السنوي واحفظ الجدول المساند مع ملف الزكاة أو الضريبة.'
       ] },
       { p: 'ويترتب على التأخر في السداد غرامة قدرها {lat}1%{/lat} من الضريبة غير المسددة عن كل {lat}30{/lat} يومًا، بحسب الهيئة. وتجد أنواع الغرامات وطريقة الاستعداد للفحص في [[blog/saudi-zatca-penalties-audit-readiness/|غرامات الهيئة والاستعداد للفحص]].' },
-      { h2: 'كيف تخفض اتفاقيات تجنب الازدواج الضريبي ضريبة الاستقطاع؟' },
-      { p: 'للمملكة اتفاقيات لتجنب الازدواج الضريبي مع دول كثيرة، وقد تخفض الاتفاقية ضريبة الاستقطاع على بعض المدفوعات أو تلغيها بحسب دولة المستفيد ونوع الدخل. ويحدد تعميم الهيئة بشأن تطبيق الاستقطاع وفق الاتفاقيات الإجراء. وعمليًا يتوقف التخفيض على مستندات تُستوفى قبل الدفع لا بعده:' },
+      { h2: 'الاتفاقيات الضريبية ومستنداتها' },
+      { p: 'للمملكة اتفاقيات لتجنب الازدواج الضريبي مع دول كثيرة، وقد تخفض الاتفاقية ضريبة الاستقطاع على بعض المدفوعات أو تلغيها بحسب دولة المستفيد ونوع الدخل. ويحدد تعميم الهيئة بشأن تطبيق الاستقطاع وفق الاتفاقيات الإجراء. ويتوقف التخفيض على مستندات تُستوفى قبل الدفع:' },
       { ul: [
         'شهادة إقامة ضريبية سارية للمستفيد صادرة من الجهة الضريبية في بلده وتغطي فترة الدفع.',
         'نماذج الاتفاقيات التي تطلبها الهيئة، مستوفاة وموقعة كما يحدد تعميمها.',
@@ -189,20 +189,20 @@ module.exports = {
         'مراجعة المادة المعنية في الاتفاقية للنسبة وأي شروط.'
       ] },
       { p: 'فإن لم تكتمل المستندات عند الدفع، فالطريق الأسلم غالبًا الاستقطاع بالنسبة المحلية ثم طلب الاسترداد لاحقًا وفق الإجراء الذي تحدده الهيئة. واقرأ التعميم الساري قبل تطبيق أي نسبة مخفضة، وحدّث ملف كل مستفيد سنويًا.' },
-      { h2: 'ما الذي تغير في دليل الهيئة الصادر في مايو 2026؟' },
-      { p: 'نشرت الهيئة الإصدار الثاني من الدليل الإرشادي العام لضريبة الاستقطاع وفق أحكام نظام ضريبة الدخل ولائحته التنفيذية في مايو {lat}2026{/lat}. وينص الدليل على أن النسخة العربية هي المعتمدة عند الاختلاف، ويذكر سجل تعديلاته أن المعالجة الإيضاحية المحدثة تسري على المعاملات التالية لتاريخ نشر الإصدار المحدث على موقع الهيئة. ولم ننقل هنا تغييراته بندًا بندًا؛ فاقرأ سجل التعديلات في الدليل نفسه، وراجع هل يتأثر أي من أنواع مدفوعاتك المتكررة بالنسبة للمدفوعات التالية للنشر.' },
-      { quote: 'ضريبة الاستقطاع تُحسم في الحسابات الدائنة؛ وحين تصل إلى الإقرار تكون إما صحيحة وإما غرامة.' },
-      { h2: 'كيف تُعد ضريبة الاستقطاع في Odoo؟' },
+      { h2: 'ما الذي تغير في دليل الهيئة الصادر في مايو {lat}2026{/lat}؟' },
+      { p: 'نشرت الهيئة الإصدار الثاني من الدليل الإرشادي العام لضريبة الاستقطاع وفق أحكام نظام ضريبة الدخل ولائحته التنفيذية في مايو {lat}2026{/lat}. وينص الدليل على أن النسخة العربية هي المعتمدة عند الاختلاف. ويذكر سجل تعديلاته أن المعالجة الإيضاحية المحدثة تسري على المعاملات التالية لتاريخ نشر الإصدار المحدث على موقع الهيئة. ولم ننقل هنا تغييراته بندًا بندًا. فاقرأ سجل التعديلات في الدليل نفسه، وراجع هل يتأثر أي من أنواع مدفوعاتك المتكررة بالنسبة للمدفوعات التالية للنشر.' },
+      { quote: 'ضريبة الاستقطاع تُحسم في الحسابات الدائنة. وحين تصل إلى الإقرار تكون إما صحيحة وإما غرامة.' },
+      { h2: 'إعداد ضريبة الاستقطاع في {lat}Odoo{/lat}' },
       { p: 'لن يقرر النظام التصنيف عنك، لكنه يضمن ألا يفوتك شيء. والإعداد المعتاد في {lat}Odoo{/lat}:' },
       { ul: [
         'علامة غير مقيم (أو وضع مالي) على الموردين الأجانب، لتُراجع كل فاتورة منهم لضريبة الاستقطاع.',
-        'سجلات ضريبة استقطاع لكل نسبة، تُرحّل إلى حساب مستقل لضريبة الاستقطاع المستحقة لا إلى حسابات القيمة المضافة.',
+        'سجلات ضريبة استقطاع لكل نسبة، تُرحّل إلى حساب مستقل لضريبة الاستقطاع المستحقة، بعيدًا عن حسابات القيمة المضافة.',
         'ضريبة افتراضية على بطاقة المورد أو المنتج لأنواع الدفعات المتكررة (كأتعاب الإدارة أو الإتاوات)، تُراجع عند تغير العقود.',
         'تقرير شهري بالمدفوعات الخارجية وضريبة الاستقطاع المرحلة، يُستخدم لإعداد الإقرار ومطابقته.'
       ] },
-      { p: 'وتجد خطوات إعداد الضرائب السعودية في [[blog/academy-saudi-tax-compliance/|دليل أكاديمية {lat}SEG{/lat} للامتثال الضريبي في السعودية]]، ومنهج المراجعة الآلية للضرائب في [[blog/ai-tax-compliance-vat-einvoicing-review/|الذكاء الاصطناعي في مراجعة الامتثال الضريبي والفوترة الإلكترونية]]. وفي المجموعات ذات الأطراف الأجنبية تمس ضريبة الاستقطاع وأسعار التحويل الدفعات نفسها؛ فراجع [[blog/saudi-transfer-pricing-zakat-payers-2027/|أسعار التحويل للمكلفين بالزكاة من {lat}2027{/lat}]].' },
+      { p: 'وتجد خطوات إعداد الضرائب السعودية في [[blog/academy-saudi-tax-compliance/|دليل أكاديمية {lat}SEG{/lat} للامتثال الضريبي في السعودية]]، ومنهج المراجعة الآلية للضرائب في [[blog/ai-tax-compliance-vat-einvoicing-review/|الذكاء الاصطناعي في مراجعة الامتثال الضريبي والفوترة الإلكترونية]]. وفي المجموعات ذات الأطراف الأجنبية تمس ضريبة الاستقطاع وأسعار التحويل الدفعات نفسها. راجع [[blog/saudi-transfer-pricing-zakat-payers-2027/|أسعار التحويل للمكلفين بالزكاة من {lat}2027{/lat}]].' },
       { p: 'يجري [[services/tax-solutions/|فريق الحلول الضريبية لدى {lat}MFT{/lat}]] مراجعات لضريبة الاستقطاع للمنشآت في السعودية: تصنيف المدفوعات الخارجية المتكررة، وفحص ملفات الاتفاقيات، ومطابقة الإقرارات مع الدفاتر، بالتعاون مع المستشار المرخص حين يلزم رأي.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة نظامية أو ضريبية لحالة بعينها. النسب والإجراءات وشروط الاتفاقيات يحددها النظام والهيئة وقد تتغير؛ فتحقق منها في الإصدارات الحالية للهيئة أو مع مستشار مرخص.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. النسب والإجراءات وشروط الاتفاقيات يحددها النظام والهيئة وقد تتغير. فتحقق منها في الإصدارات الحالية للهيئة أو مع مستشار مرخص.' }
     ],
     faq: [
       { q: 'ندفع لشركة برامج أجنبية اشتراكًا شهريًا. هل تستحق ضريبة الاستقطاع؟', a: 'غالبًا نعم، لكن النسبة تتوقف على التصنيف: الإتاوة {lat}15%{/lat}، والخدمة الفنية {lat}5%{/lat}، والمدفوعات الأخرى {lat}15%{/lat}. ويتوقف التصنيف على ما يمنحه العقد. فوثّق التحليل، واسأل مستشارك إن كانت المبالغ جوهرية.' },

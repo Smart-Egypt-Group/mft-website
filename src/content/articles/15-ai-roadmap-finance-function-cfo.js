@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-10-13',
     title: 'AI roadmap for the finance function: a CFO’s 90-day plan',
     metaTitle: 'AI Roadmap for Finance: A CFO’s 90-Day Plan',
-    dek: 'Boards are asking what finance is doing about AI. The honest answer is a short portfolio, a 90-day plan, clear ownership and benefits measured against a baseline. Here is how to build it.',
+    dek: 'Boards are asking what finance is doing about AI. The honest answer is a short portfolio, a 90-day plan, clear ownership and benefits measured against a baseline.',
     description: 'AI roadmap for finance: a use-case portfolio, a 30-60-90 day plan, roles, governance, honest benefit measurement, budget logic and what to tell the board.',
     keywords: [
       'AI roadmap for finance',
@@ -23,19 +23,19 @@ module.exports = {
     answer: 'An AI roadmap for the finance function is a short, ranked portfolio of use cases chosen by value, risk and data readiness, delivered through a 30-60-90 day plan with a named owner for each use case, a written AI policy, and benefits measured against a baseline taken before the pilot. It tells the board what will change, what will not, and how success will be proven.',
     takeaways: [
       'Rank use cases on three axes, value, risk and data readiness, and start where value is real, risk is low and data is ready.',
-      'Ninety days is enough to prove or kill two or three pilots; it is not enough to transform finance.',
+      'Ninety days is enough to prove or kill two or three pilots. It is not enough to transform finance.',
       'Every use case needs a business owner, a reviewer of outputs and a baseline measured before it starts.',
       'Write the AI policy before the first pilot: approved tools, data rules, human approval and records.',
-      'Tell the board about decisions, controls and evidence, not about percentages nobody has measured yet.'
+      'Tell the board about decisions, controls and evidence, and leave out percentages nobody has measured yet.'
     ],
     body: [
       { p: 'The question usually arrives in a board meeting: “What are we doing about AI in finance?” The CFO has two bad options. Promise a transformation with numbers borrowed from a vendor brochure, or say “we are looking into it” and lose the room. There is a third option: a short, evidence-based roadmap that says what finance will try, in what order, under which controls, and how it will know whether it worked.' },
-      { p: 'This guide builds that roadmap. It does not repeat what AI can do in each finance process; that is covered in [[blog/ai-in-accounting-guide-2026/|our practical guide to AI in accounting]] and the articles linked from it. It focuses on choosing, sequencing, governing and reporting.' },
+      { p: 'What AI can do in each finance process is set out in [[blog/ai-in-accounting-guide-2026/|our practical guide to AI in accounting]] and the articles linked from it. A roadmap deals with something else: choosing, sequencing, governing and reporting.' },
       { h2: 'What is an AI roadmap for the finance function?' },
-      { p: 'An AI roadmap for the finance function is a time-bound plan that selects a small number of AI use cases by value, risk and data readiness, assigns an owner and a control to each, and defines in advance how benefits will be measured and reported. It is a decision document, not a technology wish list.' },
-      { p: 'Two frameworks give it structure without making it bureaucratic. The NIST AI Risk Management Framework (AI RMF 1.0, January 2023) organises AI risk work into four functions: Govern, Map, Measure and Manage. ISO/IEC 42001:2023 specifies requirements for an AI management system that an organisation establishes, maintains and improves. A mid-size finance function does not need certification; it does benefit from borrowing the logic: govern first, know where AI is used, measure it, act on what you find.' },
+      { p: 'It is a time-bound plan that selects a small number of AI use cases by value, risk and data readiness, assigns an owner and a control to each, and defines in advance how benefits will be measured and reported. Treat it as a decision document.' },
+      { p: 'Two frameworks give it structure without making it bureaucratic. The NIST AI Risk Management Framework (AI RMF 1.0, January 2023) organises AI risk work into four functions: Govern, Map, Measure and Manage. ISO/IEC 42001:2023 specifies requirements for an AI management system that an organisation establishes, maintains and improves. A mid-size finance function does not need certification. It does benefit from borrowing the logic: govern first, know where AI is used, measure it, act on what you find.' },
       { h2: 'How do you choose and rank finance AI use cases?' },
-      { p: 'You choose finance AI use cases by scoring each candidate on three axes, value, risk and data readiness, and starting with those that score well on all three. Value alone is not enough: a valuable use case on bad data, or one that posts to the ledger without review, is a future audit finding.' },
+      { p: 'Score each candidate on three axes (value, risk and data readiness) and start with those that score well on all three. Value alone is not enough: a valuable use case on bad data, or one that posts to the ledger without review, is a future audit finding.' },
       { table: {
         caption: 'A use-case portfolio matrix: value vs risk vs data readiness (scores set by your own team)',
         head: ['Use case', 'Value: what improves', 'Risk if wrong', 'Data readiness', 'Typical decision'],
@@ -48,9 +48,9 @@ module.exports = {
           ['Agents that post or change entries', 'Throughput', 'High: direct ledger impact', 'Needs strong data and access controls', 'Later, behind approvals']
         ]
       } },
-      { p: 'Score each axis on a simple scale agreed by the team, plot value against risk and mark data readiness with a colour. The first wave comes from the high-value, low-risk, data-ready corner. Use cases with high value but poor data go on the data cleanup plan, using the scorecard in [[blog/erp-data-readiness-for-ai/|ERP data readiness for AI]], not into the pilot.' },
-      { h2: 'What does a 30-60-90 day AI plan for finance look like?' },
-      { p: 'A 30-60-90 day plan moves from preparation to two or three controlled pilots to a decision on each. Its purpose is evidence, not scale.' },
+      { p: 'Score each axis on a simple scale agreed by the team, plot value against risk and mark data readiness with a colour. The first wave comes from the high-value, low-risk, data-ready corner. Use cases with high value but poor data stay out of the pilot and go on the data cleanup plan, using the scorecard in [[blog/erp-data-readiness-for-ai/|ERP data readiness for AI]].' },
+      { h2: 'Ninety days in three stages' },
+      { p: 'The plan moves from preparation to two or three controlled pilots to a decision on each. Its purpose is evidence, and scale comes later.' },
       { h3: 'Days 1 to 30: prepare' },
       { ul: [
         'Inventory where AI is already used in finance, including personal tools staff use without approval.',
@@ -74,7 +74,7 @@ module.exports = {
         'Report to the board or owners and set the next 90 days.'
       ] },
       { p: 'If you run Odoo, the step-by-step gates in [[blog/odoo-20-ai-accounting-step-by-step/|AI accounting on Odoo 20, step by step]] fit inside this plan.' },
-      { h2: 'Which roles and skills does finance need for AI?' },
+      { h2: 'The people a finance AI programme needs' },
       { p: 'Finance needs owners who understand the process, reviewers who can judge outputs, and one person who connects finance with IT and data. It rarely needs a data science team to start.' },
       { table: {
         caption: 'Roles in a finance AI programme',
@@ -88,8 +88,8 @@ module.exports = {
           ['Independent assurance', 'Tests that controls over AI work', 'Internal audit or outsourced provider']
         ]
       } },
-      { p: 'The most useful new skill is not coding; it is writing clear instructions and checking answers against evidence. Our [[blog/ai-prompts-for-accountants-auditors/|prompt guide for accountants and auditors]] is a practical start. Keep the reviewer separate from the person who configures the tool, the same principle as in [[blog/ai-segregation-of-duties-internal-controls/|segregation of duties when AI agents are users]].' },
-      { h2: 'What should an AI governance policy for finance cover?' },
+      { p: 'The most useful new skill is writing clear instructions and checking answers against evidence. Our [[blog/ai-prompts-for-accountants-auditors/|prompt guide for accountants and auditors]] is a practical start. Keep the reviewer separate from the person who configures the tool, the same principle as in [[blog/ai-segregation-of-duties-internal-controls/|segregation of duties when AI agents are users]].' },
+      { h2: 'Written rules before the first pilot' },
       { p: 'An AI governance policy for finance should state which tools may be used with which data, who approves AI outputs, what is recorded, and how incidents are handled. Two pages are enough if they are followed.' },
       { ul: [
         'Approved tools and the data classes each may receive. Confidential or personal data goes only into tools approved for it.',
@@ -100,9 +100,9 @@ module.exports = {
         'Incidents: how a wrong output that reached a report or a payment is reported and corrected.',
         'Local principles: Saudi entities can align with SDAIA’s AI Ethics Principles (September 2023); Egyptian entities with the Egyptian Charter for Responsible AI (2023) from the National Council for AI.'
       ] },
-      { p: 'For internal audit, The IIA’s Artificial Intelligence Auditing Framework, updated in September 2024, gives auditors a structure to assess how the organisation governs and manages AI. Share the policy with internal audit early; it is easier to design a control together than to defend it later.' },
+      { p: 'For internal audit, The IIA’s Artificial Intelligence Auditing Framework, updated in September 2024, gives auditors a structure to assess how the organisation governs and manages AI. Share the policy with internal audit early. It is easier to design a control together than to defend it later.' },
       { h2: 'How do you measure AI benefits honestly?' },
-      { p: 'You measure AI benefits honestly by taking a baseline before the pilot, using the same measures after it, and counting the cost of review and correction as well as the time saved. Without a baseline, any benefit figure is an opinion.' },
+      { p: 'Take a baseline before the pilot, use the same measures after it, and count the cost of review and correction as well as the time saved. Without a baseline, any benefit figure is an opinion.' },
       { ol: [
         'Define two to four measures per use case before starting: hours per cycle, days to close, exception rate, rework, errors found by the auditor.',
         'Measure them for at least one full cycle before the pilot.',
@@ -111,17 +111,17 @@ module.exports = {
         'Separate hard benefits (hours, days, errors) from soft ones (staff satisfaction, earlier insight), and do not convert soft benefits into money.'
       ] },
       { p: 'Do not quote benefit percentages from vendors or surveys as if they were your own. Report what your pilot measured, and say plainly when it is too early to tell.' },
-      { h2: 'What is the budget logic for finance AI?' },
-      { p: 'The budget logic for finance AI is to fund the foundations first, pilots second and scale only on evidence. Amounts differ widely by company; the structure does not.' },
+      { h2: 'Budget follows evidence' },
+      { p: 'Fund the foundations first, pilots second and scale only on evidence. Amounts differ widely by company, but the structure holds.' },
       { ul: [
         'Foundations: data cleanup, access rights, policy, training. Often the largest early cost and the one most often skipped.',
-        'Usage: many AI features are priced by consumption. Odoo’s 20 release notes say all its AI features consume IAP credits, so budget by expected volume of runs, not by user.',
+        'Usage: many AI features are priced by consumption. Odoo’s 20 release notes say all its AI features consume IAP credits, so budget by expected volume of runs rather than by user.',
         'People time: owners and reviewers spend real hours in the pilot. Count them.',
         'Integration and support: connectors, monitoring, changes when the ERP is upgraded.',
         'Assurance: internal audit or external review of the controls around AI.',
         'A stop rule: a pilot that does not beat its baseline by the end of its period is stopped, and its budget released.'
       ] },
-      { h2: 'Why do finance AI programmes fail?' },
+      { h2: 'Seven reasons programmes fail' },
       { ul: [
         'Starting with a tool instead of a problem, then searching for a use.',
         'Skipping the baseline, so success cannot be shown and the programme loses support.',
@@ -148,7 +148,7 @@ module.exports = {
       { q: 'Where should a finance team start with AI?', a: 'Start with a use case that has real value, low risk if it is wrong and data that is already in good shape, such as bank reconciliation suggestions or drafting variance commentary for review. Take a baseline first and keep a person approving every output.' },
       { q: 'Does a mid-size company need ISO/IEC 42001 certification?', a: 'Usually not to start. ISO/IEC 42001:2023 sets requirements for an AI management system and certification is voluntary. A mid-size finance function benefits more from applying its logic, policy, inventory of AI use, risk assessment and review, than from a certification project.' },
       { q: 'How long should a finance AI pilot run?', a: 'Long enough to cover the cycle it affects at least once, and preferably two or three times: several weeks for bank reconciliation, at least one or two month-end closes for close support. Shorter pilots cannot be compared fairly with the baseline.' },
-      { q: 'Who should own AI in the finance function?', a: 'The CFO or finance manager sponsors the programme, and each use case has a business owner from the process it changes. IT supports access and security, and internal audit tests the controls independently; none of them should own the results for finance.' },
+      { q: 'Who should own AI in the finance function?', a: 'The CFO or finance manager sponsors the programme, and each use case has a business owner from the process it changes. IT supports access and security, and internal audit tests the controls independently. Neither should own the results for finance.' },
       { q: 'How do we stop staff using unapproved AI tools with company data?', a: 'Combine a clear policy with an approved alternative that is easy to use. Banning tools without offering a safe route tends to push use out of sight. Train staff on what data may never be pasted into an unapproved tool, and review usage periodically.' }
     ],
     sources: [
@@ -169,8 +169,8 @@ module.exports = {
     date: '2026-10-13',
     title: 'خارطة طريق الذكاء الاصطناعي للإدارة المالية: خطة المدير المالي في {lat}90{/lat} يومًا',
     metaTitle: 'خارطة طريق الذكاء الاصطناعي للإدارة المالية في {lat}90{/lat} يومًا',
-    dek: 'مجالس الإدارة تسأل: ماذا تفعل المالية بالذكاء الاصطناعي؟ الإجابة الأمينة محفظة قصيرة وخطة {lat}90{/lat} يومًا وملكية واضحة وعائد يُقاس مقابل خط أساس. هكذا تبنيها.',
-    description: 'خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة {lat}30-60-90{/lat} يومًا، والأدوار والمهارات، والحوكمة، وقياس العائد بأمانة، ومنطق الموازنة، ورسالة مجلس الإدارة.',
+    dek: 'مجالس الإدارة تسأل: ماذا تفعل المالية بالذكاء الاصطناعي؟ الإجابة الأمينة محفظة قصيرة وخطة {lat}90{/lat} يومًا وملكية واضحة وعائد يُقاس مقابل خط أساس.',
+    description: 'خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة {lat}30-60-90{/lat} يومًا، والأدوار، والحوكمة، وقياس العائد بأمانة، ورسالة مجلس الإدارة.',
     keywords: [
       'خارطة طريق الذكاء الاصطناعي للإدارة المالية',
       'استراتيجية الذكاء الاصطناعي للمدير المالي',
@@ -186,16 +186,16 @@ module.exports = {
       'تسعون يومًا تكفي لإثبات تجربتين أو ثلاث أو إيقافها، ولا تكفي لتحويل الإدارة المالية.',
       'كل حالة استخدام تحتاج مالكًا من العمل ومراجعًا للمخرجات وخط أساس يُقاس قبل البدء.',
       'اكتب سياسة الذكاء الاصطناعي قبل أول تجربة: الأدوات المعتمدة، وقواعد البيانات، والاعتماد البشري، والسجلات.',
-      'حدّث المجلس عن القرارات والضوابط والأدلة، لا عن نسب لم يقسها أحد بعد.'
+      'حدّث المجلس عن القرارات والضوابط والأدلة، واترك النسب التي لم يقسها أحد بعد.'
     ],
     body: [
       { p: 'يأتي السؤال عادة في اجتماع مجلس الإدارة: «ماذا نفعل بالذكاء الاصطناعي في المالية؟» وأمام المدير المالي خياران سيئان: أن يعد بتحول شامل بأرقام مستعارة من كتيّب مورد، أو أن يقول «ندرس الموضوع» فيفقد اهتمام الحاضرين. وهناك خيار ثالث: خارطة طريق قصيرة قائمة على الأدلة، تقول ماذا ستجرب المالية، وبأي ترتيب، وتحت أي ضوابط، وكيف ستعرف هل نجح الأمر.' },
-      { p: 'يبني هذا الدليل تلك الخارطة. وهو لا يكرر ما يستطيع الذكاء الاصطناعي فعله في كل عملية مالية، فذلك في [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]] والمقالات المرتبطة به، بل يركز على الاختيار والترتيب والحوكمة والتقرير.' },
+      { p: 'أما ما يستطيعه الذكاء الاصطناعي في كل عملية مالية فتجده في [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]] والمقالات المرتبطة به. وخارطة الطريق شأن آخر: الاختيار والترتيب والحوكمة والتقرير.' },
       { h2: 'ما خارطة طريق الذكاء الاصطناعي للإدارة المالية؟' },
-      { p: 'خارطة طريق الذكاء الاصطناعي للإدارة المالية خطة محددة المدة تختار عددًا قليلًا من حالات الاستخدام حسب القيمة والمخاطر وجاهزية البيانات، وتسند لكل منها مالكًا وضابطًا رقابيًا، وتحدد مسبقًا كيف يُقاس العائد ويُبلَّغ. إنها وثيقة قرار، لا قائمة أمنيات تقنية.' },
+      { p: 'هي خطة محددة المدة تختار عددًا قليلًا من حالات الاستخدام حسب القيمة والمخاطر وجاهزية البيانات، وتسند لكل منها مالكًا وضابطًا رقابيًا، وتحدد مسبقًا كيف يُقاس العائد ويُبلَّغ. فهي وثيقة قرار قبل أي شيء آخر.' },
       { p: 'وإطاران يعطيانها بنية دون بيروقراطية. فإطار {lat}NIST{/lat} لإدارة مخاطر الذكاء الاصطناعي ({lat}AI RMF 1.0{/lat}، يناير {lat}2023{/lat}) ينظم العمل في أربع وظائف: الحوكمة ({lat}Govern{/lat})، والتحديد ({lat}Map{/lat})، والقياس ({lat}Measure{/lat})، والإدارة ({lat}Manage{/lat}). ومعيار {lat}ISO/IEC 42001:2023{/lat} يحدد متطلبات نظام إدارة للذكاء الاصطناعي تنشئه المنشأة وتحافظ عليه وتحسّنه. والإدارة المالية متوسطة الحجم لا تحتاج شهادة، لكنها تستفيد من المنطق: احكم أولًا، واعرف أين يُستخدم الذكاء الاصطناعي، وقِسه، وتصرّف بناءً على ما تجد.' },
       { h2: 'كيف تختار حالات استخدام الذكاء الاصطناعي في المالية وترتبها؟' },
-      { p: 'تختارها بتقييم كل حالة على ثلاثة محاور: القيمة والمخاطر وجاهزية البيانات، وتبدأ بالحالات الجيدة على المحاور الثلاثة. فالقيمة وحدها لا تكفي: الحالة المفيدة على بيانات سيئة، أو التي ترحّل إلى الدفاتر دون مراجعة، ملاحظة مراجعة مؤجلة.' },
+      { p: 'قيّم كل حالة على ثلاثة محاور: القيمة والمخاطر وجاهزية البيانات، وابدأ بالحالات الجيدة على المحاور الثلاثة. فالقيمة وحدها لا تكفي: الحالة المفيدة على بيانات سيئة، أو التي ترحّل إلى الدفاتر دون مراجعة، ملاحظة مراجعة مؤجلة.' },
       { table: {
         caption: 'مصفوفة محفظة حالات الاستخدام: القيمة والمخاطر وجاهزية البيانات (الدرجات يضعها فريقك)',
         head: ['حالة الاستخدام', 'القيمة: ما الذي يتحسن', 'المخاطر إن أخطأت', 'جاهزية البيانات', 'القرار المعتاد'],
@@ -208,9 +208,9 @@ module.exports = {
           ['وكلاء يرحّلون القيود أو يعدّلونها', 'حجم الإنجاز', 'مرتفعة: أثر مباشر على الدفاتر', 'تحتاج بيانات وصلاحيات قوية', 'لاحقًا، خلف اعتمادات']
         ]
       } },
-      { p: 'قيّم كل محور بمقياس بسيط يتفق عليه الفريق، وارسم القيمة مقابل المخاطر، وميّز جاهزية البيانات بلون. والموجة الأولى تأتي من الركن العالي القيمة المنخفض المخاطر الجاهز البيانات. أما الحالات العالية القيمة ذات البيانات الضعيفة فتذهب إلى خطة تنظيف البيانات، ببطاقة القياس في [[blog/erp-data-readiness-for-ai/|جاهزية بيانات {lat}ERP{/lat} للذكاء الاصطناعي]]، لا إلى التجربة.' },
-      { h2: 'كيف تبدو خطة {lat}30-60-90{/lat} يومًا للذكاء الاصطناعي في المالية؟' },
-      { p: 'تنتقل الخطة من التجهيز، إلى تجربتين أو ثلاث تحت الضبط، إلى قرار في كل منها. وغرضها الدليل لا التوسع.' },
+      { p: 'قيّم كل محور بمقياس بسيط يتفق عليه الفريق، وارسم القيمة مقابل المخاطر، وميّز جاهزية البيانات بلون. والموجة الأولى تأتي من الركن العالي القيمة المنخفض المخاطر الجاهز البيانات. أما الحالات العالية القيمة ذات البيانات الضعيفة فتنتظر خارج التجربة، وتذهب إلى خطة تنظيف البيانات ببطاقة القياس في [[blog/erp-data-readiness-for-ai/|جاهزية بيانات {lat}ERP{/lat} للذكاء الاصطناعي]].' },
+      { h2: 'تسعون يومًا على ثلاث مراحل' },
+      { p: 'تنتقل الخطة من التجهيز، إلى تجربتين أو ثلاث تحت الضبط، إلى قرار في كل منها. وغرضها جمع الدليل، أما التوسع فيأتي بعده.' },
       { h3: 'من اليوم {lat}1{/lat} إلى اليوم {lat}30{/lat}: التجهيز' },
       { ul: [
         'حصر مواضع استخدام الذكاء الاصطناعي في المالية حاليًا، ومنها الأدوات الشخصية التي يستخدمها الموظفون دون اعتماد.',
@@ -234,7 +234,7 @@ module.exports = {
         'التقرير للمجلس أو الملاك وتحديد الأيام التسعين التالية.'
       ] },
       { p: 'وإن كنت تعمل على {lat}Odoo{/lat}، فبوابات [[blog/odoo-20-ai-accounting-step-by-step/|تطبيق محاسبة الذكاء الاصطناعي على {lat}Odoo 20{/lat} خطوة بخطوة]] تدخل ضمن هذه الخطة.' },
-      { h2: 'ما الأدوار والمهارات التي تحتاجها المالية للذكاء الاصطناعي؟' },
+      { h2: 'الأشخاص الذين يحتاجهم البرنامج' },
       { p: 'تحتاج المالية مُلّاكًا يفهمون العملية، ومراجعين يحكمون على المخرجات، وشخصًا يربط المالية بتقنية المعلومات والبيانات. ونادرًا ما تحتاج فريق علم بيانات للبدء.' },
       { table: {
         caption: 'الأدوار في برنامج الذكاء الاصطناعي بالإدارة المالية',
@@ -248,8 +248,8 @@ module.exports = {
           ['التأكيد المستقل', 'يختبر عمل الضوابط على الذكاء الاصطناعي', 'المراجعة الداخلية أو مزوّد خارجي']
         ]
       } },
-      { p: 'والمهارة الجديدة الأنفع ليست البرمجة، بل كتابة تعليمات واضحة وفحص الإجابات مقابل الدليل. ودليلنا [[blog/ai-prompts-for-accountants-auditors/|أوامر الذكاء الاصطناعي للمحاسبين والمراجعين]] بداية عملية. وافصل المراجع عمّن يضبط الأداة، وهو المبدأ نفسه في [[blog/ai-segregation-of-duties-internal-controls/|الفصل بين المهام حين يصبح وكلاء الذكاء الاصطناعي مستخدمين]].' },
-      { h2: 'ماذا تغطي سياسة حوكمة الذكاء الاصطناعي في المالية؟' },
+      { p: 'والمهارة الجديدة الأنفع هي كتابة تعليمات واضحة وفحص الإجابات مقابل الدليل. ودليلنا [[blog/ai-prompts-for-accountants-auditors/|أوامر الذكاء الاصطناعي للمحاسبين والمراجعين]] بداية عملية. وافصل المراجع عمّن يضبط الأداة، وهو المبدأ نفسه في [[blog/ai-segregation-of-duties-internal-controls/|الفصل بين المهام حين يصبح وكلاء الذكاء الاصطناعي مستخدمين]].' },
+      { h2: 'قواعد مكتوبة قبل أول تجربة' },
       { p: 'تحدد السياسة أي الأدوات تُستخدم مع أي البيانات، ومن يعتمد المخرجات، وما الذي يُسجَّل، وكيف تُعالج الحوادث. وتكفي صفحتان إن طُبّقتا.' },
       { ul: [
         'الأدوات المعتمدة وفئات البيانات المسموح لكل منها باستقبالها. البيانات السرية أو الشخصية لا تدخل إلا أدوات معتمدة لها.',
@@ -262,7 +262,7 @@ module.exports = {
       ] },
       { p: 'وللمراجعة الداخلية، يقدم إطار معهد المراجعين الداخليين لمراجعة الذكاء الاصطناعي ({lat}The IIA’s Artificial Intelligence Auditing Framework{/lat})، المحدّث في سبتمبر {lat}2024{/lat}، بنية لتقييم حوكمة المنشأة للذكاء الاصطناعي وإدارتها له. شارك السياسة مع المراجعة الداخلية مبكرًا، فتصميم الضابط معًا أسهل من الدفاع عنه لاحقًا.' },
       { h2: 'كيف تقيس عائد الذكاء الاصطناعي بأمانة؟' },
-      { p: 'تقيسه بأخذ خط أساس قبل التجربة، واستخدام المقاييس نفسها بعدها، واحتساب وقت المراجعة والتصحيح إلى جانب الوقت الموفَّر. فبلا خط أساس يصبح أي رقم للعائد رأيًا.' },
+      { p: 'خذ خط أساس قبل التجربة، واستخدم المقاييس نفسها بعدها، واحتسب وقت المراجعة والتصحيح إلى جانب الوقت الموفَّر. فبلا خط أساس يصبح أي رقم للعائد رأيًا.' },
       { ol: [
         'حدد مقياسين إلى أربعة لكل حالة قبل البدء: الساعات لكل دورة، وأيام الإقفال، ونسبة الاستثناءات، وإعادة العمل، والأخطاء التي وجدها المراجع الخارجي.',
         'قِسها دورة كاملة على الأقل قبل التجربة.',
@@ -271,17 +271,17 @@ module.exports = {
         'افصل العوائد الصلبة (ساعات، أيام، أخطاء) عن الناعمة (رضا الفريق، رؤية أبكر)، ولا تحوّل الناعمة إلى مبالغ.'
       ] },
       { p: 'لا تقتبس نسب عائد من موردين أو استطلاعات كأنها نسبك. أبلغ بما قاسته تجربتك، وقل بوضوح حين يكون الوقت مبكرًا للحكم.' },
-      { h2: 'ما منطق موازنة الذكاء الاصطناعي في المالية؟' },
-      { p: 'منطق الموازنة أن تموّل الأساسات أولًا، ثم التجارب، ولا توسّع إلا بدليل. المبالغ تختلف كثيرًا بين الشركات، أما البنية فلا.' },
+      { h2: 'الموازنة تتبع الدليل' },
+      { p: 'موّل الأساسات أولًا، ثم التجارب، ولا توسّع إلا بدليل. والمبالغ تختلف كثيرًا بين الشركات، أما البنية فثابتة.' },
       { ul: [
         'الأساسات: تنظيف البيانات، والصلاحيات، والسياسة، والتدريب. وهي غالبًا أكبر تكلفة مبكرة وأكثرها إهمالًا.',
-        'الاستهلاك: كثير من خصائص الذكاء الاصطناعي يُسعَّر بالاستخدام. وتقول ملاحظات إصدار {lat}Odoo 20{/lat} إن كل خصائص الذكاء الاصطناعي فيه تستهلك أرصدة {lat}IAP{/lat}، فخطط حسب حجم التشغيل المتوقع لا حسب عدد المستخدمين.',
+        'الاستهلاك: كثير من خصائص الذكاء الاصطناعي يُسعَّر بالاستخدام. وتقول ملاحظات إصدار {lat}Odoo 20{/lat} إن كل خصائص الذكاء الاصطناعي فيه تستهلك أرصدة {lat}IAP{/lat}، فخطط حسب حجم التشغيل المتوقع بدل عدد المستخدمين.',
         'وقت الأشخاص: المُلّاك والمراجعون يقضون ساعات حقيقية في التجربة، فاحسبها.',
         'الربط والدعم: الموصلات والمتابعة والتعديلات عند ترقية النظام.',
         'التأكيد: مراجعة داخلية أو خارجية للضوابط حول الذكاء الاصطناعي.',
         'قاعدة إيقاف: التجربة التي لا تتفوق على خط أساسها بنهاية مدتها تُوقف وتُحرَّر موازنتها.'
       ] },
-      { h2: 'لماذا تفشل برامج الذكاء الاصطناعي في المالية؟' },
+      { h2: 'سبعة أسباب لفشل البرامج' },
       { ul: [
         'البدء بأداة لا بمشكلة، ثم البحث لها عن استخدام.',
         'تخطّي خط الأساس، فلا يمكن إثبات النجاح ويفقد البرنامج دعمه.',

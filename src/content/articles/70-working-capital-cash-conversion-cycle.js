@@ -27,18 +27,18 @@ module.exports = {
     takeaways: [
       'The cash conversion cycle (CCC) is DIO + DSO - DPO, as defined by the Association for Financial Professionals (AFP).',
       'Each component is a ratio of a balance sheet item to a flow: inventory and payables against cost of goods sold, receivables against credit sales.',
-      'A shorter cycle generally frees cash, but the AFP describes the goal for payables as optimising DPO, not maximising it.',
+      'A shorter cycle generally frees cash, but the AFP describes the goal for payables as optimising DPO rather than maximising it.',
       'The number is only as good as the ledger: unreconciled receivables, stale stock and unrecorded bills distort all three days.',
       'Turn the cycle into cash with a short list of actions per lever, an owner for each and a monthly review against the 13-week forecast.'
     ],
     body: [
-      { p: 'Many owners in Egypt and Saudi Arabia see a profit on the income statement and an empty bank account in the same month. The gap is usually working capital: cash paid for stock that has not sold, and sales that customers have not paid for. The cash conversion cycle turns that gap into one number of days, and splits it into three parts you can manage separately.' },
-      { p: 'This guide explains the formulas, shows a worked example, and sets out the actions we use to shorten the cycle without damaging customer or supplier relationships. It is written for finance managers and founders, and it fits with our [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]], which shows when the cash freed by these actions actually arrives.' },
+      { p: 'The income statement shows a profit and the bank account is close to empty, in the same month. For owners in Egypt and Saudi Arabia the gap is usually working capital: cash paid for stock that has not sold, and sales that customers have not paid for. The cash conversion cycle turns that gap into one number of days, and splits it into three parts you can manage separately.' },
+      { p: 'Shortening the cycle frees cash without new borrowing. The [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]] then shows the week that freed cash actually reaches the bank.' },
       { h2: 'What is the cash conversion cycle?' },
-      { p: 'The cash conversion cycle is the time, in days, that cash spends inside the operating cycle: from paying suppliers for inventory to collecting from customers for the goods sold. The AFP defines it as days inventory outstanding plus days sales outstanding minus days payable outstanding. A shorter cycle is generally preferred because cash returns to the business sooner and less outside funding is needed to run it.' },
-      { p: 'Working capital management is the wider discipline of managing receivables, inventory and payables so that the business has enough liquidity without leaving cash idle. The cash conversion cycle is its headline measure; the three components tell you where to look.' },
+      { p: 'It is the time, in days, that cash spends inside the operating cycle: from paying suppliers for inventory to collecting from customers for the goods sold. The AFP defines it as days inventory outstanding plus days sales outstanding minus days payable outstanding. A shorter cycle is generally preferred because cash returns to the business sooner and less outside funding is needed to run it.' },
+      { p: 'Working capital management is the wider discipline of managing receivables, inventory and payables so that the business has enough liquidity without leaving cash idle. The cash conversion cycle is its headline measure, and the three components tell you where to look.' },
       { h2: 'How do you calculate DSO, DIO and DPO?' },
-      { p: 'Each component compares a balance with the flow that drives it, scaled to the number of days in the period. The AFP glossary and its payments guide on DPO use the formulas below; some sources use period-end balances and others use averages of opening and closing balances. Pick one convention and keep it every month, or the trend means nothing.' },
+      { p: 'Each component compares a balance with the flow that drives it, scaled to the number of days in the period. The AFP glossary and its payments guide on DPO use the formulas below. Some sources use period-end balances and others use averages of opening and closing balances. Pick one convention and keep it every month, or the trend means nothing.' },
       { table: {
         caption: 'Cash conversion cycle components and formulas',
         head: ['Measure', 'Formula', 'What it tells you'],
@@ -49,9 +49,9 @@ module.exports = {
           ['Cash conversion cycle (CCC)', 'DIO + DSO - DPO', 'Days of operations the company must fund itself']
         ]
       } },
-      { p: 'Three practical points decide whether the figures are useful. First, use credit sales for DSO where cash sales are material; a retailer with mostly cash sales will show a misleadingly low DSO if total sales are used. Second, measure receivables and payables before VAT or consistently including it: invoices in Egypt and Saudi Arabia carry VAT, while sales and cost of goods sold in the ledger do not, so mixing the two inflates DSO and DPO. Third, exclude non-trade balances such as staff advances, related-party loans and supplier prepayments, or report them separately.' },
-      { h2: 'What does a worked example look like?' },
-      { p: 'The figures below are illustrative, not a benchmark. A distributor closes a 90-day quarter with the following data from its ledger.' },
+      { p: 'Three practical points decide whether the figures are useful. First, use credit sales for DSO where cash sales are material. A retailer with mostly cash sales will show a misleadingly low DSO if total sales are used. Second, measure receivables and payables before VAT, or include VAT consistently. Invoices in Egypt and Saudi Arabia carry VAT while sales and cost of goods sold in the ledger do not, so mixing the two inflates DSO and DPO. Third, exclude non-trade balances such as staff advances, related-party loans and supplier prepayments, or report them separately.' },
+      { h2: 'A worked example: an 80-day cycle' },
+      { p: 'The figures below are illustrative and should not be read as a sector benchmark. A distributor closes a 90-day quarter with the following data from its ledger.' },
       { table: {
         caption: 'Illustrative quarter for a distributor (amounts in thousands, excluding VAT)',
         head: ['Item', 'Amount', 'Calculation', 'Days'],
@@ -65,12 +65,12 @@ module.exports = {
         ]
       } },
       { p: 'An 80-day cycle means the company funds 80 days of operations from its own cash or from bank facilities. If it could reduce DSO by 10 days, the cash released is roughly 10 days of credit sales: 9,000 / 90 x 10, about 1,000 thousand. That simple translation, days into cash, is what makes the measure useful in a management meeting.' },
-      { h2: 'How do you read the result: is a lower cycle always better?' },
-      { p: 'Usually, but not at any cost. A short cycle achieved by refusing credit to good customers may lose sales; a long DPO achieved by paying suppliers late may cost discounts, raise prices or stop deliveries. The AFP payments guide on DPO makes the point directly: the goal is to optimise DPO, not to maximise it. A negative cycle is possible in some models, for example where customers pay in advance, and it is a strength only while volumes hold.' },
+      { h2: 'Shorter is better, within limits' },
+      { p: 'A shorter cycle helps only while the way it was achieved costs less than the cash it frees. Refusing credit to good customers may lose sales. Stretching DPO by paying suppliers late may cost discounts, raise prices or stop deliveries. The AFP payments guide on DPO makes the point directly: the goal is to optimise DPO, not to maximise it. A negative cycle is possible in some models, for example where customers pay in advance, and it is a strength only while volumes hold.' },
       { ul: [
         'Compare the cycle with your own history first, month by month, and only then with any sector reference you trust.',
-        'Look at each component separately; a stable total can hide rising DSO offset by stretched payables.',
-        'Read days together with balances: DSO can fall because sales spiked at month end, not because collections improved.',
+        'Look at each component separately. A stable total can hide rising DSO offset by stretched payables.',
+        'Read days together with balances. DSO can fall simply because sales spiked at month end, with collections unchanged.',
         'Separate one-offs, such as a large tender receivable or a strategic stock build, and explain them in the commentary.'
       ] },
       { h2: 'How can you reduce DSO without losing customers?' },
@@ -83,16 +83,16 @@ module.exports = {
         'Reconcile customer statements for the largest accounts every quarter so both sides agree the balance.'
       ] },
       { p: 'Our guide to [[blog/ai-accounts-receivable-collections/|AI in accounts receivable and collections]] shows how to prioritise the collections list and draft reminders, with a person approving every message.' },
-      { h2: 'How can you reduce DIO?' },
+      { h2: 'Bringing stock days down' },
       { ul: [
         'Classify stock by movement: fast, slow and no movement in the last 90 or 180 days, and review the slow and obsolete lines monthly.',
-        'Set reorder points and minimum quantities from actual consumption, not from habit or the supplier’s preferred order size.',
-        'Agree a disposal or promotion plan for slow lines; holding them costs space, insurance and capital.',
+        'Set reorder points and minimum quantities from actual consumption rather than habit or the supplier’s preferred order size.',
+        'Agree a disposal or promotion plan for slow lines, because holding them costs space, insurance and capital.',
         'Check the valuation method and the count: an inflated stock balance from unrecorded issues or wrong costing inflates DIO. See [[blog/odoo-inventory-valuation-fifo-avco/|FIFO and AVCO valuation in Odoo]].'
       ] },
-      { h2: 'How should you manage DPO responsibly?' },
-      { p: 'Paying suppliers on the agreed date, not earlier, is the first and most legitimate gain. Many companies pay early simply because the payment run is weekly and nobody checks due dates. Negotiate longer terms where your volume justifies it, compare the value of early payment discounts with your cost of funds, and keep critical suppliers paid on time. Never extend DPO by holding bills outside the ledger; that hides liabilities and breaks the reconciliation the cycle depends on.' },
-      { h2: 'Which data problems distort the cash conversion cycle?' },
+      { h2: 'Supplier terms and DPO' },
+      { p: 'The first and most legitimate gain is simply paying on the agreed due date. Many companies pay early simply because the payment run is weekly and nobody checks due dates. Negotiate longer terms where your volume justifies it, compare the value of early payment discounts with your cost of funds, and keep critical suppliers paid on time. Never extend DPO by holding bills outside the ledger. That hides liabilities and breaks the reconciliation the cycle depends on.' },
+      { h2: 'Ledger problems that distort the cycle' },
       { table: {
         caption: 'Ledger issues that distort the cycle and how to fix them',
         head: ['Problem', 'Effect on the cycle', 'Fix'],
@@ -106,7 +106,7 @@ module.exports = {
         ]
       } },
       { p: 'If the ageing reports and the general ledger do not agree, fix that first. A month-end close that reconciles sub-ledgers to the ledger, as in our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]], is the foundation for every working capital measure.' },
-      { h2: 'How do you turn the cycle into a monthly working capital routine?' },
+      { h2: 'A monthly working capital routine' },
       { ol: [
         'Calculate DSO, DIO, DPO and the cycle at each month end on the same basis, with a 12-month trend.',
         'Translate each change into cash: one day of DSO equals one day of credit sales.',
@@ -115,8 +115,8 @@ module.exports = {
         'Review results next month: did the days move, and did the cash arrive?'
       ] },
       { quote: 'Profit tells you whether the business works. The cash conversion cycle tells you whether you can afford to wait for it.' },
-      { p: 'Banks also look at these measures when they assess facilities; our article on [[blog/financing-readiness-bank-kafalah/|financing readiness]] explains what a credit file usually needs. MFT’s [[services/virtual-cfo/|Virtual CFO service]] includes the working capital position in the monthly management pack, with the actions and owners tracked from one month to the next. If you are deciding how to staff this, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]].' },
-      { p: 'This article is general information as of 9 December 2026, not financial advice for a specific case. The worked example uses illustrative figures; apply the formulas to your own reconciled ledger.' }
+      { p: 'Banks also look at these measures when they assess facilities, and our article on [[blog/financing-readiness-bank-kafalah/|financing readiness]] explains what a credit file usually needs. MFT’s [[services/virtual-cfo/|Virtual CFO service]] includes the working capital position in the monthly management pack, with the actions and owners tracked from one month to the next. If you are deciding how to staff this, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]].' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. The worked example uses illustrative figures, so apply the formulas to your own reconciled ledger.' }
     ],
     faq: [
       { q: 'What is a good cash conversion cycle?', a: 'There is no single good number: it depends on the business model and sector. A distributor holding stock will run a longer cycle than a services firm. Compare your cycle with your own trend first, then with reliable sector data, and focus on the component that is moving.' },
@@ -158,18 +158,18 @@ module.exports = {
     takeaways: [
       'دورة التحويل النقدي تساوي {lat}DIO + DSO - DPO{/lat} وفق تعريف جمعية المهنيين الماليين {lat}(AFP){/lat}.',
       'كل مكون نسبة بين رصيد في الميزانية وتدفق: المخزون والموردون مقابل تكلفة المبيعات، والعملاء مقابل المبيعات الآجلة.',
-      'الدورة الأقصر تحرر النقد عمومًا، لكن الجمعية تصف هدف إدارة الموردين بأنه ضبط أيام السداد لا إطالتها بلا حد.',
+      'الدورة الأقصر تحرر النقد عمومًا، لكن الجمعية تصف هدف إدارة الموردين بأنه ضبط أيام السداد عند مستواها الأنسب.',
       'الرقم لا يزيد دقة عن الدفاتر: أرصدة العملاء غير المطابقة والمخزون الراكد والفواتير غير المسجلة تشوه الأيام الثلاثة.',
       'حوّل الدورة إلى نقد بقائمة قصيرة من الإجراءات لكل رافعة، ومسؤول عن كل إجراء، ومراجعة شهرية مقابل توقعات الثلاثة عشر أسبوعًا.'
     ],
     body: [
-      { p: 'يرى كثير من أصحاب الشركات في مصر والسعودية ربحًا في قائمة الدخل وحسابًا بنكيًا شبه فارغ في الشهر نفسه. والفجوة في الغالب هي رأس المال العامل: نقد دُفع في مخزون لم يُبع بعد، ومبيعات لم يسددها العملاء بعد. ودورة التحويل النقدي تحول هذه الفجوة إلى رقم واحد بالأيام، وتقسمه إلى ثلاثة أجزاء يمكن إدارة كل منها على حدة.' },
-      { p: 'يشرح هذا الدليل المعادلات، ويعرض مثالًا محسوبًا، ويضع الإجراءات التي نستخدمها لتقصير الدورة دون الإضرار بالعلاقة مع العملاء أو الموردين. وهو مكتوب للمديرين الماليين وأصحاب الشركات، ويكمّل [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]] التي تبين متى يصل فعلًا النقد الذي تحرره هذه الإجراءات.' },
+      { p: 'تُظهر قائمة الدخل ربحًا، ويكاد الحساب البنكي يخلو من النقد في الشهر نفسه. هذه الفجوة يعرفها أصحاب شركات في مصر والسعودية، وسببها في الغالب رأس المال العامل: نقد دُفع في مخزون لم يُبع بعد، ومبيعات لم يسددها العملاء بعد. ودورة التحويل النقدي تحول هذه الفجوة إلى رقم واحد بالأيام، وتقسمه إلى ثلاثة أجزاء يمكن إدارة كل منها على حدة.' },
+      { p: 'وتقصير الدورة يحرر نقدًا دون اقتراض جديد، ثم تبين [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]] الأسبوع الذي يصل فيه هذا النقد إلى البنك فعلًا.' },
       { h2: 'ما هي دورة التحويل النقدي؟' },
-      { p: 'دورة التحويل النقدي هي المدة بالأيام التي يقضيها النقد داخل الدورة التشغيلية: من سداد ثمن المخزون للموردين إلى تحصيل ثمن البضاعة المبيعة من العملاء. وتعرّفها جمعية المهنيين الماليين بأنها أيام بقاء المخزون زائد أيام التحصيل ناقص أيام السداد. والدورة الأقصر أفضل عمومًا، لأن النقد يعود إلى المنشأة أسرع وتقل حاجتها إلى تمويل خارجي لتشغيل نشاطها.' },
+      { p: 'المقصود بها عدد الأيام التي يقضيها النقد داخل الدورة التشغيلية: من سداد ثمن المخزون للموردين إلى تحصيل ثمن البضاعة المبيعة من العملاء. وتعرّفها جمعية المهنيين الماليين بأنها أيام بقاء المخزون زائد أيام التحصيل ناقص أيام السداد. والدورة الأقصر أفضل عمومًا، لأن النقد يعود إلى المنشأة أسرع وتقل حاجتها إلى تمويل خارجي لتشغيل نشاطها.' },
       { p: 'أما إدارة رأس المال العامل فهي المجال الأوسع: إدارة العملاء والمخزون والموردين بحيث تتوافر سيولة كافية دون ترك نقد معطل. ودورة التحويل النقدي مقياسها الرئيسي، ومكوناتها الثلاثة تدلك على موضع المشكلة.' },
       { h2: 'كيف تحسب متوسط فترة التحصيل وأيام المخزون وأيام السداد؟' },
-      { p: 'يقارن كل مكون رصيدًا بالتدفق الذي يحركه، ثم يُضرب في عدد أيام الفترة. ويستخدم مسرد الجمعية ودليلها عن أيام السداد المعادلات التالية؛ وبعض المصادر يستخدم أرصدة آخر الفترة وبعضها متوسط الرصيد الافتتاحي والختامي. اختر طريقة واحدة والتزم بها كل شهر، وإلا فقد الاتجاه معناه.' },
+      { p: 'يقارن كل مكون رصيدًا بالتدفق الذي يحركه، ثم يُضرب في عدد أيام الفترة. ويستخدم مسرد الجمعية ودليلها عن أيام السداد المعادلات التالية. وتأخذ بعض المصادر أرصدة آخر الفترة، ويأخذ بعضها متوسط الرصيد الافتتاحي والختامي. اختر طريقة واحدة والتزم بها كل شهر، وإلا فقد الاتجاه معناه.' },
       { table: {
         caption: 'مكونات دورة التحويل النقدي ومعادلاتها',
         head: ['المقياس', 'المعادلة', 'ما يخبرك به'],
@@ -180,9 +180,10 @@ module.exports = {
           ['دورة التحويل النقدي {lat}(CCC){/lat}', '{lat}DIO + DSO - DPO{/lat}', 'عدد أيام التشغيل التي تمولها الشركة بنفسها']
         ]
       } },
-      { p: 'ثلاث نقاط عملية تحدد هل الأرقام مفيدة. الأولى: استخدم المبيعات الآجلة في حساب فترة التحصيل إذا كانت المبيعات النقدية جوهرية؛ فمتجر تجزئة معظم مبيعاته نقدية سيظهر فترة تحصيل منخفضة بشكل مضلل إذا استُخدم إجمالي المبيعات. الثانية: احسب أرصدة العملاء والموردين قبل ضريبة القيمة المضافة أو بعدها بطريقة ثابتة؛ فالفواتير في مصر والسعودية تحمل الضريبة، بينما المبيعات وتكلفة المبيعات في الدفاتر لا تحملها، والخلط بينهما يضخم أيام التحصيل والسداد. الثالثة: استبعد الأرصدة غير التجارية كسلف الموظفين وقروض الأطراف ذات العلاقة والدفعات المقدمة للموردين، أو اعرضها منفصلة.' },
-      { h2: 'كيف يبدو مثال محسوب لدورة التحويل النقدي؟' },
-      { p: 'الأرقام التالية توضيحية وليست معيارًا للقطاع. شركة توزيع تقفل ربعًا من تسعين يومًا بالبيانات التالية من دفاترها.' },
+      { p: 'تتوقف فائدة الأرقام على ثلاث نقاط. أولاها أن تستخدم المبيعات الآجلة في حساب فترة التحصيل إذا كانت المبيعات النقدية جوهرية، فمتجر التجزئة الذي تغلب على مبيعاته النقدية سيُظهر فترة تحصيل منخفضة بشكل مضلل لو حُسبت على إجمالي المبيعات.' },
+      { p: 'والثانية أن تحسب أرصدة العملاء والموردين قبل ضريبة القيمة المضافة أو بعدها بطريقة ثابتة. فالفواتير في مصر والسعودية تحمل الضريبة، أما المبيعات وتكلفة المبيعات في الدفاتر فلا تحملها، والخلط بينهما يضخم أيام التحصيل والسداد. والثالثة أن تستبعد الأرصدة غير التجارية كسلف الموظفين وقروض الأطراف ذات العلاقة والدفعات المقدمة للموردين، أو تعرضها منفصلة.' },
+      { h2: 'مثال محسوب: دورة من ثمانين يومًا' },
+      { p: 'الأرقام التالية للتوضيح، فلا تُقرأ معيارًا للقطاع. شركة توزيع تقفل ربعًا من تسعين يومًا بالبيانات التالية من دفاترها.' },
       { table: {
         caption: 'ربع توضيحي لشركة توزيع (المبالغ بالآلاف، بدون ضريبة القيمة المضافة)',
         head: ['البند', 'المبلغ', 'طريقة الحساب', 'الأيام'],
@@ -196,16 +197,16 @@ module.exports = {
         ]
       } },
       { p: 'دورة من ثمانين يومًا تعني أن الشركة تمول ثمانين يومًا من التشغيل من نقدها أو من التسهيلات البنكية. ولو خفضت فترة التحصيل عشرة أيام، فالنقد المتحرر يقارب مبيعات عشرة أيام آجلة: {lat}9,000 / 90{/lat} × {lat}10{/lat}، أي نحو {lat}1,000{/lat} ألف. وهذه الترجمة البسيطة من الأيام إلى النقد هي ما يجعل المقياس مفيدًا في اجتماع الإدارة.' },
-      { h2: 'كيف تقرأ النتيجة: هل الدورة الأقصر أفضل دائمًا؟' },
-      { p: 'غالبًا نعم، لكن ليس بأي ثمن. فالدورة القصيرة التي تأتي من رفض البيع الآجل لعملاء جيدين قد تخسر مبيعات، وإطالة أيام السداد بالتأخر على الموردين قد تكلف خصومات أو ترفع الأسعار أو توقف التوريد. ويقول دليل الجمعية عن أيام السداد ذلك صراحة: الهدف ضبطها لا تعظيمها. والدورة السالبة ممكنة في بعض النماذج، مثل تحصيل دفعات مقدمة من العملاء، وهي ميزة ما دامت المبيعات مستقرة.' },
+      { h2: 'قِصر الدورة ميزة لها حدود' },
+      { p: 'تفيد الدورة الأقصر ما دام ثمن تقصيرها أقل من النقد الذي تحرره. فرفض البيع الآجل لعملاء جيدين قد يخسر مبيعات، وإطالة أيام السداد بالتأخر على الموردين قد تكلف خصومات أو ترفع الأسعار أو توقف التوريد. ويقول دليل الجمعية عن أيام السداد ذلك صراحة: الهدف ضبطها لا تعظيمها. والدورة السالبة ممكنة في بعض النماذج، مثل تحصيل دفعات مقدمة من العملاء، وهي ميزة ما دامت المبيعات مستقرة.' },
       { ul: [
         'قارن الدورة بتاريخ شركتك أولًا شهرًا بشهر، ثم بأي مرجع قطاعي تثق به.',
-        'انظر إلى كل مكون منفردًا؛ فالإجمالي المستقر قد يخفي فترة تحصيل ترتفع يقابلها تأخير في سداد الموردين.',
-        'اقرأ الأيام مع الأرصدة: قد تنخفض فترة التحصيل لأن المبيعات قفزت في آخر الشهر لا لأن التحصيل تحسن.',
+        'انظر إلى كل مكون منفردًا، فالإجمالي المستقر قد يخفي فترة تحصيل ترتفع يقابلها تأخير في سداد الموردين.',
+        'اقرأ الأيام مع الأرصدة، فقد تنخفض فترة التحصيل لمجرد أن المبيعات قفزت في آخر الشهر بينما بقي التحصيل على حاله.',
         'افصل البنود غير المتكررة، كمستحقات مناقصة كبيرة أو بناء مخزون مقصود، واشرحها في التعليق.'
       ] },
       { h2: 'كيف تخفض فترة التحصيل دون أن تخسر العملاء؟' },
-      { p: 'أرصدة العملاء غالبًا أكبر الروافع وأسرعها، والإجراءات في معظمها انضباط لا ضغط.' },
+      { p: 'أرصدة العملاء غالبًا أكبر الروافع وأسرعها، وأغلب ما تحتاجه انضباط في الإجراءات قبل الضغط على العميل.' },
       { ol: [
         'أصدر الفاتورة يوم التسليم أو إنجاز المرحلة، ببيانات العميل الصحيحة، حتى تُقبل الفاتورة الإلكترونية ويبدأ العد.',
         'حدد حد الائتمان وشروط السداد لكل عميل في نظام {lat}ERP{/lat}، وأوقف الطلبات الجديدة للعميل المتجاوز للحد أو المتأخر، مع مسار اعتماد للاستثناءات.',
@@ -214,16 +215,16 @@ module.exports = {
         'طابق كشوف الحساب مع أكبر العملاء كل ربع حتى يتفق الطرفان على الرصيد.'
       ] },
       { p: 'ويشرح دليلنا عن [[blog/ai-accounts-receivable-collections/|الذكاء الاصطناعي في إدارة الذمم المدينة والتحصيل]] كيف ترتب قائمة التحصيل وتصوغ رسائل التذكير، مع اعتماد شخص لكل رسالة.' },
-      { h2: 'كيف تخفض أيام بقاء المخزون؟' },
+      { h2: 'تقليص أيام المخزون' },
       { ul: [
         'صنّف المخزون حسب الحركة: سريع، وبطيء، وراكد بلا حركة في آخر {lat}90{/lat} أو {lat}180{/lat} يومًا، وراجع البطيء والمتقادم شهريًا.',
-        'حدد نقاط إعادة الطلب والحد الأدنى من الاستهلاك الفعلي، لا من العادة أو حجم الطلب الذي يفضله المورد.',
-        'اتفق على خطة تصريف أو عروض للأصناف البطيئة؛ فالاحتفاظ بها يكلف مساحة وتأمينًا ورأس مال.',
+        'احسب نقاط إعادة الطلب والحد الأدنى من الاستهلاك الفعلي، بدل العادة أو حجم الطلب الذي يفضله المورد.',
+        'اتفق على خطة تصريف أو عروض للأصناف البطيئة، فالاحتفاظ بها يكلف مساحة وتأمينًا ورأس مال.',
         'تحقق من طريقة التقييم والجرد: رصيد مخزون متضخم بسبب صرف غير مسجل أو تكلفة خاطئة يضخم أيام المخزون. راجع [[blog/odoo-inventory-valuation-fifo-avco/|تقييم المخزون بطريقتي {lat}FIFO{/lat} و{lat}AVCO{/lat} في {lat}Odoo{/lat}]].'
       ] },
-      { h2: 'كيف تدير أيام السداد للموردين بمسؤولية؟' },
-      { p: 'أول مكسب وأكثرها مشروعية أن تسدد للمورد في التاريخ المتفق عليه لا قبله. فكثير من الشركات تسدد مبكرًا لأن دورة الدفع أسبوعية ولا أحد يراجع تواريخ الاستحقاق. فاوض على آجال أطول حيث يبرر حجم تعاملك ذلك، وقارن قيمة خصم السداد المبكر بتكلفة تمويلك، وحافظ على انتظام السداد للموردين الحرجين. ولا تطل أيام السداد أبدًا بإبقاء الفواتير خارج الدفاتر؛ فهذا يخفي التزامات ويكسر المطابقة التي تعتمد عليها الدورة.' },
-      { h2: 'ما مشكلات البيانات التي تشوه دورة التحويل النقدي؟' },
+      { h2: 'أيام السداد للموردين: الضبط قبل الإطالة' },
+      { p: 'أول مكسب وأكثرها مشروعية أن تسدد للمورد في تاريخ الاستحقاق المتفق عليه بالضبط. فكثير من الشركات تسدد مبكرًا لأن دورة الدفع أسبوعية ولا أحد يراجع تواريخ الاستحقاق. فاوض على آجال أطول حيث يبرر حجم تعاملك ذلك، وقارن قيمة خصم السداد المبكر بتكلفة تمويلك، وحافظ على انتظام السداد للموردين الحرجين. ولا تطل أيام السداد أبدًا بإبقاء الفواتير خارج الدفاتر، فهذا يخفي التزامات ويكسر المطابقة التي تعتمد عليها الدورة.' },
+      { h2: 'أخطاء الدفاتر التي تشوه الدورة' },
       { table: {
         caption: 'مشكلات في الدفاتر تشوه الدورة وكيف تعالجها',
         head: ['المشكلة', 'أثرها على الدورة', 'العلاج'],
@@ -237,7 +238,7 @@ module.exports = {
         ]
       } },
       { p: 'إذا لم تتطابق تقارير الأعمار مع الأستاذ العام فابدأ بإصلاح ذلك. والإقفال الشهري الذي يطابق الدفاتر المساعدة مع الأستاذ العام، كما في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري على {lat}Odoo{/lat}]]، هو الأساس لكل مقياس من مقاييس رأس المال العامل.' },
-      { h2: 'كيف تحول الدورة إلى روتين شهري لإدارة رأس المال العامل؟' },
+      { h2: 'روتين شهري لرأس المال العامل' },
       { ol: [
         'احسب أيام التحصيل والمخزون والسداد والدورة في نهاية كل شهر على الأساس نفسه، مع اتجاه اثني عشر شهرًا.',
         'ترجم كل تغير إلى نقد: يوم واحد من فترة التحصيل يساوي مبيعات يوم آجلة.',
@@ -246,8 +247,8 @@ module.exports = {
         'راجع النتائج في الشهر التالي: هل تحركت الأيام، وهل وصل النقد؟'
       ] },
       { quote: 'الربح يقول لك هل النشاط ناجح. ودورة التحويل النقدي تقول لك هل تستطيع أن تنتظره.' },
-      { p: 'وتنظر البنوك أيضًا إلى هذه المقاييس عند دراسة التسهيلات؛ ويشرح مقالنا عن [[blog/financing-readiness-bank-kafalah/|الجاهزية للتمويل]] ما يحتاجه ملف الائتمان عادة. وتتضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] موقف رأس المال العامل في التقرير الإداري الشهري، مع متابعة الإجراءات والمسؤولين من شهر إلى آخر. وإن كنت تفكر في من يتولى هذا العمل، فاقرأ [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المدير المالي المتفرغ]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة مالية لحالة بعينها. والمثال المحسوب يستخدم أرقامًا توضيحية؛ طبّق المعادلات على دفاترك بعد مطابقتها.' }
+      { p: 'وتنظر البنوك أيضًا إلى هذه المقاييس عند دراسة التسهيلات، ويشرح مقالنا عن [[blog/financing-readiness-bank-kafalah/|الجاهزية للتمويل]] ما يحتاجه ملف الائتمان عادة. وتتضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] موقف رأس المال العامل في التقرير الإداري الشهري، مع متابعة الإجراءات والمسؤولين من شهر إلى آخر. وإن كنت تفكر في من يتولى هذا العمل، فاقرأ [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المدير المالي المتفرغ]].' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والمثال المحسوب يستخدم أرقامًا توضيحية، فطبّق المعادلات على دفاترك بعد مطابقتها.' }
     ],
     faq: [
       { q: 'ما هي دورة التحويل النقدي الجيدة؟', a: 'لا يوجد رقم واحد جيد؛ فهو يتوقف على نموذج العمل والقطاع. شركة توزيع تحتفظ بمخزون ستكون دورتها أطول من شركة خدمات. قارن دورتك باتجاهها التاريخي أولًا، ثم ببيانات قطاعية موثوقة، وركز على المكون الذي يتحرك.' },

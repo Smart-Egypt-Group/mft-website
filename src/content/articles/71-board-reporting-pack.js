@@ -31,13 +31,13 @@ module.exports = {
       'End with decisions requested, each with options, a recommendation and the cash impact.'
     ],
     body: [
-      { p: 'Owners and boards in growing companies in Egypt and Saudi Arabia often receive one of two things each month: a trial balance with no explanation, or a long deck that describes activity without saying what it means. Neither helps a board do its job, which is to understand performance, oversee risk and take the decisions management cannot take alone.' },
-      { p: 'This guide sets out what a board reporting pack should contain, how to choose KPIs, how to present risks and decisions, and the timetable that makes it work. It applies to formal boards, to partners in a family business and to owners who simply want to understand their own numbers. For family companies, it fits with our guide to [[blog/family-business-governance-egypt/|governance in family businesses]].' },
+      { p: 'A trial balance with no explanation. A long deck that describes activity without saying what it means. Owners and boards of growing companies in Egypt and Saudi Arabia often receive one or the other each month. Neither helps a board do its job, which is to understand performance, oversee risk and take the decisions management cannot take alone.' },
+      { p: 'The same pack serves a formal board, the partners in a family business and owners who simply want to understand their own numbers. For family companies, read it alongside our guide to [[blog/family-business-governance-egypt/|governance in family businesses]].' },
       { h2: 'What is a board reporting pack?' },
-      { p: 'A board reporting pack, or board pack, is the set of papers management prepares for the board before each meeting: a summary, financial statements and commentary, KPIs, risks and the papers for each decision on the agenda. It differs from the monthly management pack mainly in level: management needs detail by product, customer and department; the board needs the picture, the exceptions and the choices.' },
-      { p: 'Governance codes describe the standard the pack must meet. Saudi Arabia’s Corporate Governance Regulations, issued by the Capital Market Authority for listed companies, require executive management to provide board members, especially non-executive directors, with the information they need, and require that information to be complete, clear, correct and non-misleading. The UK Corporate Governance Code makes the chair responsible for ensuring directors receive accurate, timely and clear information. Unlisted companies are not bound by these texts, but they are a good benchmark.' },
+      { p: 'It is the set of papers management prepares for the board before each meeting: a summary, financial statements and commentary, KPIs, risks and the papers for each decision on the agenda. It differs from the monthly management pack mainly in level. Management needs detail by product, customer and department, while the board needs the picture, the exceptions and the choices.' },
+      { p: 'Governance codes describe the standard the pack must meet. Saudi Arabia’s Corporate Governance Regulations, issued by the Capital Market Authority for listed companies, require executive management to provide board members, especially non-executive directors, with the information they need. That information must be complete, clear, correct and non-misleading. The UK Corporate Governance Code makes the chair responsible for ensuring directors receive accurate, timely and clear information. Unlisted companies are not bound by these texts, but they are a good benchmark.' },
       { h2: 'What should a monthly board report contain?' },
-      { p: 'The structure below works for most small and mid-sized companies. Monthly packs can be shorter; the quarterly pack adds the full balance sheet review, the forecast for the year and a deeper risk discussion.' },
+      { p: 'The structure below works for most small and mid-sized companies. Monthly packs can be shorter, and the quarterly pack adds the full balance sheet review, the forecast for the year and a deeper risk discussion.' },
       { table: {
         caption: 'Board reporting pack: sections, contents and purpose',
         head: ['Section', 'What it contains', 'Question it answers'],
@@ -52,15 +52,15 @@ module.exports = {
           ['Appendix', 'Detailed statements, segment tables, supporting schedules', 'Where can I check the detail?']
         ]
       } },
-      { h2: 'How do you write the one-page summary?' },
-      { p: 'The summary is the page most directors read first and some read only. Write it last, after the numbers are final, and keep it to four blocks.' },
+      { h2: 'The one-page summary' },
+      { p: 'Most directors read it first, and some read nothing else. Write it last, after the numbers are final, and keep it to four blocks.' },
       { ol: [
         'What happened: revenue, gross margin, operating result and cash for the month and year to date, against budget.',
         'Why: the two or three drivers that explain most of the variance, in plain language, with amounts.',
         'What it means: the effect on the year’s forecast, on cash over the next 13 weeks and on any covenant.',
         'What we need from the board: the decisions on the agenda, in one line each.'
       ] },
-      { p: 'Avoid adjectives without numbers. “Sales were strong” tells the board nothing; “sales were above budget by a stated amount, mainly from two tender contracts that are invoiced but not yet collected” tells it where to look, and why cash did not follow.' },
+      { p: 'Avoid adjectives without numbers. “Sales were strong” tells the board nothing. “Sales were above budget by a stated amount, mainly from two tender contracts that are invoiced but not yet collected” tells it where to look, and why cash did not follow.' },
       { h2: 'Which financial KPIs should go to the board?' },
       { p: 'A short, stable KPI set beats a long one that changes every month. Choose measures that link to strategy and to cash, define each one in writing, and keep the definitions fixed so that each pack is comparable with the last. A typical starting set for a trading, services or manufacturing company:' },
       { table: {
@@ -78,19 +78,19 @@ module.exports = {
         ]
       } },
       { p: 'Add sector measures where they matter, such as order backlog for contractors or stock turnover for distributors, but resist adding a KPI just because the system can produce it. Every KPI should have an owner in management who explains it. The [[blog/working-capital-cash-conversion-cycle/|cash conversion cycle guide]] explains the working capital measures in detail.' },
-      { h2: 'How should risks be reported to the board?' },
+      { h2: 'Risks and what changed since the last meeting' },
       { p: 'A risk page is useful when it is short and shows movement. List the five to eight risks that matter most, each with its owner, the controls in place, what changed since the last meeting and any action needed. Include compliance deadlines in the coming quarter, such as tax returns, e-invoicing changes and the audit timetable, and the status of open internal or external audit findings.' },
       { ul: [
         'Describe events precisely: a control failure, a difference that needs explanation or a red flag under review. Do not label an anomaly as fraud before it has been investigated.',
         'Show the trend: new, increased, unchanged or reduced since the last pack.',
         'Link each risk to a number where possible: exposure, provision, or cash at stake.',
-        'Where there is an audit committee, keep its detailed papers separate and give the board a summary; see our [[blog/audit-committee-charter-template/|audit committee charter template]].'
+        'Where there is an audit committee, keep its detailed papers separate and give the board a summary. Our [[blog/audit-committee-charter-template/|audit committee charter template]] sets out that split.'
       ] },
-      { h2: 'How do you present decisions the board needs to take?' },
-      { p: 'Each decision deserves its own short paper, not a line buried in the commentary. A decision paper should state the question, the options considered, management’s recommendation, the cost and cash impact, the risks and the resolution wording proposed. If the board is asked to note something rather than approve it, say so.' },
+      { h2: 'One paper per decision' },
+      { p: 'A decision buried as a line in the commentary is easy for the board to miss. Give it a short paper that states the question, the options considered, management’s recommendation, the cost and cash impact, the risks and the resolution wording proposed. If the board is asked to note something rather than approve it, say so.' },
       { quote: 'A board pack that does not ask the board for anything is a newsletter.' },
-      { h2: 'What is the monthly timetable for a board pack?' },
-      { p: 'A pack is only as good as the close behind it. If the ledger is not reconciled, the pack becomes the place where errors are found in front of the board. The Saudi Corporate Governance Regulations require the meeting invitation, agenda and supporting documents to reach members at least five days before the meeting, outside emergencies; we use the same lead time as good practice for unlisted clients.' },
+      { h2: 'A timetable that starts with the close' },
+      { p: 'A pack is only as good as the close behind it. If the ledger is not reconciled, the pack becomes the place where errors are found in front of the board. The Saudi Corporate Governance Regulations require the meeting invitation, agenda and supporting documents to reach members at least five days before the meeting, outside emergencies. We use the same lead time as good practice for unlisted clients.' },
       { table: {
         caption: 'Illustrative monthly timetable (working days after month end)',
         head: ['When', 'Step', 'Owner'],
@@ -103,8 +103,8 @@ module.exports = {
           ['After the meeting', 'Minutes and action list, tracked in the next pack', 'Board secretary']
         ]
       } },
-      { p: 'Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] covers the first step. If the close is slow or the numbers move after the pack is sent, the problem is upstream; [[blog/signs-company-accounts-unreliable/|signs that your company’s accounts are unreliable]] lists the symptoms to look for.' },
-      { h2: 'What are the common mistakes in board packs?' },
+      { p: 'Our [[blog/month-end-close-checklist-odoo/|month-end close checklist for Odoo]] covers the first step. If the close is slow or the numbers move after the pack is sent, the problem is upstream. Our list of [[blog/signs-company-accounts-unreliable/|signs that your company’s accounts are unreliable]] shows the symptoms to look for.' },
+      { h2: 'Six mistakes that weaken a board pack' },
       { ul: [
         'Too much data and too little interpretation: the board receives every report the ERP can print.',
         'Changing definitions or formats each month, so nobody can compare.',
@@ -113,8 +113,8 @@ module.exports = {
         'Risks described in general terms with no owner, number or action.',
         'Decisions mixed into commentary instead of presented as separate papers.'
       ] },
-      { p: 'MFT’s [[services/virtual-cfo/|Virtual CFO service]] prepares the monthly management pack and board-ready summaries in Arabic or English, with an MFT accountant reviewing the analysis before it reaches management. For the choice between that model and a full-time hire, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]; for the cash section, see the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]].' },
-      { p: 'This article is general information as of 9 December 2026. Board information duties depend on the company’s legal form, its articles and any regulator that supervises it; check the texts that apply to your company.' }
+      { p: 'MFT’s [[services/virtual-cfo/|Virtual CFO service]] prepares the monthly management pack and board-ready summaries in Arabic or English, with an MFT accountant reviewing the analysis before it reaches management. For the choice between that model and a full-time hire, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. The cash section draws on the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]].' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Board information duties depend on the company’s legal form, its articles and any regulator that supervises it, so check the texts that apply to your company.' }
     ],
     faq: [
       { q: 'What is the difference between a management pack and a board pack?', a: 'The management pack is detailed and operational: profitability by product, customer and department, every variance. The board pack is a summary of that work with the exceptions, risks and decisions the board must take. The board pack should be derived from the management pack, never built from different numbers.' },
@@ -162,10 +162,10 @@ module.exports = {
     ],
     body: [
       { p: 'يتلقى الملاك ومجالس الإدارة في الشركات النامية في مصر والسعودية كل شهر في الغالب أحد أمرين: ميزان مراجعة بلا شرح، أو عرضًا طويلًا يصف النشاط دون أن يقول ما معناه. ولا يساعد أي منهما المجلس على أداء دوره: فهم الأداء، والإشراف على المخاطر، واتخاذ القرارات التي لا تستطيع الإدارة اتخاذها وحدها.' },
-      { p: 'يحدد هذا الدليل ما يجب أن تتضمنه التقارير المالية لمجلس الإدارة، وكيف تختار المؤشرات، وكيف تعرض المخاطر والقرارات، والجدول الزمني الذي يجعل ذلك ممكنًا. وهو ينطبق على المجالس الرسمية، وعلى الشركاء في الشركات العائلية، وعلى الملاك الذين يريدون ببساطة أن يفهموا أرقام شركتهم. وفي الشركات العائلية يكمّل دليلنا عن [[blog/family-business-governance-egypt/|حوكمة الشركات العائلية]].' },
+      { p: 'ويصلح التقرير نفسه لمجلس رسمي، ولشركاء في شركة عائلية، ولملاك يريدون ببساطة أن يفهموا أرقام شركتهم. وإن كانت شركتك عائلية فاقرأه مع دليلنا عن [[blog/family-business-governance-egypt/|حوكمة الشركات العائلية]].' },
       { h2: 'ما المقصود بالتقارير المالية لمجلس الإدارة؟' },
       { p: 'هي مجموعة الأوراق التي تعدها الإدارة للمجلس قبل كل اجتماع: ملخص، وقوائم مالية مع تعليق، ومؤشرات أداء، ومخاطر، وأوراق كل قرار مدرج في جدول الأعمال. وتختلف عن التقرير الإداري الشهري أساسًا في المستوى: الإدارة تحتاج التفاصيل حسب المنتج والعميل والإدارة، والمجلس يحتاج الصورة العامة والاستثناءات والخيارات.' },
-      { p: 'وتصف أنظمة الحوكمة المعيار الذي يجب أن يستوفيه التقرير. فلائحة حوكمة الشركات الصادرة عن هيئة السوق المالية للشركات المدرجة تلزم الإدارة التنفيذية بتزويد أعضاء المجلس، وبخاصة غير التنفيذيين، بما يحتاجونه من معلومات، وأن تكون كاملة وواضحة وصحيحة وغير مضللة. ويجعل قانون حوكمة الشركات البريطاني رئيس المجلس مسؤولًا عن حصول الأعضاء على معلومات دقيقة وفي وقتها وواضحة. والشركات غير المدرجة غير ملزمة بهذه النصوص، لكنها مرجع جيد.' },
+      { p: 'وتصف أنظمة الحوكمة المعيار الذي يجب أن يستوفيه التقرير. فلائحة حوكمة الشركات الصادرة عن هيئة السوق المالية للشركات المدرجة تلزم الإدارة التنفيذية بتزويد أعضاء المجلس، وبخاصة غير التنفيذيين، بما يحتاجونه من معلومات. وتشترط أن تكون هذه المعلومات كاملة وواضحة وصحيحة وغير مضللة. ويجعل قانون حوكمة الشركات البريطاني رئيس المجلس مسؤولًا عن حصول الأعضاء على معلومات دقيقة وفي وقتها وواضحة. والشركات غير المدرجة غير ملزمة بهذه النصوص، لكنها مرجع جيد.' },
       { h2: 'ماذا يتضمن تقرير مجلس الإدارة الشهري؟' },
       { p: 'الهيكل التالي يناسب معظم الشركات الصغيرة والمتوسطة. ويمكن أن يكون التقرير الشهري أقصر، ويضيف التقرير الربع سنوي مراجعة كاملة للمركز المالي، وتوقعات السنة، ونقاشًا أعمق للمخاطر.' },
       { table: {
@@ -182,8 +182,8 @@ module.exports = {
           ['الملاحق', 'القوائم التفصيلية، وجداول القطاعات، والجداول الداعمة', 'أين أتحقق من التفاصيل؟']
         ]
       } },
-      { h2: 'كيف تكتب الملخص التنفيذي في صفحة واحدة؟' },
-      { p: 'الملخص هو الصفحة التي يقرؤها معظم الأعضاء أولًا، وبعضهم لا يقرأ غيرها. اكتبه في النهاية بعد اعتماد الأرقام، واجعله في أربع فقرات.' },
+      { h2: 'الملخص التنفيذي في صفحة واحدة' },
+      { p: 'يبدأ معظم الأعضاء القراءة به، وبعضهم يكتفي به. اكتبه في النهاية بعد اعتماد الأرقام، واجعله في أربع فقرات.' },
       { ol: [
         'ماذا حدث: الإيرادات، ومجمل الربح، والنتيجة التشغيلية، والنقد للشهر ومنذ بداية السنة، مقابل الموازنة.',
         'لماذا: العاملان أو الثلاثة التي تفسر معظم الانحراف، بلغة بسيطة وبالمبالغ.',
@@ -208,19 +208,19 @@ module.exports = {
         ]
       } },
       { p: 'أضف مقاييس القطاع حيث تهم، مثل الأعمال المتعاقد عليها غير المنفذة للمقاولين أو معدل دوران المخزون للموزعين، لكن لا تضف مؤشرًا لمجرد أن النظام يستطيع إنتاجه. ولكل مؤشر مسؤول في الإدارة يشرحه. ويشرح [[blog/working-capital-cash-conversion-cycle/|دليل دورة التحويل النقدي]] مقاييس رأس المال العامل بالتفصيل.' },
-      { h2: 'كيف تُعرض المخاطر على مجلس الإدارة؟' },
+      { h2: 'المخاطر وما تغيّر منذ الاجتماع السابق' },
       { p: 'صفحة المخاطر مفيدة حين تكون قصيرة وتُظهر الحركة. اذكر أهم خمسة إلى ثمانية مخاطر، لكل منها مسؤول، والضوابط القائمة، وما تغير منذ الاجتماع السابق، وأي إجراء مطلوب. وأدرج مواعيد الامتثال في الربع القادم، كالإقرارات الضريبية وتغييرات الفوترة الإلكترونية والجدول الزمني للمراجعة، وحالة ملاحظات المراجعة الداخلية والخارجية المفتوحة.' },
       { ul: [
         'صِف الأحداث بدقة: إخفاق في ضابط رقابي، أو فرق يحتاج إلى تفسير، أو مؤشر خطر قيد الفحص. ولا تصف أي حالة شاذة بأنها احتيال قبل التحقق منها.',
         'أظهر الاتجاه: جديد، أو زاد، أو لم يتغير، أو انخفض منذ التقرير السابق.',
         'اربط كل خطر برقم كلما أمكن: حجم التعرض، أو المخصص، أو النقد المعرض للخطر.',
-        'إن وُجدت لجنة مراجعة فاحفظ أوراقها التفصيلية منفصلة وقدّم للمجلس ملخصًا؛ راجع [[blog/audit-committee-charter-template/|نموذج لائحة لجنة المراجعة]].'
+        'إن وُجدت لجنة مراجعة فاحفظ أوراقها التفصيلية منفصلة وقدّم للمجلس ملخصًا، كما يبين [[blog/audit-committee-charter-template/|نموذج لائحة لجنة المراجعة]].'
       ] },
-      { h2: 'كيف تعرض القرارات المطلوبة من مجلس الإدارة؟' },
-      { p: 'كل قرار يستحق ورقة قصيرة خاصة به، لا سطرًا مدفونًا في التعليق. وتذكر ورقة القرار السؤال، والبدائل التي دُرست، وتوصية الإدارة، والتكلفة والأثر النقدي، والمخاطر، وصيغة القرار المقترحة. وإن كان المطلوب من المجلس العلم بأمر لا اعتماده، فقل ذلك صراحة.' },
+      { h2: 'لكل قرار ورقته' },
+      { p: 'القرار الذي يُدفن سطرًا في التعليق يسهل أن يفوت المجلس، فخصص له ورقة قصيرة. وتذكر ورقة القرار السؤال، والبدائل التي دُرست، وتوصية الإدارة، والتكلفة والأثر النقدي، والمخاطر، وصيغة القرار المقترحة. وإن كان المطلوب من المجلس العلم بأمر لا اعتماده، فقل ذلك صراحة.' },
       { quote: 'تقرير لا يطلب من المجلس شيئًا نشرة أخبار، لا تقرير مجلس إدارة.' },
-      { h2: 'ما الجدول الزمني الشهري لإعداد تقرير مجلس الإدارة؟' },
-      { p: 'التقرير لا يكون أفضل من الإقفال الذي وراءه. فإذا لم تُطابق الدفاتر صار التقرير المكان الذي تُكتشف فيه الأخطاء أمام المجلس. وتشترط لائحة حوكمة الشركات السعودية أن تصل الدعوة وجدول الأعمال والمستندات المؤيدة إلى الأعضاء قبل خمسة أيام على الأقل من الاجتماع، عدا حالات الطوارئ؛ ونستخدم المهلة نفسها ممارسةً جيدة مع العملاء غير المدرجين.' },
+      { h2: 'جدول زمني يبدأ من الإقفال' },
+      { p: 'التقرير لا يكون أفضل من الإقفال الذي وراءه. فإذا لم تُطابق الدفاتر صار التقرير المكان الذي تُكتشف فيه الأخطاء أمام المجلس. وتشترط لائحة حوكمة الشركات السعودية أن تصل الدعوة وجدول الأعمال والمستندات المؤيدة إلى الأعضاء قبل خمسة أيام على الأقل من الاجتماع، عدا حالات الطوارئ. ونأخذ بالمهلة نفسها ممارسةً جيدة مع عملائنا من الشركات غير المدرجة.' },
       { table: {
         caption: 'جدول زمني شهري توضيحي (أيام عمل بعد نهاية الشهر)',
         head: ['متى', 'الخطوة', 'المسؤول'],
@@ -233,8 +233,8 @@ module.exports = {
           ['بعد الاجتماع', 'المحضر وقائمة الإجراءات، ومتابعتها في التقرير التالي', 'أمين السر']
         ]
       } },
-      { p: 'تغطي [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري على {lat}Odoo{/lat}]] الخطوة الأولى. وإن كان الإقفال بطيئًا أو تتغير الأرقام بعد إرسال التقرير فالمشكلة في المنبع؛ ويعرض مقال [[blog/signs-company-accounts-unreliable/|علامات عدم موثوقية حسابات الشركة]] الأعراض التي تبحث عنها.' },
-      { h2: 'ما الأخطاء الشائعة في تقارير مجالس الإدارة؟' },
+      { p: 'تغطي [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري على {lat}Odoo{/lat}]] الخطوة الأولى. وإن كان الإقفال بطيئًا أو تتغير الأرقام بعد إرسال التقرير فالمشكلة في المنبع، ويعرض مقال [[blog/signs-company-accounts-unreliable/|علامات عدم موثوقية حسابات الشركة]] الأعراض التي تبحث عنها.' },
+      { h2: 'أخطاء تُضعف تقرير المجلس' },
       { ul: [
         'بيانات كثيرة وتفسير قليل: يتلقى المجلس كل تقرير يستطيع النظام طباعته.',
         'تغيير التعريفات أو الشكل كل شهر، فلا يستطيع أحد المقارنة.',
@@ -244,7 +244,7 @@ module.exports = {
         'قرارات مدمجة في التعليق بدل عرضها في أوراق مستقلة.'
       ] },
       { p: 'تعد [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] التقرير الإداري الشهري وملخصات جاهزة للمجلس بالعربية أو الإنجليزية، ويراجع محاسب من {lat}MFT{/lat} التحليل قبل وصوله إلى الإدارة. وللمقارنة بين هذا النموذج والتعيين المتفرغ راجع [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]، ولقسم النقد راجع [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}. والتزامات تزويد المجلس بالمعلومات تتوقف على الشكل القانوني للشركة ونظامها الأساسي وأي جهة رقابية تشرف عليها؛ فتحقق من النصوص التي تنطبق على شركتك.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والتزامات تزويد المجلس بالمعلومات تتوقف على الشكل القانوني للشركة ونظامها الأساسي وأي جهة رقابية تشرف عليها، فتحقق من النصوص التي تنطبق على شركتك.' }
     ],
     faq: [
       { q: 'ما الفرق بين التقرير الإداري الشهري وتقرير مجلس الإدارة؟', a: 'التقرير الإداري تفصيلي وتشغيلي: الربحية حسب المنتج والعميل والإدارة، وكل انحراف. أما تقرير المجلس فملخص لهذا العمل مع الاستثناءات والمخاطر والقرارات المطلوبة. ويجب أن يُشتق تقرير المجلس من التقرير الإداري، لا أن يُبنى على أرقام مختلفة.' },

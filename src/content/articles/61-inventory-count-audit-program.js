@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Inventory count audit program: attendance, cut-off and test counts under ISA 501',
     metaTitle: 'Inventory Count Audit Program (ISA 501)',
-    dek: 'A physical inventory count is where the existence of a large balance is proved or lost in a day. Here is the audit program behind it: what ISA 501 requires of the auditor, how to plan and run the count, cut-off, test counts in both directions, and how to close the count in Odoo.',
+    dek: 'A physical inventory count is where the existence of a large balance is proved or lost in a day. ISA 501 sets what the auditor must do there, but planning, cut-off and test counts decide whether the day produces evidence or adjustments.',
     description: 'Inventory count audit program under ISA 501: count planning, attendance, test counts, cut-off, count date differences and posting the count in Odoo.',
     keywords: [
       'inventory count audit program',
@@ -30,11 +30,11 @@ module.exports = {
       'If the count date differs from the year end, the auditor performs procedures on the movements in between, so the roll-forward must be clean in the system.'
     ],
     body: [
-      { p: 'For trading, retail and manufacturing companies, inventory is often one of the largest balances on the statement of financial position, and its existence is proved largely on one day: the physical count. A count that is poorly planned, with goods moving in and out, unclear count sheets and no cut-off record, leaves the auditor with little evidence and the company with adjustments it cannot explain. This article sets out an inventory count audit program, what ISA 501 requires, and how to run and close the count in Odoo, as of 8 December 2026.' },
+      { p: 'For trading, retail and manufacturing companies, inventory is often one of the largest balances on the statement of financial position, and its existence is proved largely on one day: the physical count. A count that is poorly planned, with goods moving in and out, unclear count sheets and no cut-off record, leaves the auditor with little evidence and the company with adjustments it cannot explain.' },
       { p: 'A downloadable inventory count template, with count instructions, a cut-off record and a test count sheet, is available on our templates page at /en/templates/.' },
       { h2: 'What does ISA 501 require of the auditor?' },
-      { p: 'ISA 501, Audit Evidence: Specific Considerations for Selected Items, sets the auditor’s requirements for inventory. Where inventory is material to the financial statements, the auditor obtains sufficient appropriate evidence about its existence and condition by attending the physical inventory count, unless impracticable, and by performing procedures on the entity’s final inventory records to determine whether they accurately reflect the actual count results.' },
-      { p: 'Attendance has four parts in the standard: evaluating management’s instructions and procedures for recording and controlling the count; observing the performance of those procedures; inspecting the inventory; and performing test counts. If the count is conducted at a date other than the date of the financial statements, the auditor also performs procedures to obtain evidence about whether changes in inventory between the count date and the year end are properly recorded. If attendance is impracticable, the auditor performs alternative procedures; if the auditor cannot attend because of unforeseen circumstances, some counts are made or observed on an alternative date, with procedures on the intervening transactions.' },
+      { p: 'ISA 501, Audit Evidence: Specific Considerations for Selected Items, sets the auditor’s requirements for inventory. Where inventory is material to the financial statements, the auditor obtains sufficient appropriate evidence about its existence and condition by attending the physical inventory count, unless impracticable. The auditor also performs procedures on the entity’s final inventory records to determine whether they accurately reflect the actual count results.' },
+      { p: 'Attendance has four parts in the standard: evaluating management’s instructions and procedures for recording and controlling the count, observing the performance of those procedures, inspecting the inventory, and performing test counts. If the count is conducted at a date other than the date of the financial statements, the auditor also performs procedures to obtain evidence about whether changes in inventory between the count date and the year end are properly recorded. If attendance is impracticable, the auditor performs alternative procedures. If the auditor cannot attend because of unforeseen circumstances, some counts are made or observed on an alternative date, with procedures on the intervening transactions.' },
       { table: {
         caption: 'ISA 501 inventory requirements and what the company must provide',
         head: ['Auditor requirement', 'What the auditor does', 'What the company must provide'],
@@ -47,8 +47,8 @@ module.exports = {
           ['Count date differs from year end', 'Tests movements between count date and year end', 'Clean roll-forward with receipts, issues and adjustments']
         ]
       } },
-      { h2: 'How should the company plan the count?' },
-      { p: 'Planning decides most of the outcome. ISA 501 lists matters the auditor considers when planning attendance, including the timing of the count, whether a perpetual inventory system is maintained, the locations, and the control activities over the count, such as the collection of used count records, accounting for unused records, and count and re-count procedures. A company that addresses each of those in its instructions makes the auditor’s attendance short and the result reliable.' },
+      { h2: 'Planning the count' },
+      { p: 'Most of the outcome is settled before count day. ISA 501 lists matters the auditor considers when planning attendance, including the timing of the count, whether a perpetual inventory system is maintained and the locations. It also lists the control activities over the count, such as the collection of used count records, accounting for unused records, and count and re-count procedures. A company that addresses each of those in its instructions makes the auditor’s attendance short and the result reliable.' },
       { ol: [
         'Set the date and scope: all locations, including third-party warehouses and goods in transit, with a decision on whether the count is at year end or an interim date.',
         'Issue written instructions: count teams, areas, how to count, how to record, how to handle damaged, obsolete and third-party goods.',
@@ -57,15 +57,15 @@ module.exports = {
         'Plan cut-off: decide how receipts and dispatches are stopped or controlled during the count, and who records the last documents.',
         'Agree with the auditor in advance: date, locations they will attend, and what they will need on the day.'
       ] },
-      { h2: 'How is cut-off controlled during the count?' },
-      { p: 'Cut-off is where most counts go wrong. Goods physically received but not yet recorded, or recorded but still on the truck, create differences that look like losses or gains and are not. The aim is that the count and the records describe the same moment.' },
+      { h2: 'Controlling cut-off on count day' },
+      { p: 'This is where most counts go wrong. Goods physically received but not yet recorded, or recorded but still on the truck, create differences that look like losses or gains and are not. The aim is that the count and the records describe the same moment.' },
       { ul: [
         'Freeze movements during the count where possible; where operations cannot stop, separate goods received or dispatched during the count into a marked area.',
         'Record the number of the last goods received note and the last delivery note before the count starts, and the first ones after it ends.',
         'Confirm that all receipts before the count are recorded in the system before the count, and that none after it are included.',
         'Treat goods in transit explicitly: by the delivery terms, decide which belong in the count and record them separately.',
         'Exclude third-party goods held on your premises, and include your goods held by others, with confirmations where needed.',
-        'After the count, the auditor will test documents around the cut-off point against the records; keep the cut-off record with the count file.'
+        'After the count, the auditor will test documents around the cut-off point against the records. Keep the cut-off record with the count file.'
       ] },
       { h2: 'How do test counts work?' },
       { p: 'Test counts run in two directions, and both matter. From the records to the floor, the auditor selects items from the count or inventory listing and finds and counts them, which supports existence. From the floor to the records, the auditor selects items physically present and traces them to the count records, which supports completeness. ISA application material describes both directions as part of testing the accuracy and completeness of count records.' },
@@ -81,7 +81,7 @@ module.exports = {
         ]
       } },
       { h2: 'How do you close the count in Odoo?' },
-      { p: 'In recent versions of Odoo, physical counts are recorded on the Physical Inventory screen of the Inventory app. Odoo’s documentation describes entering quantities in the Counted column, where the count is recorded but not yet applied, reviewing the Difference column, and then applying the adjustment, with a reference or reason, to update on-hand quantities. A count sheet can be printed for teams. Button names and steps differ between versions, so confirm them in the version you run.' },
+      { p: 'In recent versions of Odoo, as of 8 December 2026, physical counts are recorded on the Physical Inventory screen of the Inventory app. Odoo’s documentation describes entering quantities in the Counted column, where the count is recorded but not yet applied. The user then reviews the Difference column and applies the adjustment, with a reference or reason, to update on-hand quantities. A count sheet can be printed for teams. Button names and steps differ between versions, so confirm them in the version you run.' },
       { ol: [
         'Make sure all receipts and deliveries up to the cut-off point are validated before counts are entered.',
         'Enter counted quantities by location, and keep the signed count sheets or device logs as evidence.',
@@ -90,15 +90,15 @@ module.exports = {
         'Reconcile the inventory valuation to the general ledger after the adjustment, and review the valuation entries generated.',
         'If the count was at an interim date, reconcile the roll-forward to year end: receipts, issues and adjustments.'
       ] },
-      { p: 'The accounting effect of the adjustment depends on your costing method and valuation settings; [[blog/odoo-inventory-valuation-fifo-avco/|inventory valuation in Odoo: FIFO vs AVCO]] explains how differences are valued, and [[blog/odoo-20-inventory-valuation-changes/|the inventory valuation changes in Odoo 20]] covers the newer version.' },
+      { p: 'The accounting effect of the adjustment depends on your costing method and valuation settings. [[blog/odoo-inventory-valuation-fifo-avco/|Inventory valuation in Odoo: FIFO vs AVCO]] explains how differences are valued, and [[blog/odoo-20-inventory-valuation-changes/|the inventory valuation changes in Odoo 20]] covers the newer version.' },
       { quote: 'An inventory count is proved on the day it happens. Everything you prepare beforehand decides whether that day produces evidence or adjustments.' },
-      { h2: 'What happens to count differences?' },
-      { p: 'Differences are expected; unexplained differences are the problem. After the recount, classify each remaining difference: counting error, unit of measure, cut-off, unrecorded receipt or issue, damage or expiry, or unexplained. Record the explanation and approval before applying the adjustment. A pattern of unexplained shortages in one location or product group is a red flag that needs explanation and a control review; it should not be labelled before it has been investigated. Slow-moving and damaged items noted during the count feed the year-end valuation review.' },
-      { h2: 'How does the count fit the year-end close?' },
-      { p: 'The count is one step in the close, and the timetable must leave room for recounts, investigation and valuation before the books close. The full sequence is in [[blog/year-end-close-checklist-egypt-saudi/|the year-end close checklist for Egypt and Saudi Arabia]], and the entries that follow, including inventory provisions, are in [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].' },
+      { h2: 'Classifying count differences' },
+      { p: 'Some difference is normal. The problem is a difference nobody can explain. After the recount, classify each remaining difference: counting error, unit of measure, cut-off, unrecorded receipt or issue, damage or expiry, or unexplained. Record the explanation and approval before applying the adjustment. A pattern of unexplained shortages in one location or product group is a red flag that needs explanation and a control review. It should not be labelled before it has been investigated. Slow-moving and damaged items noted during the count feed the year-end valuation review.' },
+      { h2: 'The count inside the year-end timetable' },
+      { p: 'Recounts, investigation and valuation all take time before the books close, so the count date has to leave room for them. The full sequence is in [[blog/year-end-close-checklist-egypt-saudi/|the year-end close checklist for Egypt and Saudi Arabia]]. The entries that follow, including inventory provisions, are in [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].' },
       { h2: 'Can internal audit attend the count?' },
-      { p: 'Yes, and it is useful. Internal audit can review the instructions, observe the count, perform its own test counts and report on control weaknesses to management and the audit committee. The external auditor still performs its own attendance under ISA 501 where inventory is material; internal audit’s work does not replace it. The distinction is in [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
-      { h2: 'Where does MFT fit?' },
+      { p: 'Yes, and it is useful. Internal audit can review the instructions, observe the count, perform its own test counts and report on control weaknesses to management and the audit committee. The external auditor still performs its own attendance under ISA 501 where inventory is material, and internal audit’s work does not replace it. The distinction is in [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
+      { h2: 'MFT’s part in the count' },
       { p: 'MFT does not sign statutory audit opinions. We help companies prepare and run inventory counts: written instructions, cut-off controls, count sessions in Odoo, recounts, reconciliation of the count to the ledger, and internal audit attendance with independent test counts. The SEG platform checks inventory-related controls in Odoo read-only as part of its review, so issues such as negative stock or unreconciled valuation are found before the count.' }
     ],
     faq: [
@@ -125,7 +125,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'برنامج مراجعة الجرد الفعلي للمخزون: الحضور والقطع واختبارات العد وفق {lat}ISA 501{/lat}',
     metaTitle: 'برنامج مراجعة جرد المخزون وفق {lat}ISA 501{/lat}',
-    dek: 'الجرد الفعلي هو اليوم الذي يُثبت فيه وجود رصيد كبير أو يضيع. هذا هو برنامج المراجعة الذي يقف خلفه: ما يشترطه {lat}ISA 501{/lat} على المراجع، وكيف تخطط للجرد وتنفذه، والقطع، واختبارات العد في الاتجاهين، وكيف تقفل الجرد في {lat}Odoo{/lat}.',
+    dek: 'الجرد الفعلي هو اليوم الذي يُثبت فيه وجود رصيد كبير أو يضيع. ويحدد {lat}ISA 501{/lat} ما على المراجع فعله فيه، لكن التخطيط والقطع واختبارات العد هي التي تقرر هل ينتج ذلك اليوم أدلة أم تسويات.',
     description: 'برنامج مراجعة جرد المخزون وفق {lat}ISA 501{/lat}: التخطيط والحضور واختبارات العد والقطع وفروق تاريخ الجرد وترحيل نتائج الجرد في {lat}Odoo{/lat}.',
     keywords: [
       'برنامج مراجعة جرد المخزون',
@@ -145,11 +145,11 @@ module.exports = {
       'إن اختلف تاريخ الجرد عن نهاية السنة، ينفذ المراجع إجراءات على الحركة بينهما، فيجب أن تكون الحركة في النظام نظيفة.'
     ],
     body: [
-      { p: 'في الشركات التجارية وشركات التجزئة والتصنيع، يكون المخزون كثيرًا من أكبر أرصدة قائمة المركز المالي، ويُثبت وجوده في الغالب في يوم واحد: يوم الجرد الفعلي. والجرد السيئ التخطيط، والبضاعة تدخل وتخرج، وأوراق العد غير واضحة، ولا سجل للقطع، يترك المراجع بأدلة قليلة والشركة بتسويات لا تستطيع تفسيرها. يعرض هذا المقال برنامج مراجعة لجرد المخزون، وما يشترطه {lat}ISA 501{/lat}، وكيف تنفذ الجرد وتقفله في {lat}Odoo{/lat}، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'في الشركات التجارية وشركات التجزئة والتصنيع، يكون المخزون كثيرًا من أكبر أرصدة قائمة المركز المالي، ويُثبت وجوده في الغالب في يوم واحد: يوم الجرد الفعلي. والجرد السيئ التخطيط، والبضاعة تدخل وتخرج، وأوراق العد غير واضحة، ولا سجل للقطع، يترك المراجع بأدلة قليلة والشركة بتسويات لا تستطيع تفسيرها.' },
       { p: 'ويتوفر نموذج قابل للتنزيل لجرد المخزون، يتضمن تعليمات الجرد وسجل القطع وورقة اختبارات العد، في صفحة النماذج لدينا على /ar/templates/.' },
       { h2: 'ما الذي يشترطه {lat}ISA 501{/lat} على المراجع؟' },
-      { p: 'يحدد معيار {lat}ISA 501{/lat}، «أدلة المراجعة: اعتبارات خاصة لبنود مختارة»، متطلبات المراجع في المخزون. فحين يكون المخزون جوهريًا في القوائم المالية، يحصل المراجع على أدلة كافية ومناسبة عن وجوده وحالته بحضور الجرد الفعلي، ما لم يكن ذلك غير عملي، وبتنفيذ إجراءات على سجلات المخزون النهائية للتحقق من أنها تعكس نتائج الجرد الفعلية بدقة.' },
-      { p: 'وللحضور في المعيار أربعة أجزاء: تقييم تعليمات الإدارة وإجراءاتها لتسجيل الجرد وضبطه، وملاحظة تنفيذ هذه الإجراءات، ومعاينة المخزون، وإجراء اختبارات عد. وإن أُجري الجرد في تاريخ غير تاريخ القوائم المالية، ينفذ المراجع أيضًا إجراءات للحصول على أدلة على أن التغيرات في المخزون بين تاريخ الجرد ونهاية السنة مسجلة بشكل سليم. وإن كان الحضور غير عملي، ينفذ المراجع إجراءات بديلة؛ وإن تعذر حضوره لظروف غير متوقعة، يُجري بعض العد أو يلاحظه في تاريخ بديل مع إجراءات على المعاملات الواقعة بينهما.' },
+      { p: 'يحدد معيار {lat}ISA 501{/lat}، «أدلة المراجعة: اعتبارات خاصة لبنود مختارة»، متطلبات المراجع في المخزون. فحين يكون المخزون جوهريًا في القوائم المالية، يحصل المراجع على أدلة كافية ومناسبة عن وجوده وحالته بحضور الجرد الفعلي، ما لم يكن ذلك غير عملي. وينفذ كذلك إجراءات على سجلات المخزون النهائية للتحقق من أنها تعكس نتائج الجرد الفعلية بدقة.' },
+      { p: 'وللحضور في المعيار أربعة أجزاء: تقييم تعليمات الإدارة وإجراءاتها لتسجيل الجرد وضبطه، وملاحظة تنفيذ هذه الإجراءات، ومعاينة المخزون، وإجراء اختبارات عد. وإن أُجري الجرد في تاريخ غير تاريخ القوائم المالية، ينفذ المراجع أيضًا إجراءات للحصول على أدلة على أن التغيرات في المخزون بين تاريخ الجرد ونهاية السنة مسجلة بشكل سليم. وإن كان الحضور غير عملي، ينفذ المراجع إجراءات بديلة. وإن تعذر حضوره لظروف غير متوقعة، يُجري بعض العد أو يلاحظه في تاريخ بديل مع إجراءات على المعاملات الواقعة بينهما.' },
       { table: {
         caption: 'متطلبات {lat}ISA 501{/lat} في المخزون وما يجب أن تقدمه الشركة',
         head: ['متطلب المراجع', 'ما يفعله المراجع', 'ما يجب أن تقدمه الشركة'],
@@ -162,8 +162,8 @@ module.exports = {
           ['اختلاف تاريخ الجرد عن نهاية السنة', 'يختبر الحركة بين تاريخ الجرد ونهاية السنة', 'حركة نظيفة بالاستلامات والصرف والتسويات']
         ]
       } },
-      { h2: 'كيف تخطط الشركة للجرد؟' },
-      { p: 'التخطيط يحدد معظم النتيجة. يعدد {lat}ISA 501{/lat} أمورًا ينظر فيها المراجع عند التخطيط للحضور، منها توقيت الجرد، وهل تحتفظ المنشأة بنظام جرد مستمر، والمواقع، وأنشطة الرقابة على الجرد كجمع أوراق العد المستخدمة، وحصر غير المستخدمة، وإجراءات العد وإعادة العد. والشركة التي تعالج كل ذلك في تعليماتها تجعل حضور المراجع قصيرًا ونتيجته موثوقة.' },
+      { h2: 'التخطيط للجرد' },
+      { p: 'معظم النتيجة يتحدد قبل يوم الجرد. يعدد {lat}ISA 501{/lat} أمورًا ينظر فيها المراجع عند التخطيط للحضور، منها توقيت الجرد، وهل تحتفظ المنشأة بنظام جرد مستمر، والمواقع. ومنها كذلك أنشطة الرقابة على الجرد كجمع أوراق العد المستخدمة، وحصر غير المستخدمة، وإجراءات العد وإعادة العد. والشركة التي تعالج كل ذلك في تعليماتها تجعل حضور المراجع قصيرًا ونتيجته موثوقة.' },
       { ol: [
         'حدد التاريخ والنطاق: كل المواقع، بما فيها مستودعات الغير والبضاعة في الطريق، مع قرار بأن يكون الجرد في نهاية السنة أو في تاريخ مرحلي.',
         'أصدر تعليمات مكتوبة: فرق الجرد، والمناطق، وطريقة العد والتسجيل، وكيفية التعامل مع التالف والمتقادم وبضاعة الغير.',
@@ -172,15 +172,15 @@ module.exports = {
         'خطط للقطع: قرر كيف يُوقف الاستلام والصرف أو يُضبط أثناء الجرد، ومن يسجل آخر المستندات.',
         'اتفق مع المراجع مسبقًا: التاريخ، والمواقع التي سيحضرها، وما سيحتاجه في اليوم.'
       ] },
-      { h2: 'كيف يُضبط القطع أثناء الجرد؟' },
-      { p: 'القطع هو المكان الذي تفشل فيه معظم عمليات الجرد. فالبضاعة المستلمة فعليًا ولم تُسجل بعد، أو المسجلة وما زالت على الشاحنة، تخلق فروقًا تبدو عجزًا أو زيادة وهي ليست كذلك. والهدف أن يصف الجرد والسجلات اللحظة نفسها.' },
+      { h2: 'ضبط القطع يوم الجرد' },
+      { p: 'هنا تفشل معظم عمليات الجرد. فالبضاعة المستلمة فعليًا ولم تُسجل بعد، أو المسجلة وما زالت على الشاحنة، تخلق فروقًا تبدو عجزًا أو زيادة وهي ليست كذلك. والهدف أن يصف الجرد والسجلات اللحظة نفسها.' },
       { ul: [
         'أوقف الحركة أثناء الجرد قدر الإمكان، وحيث لا يمكن إيقاف العمل افصل البضاعة المستلمة أو المصروفة أثناء الجرد في منطقة معلّمة.',
         'سجل رقم آخر إذن استلام وآخر إذن صرف قبل بدء الجرد، وأول رقم بعد انتهائه.',
         'تأكد من تسجيل كل الاستلامات السابقة للجرد في النظام قبله، وعدم إدراج أي استلام لاحق له.',
         'تعامل مع البضاعة في الطريق صراحة: حدد وفق شروط التسليم ما يدخل منها في الجرد وسجله منفصلًا.',
         'استبعد بضاعة الغير الموجودة في مواقعك، وأدرج بضاعتك لدى الغير، مع المصادقات عند الحاجة.',
-        'بعد الجرد سيختبر المراجع المستندات حول نقطة القطع مقابل السجلات؛ احتفظ بسجل القطع مع ملف الجرد.'
+        'بعد الجرد سيختبر المراجع المستندات حول نقطة القطع مقابل السجلات، فاحتفظ بسجل القطع مع ملف الجرد.'
       ] },
       { h2: 'كيف تعمل اختبارات العد؟' },
       { p: 'تسير اختبارات العد في اتجاهين، وكلاهما مهم. من السجلات إلى الموقع: يختار المراجع بنودًا من كشف الجرد أو المخزون ويجدها ويعدها، وهذا يدعم الوجود. ومن الموقع إلى السجلات: يختار بنودًا موجودة فعليًا ويتتبعها إلى سجلات الجرد، وهذا يدعم الاكتمال. وتصف المواد التطبيقية للمعيار الاتجاهين بوصفهما جزءًا من اختبار دقة سجلات الجرد واكتمالها.' },
@@ -196,7 +196,7 @@ module.exports = {
         ]
       } },
       { h2: 'كيف تقفل الجرد في {lat}Odoo{/lat}؟' },
-      { p: 'في الإصدارات الحديثة من {lat}Odoo{/lat} يُسجل الجرد الفعلي في شاشة الجرد الفعلي {lat}(Physical Inventory){/lat} في تطبيق المخزون. وتصف وثائق {lat}Odoo{/lat} إدخال الكميات في عمود الكمية المعدودة، حيث يُسجل العد دون تطبيقه بعد، ومراجعة عمود الفرق، ثم تطبيق التسوية مع مرجع أو سبب لتحديث الكميات المتاحة. ويمكن طباعة ورقة عد للفرق. وتختلف أسماء الأزرار والخطوات بين الإصدارات، فتأكد منها في إصدارك.' },
+      { p: 'في الإصدارات الحديثة من {lat}Odoo{/lat}، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، يُسجل الجرد الفعلي في شاشة الجرد الفعلي {lat}(Physical Inventory){/lat} في تطبيق المخزون. وتصف وثائق {lat}Odoo{/lat} إدخال الكميات في عمود الكمية المعدودة، حيث يُسجل العد دون تطبيقه بعد، ومراجعة عمود الفرق، ثم تطبيق التسوية مع مرجع أو سبب لتحديث الكميات المتاحة. ويمكن طباعة ورقة عد للفرق. وتختلف أسماء الأزرار والخطوات بين الإصدارات، فتأكد منها في إصدارك.' },
       { ol: [
         'تأكد من اعتماد كل الاستلامات والتسليمات حتى نقطة القطع قبل إدخال الكميات المعدودة.',
         'أدخل الكميات المعدودة لكل موقع، واحتفظ بأوراق العد الموقعة أو سجلات الأجهزة دليلًا.',
@@ -205,15 +205,15 @@ module.exports = {
         'طابق تقييم المخزون مع دفتر الأستاذ العام بعد التسوية، وراجع قيود التقييم الناتجة.',
         'إن كان الجرد في تاريخ مرحلي، فطابق الحركة حتى نهاية السنة: الاستلامات والصرف والتسويات.'
       ] },
-      { p: 'ويتوقف الأثر المحاسبي للتسوية على طريقة التكلفة وإعدادات التقييم؛ ويشرح مقال [[blog/odoo-inventory-valuation-fifo-avco/|تقييم المخزون في {lat}Odoo{/lat}: الوارد أولًا ومتوسط التكلفة]] كيف تُقيّم الفروق، ويغطي مقال [[blog/odoo-20-inventory-valuation-changes/|تغييرات تقييم المخزون في {lat}Odoo 20{/lat}]] الإصدار الأحدث.' },
+      { p: 'ويتوقف الأثر المحاسبي للتسوية على طريقة التكلفة وإعدادات التقييم. ويشرح مقال [[blog/odoo-inventory-valuation-fifo-avco/|تقييم المخزون في {lat}Odoo{/lat}: الوارد أولًا ومتوسط التكلفة]] كيف تُقيّم الفروق، ويغطي مقال [[blog/odoo-20-inventory-valuation-changes/|تغييرات تقييم المخزون في {lat}Odoo 20{/lat}]] الإصدار الأحدث.' },
       { quote: 'جرد المخزون يُثبت في يوم حدوثه، وكل ما تجهزه قبله يحدد هل ينتج ذلك اليوم أدلة أم تسويات.' },
-      { h2: 'ماذا يحدث لفروق الجرد؟' },
+      { h2: 'تصنيف فروق الجرد' },
       { p: 'الفروق متوقعة، والمشكلة في الفروق غير المفسرة. بعد إعادة العد صنّف كل فرق متبقٍ: خطأ عد، أو وحدة قياس، أو قطع، أو استلام أو صرف غير مسجل، أو تلف أو انتهاء صلاحية، أو غير مفسر. وسجل التفسير والاعتماد قبل تطبيق التسوية. ونمط العجز غير المفسر في موقع أو مجموعة أصناف واحدة مؤشر يحتاج إلى تفسير ومراجعة للضوابط، ولا يصح وصفه بأي حكم قبل التحقيق فيه. والبنود بطيئة الحركة والتالفة المرصودة أثناء الجرد تغذي مراجعة التقييم في نهاية السنة.' },
-      { h2: 'كيف يندرج الجرد في إقفال نهاية السنة؟' },
-      { p: 'الجرد خطوة من خطوات الإقفال، ويجب أن يترك الجدول الزمني مجالًا لإعادة العد والبحث والتقييم قبل إقفال الدفاتر. والتسلسل الكامل في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال نهاية السنة لمصر والسعودية]]، والقيود التالية، ومنها مخصصات المخزون، في [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].' },
+      { h2: 'الجرد داخل الجدول الزمني للإقفال' },
+      { p: 'إعادة العد والبحث والتقييم كلها تحتاج إلى وقت قبل إقفال الدفاتر، فيجب أن يترك موعد الجرد مجالًا لها. والتسلسل الكامل في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال نهاية السنة لمصر والسعودية]]. أما القيود التالية، ومنها مخصصات المخزون، ففي [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].' },
       { h2: 'هل تحضر المراجعة الداخلية الجرد؟' },
       { p: 'نعم، وهذا مفيد. تستطيع المراجعة الداخلية مراجعة التعليمات وملاحظة الجرد وإجراء اختبارات عد خاصة بها ورفع تقرير بنقاط ضعف الضوابط إلى الإدارة ولجنة المراجعة. ويظل المراجع الخارجي ينفذ حضوره الخاص وفق {lat}ISA 501{/lat} حين يكون المخزون جوهريًا، ولا يحل عمل المراجعة الداخلية محله. والفرق مشروح في [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
+      { h2: 'دور {lat}MFT{/lat} في الجرد' },
       { p: 'لا توقع {lat}MFT{/lat} تقارير المراجعة القانونية. نساعد الشركات على تجهيز الجرد وتنفيذه: تعليمات مكتوبة، وضوابط القطع، وجلسات الجرد في {lat}Odoo{/lat}، وإعادة العد، ومطابقة الجرد مع الدفاتر، وحضور المراجعة الداخلية مع اختبارات عد مستقلة. وتفحص منصة {lat}SEG{/lat} ضوابط المخزون في {lat}Odoo{/lat} للقراءة فقط ضمن مراجعتها، فتُكتشف مشكلات مثل المخزون السالب أو التقييم غير المطابق قبل الجرد.' }
     ],
     faq: [

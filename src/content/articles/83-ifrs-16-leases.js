@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'IFRS 16 leases for Saudi and Egyptian companies: right-of-use assets, lease liabilities, discount rates and EAS 49',
     metaTitle: 'IFRS 16 Leases: Lessee Guide for Saudi Arabia and Egypt',
-    dek: 'Under IFRS 16 a lessee brings almost every lease onto the balance sheet. This guide explains the right-of-use asset, the lease liability, how to choose the discount rate, when the short-term and low-value exemptions apply, and how Egypt’s EAS 49 compares.',
+    dek: 'Under IFRS 16 a lessee brings almost every lease onto the balance sheet. The numbers depend on the lease term and the discount rate, short-term and low-value leases can stay off if the exemptions are elected, and Egypt’s EAS 49 uses the same lessee model.',
     description: 'IFRS 16 leases for lessees: right-of-use asset, lease liability, discount rate, short-term and low-value exemptions, a worked example and EAS 49 in Egypt.',
     keywords: [
       'IFRS 16 leases',
@@ -24,19 +24,19 @@ module.exports = {
     about: ['IFRS 16 Leases', 'Egyptian Accounting Standard No. 49 Leases', 'Law No. 176 of 2018 on financial leasing and factoring (Egypt)', 'Saudi Organization for Chartered and Professional Accountants (SOCPA)'],
     answer: 'IFRS 16 leases require a lessee to recognise a right-of-use asset and a lease liability for almost every lease, measured at the present value of the lease payments, discounted at the rate implicit in the lease or, if that cannot be readily determined, the lessee’s incremental borrowing rate. The asset is depreciated and interest is charged on the liability. Short-term and low-value leases can be expensed instead.',
     takeaways: [
-      'IFRS 16 has applied to annual periods beginning on or after 1 January 2019; Saudi companies apply it as part of IFRS as endorsed by SOCPA.',
-      'In Egypt the equivalent is EAS 49, which replaced EAS 20; its application was postponed to periods beginning on 1 January 2021.',
-      'The lease liability is the present value of unpaid lease payments; the right-of-use asset starts from that amount plus initial direct costs, prepaid rent and restoration costs, less incentives.',
-      'Most lessees use their incremental borrowing rate because the rate implicit in the lease is rarely available; the rate must be documented.',
-      'The short-term exemption is elected by class of asset; the low-value exemption lease by lease. The IASB had in mind assets worth around USD 5,000 or less when new.',
+      'IFRS 16 has applied to annual periods beginning on or after 1 January 2019, and Saudi companies apply it as part of IFRS as endorsed by SOCPA.',
+      'In Egypt the equivalent is EAS 49, which replaced EAS 20. Its application was postponed to periods beginning on 1 January 2021.',
+      'The lease liability is the present value of unpaid lease payments. The right-of-use asset starts from that amount plus initial direct costs, prepaid rent and restoration costs, less incentives.',
+      'Most lessees use their incremental borrowing rate because the rate implicit in the lease is rarely available, and the rate must be documented.',
+      'The short-term exemption is elected by class of asset and the low-value exemption lease by lease. The IASB had in mind assets worth around USD 5,000 or less when new.',
       'Expense is front-loaded compared with straight-line rent, which affects EBITDA, covenants and tax computations.'
     ],
     body: [
-      { p: 'Most companies in Saudi Arabia and Egypt rent something: offices, warehouses, branches, vehicles, staff housing or land. Before IFRS 16, most of those contracts were operating leases that appeared only as rent expense. Today, under IFRS 16 in the Kingdom and EAS 49 in Egypt, almost all of them sit on the balance sheet. The accounting is mechanical once the inputs are right; the work is in getting the inputs right and keeping the lease register current. This guide is written for lessees, as of 9 December 2026.' },
+      { p: 'Offices, warehouses, branches, vehicles, staff housing and land are rented by most companies in Saudi Arabia and Egypt. Before IFRS 16, most of those contracts were operating leases that appeared only as rent expense. Today, under IFRS 16 in the Kingdom and EAS 49 in Egypt, almost all of them sit on the balance sheet. The accounting is mechanical once the inputs are right. The work is in getting them right and keeping the lease register current. Lessor accounting is a separate subject and is not covered here.' },
       { h2: 'What is IFRS 16 Leases?' },
-      { p: 'IFRS 16 Leases, issued by the IASB, sets out how leases are recognised, measured, presented and disclosed. It replaced IAS 17 and related interpretations and applies to annual reporting periods beginning on or after 1 January 2019. For lessees it removed the distinction between operating and finance leases: a single model puts a right-of-use asset and a lease liability on the balance sheet. Lessors still classify leases as operating or finance.' },
-      { p: 'A contract is, or contains, a lease if it conveys the right to control the use of an identified asset for a period of time in exchange for consideration. Control means the right to obtain substantially all the economic benefits from use and the right to direct how the asset is used. A warehouse floor reserved for you is usually a lease; storage space the provider can move around at will usually is not.' },
-      { h2: 'Does IFRS 16 apply in Saudi Arabia and Egypt?' },
+      { p: 'IFRS 16 Leases, issued by the IASB, sets out how leases are recognised, measured, presented and disclosed. It replaced IAS 17 and related interpretations and applies to annual reporting periods beginning on or after 1 January 2019. For lessees it removed the distinction between operating and finance leases. A single model puts a right-of-use asset and a lease liability on the balance sheet. Lessors still classify leases as operating or finance.' },
+      { p: 'A contract is, or contains, a lease if it conveys the right to control the use of an identified asset for a period of time in exchange for consideration. Control means the right to obtain substantially all the economic benefits from use and the right to direct how the asset is used. A warehouse floor reserved for you is usually a lease, while storage space the provider can move around at will usually is not.' },
+      { h2: 'IFRS 16 in Saudi Arabia, EAS 49 in Egypt' },
       { p: 'In Saudi Arabia, listed companies and other public interest entities apply IFRS as endorsed by SOCPA, which includes IFRS 16. Unlisted entities that apply the IFRS for SMEs Accounting Standard follow its own, simpler lease section instead, unless they have elected full IFRS.' },
       { p: 'In Egypt, EAS 49 Leases was introduced with the 2019 amendments to the Egyptian Accounting Standards, based on IFRS 16, and replaced EAS 20. It was also linked to Law No. 176 of 2018 on financial leasing and factoring. Al Borsa reported in September 2020 that the application of EAS 47, 48 and 49 was postponed to financial years beginning on 1 January 2021. The FRA has published an application guide for EAS 49, including the transition for finance leases concluded under the repealed Law No. 95 of 1995.' },
       { h2: 'How are the right-of-use asset and lease liability measured?' },
@@ -52,7 +52,7 @@ module.exports = {
       } },
       { p: 'After commencement, the right-of-use asset is usually depreciated on a straight-line basis over the shorter of the lease term and the asset’s useful life (or the useful life, if ownership transfers). The liability accrues interest at the discount rate and is reduced by payments. The liability is remeasured when the lease term changes, when an index-linked payment changes, or when the lease is modified.' },
       { h2: 'Which discount rate should be used under IFRS 16?' },
-      { p: 'IFRS 16 requires the interest rate implicit in the lease if it can be readily determined. In practice a lessee rarely knows the lessor’s expected residual value and costs, so most lessees use their incremental borrowing rate: the rate the lessee would have to pay to borrow, over a similar term and with similar security, the funds needed to obtain an asset of similar value in a similar economic environment.' },
+      { p: 'IFRS 16 requires the interest rate implicit in the lease if it can be readily determined. In practice a lessee rarely knows the lessor’s expected residual value and costs, so most lessees use their incremental borrowing rate. That is the rate the lessee would have to pay to borrow, over a similar term and with similar security, the funds needed to obtain an asset of similar value in a similar economic environment.' },
       { ul: [
         'Start from observable rates: the company’s recent bank or Murabaha financing, adjusted for term, security and currency.',
         'Match the currency of the lease: an EGP lease and a USD lease of the same company need different rates.',
@@ -60,8 +60,8 @@ module.exports = {
         'Document the method and the inputs in a short memo, because the auditor will ask for it.'
       ] },
       { p: 'The rate has a large effect. A higher rate gives a smaller liability and asset, lower depreciation and higher early interest. Changing the method from year to year without a reason is a red flag that needs explanation.' },
-      { h2: 'When can the short-term and low-value exemptions be used?' },
-      { p: 'A lessee may elect not to apply the balance sheet model to short-term leases and to leases of low-value assets, and recognise the payments as an expense on a straight-line or other systematic basis instead.' },
+      { h2: 'Two exemptions that keep a lease off the balance sheet' },
+      { p: 'A lessee may elect not to apply the model to short-term leases and to leases of low-value assets. The payments are then recognised as an expense on a straight-line or other systematic basis.' },
       { ul: [
         'Short-term lease: a lease term of 12 months or less at commencement, with no purchase option. The election is made by class of underlying asset.',
         'Low-value asset: assessed on the value of the asset when new, regardless of the lessee’s size. The election can be made lease by lease. In the Basis for Conclusions the IASB explains that it had in mind assets with a value when new of around USD 5,000 or less, such as laptops, small items of office furniture and telephones.',
@@ -81,9 +81,9 @@ module.exports = {
           ['5', '90,909', '9,091', '100,000', '0']
         ]
       } },
-      { p: 'At commencement: Dr Right-of-use asset 379,079, Cr Lease liability 379,079. Each year the asset is depreciated by 75,816 (379,079 over five years). In year 1 the income statement shows depreciation of 75,816 and interest of 37,908, a total of 113,724, compared with rent of 100,000 under the old model. By year 5 the total falls to 84,907. Over the five years total expense equals the total rent; only the timing changes. EBITDA rises because rent is replaced by depreciation and interest, which matters for bank covenants and bonus schemes.' },
-      { h2: 'What changes for tax and zakat?' },
-      { p: 'The accounting entries do not decide the tax deduction. Where the tax rules continue to allow rent as paid, the difference between rent and depreciation plus interest is a temporary difference, explained in our guide to [[blog/deferred-tax-ias-12/|deferred tax under IAS 12 and EAS 24]]. For Egyptian companies the year-end computation should show the adjustment explicitly, as described in [[blog/egypt-book-tax-adjustments/|Egypt book-tax adjustments]]. Saudi companies should check with their advisers how right-of-use assets and lease liabilities are treated in the zakat base under the current ZATCA rules rather than assume the accounting figures carry over.' },
+      { p: 'At commencement: Dr Right-of-use asset 379,079, Cr Lease liability 379,079. Each year the asset is depreciated by 75,816 (379,079 over five years). In year 1 the income statement shows depreciation of 75,816 and interest of 37,908, a total of 113,724, compared with rent of 100,000 under the old model. By year 5 the total falls to 84,907. Over the five years total expense equals the total rent, and only the timing changes. EBITDA rises because rent is replaced by depreciation and interest, which matters for bank covenants and bonus schemes.' },
+      { h2: 'Tax and zakat: a separate calculation' },
+      { p: 'The accounting entries do not decide the tax deduction. Where the tax rules continue to allow rent as paid, the difference between rent and depreciation plus interest is a temporary difference. Our guide to [[blog/deferred-tax-ias-12/|deferred tax under IAS 12 and EAS 24]] explains it. For Egyptian companies the year-end computation should show the adjustment explicitly, as described in [[blog/egypt-book-tax-adjustments/|Egypt book-tax adjustments]]. Saudi companies should check with their advisers how right-of-use assets and lease liabilities are treated in the zakat base under the current ZATCA rules. Do not assume the accounting figures carry over.' },
       { h2: 'What do auditors check on IFRS 16?' },
       { ol: [
         'Completeness of the lease register: rental expense accounts, supplier contracts and branch lists compared with the leases recognised.',
@@ -93,10 +93,10 @@ module.exports = {
         'Remeasurements and modifications during the year, including renegotiated rents and early terminations.',
         'Disclosures: maturity analysis, expense for short-term and low-value leases, and total cash outflow.'
       ] },
-      { p: 'Leases are part of the standard [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]]. A missed lease is usually found by comparing rent paid in the bank statements with the register; do that test yourself before the auditor does. For listed Saudi groups, interest on lease liabilities will be presented in the financing category under IFRS 18 from 2027, as covered in our [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 guide]].' },
+      { p: 'Leases are part of the standard [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]]. A missed lease is usually found by comparing rent paid in the bank statements with the register. Run that test yourself before the auditor does. For listed Saudi groups, interest on lease liabilities will be presented in the financing category under IFRS 18 from 2027, as covered in our [[blog/ifrs-18-saudi-companies-odoo/|IFRS 18 guide]].' },
       { quote: 'IFRS 16 does not change what you pay the landlord. It changes what the balance sheet admits you owe.' },
-      { p: 'MFT builds lease registers, discount rate memos and IFRS 16 or EAS 49 schedules for Egyptian companies, and supports Saudi companies with readiness reviews and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions; judgements such as lease term and discount rate are agreed with your licensed external auditor.' },
-      { p: 'This article is general information as of 9 December 2026, not accounting advice for a specific company.' }
+      { p: 'For Egyptian companies MFT builds lease registers, discount rate memos and IFRS 16 or EAS 49 schedules. For Saudi companies the work is readiness reviews and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions. Judgements such as lease term and discount rate are agreed with your licensed external auditor.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company.' }
     ],
     faq: [
       { q: 'What is the difference between IFRS 16 and IAS 17 for lessees?', a: 'IAS 17 split leases into finance leases on the balance sheet and operating leases expensed as rent. IFRS 16 removed that split for lessees: almost every lease is recognised as a right-of-use asset and a lease liability, except short-term and low-value leases if the exemptions are elected.' },
@@ -126,7 +126,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'معيار {lat}IFRS 16{/lat} عقود الإيجار للمنشآت السعودية والشركات المصرية: أصل حق الاستخدام والتزام الإيجار ومعدل الخصم ومعيار المحاسبة المصري {lat}49{/lat}',
     metaTitle: 'معيار {lat}IFRS 16{/lat} عقود الإيجار: دليل المستأجر',
-    dek: 'وفق المعيار {lat}IFRS 16{/lat} يُدرج المستأجر تقريبًا كل عقد إيجار في قائمة المركز المالي. نشرح أصل حق الاستخدام والتزام الإيجار، وكيف يُختار معدل الخصم، ومتى تنطبق إعفاءات العقود قصيرة الأجل والأصول منخفضة القيمة، وكيف يقارن معيار المحاسبة المصري {lat}49{/lat} عقود التأجير.',
+    dek: 'وفق المعيار {lat}IFRS 16{/lat} يُدرج المستأجر تقريبًا كل عقد إيجار في قائمة المركز المالي. وتتوقف الأرقام على مدة العقد ومعدل الخصم، وتبقى العقود قصيرة الأجل والأصول منخفضة القيمة خارجها إن اختير الإعفاء، ويأخذ معيار المحاسبة المصري {lat}49{/lat} بنموذج المستأجر نفسه.',
     description: 'معيار {lat}IFRS 16{/lat} عقود الإيجار للمستأجر: أصل حق الاستخدام والتزام الإيجار ومعدل الخصم والإعفاءات، مع مثال محسوب ومعيار المحاسبة المصري {lat}49{/lat} عقود التأجير.',
     keywords: [
       'معيار IFRS 16 عقود الإيجار',
@@ -148,14 +148,14 @@ module.exports = {
       'المصروف في السنوات الأولى أعلى من الإيجار بالقسط الثابت، مما يؤثر في الأرباح قبل الفوائد والضرائب والإهلاك وتعهدات البنوك والحسابات الضريبية.'
     ],
     body: [
-      { p: 'تستأجر معظم المنشآت في السعودية والشركات في مصر شيئًا ما: مكاتب ومستودعات وفروعًا وسيارات وسكنًا للموظفين وأراضي. وقبل المعيار {lat}IFRS 16{/lat} كانت أغلب هذه العقود إيجارات تشغيلية لا تظهر إلا كمصروف إيجار. أما اليوم، وفق {lat}IFRS 16{/lat} في المملكة ومعيار المحاسبة المصري {lat}49{/lat} في مصر، فإن معظمها في قائمة المركز المالي. والمحاسبة آلية متى صحت المدخلات، والعمل الحقيقي في ضبط المدخلات وتحديث سجل العقود. هذا الدليل موجه للمستأجر، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'قبل المعيار {lat}IFRS 16{/lat} كان أغلب ما تستأجره المنشآت في السعودية والشركات في مصر، من مكاتب ومستودعات وفروع وسيارات وسكن للموظفين وأراضٍ، إيجارات تشغيلية لا تظهر إلا كمصروف إيجار. أما اليوم، وفق {lat}IFRS 16{/lat} في المملكة ومعيار المحاسبة المصري {lat}49{/lat} في مصر، فإن معظمها في قائمة المركز المالي. والمحاسبة آلية متى صحت المدخلات، والعمل الحقيقي في ضبط المدخلات وتحديث سجل العقود. أما محاسبة المؤجر فموضوع مستقل لا نتناوله هنا.' },
       { h2: 'ما معيار {lat}IFRS 16{/lat} عقود الإيجار؟' },
       { p: 'المعيار الدولي للتقرير المالي {lat}16{/lat} "عقود الإيجار"، الصادر عن مجلس معايير المحاسبة الدولية، يحدد كيفية إثبات عقود الإيجار وقياسها وعرضها والإفصاح عنها. حل محل المعيار {lat}IAS 17{/lat} والتفسيرات المرتبطة به، ويسري على الفترات السنوية التي تبدأ في {lat}1{/lat} يناير {lat}2019{/lat} أو بعده. وبالنسبة للمستأجر ألغى التمييز بين الإيجار التشغيلي والتمويلي، فأصبح هناك نموذج واحد يضع أصل حق الاستخدام والتزام الإيجار في قائمة المركز المالي. أما المؤجر فما زال يصنف العقود إلى تشغيلية وتمويلية.' },
       { p: 'يكون العقد عقد إيجار، أو يتضمنه، إذا نقل حق السيطرة على استخدام أصل محدد لفترة زمنية مقابل عوض. والسيطرة تعني الحق في الحصول على معظم المنافع الاقتصادية من الاستخدام، والحق في توجيه طريقة الاستخدام. فمساحة مستودع مخصصة لك هي غالبًا عقد إيجار، أما مساحة تخزين يستطيع المورد نقلها متى شاء فغالبًا ليست كذلك.' },
       { h2: 'هل ينطبق المعيار في السعودية ومصر؟' },
       { p: 'في السعودية تطبق الشركات المدرجة والمنشآت ذات المصلحة العامة الأخرى المعايير الدولية المعتمدة من الهيئة السعودية للمراجعين والمحاسبين، ومنها {lat}IFRS 16{/lat}. أما المنشآت غير المدرجة التي تطبق المعيار الدولي للمنشآت الصغيرة والمتوسطة فتتبع القسم الأبسط الخاص بالإيجارات فيه، ما لم تختر تطبيق المعايير الكاملة.' },
-      { p: 'وفي مصر صدر معيار المحاسبة المصري {lat}49{/lat} "عقود التأجير" ضمن تعديلات معايير المحاسبة المصرية لعام {lat}2019{/lat}، مبنيًا على {lat}IFRS 16{/lat}، وحل محل المعيار {lat}20{/lat}، وارتبط بالقانون رقم {lat}176{/lat} لسنة {lat}2018{/lat} بشأن التأجير التمويلي والتخصيم. ونشرت جريدة البورصة في سبتمبر {lat}2020{/lat} أن تطبيق المعايير {lat}47{/lat} و{lat}48{/lat} و{lat}49{/lat} أُجل إلى السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2021{/lat}. وأصدرت الهيئة العامة للرقابة المالية دليلًا لتطبيق المعيار {lat}49{/lat} يتناول المعالجة الانتقالية لعقود التأجير التمويلي المبرمة وفق القانون رقم {lat}95{/lat} لسنة {lat}1995{/lat} الملغى.' },
-      { h2: 'كيف يُقاس أصل حق الاستخدام والتزام الإيجار؟' },
+      { p: 'وفي مصر صدر معيار المحاسبة المصري {lat}49{/lat} "عقود التأجير" ضمن تعديلات معايير المحاسبة المصرية لعام {lat}2019{/lat}، مبنيًا على {lat}IFRS 16{/lat}، وحل محل المعيار {lat}20{/lat}. وارتبط كذلك بالقانون رقم {lat}176{/lat} لسنة {lat}2018{/lat} بشأن التأجير التمويلي والتخصيم. ونشرت جريدة البورصة في سبتمبر {lat}2020{/lat} أن تطبيق المعايير {lat}47{/lat} و{lat}48{/lat} و{lat}49{/lat} أُجل إلى السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2021{/lat}. وأصدرت الهيئة العامة للرقابة المالية دليلًا لتطبيق المعيار {lat}49{/lat} يتناول المعالجة الانتقالية لعقود التأجير التمويلي المبرمة وفق القانون رقم {lat}95{/lat} لسنة {lat}1995{/lat} الملغى.' },
+      { h2: 'قياس أصل حق الاستخدام والتزام الإيجار' },
       { table: {
         caption: 'قياس المستأجر في تاريخ بداية عقد الإيجار وفق {lat}IFRS 16{/lat}',
         head: ['البند', 'ما يشمله', 'أخطاء شائعة'],
@@ -168,7 +168,7 @@ module.exports = {
       } },
       { p: 'بعد البداية يُستهلك أصل حق الاستخدام عادة بالقسط الثابت على مدة الإيجار أو العمر الإنتاجي أيهما أقصر، أو على العمر الإنتاجي إذا انتقلت الملكية. ويستحق الالتزام فائدة بمعدل الخصم وينخفض بالدفعات. ويعاد قياس الالتزام عند تغير مدة الإيجار، أو تغير دفعة مرتبطة بمؤشر، أو تعديل العقد.' },
       { h2: 'ما معدل الخصم الذي يُستخدم وفق {lat}IFRS 16{/lat}؟' },
-      { p: 'يشترط المعيار استخدام سعر الفائدة الضمني في عقد الإيجار إذا أمكن تحديده بسهولة. وعمليًا نادرًا ما يعرف المستأجر القيمة المتبقية المتوقعة لدى المؤجر وتكاليفه، لذا تستخدم معظم المنشآت معدل الاقتراض الإضافي: أي المعدل الذي كانت ستدفعه للاقتراض لمدة مماثلة وبضمان مماثل للحصول على أصل بقيمة مماثلة في بيئة اقتصادية مماثلة.' },
+      { p: 'يشترط المعيار استخدام سعر الفائدة الضمني في عقد الإيجار إذا أمكن تحديده بسهولة. وعمليًا نادرًا ما يعرف المستأجر القيمة المتبقية المتوقعة لدى المؤجر وتكاليفه، لذا تستخدم معظم المنشآت معدل الاقتراض الإضافي. وهو المعدل الذي كانت ستدفعه للاقتراض لمدة مماثلة وبضمان مماثل للحصول على أصل بقيمة مماثلة في بيئة اقتصادية مماثلة.' },
       { ul: [
         'ابدأ من معدلات ملحوظة: آخر تمويلات المنشأة من البنوك أو المرابحة، معدلة حسب المدة والضمان والعملة.',
         'طابق عملة العقد: عقد بالجنيه وعقد بالدولار للشركة نفسها يحتاجان معدلين مختلفين.',
@@ -176,8 +176,8 @@ module.exports = {
         'وثّق المنهجية والمدخلات في مذكرة قصيرة، لأن المراجع سيطلبها.'
       ] },
       { p: 'للمعدل أثر كبير. فالمعدل الأعلى يعطي التزامًا وأصلًا أصغر واستهلاكًا أقل وفائدة أعلى في البداية. وتغيير المنهجية من سنة لأخرى دون سبب مؤشر يحتاج إلى تفسير.' },
-      { h2: 'متى تُستخدم إعفاءات العقود قصيرة الأجل والأصول منخفضة القيمة؟' },
-      { p: 'يجوز للمستأجر ألا يطبق نموذج قائمة المركز المالي على عقود الإيجار قصيرة الأجل وعقود الأصول منخفضة القيمة، وأن يحمّل الدفعات مصروفًا بالقسط الثابت أو بأساس منتظم آخر.' },
+      { h2: 'عقود يجوز إبقاؤها خارج قائمة المركز المالي' },
+      { p: 'يجوز للمستأجر أن يستثني من النموذج عقود الإيجار قصيرة الأجل وعقود الأصول منخفضة القيمة، فيحمّل دفعاتها مصروفًا بالقسط الثابت أو بأساس منتظم آخر.' },
       { ul: [
         'العقد قصير الأجل: مدته {lat}12{/lat} شهرًا أو أقل عند البداية ولا يتضمن خيار شراء، ويُختار الإعفاء حسب فئة الأصل.',
         'الأصل منخفض القيمة: يُقيّم بقيمة الأصل جديدًا بغض النظر عن حجم المستأجر، ويجوز الاختيار لكل عقد. ويوضح المجلس في أساس الاستنتاجات أنه قصد أصولًا قيمتها جديدة في حدود {lat}5,000{/lat} دولار أو أقل، مثل الحواسيب المحمولة وقطع الأثاث المكتبي الصغيرة والهواتف.',
@@ -198,7 +198,7 @@ module.exports = {
         ]
       } },
       { p: 'عند البداية: من ح/ أصل حق الاستخدام {lat}379,079{/lat} إلى ح/ التزام الإيجار {lat}379,079{/lat}. ويُستهلك الأصل سنويًا بمبلغ {lat}75,816{/lat}. وفي السنة الأولى تُظهر قائمة الدخل استهلاكًا {lat}75,816{/lat} وفائدة {lat}37,908{/lat} بإجمالي {lat}113,724{/lat}، مقابل إيجار {lat}100,000{/lat} وفق النموذج القديم. وفي السنة الخامسة ينخفض الإجمالي إلى {lat}84,907{/lat}. وعلى مدى السنوات الخمس يساوي إجمالي المصروف إجمالي الإيجار، ويتغير التوقيت فقط. وترتفع الأرباح قبل الفوائد والضرائب والإهلاك لأن الإيجار حل محله الاستهلاك والفائدة، وهذا يهم تعهدات البنوك وخطط المكافآت.' },
-      { h2: 'ما الذي يتغير في الضريبة والزكاة؟' },
+      { h2: 'الضريبة والزكاة: حساب مستقل عن الدفاتر' },
       { p: 'القيود المحاسبية لا تحدد الخصم الضريبي. فإذا ظلت القواعد الضريبية تسمح بخصم الإيجار المدفوع، فإن الفرق بين الإيجار والاستهلاك مع الفائدة فرق مؤقت، نشرحه في دليل [[blog/deferred-tax-ias-12/|الضريبة المؤجلة وفق {lat}IAS 12{/lat} ومعيار المحاسبة المصري {lat}24{/lat}]]. وعلى الشركات المصرية أن تُظهر التسوية صراحة في حساب نهاية السنة كما في [[blog/egypt-book-tax-adjustments/|التسويات الضريبية في مصر]]. وعلى المنشآت السعودية أن تتحقق مع مستشاريها من معالجة أصول حق الاستخدام والتزامات الإيجار في الوعاء الزكوي وفق قواعد هيئة الزكاة والضريبة والجمارك الحالية، بدل افتراض انتقال الأرقام المحاسبية كما هي.' },
       { h2: 'ماذا يفحص المراجع في عقود الإيجار؟' },
       { ol: [
@@ -211,8 +211,8 @@ module.exports = {
       ] },
       { p: 'عقود الإيجار جزء من [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة]]. والعقد المنسي يُكتشف عادة بمقارنة الإيجار المدفوع في كشوف البنك بسجل العقود، فأجرِ هذا الاختبار بنفسك قبل المراجع. وللمجموعات السعودية المدرجة تُعرض فائدة التزامات الإيجار في فئة التمويل وفق {lat}IFRS 18{/lat} من {lat}2027{/lat}، كما في [[blog/ifrs-18-saudi-companies-odoo/|دليل {lat}IFRS 18{/lat}]].' },
       { quote: 'المعيار {lat}IFRS 16{/lat} لا يغير ما تدفعه للمؤجر، بل يغير ما تعترف به قائمة المركز المالي أنك مدين به.' },
-      { p: 'تُعد {lat}MFT{/lat} سجلات عقود الإيجار ومذكرات معدل الخصم وجداول {lat}IFRS 16{/lat} أو المعيار المصري {lat}49{/lat} للشركات المصرية، وتدعم المنشآت السعودية بمراجعات الجاهزية وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة، والتقديرات مثل مدة الإيجار ومعدل الخصم يُتفق عليها مع مراجعك الخارجي المرخص.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة محاسبية لمنشأة بعينها.' }
+      { p: 'للشركات المصرية تُعد {lat}MFT{/lat} سجلات عقود الإيجار ومذكرات معدل الخصم وجداول {lat}IFRS 16{/lat} أو المعيار المصري {lat}49{/lat}. وللمنشآت السعودية تقدم مراجعات الجاهزية وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة، والتقديرات مثل مدة الإيجار ومعدل الخصم يُتفق عليها مع مراجعك الخارجي المرخص.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها.' }
     ],
     faq: [
       { q: 'ما الفرق بين {lat}IFRS 16{/lat} و {lat}IAS 17{/lat} للمستأجر؟', a: 'كان {lat}IAS 17{/lat} يقسم العقود إلى إيجار تمويلي في قائمة المركز المالي وإيجار تشغيلي يُحمّل مصروفًا. ألغى {lat}IFRS 16{/lat} هذا التقسيم للمستأجر، فأصبح كل عقد تقريبًا أصل حق استخدام والتزام إيجار، باستثناء العقود قصيرة الأجل ومنخفضة القيمة إن اختير الإعفاء.' },
