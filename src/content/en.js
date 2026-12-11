@@ -54,6 +54,7 @@ module.exports = {
       { label: 'MFT Intelligence', href: 'intelligence/' },
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
+      { label: 'Tools', href: 'tools/' },
       { label: 'Careers', href: 'careers/' },
       { label: 'Training', href: 'training/' },
       { label: 'Contact', href: 'contact/' }

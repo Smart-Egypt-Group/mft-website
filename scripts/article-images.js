@@ -631,6 +631,32 @@ const ALIASES = {
   'uae-e-invoicing-2027-vs-fatoora': 'ai-tax-compliance-vat-einvoicing-review', 'vat-journal-entries-egypt-saudi': 'three-way-match-purchase-controls',
   'inventory-count-audit-program': 'odoo-inventory-valuation-fifo-avco', 'iia-topical-requirements-cybersecurity-third-party': 'auditing-ai-systems-governance-frameworks'
 };
+// Gap-fill articles (Dec 2026, batch 2): same rule, closest existing motif.
+Object.assign(ALIASES, {
+  'financial-kpis-for-business-owners': 'ai-roadmap-finance-function-cfo', 'financial-ratio-analysis': 'materiality-isa-320-threshold',
+  'monthly-management-report': 'ai-month-end-close-financial-reporting', 'how-to-prepare-annual-budget': 'ai-cash-flow-forecasting-treasury',
+  'financial-feasibility-study': 'thirteen-week-cash-flow-forecast', 'break-even-analysis': 'odoo-20-inventory-valuation-changes',
+  'product-pricing-cost-plus': 'odoo-inventory-valuation-fifo-avco', 'working-capital-cash-conversion-cycle': 'ai-accounts-receivable-collections',
+  'board-reporting-pack': 'why-internal-audit-matters', 'customer-product-profitability-analysis': 'process-mining-audit-p2p-o2c',
+  'claude-for-finance-teams': 'ai-prompts-for-accountants-auditors', 'ai-financial-data-security-rules': 'ai-financial-data-privacy-egypt-saudi',
+  'standard-costing-variance-analysis': 'ai-inventory-demand-forecasting-erp', 'manufacturing-overhead-allocation': 'erp-data-readiness-for-ai',
+  'landed-cost-import-egypt-saudi': 'three-way-match-purchase-controls', 'retail-inventory-shrinkage': 'odoo-20-inventory-valuation-changes',
+  'retail-cash-controls-branches': 'bank-reconciliation-controls', 'project-accounting-service-companies': 'month-end-close-checklist-odoo',
+  'ifrs-15-revenue-recognition': 'ai-journal-entries-bank-reconciliation', 'foreign-exchange-differences-ias-21': 'odoo-20-bank-reconciliation-and-bill-payments',
+  'ifrs-16-leases': 'year-end-adjusting-entries-audit-ready', 'ifrs-9-expected-credit-loss': 'ai-accounts-receivable-collections',
+  'deferred-tax-ias-12': 'egypt-tax-problems-legal-solutions', 'inventory-net-realisable-value': 'odoo-inventory-valuation-fifo-avco',
+  'egyptian-accounting-standards-vs-ifrs': 'internal-audit-vs-external-audit', 'egypt-stamp-duty': 'egypt-new-tax-laws-2025-2026',
+  'egypt-dividends-capital-gains-tax': 'egypt-tax-disputes-objection-appeal', 'egypt-real-estate-tax-companies': 'egypt-tax-inspection-readiness',
+  'egypt-investment-law-incentives-golden-license': 'saudi-new-laws-2025-2026-companies', 'egypt-social-insurance-employer': 'egypt-tax-problems-legal-solutions',
+  'saudi-corporate-income-tax-foreign-companies': 'zakat-vs-corporate-income-tax-saudi', 'saudi-excise-tax': 'saudi-zakat-tax-problems-legal-solutions',
+  'saudi-vat-refund': 'ai-tax-compliance-vat-einvoicing-review', 'saudi-rhq-program-tax-incentives': 'saudi-new-laws-2025-2026-companies',
+  'simplified-tax-invoice-saudi': 'zatca-phase-two-odoo-checklist', 'odoo-payroll-egypt-saudi': 'odoo-20-ai-features-accounting',
+  'odoo-multi-company-consolidation': 'odoo-20-whats-new-for-finance-teams', 'odoo-analytic-accounting-budgets': 'odoo-20-ai-accounting-step-by-step',
+  'odoo-manufacturing-costing': 'odoo-20-upgrade-plan-17-18-19', 'odoo-data-migration': 'erp-data-readiness-for-ai',
+  'odoo-restaurant-pos': 'egypt-e-receipt-b2c', 'delegation-of-authority-matrix': 'odoo-20-purchase-approvals-automation',
+  'coso-internal-control-framework': 'segregation-of-duties-odoo', 'risk-register': 'ai-internal-audit-risk-assessment-planning',
+  'esg-sustainability-reporting-saudi-egypt': 'auditing-ai-systems-governance-frameworks'
+});
 for (const [slug, base] of Object.entries(ALIASES)) { if (!MOTIFS[base]) throw new Error(`motif alias ${slug} -> missing ${base}`); if (!MOTIFS[slug]) MOTIFS[slug] = MOTIFS[base]; }
 
 // ---- Shared frame ----

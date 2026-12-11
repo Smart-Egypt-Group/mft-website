@@ -55,6 +55,7 @@ module.exports = {
       { label: 'وكلاء {lat}MFT Intelligence{/lat}', href: 'intelligence/' },
       { label: 'عن الشركة', href: 'about/' },
       { label: 'المقالات', href: 'blog/' },
+      { label: 'الأدوات', href: 'tools/' },
       { label: 'الوظائف', href: 'careers/' },
       { label: 'التدريب', href: 'training/' },
       { label: 'تواصل معنا', href: 'contact/' }
@@ -104,6 +105,7 @@ module.exports = {
           { label: 'اطلب عرض سعر', href: 'request-quote/' },
           { label: 'أدوات وقوالب مجانية', href: 'tools/' },
           { label: 'المقالات', href: 'blog/' },
+      { label: 'الأدوات', href: 'tools/' },
           { label: 'تواصل معنا', href: 'contact/' },
           { label: 'الخصوصية', href: 'privacy/' },
           { label: 'الثقة والأمان', href: 'trust/' },
