@@ -21,7 +21,7 @@ module.exports = {
       'Odoo journal items export audit'
     ],
     about: ['Journal entry testing', 'ISA 240 (Revised)', 'Management override of controls', 'Odoo Accounting', 'Full-population testing'],
-    answer: 'Journal entry testing is the auditor’s mandatory response to the risk that management overrides controls. Under ISA 240 the auditor tests entries made at the period end and considers entries throughout the period, selecting them with criteria such as unusual users, timing, accounts, descriptions and round amounts. The company’s job is to provide a complete extract, reconciled to the trial balance, with user, date, source and approval fields.',
+    answer: 'Journal entry testing is the auditor’s mandatory response to the risk that management overrides controls. Under ISA 240 the auditor tests entries made at the period end and considers entries throughout the period. Entries are selected with criteria such as unusual users, timing, accounts, descriptions and round amounts. The company’s job is to provide a complete extract, reconciled to the trial balance, with user, date, source and approval fields.',
     takeaways: [
       'Journal entry testing is required by ISA 240 whatever the auditor’s assessment of controls, because management can override them.',
       'The revised ISA 240 has a separate section on management override, and commentators highlight evidence about the completeness of the journal entry population.',
@@ -30,7 +30,7 @@ module.exports = {
       'Odoo holds the fields needed for testing; with a full extract, every criterion can be run over the whole population and only the exceptions need explanation.'
     ],
     body: [
-      { p: 'Auditors ask finance teams for “the journal entry listing” every year, and every year a number of companies discover that their extract does not agree to the trial balance, misses the user who posted each entry, or excludes entries from some journals.' },
+      { p: 'Auditors ask finance teams for “the journal entry listing” every year. And every year a number of companies discover that their extract does not agree to the trial balance, misses the user who posted each entry, or excludes entries from some journals.' },
       { p: 'The aim here is preparation. A company that tests its own journals before the auditor does has the explanations ready, fixes weak controls earlier, and spends less time in audit fieldwork. The context for why auditors will press harder from 2027 is in [[blog/isa-240-revised-fraud-standard/|what the revised ISA 240 changes]].' },
       { h2: 'Why do auditors test journal entries?' },
       { p: 'Because management is in a position to override controls that otherwise appear effective, and the most direct way to do it is to record a journal entry. ISA 240 therefore requires the auditor to design procedures to test the appropriateness of journal entries and other adjustments, whatever the assessed risk. ICAEW’s guidance on journals testing describes this as mandatory irrespective of the risks of management override. The revised ISA 240, effective for periods beginning on or after 15 December 2026, groups this work in a separate section on management override. The same section covers the review of estimates for bias and unpredictability in procedures.' },
@@ -99,7 +99,7 @@ module.exports = {
       { quote: 'Testing every journal is no longer the expensive option. Explaining the ones you never looked at is.' },
       { h2: 'Handling the exceptions' },
       { p: 'Each exception is a question to answer before anyone draws a conclusion. Most will be cleared quickly with a document: an accrual schedule, a payroll file, a reclassification approved by the controller. Some will reveal weak practice, such as entries without descriptions, which you fix going forward. A small number may need deeper review. Describe these accurately as red flags needing explanation, escalate them through the normal channel, and avoid any premature label. Patterns are often more informative than single entries. Repeated weekend postings by one user, or a recurring manual adjustment to revenue each quarter, deserve a control fix even when each entry is explained. For how AI tools help score patterns, see [[blog/ai-financial-fraud-detection/|AI in financial fraud detection]].' },
-      { h2: 'How often should a company test its own journals?' },
+      { h2: 'Test while memories are fresh' },
       { p: 'Monthly is the practical target for companies with an ERP, as part of the close. A short monthly run of the criteria catches problems while the people who posted the entries still remember why, which is much cheaper than reconstructing explanations twelve months later. The monthly close routine in [[blog/month-end-close-checklist-odoo/|the month-end close checklist for Odoo]] is the natural place to add it.' },
       { h2: 'How MFT works on journal testing' },
       { p: 'MFT does not sign statutory audit opinions. We prepare and test journal entry populations for companies before their auditors do: complete extracts reconciled to the trial balance, criteria run over every entry, and exceptions documented with support. The SEG platform reads Odoo read-only and checks the full population, not a sample, with each finding kept with its evidence and approved by a named MFT reviewer before release.' }
@@ -109,7 +109,7 @@ module.exports = {
       { q: 'What is a non-standard journal entry?', a: 'A manual or automated entry used to record non-recurring, unusual transactions or adjustments, as opposed to routine entries generated by subledgers. Non-standard entries may not be subject to the same controls as routine ones, which is why auditors focus on them.' },
       { q: 'Can we give the auditor a PDF of the general ledger?', a: 'It is better not to. Auditors need data they can filter and reconcile, with user and date fields. Provide a structured file, such as CSV or XLSX, with a reconciliation to the trial balance.' },
       { q: 'Does a journal entry flagged by a criterion mean something is wrong?', a: 'No. Criteria identify entries worth looking at. Most have ordinary explanations, such as accruals or reclassifications. Document the explanation; escalate only what cannot be explained, and describe it as a red flag needing explanation.' },
-      { q: 'How does the revised ISA 240 affect journal entry testing?', a: 'It places journal entry testing in a separate section on management override, alongside the review of estimates for bias and unpredictability in procedures, and commentators note a focus on the completeness of the population. It applies to audits of periods beginning on or after 15 December 2026.' }
+      { q: 'How does the revised ISA 240 affect journal entry testing?', a: 'It places journal entry testing in a separate section on management override, alongside the review of estimates for bias and unpredictability in procedures. Commentators note a focus on the completeness of the population. It applies to audits of periods beginning on or after 15 December 2026.' }
     ],
     sources: [
       { label: 'IAASB, ISA 240 (Revised), The Auditor’s Responsibilities Relating to Fraud in an Audit of Financial Statements', url: 'https://www.iaasb.org/publications/isa-240-revised-auditor-s-responsibilities-relating-fraud-audit-financial-statements' },
@@ -147,10 +147,10 @@ module.exports = {
       'يخصص المعيار المعدل قسمًا مستقلًا لتجاوز الإدارة للضوابط، ويبرز المعلقون أدلة اكتمال مجتمع القيود.',
       'الاختبار الأول ليس معيار اختيار بل مطابقة: يجب أن يتطابق الملف مع ميزان المراجعة من الافتتاحي إلى الختامي قبل أن يكون لأي اختيار معنى.',
       'من المعايير الشائعة: قيود نهاية الفترة وما بعد الإقفال، والمستخدمون غير المعتادين، والترحيل في العطلات أو آخر الليل، والحسابات نادرة الاستخدام، والمبالغ المقربة، وغياب الوصف، وتجاوز الاعتماد المعتاد.',
-      'يحتفظ {lat}Odoo{/lat} بالحقول اللازمة للاختبار؛ ومع ملف كامل يمكن تشغيل كل معيار على المجتمع كله، فلا يحتاج إلى تفسير إلا الاستثناءات.'
+      'يحتفظ {lat}Odoo{/lat} بالحقول اللازمة للاختبار. ومع ملف كامل يمكن تشغيل كل معيار على المجتمع كله، فلا يحتاج إلى تفسير إلا الاستثناءات.'
     ],
     body: [
-      { p: 'يطلب المراجعون من الإدارات المالية «كشف القيود اليومية» في كل عام، وفي كل عام تكتشف شركات أن ملفها لا يطابق ميزان المراجعة، أو يخلو من اسم المستخدم الذي رحّل كل قيد، أو يستبعد قيود بعض اليوميات.' },
+      { p: 'يطلب المراجعون من الإدارات المالية «كشف القيود اليومية» في كل عام. وفي كل عام تكتشف شركات أن ملفها لا يطابق ميزان المراجعة، أو يخلو من اسم المستخدم الذي رحّل كل قيد، أو يستبعد قيود بعض اليوميات.' },
       { p: 'الغرض هنا الاستعداد. فالشركة التي تختبر قيودها قبل المراجع تكون تفسيراتها جاهزة، وتصلح ضوابطها الضعيفة مبكرًا، وتقضي وقتًا أقل في العمل الميداني. وسبب ضغط المراجعين الأكبر اعتبارًا من {lat}2027{/lat} تجده في [[blog/isa-240-revised-fraud-standard/|ما الذي يغيره المعيار {lat}ISA 240{/lat} المعدل]].' },
       { h2: 'لماذا يختبر المراجعون القيود اليومية؟' },
       { p: 'لأن الإدارة في موقع يسمح لها بتجاوز ضوابط تبدو فعالة، وأقصر طريق لذلك هو تسجيل قيد يومية. لذلك يشترط {lat}ISA 240{/lat} أن يصمم المراجع إجراءات لاختبار ملاءمة القيود اليومية والتسويات الأخرى أيًا كان الخطر المقدر. ويصف إرشاد معهد المحاسبين القانونيين في إنجلترا وويلز {lat}(ICAEW){/lat} هذا الاختبار بأنه إلزامي بصرف النظر عن تقدير خطر تجاوز الإدارة. ويجمع المعيار المعدل، الساري على الفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده، هذا العمل في قسم مستقل لتجاوز الإدارة. ويضم القسم نفسه مراجعة التقديرات بحثًا عن التحيز وعنصر عدم التوقع في الإجراءات.' },
@@ -173,8 +173,8 @@ module.exports = {
         ]
       } },
       { p: 'ويجمع المراجع بين هذه المعايير وفهمه للمنشأة: أين مخاطر الغش، وأي الحسابات تخضع للتقدير، وأي الدورات يدوية. فلن يحصل تاجر تجزئة وشركة مقاولات على الاختيار نفسه.' },
-      { h2: 'ما الذي يجعل الملف كاملًا؟' },
-      { p: 'مطابقته لميزان المراجعة قبل أي شيء. فالملف الذي لا يطابق الميزان لا يقدم أي تأكيد مهما كانت المعايير جيدة. وقبل اختبار أي شيء سيريد المراجع أن يثبت اكتمال المجتمع، وهي نقطة يبرزها المعلقون على المعيار المعدل. جهز المطابقة بنفسك.' },
+      { h2: 'الاكتمال أولًا' },
+      { p: 'الملف الذي لا يطابق ميزان المراجعة لا يقدم أي تأكيد مهما كانت المعايير جيدة. وقبل اختبار أي شيء سيريد المراجع أن يثبت اكتمال المجتمع، وهي نقطة يبرزها المعلقون على المعيار المعدل. جهز المطابقة بنفسك.' },
       { ol: [
         'الأرصدة الافتتاحية لكل حساب في الملف تساوي ميزان المراجعة الختامي للسنة السابقة.',
         'الرصيد الافتتاحي مضافًا إليه حركة الملف يساوي ميزان المراجعة الختامي، حسابًا بحساب.',
@@ -214,8 +214,8 @@ module.exports = {
         'تأكد من ضبط تاريخ إقفال السنة السابقة وراجع أي استثناءات مسجلة.',
         'لخص النتائج للمدير المالي، وللجنة المراجعة إن وجدت.'
       ] },
-      { h2: 'لماذا تختبر المجتمع كاملًا بدل العينة؟' },
-      { p: 'لأن تكلفة اختبار كل شيء حين تكون البيانات في نظام تخطيط موارد تقارب تكلفة اختبار عينة، والنتيجة أقوى. العينة تخبرك عن القيود التي اخترتها، أما تشغيل كل معيار على كل قيد فيخبرك بالضبط كم قيدًا ينطبق عليه كل معيار، فيتجه جهد التفسير إلى حيث يلزم. ويبقى للمراجع أن يحدد إجراءاته وقد يأخذ عينة من النتائج، لكن نتائجك على المجتمع كاملًا تسرّع عمله. ونقارن بين المنهجين في [[blog/full-population-testing-ai-vs-sampling/|اختبار المجتمع كاملًا مقابل العينات]].' },
+      { h2: 'كل قيد بدل عينة منه' },
+      { p: 'حين تكون البيانات في نظام تخطيط موارد، تقارب تكلفة الفحص الشامل تكلفة العينة، والنتيجة أقوى. العينة تخبرك عن القيود التي اخترتها، أما تشغيل كل معيار على كل قيد فيخبرك بالضبط كم قيدًا ينطبق عليه كل معيار، فيتجه جهد التفسير إلى حيث يلزم. ويبقى للمراجع أن يحدد إجراءاته وقد يأخذ عينة من النتائج، لكن نتائجك على المجتمع كاملًا تسرّع عمله. ونقارن بين المنهجين في [[blog/full-population-testing-ai-vs-sampling/|اختبار المجتمع كاملًا مقابل العينات]].' },
       { quote: 'اختبار كل القيود لم يعد الخيار المكلف. المكلف هو تفسير القيود التي لم تنظر فيها أبدًا.' },
       { h2: 'التعامل مع الاستثناءات' },
       { p: 'كل استثناء سؤال ينتظر جوابًا قبل أي استنتاج. يُغلق معظمها سريعًا بمستند: جدول مستحقات، أو ملف رواتب، أو إعادة تبويب اعتمدها المراقب المالي. وبعضها يكشف ممارسة ضعيفة، كقيود بلا وصف، فتصلحها مستقبلًا. وعدد قليل قد يحتاج إلى مراجعة أعمق. صفه بدقة بأنه مؤشر يحتاج إلى تفسير، وارفعه عبر المسار المعتاد، وتجنب أي وصف متسرع. والأنماط غالبًا أبلغ من القيود المفردة. فالترحيل المتكرر في عطلات نهاية الأسبوع من مستخدم واحد، أو التسوية اليدوية المتكررة على الإيرادات كل ربع، يستحقان إصلاح الضابط حتى لو فُسر كل قيد على حدة. ولكيف تساعد أدوات الذكاء الاصطناعي في تقييم الأنماط اقرأ [[blog/ai-financial-fraud-detection/|الذكاء الاصطناعي في كشف الاحتيال المالي]].' },

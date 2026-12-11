@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'IFRS 9 expected credit loss for trade receivables: the simplified approach and a provision matrix that survives the audit',
     metaTitle: 'IFRS 9 Expected Credit Loss for Trade Receivables',
-    dek: 'Most companies in Egypt and Saudi Arabia do not need a bank-style credit model for their receivables. They need a provision matrix built on their own payment history, adjusted for the outlook and documented well. The IFRS 9 simplified approach requires exactly that for ordinary trade receivables, and Egypt’s EAS 47 follows the same model.',
+    dek: 'A bank-style credit model is more than a trading company in Egypt or Saudi Arabia needs for its receivables. What it needs is a provision matrix built on their own payment history, adjusted for the outlook and documented well. The IFRS 9 simplified approach requires exactly that for ordinary trade receivables, and Egypt’s EAS 47 follows the same model.',
     description: 'IFRS 9 expected credit loss for trade receivables: the simplified approach, building a provision matrix, forward-looking adjustments, EAS 47 and tax effects.',
     keywords: [
       'IFRS 9 expected credit loss',
@@ -36,8 +36,8 @@ module.exports = {
       { p: 'IFRS 9 Financial Instruments, issued by the IASB, requires impairment of financial assets measured at amortised cost, such as trade receivables, to be based on expected credit losses (ECL). An expected credit loss is the probability-weighted estimate of the cash shortfalls over the relevant period, discounted where material. The model is forward-looking. An allowance is recognised even when no customer has yet failed to pay, because some loss is always expected on a portfolio.' },
       { p: 'Saudi companies apply IFRS 9 as part of IFRS as endorsed by SOCPA. Egyptian companies apply EAS 47 Financial Instruments, introduced with the 2019 amendments to the Egyptian Accounting Standards and based on IFRS 9. Al Borsa reported that its application, together with EAS 48 and EAS 49, was postponed to financial years beginning on 1 January 2021.' },
       { h2: 'What is the simplified approach for trade receivables?' },
-      { p: 'The general IFRS 9 model has stages: 12-month ECL while credit risk has not increased significantly, lifetime ECL once it has. For trade receivables and contract assets that do not contain a significant financing component, IFRS 9 requires the simplified approach instead, under which the loss allowance is always measured at lifetime expected credit losses. For trade receivables with a significant financing component, and for lease receivables, the simplified approach is an accounting policy choice.' },
-      { p: 'Because most trade receivables are due within months, lifetime and 12-month losses are close, and the simplified approach removes the need to track significant increases in credit risk customer by customer. That is why almost every non-financial company uses it.' },
+      { p: 'The general IFRS 9 model has stages: 12-month ECL while credit risk has not increased significantly, lifetime ECL once it has. Trade receivables and contract assets that do not contain a significant financing component follow a different rule. IFRS 9 requires the simplified approach for them, and the loss allowance is always measured at lifetime expected credit losses. For trade receivables with a significant financing component, and for lease receivables, the simplified approach is an accounting policy choice.' },
+      { p: 'Because most trade receivables are due within months, lifetime and 12-month losses are close. The simplified approach also removes the need to track significant increases in credit risk customer by customer. That is why almost every non-financial company uses it.' },
       { h2: 'How do you build a provision matrix?' },
       { p: 'IFRS 9 allows practical expedients when measuring ECL, and a provision matrix is the example most guidance uses, including the PwC and Deloitte practical guides listed below. The steps are the same whatever the size of the company.' },
       { ol: [
@@ -67,7 +67,7 @@ module.exports = {
       { h2: 'The forward-looking overlay' },
       { p: 'History alone is not enough. IFRS 9 requires the estimate to reflect reasonable and supportable information about current conditions and forecasts that is available without undue cost or effort. In practice companies adjust the historical loss rates with an overlay linked to a few indicators that have explained past losses. Examples are GDP growth, inflation, sector indicators or the company’s own collection trend in the last quarter.' },
       { ul: [
-        'Keep the overlay simple and explain the link. "Losses rose by roughly this much in the last downturn" is evidence, whereas a round percentage with no support is not.',
+        'Keep the overlay simple and explain the link. "Losses rose by roughly this much in the last downturn" is evidence. A round percentage needs the same kind of support before it goes into the file.',
         'Use the same economic assumptions as the budget, going concern assessment and impairment tests, so the file is consistent.',
         'Record the source of each indicator and its date.',
         'Revisit the overlay each reporting date. Leaving last year’s adjustment unchanged in a changed economy is a common finding.'
@@ -171,10 +171,10 @@ module.exports = {
         ]
       } },
       { p: 'إذا كان المخصص أول المدة لهذه الشريحة {lat}400,000{/lat} وأُعدم منه {lat}30,000{/lat} خلال السنة، فإن عبء السنة {lat}100,000{/lat}: من ح/ خسائر انخفاض قيمة الذمم المدينة {lat}100,000{/lat} إلى ح/ مخصص الخسائر الائتمانية المتوقعة {lat}100,000{/lat}. ويُحمّل الإعدام على المخصص لا على الأرباح أو الخسائر مباشرة، متى لم يعد لدى الشركة توقع معقول للاسترداد.' },
-      { h2: 'كيف تضيف المعلومات المستقبلية؟' },
+      { h2: 'تعديل المعدلات التاريخية بنظرة إلى الأمام' },
       { p: 'التاريخ وحده لا يكفي. يشترط المعيار أن يعكس التقدير معلومات معقولة ومؤيدة عن الظروف الحالية والتوقعات، متاحة دون تكلفة أو جهد غير مبرر. وعمليًا تعدّل الشركات المعدلات التاريخية بتعديل إضافي مرتبط بمؤشرات قليلة فسرت الخسائر السابقة، مثل نمو الناتج المحلي والتضخم ومؤشرات القطاع أو اتجاه التحصيل لدى الشركة في الربع الأخير.' },
       { ul: [
-        'اجعل التعديل بسيطًا واشرح الصلة: "ارتفعت الخسائر بنحو كذا في آخر تباطؤ" دليل، أما نسبة مقربة بلا سند فليست دليلًا.',
+        'اجعل التعديل بسيطًا واشرح الصلة: "ارتفعت الخسائر بنحو كذا في آخر تباطؤ" دليل يقبله الملف. والنسبة المقربة تحتاج إلى سند مماثل قبل أن تدخله.',
         'استخدم الافتراضات الاقتصادية نفسها المستخدمة في الموازنة وتقييم الاستمرارية واختبارات انخفاض القيمة، ليكون الملف متسقًا.',
         'سجّل مصدر كل مؤشر وتاريخه.',
         'أعد النظر في التعديل في تاريخ كل قوائم، فترك تعديل العام الماضي كما هو في اقتصاد متغير ملاحظة متكررة.'
