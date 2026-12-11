@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Outsourced accounting in Egypt: what it covers, how it is priced, and when it beats an in-house accountant',
     metaTitle: 'Outsourced Accounting in Egypt: Scope and Pricing',
-    dek: 'Every Egyptian company must now keep books, and the Tax Authority already sees your e-invoices. This guide explains what an outsourced accounting engagement should cover, what really drives its price, and when it makes more sense than hiring.',
+    dek: 'Every Egyptian company must now keep books, and the Tax Authority already sees your e-invoices. An outsourced engagement earns its fee only when its scope is written as outputs and its price follows clear drivers.',
     description: 'Outsourced accounting in Egypt: what the monthly scope covers, the drivers behind the price, how to read a quote, and when it beats an in-house accountant.',
     keywords: [
       'outsourced accounting Egypt',
@@ -24,26 +24,26 @@ module.exports = {
     answer: 'Outsourced accounting in Egypt means an external team keeps your books, closes each month, reconciles the VAT return to e-invoices accepted on the ETA portal, prepares payroll tax and withholding files, and delivers monthly statements. Its price follows transaction volume, entities, payroll headcount, VAT and e-invoicing complexity and reporting cadence. It usually beats one in-house hire when volume is moderate and you need several skills.',
     takeaways: [
       'Under Law No. 150 of 2026, bookkeeping is required regardless of turnover, according to PwC, so "too small to keep books" is no longer an option.',
-      'Law No. 151 of 2026 repeals the basis for estimated profit assessment; according to Andersen, the old rules still apply up to tax period 2027 and assessment rests on actual records from 2028.',
-      'A good scope covers the monthly close, bank and VAT reconciliations, payroll and withholding files, and a short management pack; the statutory audit opinion is never part of it.',
+      'Law No. 151 of 2026 repeals the basis for estimated profit assessment. According to Andersen, the old rules still apply up to tax period 2027 and assessment rests on actual records from 2028.',
+      'A good scope covers the monthly close, bank and VAT reconciliations, payroll and withholding files, and a short management pack. The statutory audit opinion is never part of it.',
       'Price follows effort, and effort follows five drivers: transactions, entities, payroll, tax and e-invoicing complexity, and reporting cadence. Ask any provider to price against these.',
-      'Outsourcing wins when you need breadth (tax, payroll, close, reporting) more than a full-time presence; an in-house accountant wins when the work is daily, physical and high in volume.'
+      'Outsourcing wins when you need breadth (tax, payroll, close, reporting) more than a full-time presence. An in-house accountant wins when the work is daily, physical and high in volume.'
     ],
     body: [
-      { p: 'Many Egyptian owners still rely on a part-time accountant at month-end and a tax adviser once a year. That model is getting harder to defend. The Tax Authority receives every accepted e-invoice and e-receipt in real time, costs and input VAT need an accepted electronic document behind them, and the 2026 laws remove both the turnover threshold for bookkeeping and the basis for estimated assessment. This article explains what outsourced accounting covers, how it is priced, and when it is the better choice, as of 8 December 2026.' },
+      { p: 'A part-time accountant at month-end and a tax adviser once a year: plenty of Egyptian owners still run their accounts that way. The model is getting harder to defend. The Tax Authority receives every accepted e-invoice and e-receipt in real time, and costs and input VAT need an accepted electronic document behind them. The 2026 laws also remove both the turnover threshold for bookkeeping and the basis for estimated assessment.' },
       { h2: 'What is outsourced accounting?' },
-      { p: 'Outsourced accounting is an arrangement in which an external firm performs the company’s recurring accounting work under a defined monthly scope: recording transactions, reconciling accounts, closing the month, preparing tax files and producing financial statements. The company keeps ownership of its data, its bank accounts and its approvals; the provider does the processing, the reconciliations and the reporting, and is accountable for their quality.' },
-      { p: 'It is different from three things it is often confused with. It is not a statutory audit: an external auditor must be independent of the books it audits, so the firm that keeps your accounts cannot also sign your audit opinion. It is not a software subscription: software records what someone enters, it does not decide how a transaction should be booked. And it is not internal audit, which tests controls rather than operating them; the difference is set out in [[blog/internal-audit-vs-external-audit/|internal audit versus external audit]].' },
-      { h2: 'Why does it matter more in Egypt now?' },
-      { p: 'Three changes make the quality of the books a tax question, not only a management one.' },
+      { p: 'It is an arrangement in which an external firm performs the company’s recurring accounting work under a defined monthly scope: recording transactions, reconciling accounts, closing the month, preparing tax files and producing financial statements. The company keeps ownership of its data, its bank accounts and its approvals. The provider does the processing, the reconciliations and the reporting, and is accountable for their quality.' },
+      { p: 'It is different from three things it is often confused with. It is not a statutory audit: an external auditor must be independent of the books it audits, so the firm that keeps your accounts cannot also sign your audit opinion. It is not a software subscription: software records what someone enters, it does not decide how a transaction should be booked. And it is not internal audit, which tests controls rather than operating them. The difference is set out in [[blog/internal-audit-vs-external-audit/|internal audit versus external audit]].' },
+      { h2: 'Three changes that raise the stakes' },
+      { p: 'Together they turn the quality of the books into a tax question as well as a management one.' },
       { ul: [
         'Bookkeeping for all: according to PwC’s summary of the second tax facilitation package, Law No. 150 of 2026 requires bookkeeping regardless of turnover.',
-        'The end of estimated assessment: Law No. 151 of 2026 repeals Article 18 of the Income Tax Law, which was the basis for estimating small businesses’ profits. According to Andersen in Egypt, rules issued under it still apply for tax period 2027 and earlier, and assessment moves to actual records and transaction data from tax period 2028; see [[blog/egypt-law-151-2026-end-of-estimated-assessment/|what Law 151 of 2026 means for your books]].',
-        'Electronic evidence: according to EY’s summary of Law No. 30 of 2023, costs and input VAT must be supported by accepted e-invoices (and by e-receipts from January 2025), or they can be disallowed, subject to exemptions the Minister of Finance may grant.'
+        'The end of estimated assessment: Law No. 151 of 2026 repeals Article 18 of the Income Tax Law, which was the basis for estimating small businesses’ profits. According to Andersen in Egypt, rules issued under it still apply for tax period 2027 and earlier. Assessment then moves to actual records and transaction data from tax period 2028. See [[blog/egypt-law-151-2026-end-of-estimated-assessment/|what Law 151 of 2026 means for your books]].',
+        'Electronic evidence: according to EY’s summary of Law No. 30 of 2023, costs and input VAT must be supported by accepted e-invoices (and by e-receipts from January 2025). Without them they can be disallowed, subject to exemptions the Minister of Finance may grant.'
       ] },
       { p: 'Put together, a company whose ledger does not agree with what the Authority already holds is exposed, whatever its size. The inspection side of this is covered in [[blog/egypt-tax-inspection-readiness/|how to prepare for a tax inspection in Egypt]].' },
-      { h2: 'What should an outsourced accounting engagement cover?' },
-      { p: 'A useful engagement is defined by outputs, not hours. The table shows the layers we expect to see in a monthly scope and what stays with the company.' },
+      { h2: 'A scope written as outputs' },
+      { p: 'Hours say little about what you will receive. The table shows the layers we expect to see in a monthly scope and what stays with the company.' },
       { table: {
         caption: 'Typical scope of a monthly outsourced accounting engagement in Egypt',
         head: ['Layer', 'What the provider delivers', 'What stays with the company'],
@@ -85,7 +85,7 @@ module.exports = {
         'Who reviews the work: is there a second, senior person who signs off each close?',
         'Who owns the system login, the data and the working papers if you end the engagement?'
       ] },
-      { p: 'A low quote that excludes reconciliations is not cheaper; it moves the hardest work back to you.' },
+      { p: 'A low quote that excludes reconciliations moves the hardest work back to you.' },
       { h2: 'When does outsourced accounting beat an in-house accountant?' },
       { p: 'The honest comparison is not the provider’s fee against one salary. It is the full cost and the full coverage of each option: salary, insurance, equipment, software seats, supervision, cover for leave and turnover, against what the work actually requires.' },
       { table: {
@@ -101,24 +101,24 @@ module.exports = {
         ]
       } },
       { p: 'The hybrid model is underrated. A company with one in-house accountant for daily entries and an outsourced team for the close, tax reconciliations and reporting gets presence and review at the same time. It also creates a basic separation of duties, which we discuss in [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]].' },
-      { h2: 'What controls should the owner keep?' },
+      { h2: 'Controls the owner never hands over' },
       { p: 'Outsourcing the work never means outsourcing control. Keep these with the company, whatever the model.' },
       { ul: [
         'Bank authority: the provider prepares payments, a company signatory releases them.',
         'System ownership: the ERP and the ETA portal accounts are registered to the company, and access is removed on the day an engagement ends.',
         'Approvals: purchases, salary changes and write-offs are approved by named people in the company.',
         'A monthly pack you actually read: closed trial balance, bank reconciliations and a list of open items with ages.',
-        'An independent look once a year: the external auditor, and for larger companies an internal audit review; see [[blog/why-internal-audit-matters/|why internal audit matters]].'
+        'An independent look once a year: the external auditor, and for larger companies an internal audit review. See [[blog/why-internal-audit-matters/|why internal audit matters]].'
       ] },
-      { h2: 'What happens in the first 90 days?' },
+      { h2: 'The first 90 days' },
       { ol: [
         'Weeks 1 to 2: access, chart of accounts review, the list of open months and the e-invoicing and e-receipt status.',
         'Weeks 3 to 6: clean-up of opening balances and unreconciled months, with every adjustment documented.',
         'Weeks 7 to 10: the first full monthly close on the new routine, with the VAT reconciliation to the ETA portal.',
         'Weeks 11 to 13: the first management pack, the open-items list and an agreed close calendar.'
       ] },
-      { p: 'MFT scopes outsourced accounting for companies in Egypt in Arabic and English, built around the monthly close, the VAT and ETA reconciliation and a [[services/virtual-cfo/|Virtual CFO]] management pack, with returns prepared by our [[services/tax-solutions/|tax solutions team]] under your authorisation. If you first want to know how far the books are from reliable, read [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
-      { p: 'This article is general information as of 8 December 2026, not legal or tax advice. Tax laws and their executive regulations change; confirm the current text with the Egyptian Tax Authority or a licensed adviser before acting.' }
+      { p: 'MFT scopes outsourced accounting for companies in Egypt in Arabic and English. The engagement is built around the monthly close, the VAT and ETA reconciliation and a [[services/virtual-cfo/|Virtual CFO]] management pack, with returns prepared by our [[services/tax-solutions/|tax solutions team]] under your authorisation. If you first want to know how far the books are from reliable, read [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Tax laws and their executive regulations change, so confirm the current text with the Egyptian Tax Authority or a licensed adviser before acting.' }
     ],
     faq: [
       { q: 'Is outsourced accounting legal for Egyptian companies?', a: 'Yes. Companies may engage an external firm to keep their books and prepare their tax files. The legal obligations, including filing and paying tax and keeping records, remain with the company, so keep the system, the portal accounts and the bank authority in the company’s name.' },
@@ -145,7 +145,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'مسك الحسابات الخارجي في مصر: ماذا يشمل، وكيف يُسعَّر، ومتى يكون أوفر من محاسب داخلي',
     metaTitle: 'مسك الحسابات الخارجي في مصر: النطاق والتسعير',
-    dek: 'أصبحت كل شركة مصرية ملزمة بإمساك الدفاتر، ومصلحة الضرائب ترى فواتيرك الإلكترونية بالفعل. يشرح هذا الدليل ما يجب أن يشمله تعاقد المحاسبة الخارجية، وما الذي يحدد سعره فعلًا، ومتى يكون أنسب من التعيين.',
+    dek: 'أصبحت كل شركة مصرية ملزمة بإمساك الدفاتر، ومصلحة الضرائب ترى فواتيرك الإلكترونية بالفعل. ولا يستحق تعاقد المحاسبة الخارجية أتعابه إلا إذا كُتب نطاقه بالمخرجات وتبع سعره عوامل واضحة.',
     description: 'مسك الحسابات الخارجي في مصر: نطاق العمل الشهري، والعوامل التي تحدد السعر، وكيف تقرأ عرض السعر، ومتى يكون أوفر من محاسب داخلي.',
     keywords: [
       'مسك حسابات خارجي في مصر',
@@ -159,26 +159,26 @@ module.exports = {
     answer: 'مسك الحسابات الخارجي في مصر يعني أن فريقًا خارجيًا يمسك دفاترك، ويقفل كل شهر، ويطابق إقرار القيمة المضافة مع الفواتير المقبولة على منظومة مصلحة الضرائب، ويعد ملفات ضريبة المرتبات والخصم، ويسلّم قوائم شهرية. ويتحدد سعره بحجم المعاملات وعدد الكيانات وعدد العاملين وتعقيد القيمة المضافة والفاتورة الإلكترونية ودورية التقارير. وغالبًا ما يتفوق على تعيين محاسب واحد حين يكون الحجم متوسطًا وتحتاج مهارات متعددة نادرًا ما تجتمع في شخص واحد.',
     takeaways: [
       'وفق ملخص {lat}PwC{/lat}، يُلزم القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} بإمساك الدفاتر أيًا كان حجم الأعمال، فلم يعد "صغر الحجم" مبررًا لغياب الدفاتر.',
-      'يلغي القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} سند المحاسبة التقديرية؛ ووفق {lat}Andersen{/lat} تظل القواعد السابقة سارية حتى الفترة الضريبية {lat}2027{/lat}، ويعتمد الفحص على الدفاتر الفعلية بدءًا من {lat}2028{/lat}.',
-      'النطاق الجيد يشمل الإقفال الشهري، ومطابقات البنوك والقيمة المضافة، وملفات المرتبات والخصم، وتقريرًا إداريًا موجزًا؛ ولا يشمل أبدًا رأي المراجعة القانونية.',
+      'يلغي القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} سند المحاسبة التقديرية. ووفق {lat}Andersen{/lat} تظل القواعد السابقة سارية حتى الفترة الضريبية {lat}2027{/lat}، ويعتمد الفحص على الدفاتر الفعلية بدءًا من {lat}2028{/lat}.',
+      'النطاق الجيد يشمل الإقفال الشهري، ومطابقات البنوك والقيمة المضافة، وملفات المرتبات والخصم، وتقريرًا إداريًا موجزًا. ولا يشمل أبدًا رأي المراجعة القانونية.',
       'السعر يتبع الجهد، والجهد يتبع خمسة عوامل: المعاملات، والكيانات، والمرتبات، وتعقيد الضرائب والفاتورة الإلكترونية، ودورية التقارير. اطلب من أي مقدم خدمة أن يسعّر على أساسها.',
-      'التعهيد يكسب حين تحتاج اتساع المهارات (ضرائب، مرتبات، إقفال، تقارير) أكثر من حضور يومي؛ والمحاسب الداخلي يكسب حين يكون العمل يوميًا وميدانيًا وكبير الحجم.'
+      'التعهيد يكسب حين تحتاج اتساع المهارات (ضرائب، مرتبات، إقفال، تقارير) أكثر من حضور يومي. والمحاسب الداخلي يكسب حين يكون العمل يوميًا وميدانيًا وكبير الحجم.'
     ],
     body: [
-      { p: 'ما زال كثير من أصحاب الشركات في مصر يديرون الحسابات بالطريقة التي اعتادوها قبل عقد: محاسب بدوام جزئي يحضر آخر الشهر، وملف إيصالات، ومستشار ضريبي يعد الإقرارات مرة في السنة. هذا النموذج يصعب الدفاع عنه اليوم؛ فمصلحة الضرائب تتلقى كل فاتورة وإيصال إلكتروني مقبول لحظة إصداره، وخصم التكاليف وضريبة المدخلات يحتاج مستندًا إلكترونيًا مقبولًا، وقوانين {lat}2026{/lat} ألغت حد رقم الأعمال لإمساك الدفاتر وألغت سند المحاسبة التقديرية. يشرح هذا المقال ما يشمله مسك الحسابات الخارجي، وكيف يُسعَّر، ومتى يكون الخيار الأفضل، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'ما زال كثير من أصحاب الشركات في مصر يديرون الحسابات بالطريقة التي اعتادوها قبل عقد: محاسب بدوام جزئي يحضر آخر الشهر، وملف إيصالات، ومستشار ضريبي يعد الإقرارات مرة في السنة. وهذا النموذج يصعب الدفاع عنه اليوم. فمصلحة الضرائب تتلقى كل فاتورة وإيصال إلكتروني مقبول لحظة إصداره، وخصم التكاليف وضريبة المدخلات يحتاج مستندًا إلكترونيًا مقبولًا. ثم جاءت قوانين {lat}2026{/lat} فألغت حد رقم الأعمال لإمساك الدفاتر، وألغت سند المحاسبة التقديرية.' },
       { h2: 'ما المقصود بمسك الحسابات الخارجي؟' },
-      { p: 'مسك الحسابات الخارجي ترتيب تتولى فيه جهة خارجية العمل المحاسبي المتكرر للشركة وفق نطاق شهري محدد: تسجيل المعاملات، ومطابقة الحسابات، وإقفال الشهر، وإعداد الملفات الضريبية، وإصدار القوائم المالية. وتبقى للشركة ملكية بياناتها وحساباتها البنكية وصلاحيات الاعتماد؛ أما مقدم الخدمة فيتولى التشغيل والمطابقات والتقارير، ويُسأل عن جودتها.' },
-      { p: 'ويختلف عن ثلاثة أمور كثيرًا ما يُخلط بينها وبينه. فهو ليس مراجعة قانونية: مراقب الحسابات يجب أن يكون مستقلًا عن الدفاتر التي يراجعها، فلا يجوز لمن يمسك حساباتك أن يوقّع رأي المراجعة عليها. وليس اشتراكًا في برنامج: البرنامج يسجل ما يُدخل فيه، ولا يقرر كيف يُقيد القيد. وليس مراجعة داخلية، فالمراجعة الداخلية تختبر الضوابط ولا تشغّلها؛ والفرق مشروح في مقال [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
-      { h2: 'لماذا أصبح الأمر أهم في مصر الآن؟' },
-      { p: 'ثلاثة تغييرات جعلت جودة الدفاتر مسألة ضريبية لا إدارية فحسب.' },
+      { p: 'هو ترتيب تتولى فيه جهة خارجية العمل المحاسبي المتكرر للشركة وفق نطاق شهري محدد: تسجيل المعاملات، ومطابقة الحسابات، وإقفال الشهر، وإعداد الملفات الضريبية، وإصدار القوائم المالية. وتبقى للشركة ملكية بياناتها وحساباتها البنكية وصلاحيات الاعتماد. أما مقدم الخدمة فيتولى التشغيل والمطابقات والتقارير، ويُسأل عن جودتها.' },
+      { p: 'ويختلف عن ثلاثة أمور كثيرًا ما يُخلط بينها وبينه. فهو ليس مراجعة قانونية: مراقب الحسابات يجب أن يكون مستقلًا عن الدفاتر التي يراجعها، فلا يجوز لمن يمسك حساباتك أن يوقّع رأي المراجعة عليها. وليس اشتراكًا في برنامج: البرنامج يسجل ما يُدخل فيه، ولا يقرر كيف يُقيد القيد. وليس مراجعة داخلية، فالمراجعة الداخلية تختبر الضوابط ولا تشغّلها. والفرق مشروح في مقال [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
+      { h2: 'ثلاثة تغييرات رفعت المخاطر' },
+      { p: 'اجتمعت هذه التغييرات فجعلت جودة الدفاتر مسألة ضريبية، إلى جانب كونها مسألة إدارية.' },
       { ul: [
         'إمساك الدفاتر للجميع: وفق ملخص {lat}PwC{/lat} للحزمة الثانية من التسهيلات الضريبية، يُلزم القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} بإمساك الدفاتر بصرف النظر عن رقم الأعمال.',
-        'نهاية المحاسبة التقديرية: يلغي القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} المادة {lat}18{/lat} من قانون الضريبة على الدخل، وهي سند تقدير أرباح المنشآت الصغيرة. ووفق {lat}Andersen{/lat} في مصر، تظل القواعد الصادرة استنادًا إليها سارية عن الفترة الضريبية {lat}2027{/lat} وما قبلها، وينتقل الفحص إلى الدفاتر الفعلية وبيانات المعاملات بدءًا من الفترة الضريبية {lat}2028{/lat}؛ راجع [[blog/egypt-law-151-2026-end-of-estimated-assessment/|ماذا يعني القانون {lat}151{/lat} لسنة {lat}2026{/lat} لدفاترك]].',
-        'الدليل الإلكتروني: وفق ملخص {lat}EY{/lat} للقانون رقم {lat}30{/lat} لسنة {lat}2023{/lat}، يجب أن تستند التكاليف وضريبة المدخلات إلى فواتير إلكترونية مقبولة (وإلى إيصالات إلكترونية بدءًا من يناير {lat}2025{/lat})، وإلا جاز عدم الاعتداد بها، مع مراعاة ما قد يقرره وزير المالية من استثناءات.'
+        'نهاية المحاسبة التقديرية: يلغي القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} المادة {lat}18{/lat} من قانون الضريبة على الدخل، وهي سند تقدير أرباح المنشآت الصغيرة. ووفق {lat}Andersen{/lat} في مصر، تظل القواعد الصادرة استنادًا إليها سارية عن الفترة الضريبية {lat}2027{/lat} وما قبلها، وينتقل الفحص إلى الدفاتر الفعلية وبيانات المعاملات بدءًا من الفترة الضريبية {lat}2028{/lat}. راجع [[blog/egypt-law-151-2026-end-of-estimated-assessment/|ماذا يعني القانون {lat}151{/lat} لسنة {lat}2026{/lat} لدفاترك]].',
+        'الدليل الإلكتروني: وفق ملخص {lat}EY{/lat} للقانون رقم {lat}30{/lat} لسنة {lat}2023{/lat}، يجب أن تستند التكاليف وضريبة المدخلات إلى فواتير إلكترونية مقبولة (وإلى إيصالات إلكترونية بدءًا من يناير {lat}2025{/lat}). فإن غابت جاز عدم الاعتداد بها، مع مراعاة ما قد يقرره وزير المالية من استثناءات.'
       ] },
       { p: 'والنتيجة أن الشركة التي لا تتفق دفاترها مع ما لدى المصلحة بالفعل معرّضة للخطر أيًا كان حجمها. وجانب الفحص الضريبي مشروح في مقال [[blog/egypt-tax-inspection-readiness/|الاستعداد للفحص الضريبي في مصر]].' },
-      { h2: 'ماذا يجب أن يشمل تعاقد مسك الحسابات الخارجي؟' },
-      { p: 'التعاقد المفيد يُعرَّف بالمخرجات لا بالساعات. يعرض الجدول الطبقات التي نتوقع وجودها في النطاق الشهري، وما يبقى في يد الشركة.' },
+      { h2: 'نطاق يُكتب بالمخرجات' },
+      { p: 'عدد الساعات لا يخبرك بما ستتسلمه. ويعرض الجدول الطبقات التي نتوقع وجودها في النطاق الشهري، وما يبقى في يد الشركة.' },
       { table: {
         caption: 'النطاق المعتاد لتعاقد شهري لمسك الحسابات الخارجي في مصر',
         head: ['الطبقة', 'ما يسلّمه مقدم الخدمة', 'ما يبقى لدى الشركة'],
@@ -193,7 +193,7 @@ module.exports = {
           ['دعم نهاية السنة', 'تسويات نهاية السنة وقائمة طلبات المراجع والرد على مراقب الحسابات', 'تعيين المراجع واعتماد القوائم']
         ]
       } },
-      { p: 'ويجب أن ينص العقد صراحة على أمرين. الأول: من يملك النظام؛ فالدفاتر يجب أن تكون على نظام تخطيط الموارد أو البرنامج المحاسبي الخاص بشركتك وباسمها، ومقدم الخدمة مستخدم فيه. والثاني: من يقدّم الإقرار؛ إذ يجوز في الممارسة المصرية أن يعد مقدم الخدمة الإقرارات ويقدمها بتفويض منك، لكن الالتزام القانوني يبقى على الشركة. وروتين نهاية الشهر نفسه مفصل في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري على {lat}Odoo{/lat}]].' },
+      { p: 'ويجب أن ينص العقد صراحة على أمرين. الأول: من يملك النظام. فالدفاتر يجب أن تكون على نظام تخطيط الموارد أو البرنامج المحاسبي الخاص بشركتك وباسمها، ومقدم الخدمة مستخدم فيه. والثاني: من يقدّم الإقرار. فيجوز في الممارسة المصرية أن يعد مقدم الخدمة الإقرارات ويقدمها بتفويض منك، لكن الالتزام القانوني يبقى على الشركة. وروتين نهاية الشهر نفسه مفصل في [[blog/month-end-close-checklist-odoo/|قائمة الإقفال الشهري على {lat}Odoo{/lat}]].' },
       { h2: 'كيف يُسعَّر مسك الحسابات الخارجي؟' },
       { p: 'لا يوجد سعر سوقي منشور لمسك الحسابات الخارجي في مصر، ونحن لا ننشر سعرًا كذلك. ما يمكن شرحه هو نموذج التسعير: كل مقدم خدمة جاد يقدّر الساعات التي يحتاجها الشهر، بمستوى الشخص المناسب لكل مهمة، ثم يحولها إلى أتعاب. وتتحدد الساعات بالعوامل التالية.' },
       { table: {
@@ -209,7 +209,7 @@ module.exports = {
         ]
       } },
       { p: 'ثم يصوغ مقدمو الخدمة هذه الساعات بإحدى أربع طرق. الأتعاب الشهرية الثابتة مقابل شريحة حجم محددة هي الأشيع والأسهل في الموازنة. والأتعاب عن كل معاملة أو مستند تناسب الأعمال ذات الشهور المتفاوتة جدًا. والأتعاب بالساعة تناسب الاستشارات لكنها تجعل التكلفة المتكررة غير متوقعة. وأتعاب التسوية لمرة واحدة تغطي حالة البدء: استكمال الشهور غير المقفلة قبل بدء الأتعاب الشهرية. وكثير من العروض يجمع بين أتعاب تسوية وأتعاب شهرية ثابتة.' },
-      { h2: 'كيف تقرأ عرض سعر لمسك الحسابات؟' },
+      { h2: 'ثمانية أسئلة قبل مقارنة العروض' },
       { p: 'عرضان بأتعاب مختلفة كثيرًا ما يسعّران عملًا مختلفًا. قبل مقارنة الأرقام، مرّر كل عرض على هذه الأسئلة.' },
       { ol: [
         'هل يذكر المخرجات الشهرية (ميزان مراجعة مقفل، ومطابقات، وملف القيمة المضافة، وملف المرتبات، وتقرير إداري)، أم يكتفي بكلمة "مسك دفاتر"؟',
@@ -221,7 +221,7 @@ module.exports = {
         'في أي يوم عمل يُقفل كل شهر؟',
         'من يملك دخول النظام والبيانات وأوراق العمل إذا أنهيت التعاقد؟'
       ] },
-      { p: 'العرض المنخفض الذي يستبعد المطابقات ليس أرخص؛ إنه يعيد أصعب جزء من العمل إليك، أو إلى الفحص الضريبي القادم.' },
+      { p: 'العرض المنخفض الذي يستبعد المطابقات يعيد أصعب جزء من العمل إليك، أو إلى الفحص الضريبي القادم.' },
       { h2: 'متى يكون مسك الحسابات الخارجي أوفر من محاسب داخلي؟' },
       { p: 'المقارنة الأمينة ليست أتعاب مقدم الخدمة مقابل راتب واحد، بل التكلفة الكاملة والتغطية الكاملة لكل خيار: الراتب والتأمينات والأجهزة وتراخيص البرنامج والإشراف وتغطية الإجازات ودوران العمالة، مقابل ما يتطلبه العمل فعلًا.' },
       { table: {
@@ -237,14 +237,14 @@ module.exports = {
         ]
       } },
       { p: 'النموذج المختلط يستحق اهتمامًا أكبر مما يلقاه. فالشركة التي لديها محاسب داخلي للقيود اليومية وفريق خارجي للإقفال والمطابقات الضريبية والتقارير تجمع الحضور والمراجعة معًا، وتحقق فصلًا أساسيًا بين المهام نشرحه في مقال [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]].' },
-      { h2: 'ما الضوابط التي يجب أن يحتفظ بها المالك؟' },
+      { h2: 'ضوابط لا يتنازل عنها المالك' },
       { p: 'تعهيد العمل لا يعني أبدًا تعهيد السيطرة. احتفظ بهذه الضوابط داخل الشركة أيًا كان النموذج.' },
       { ul: [
         'صلاحية البنك: مقدم الخدمة يجهز المدفوعات، ومفوّض من الشركة يعتمدها.',
         'ملكية الأنظمة: نظام تخطيط الموارد وحسابات منظومة الضرائب مسجلة باسم الشركة، وتُسحب الصلاحيات يوم انتهاء التعاقد.',
         'الاعتمادات: المشتريات وتعديلات الأجور والإعدامات يعتمدها أشخاص محددون في الشركة.',
         'ملف شهري تقرؤه فعلًا: ميزان مراجعة مقفل، ومطابقات بنكية، وقائمة بنود مفتوحة بأعمارها.',
-        'نظرة مستقلة مرة في السنة: مراقب الحسابات، وللشركات الأكبر مراجعة داخلية؛ راجع [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]].'
+        'نظرة مستقلة مرة في السنة: مراقب الحسابات، وللشركات الأكبر مراجعة داخلية. راجع [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]].'
       ] },
       { quote: 'تعهيد مسك الدفاتر قرار بشأن من يؤدي العمل، وليس أبدًا قرارًا بشأن من يملك الأرقام.' },
       { h2: 'ماذا يحدث في أول {lat}90{/lat} يومًا؟' },
@@ -255,10 +255,10 @@ module.exports = {
         'الأسابيع من الحادي عشر إلى الثالث عشر: أول تقرير إداري، وقائمة البنود المفتوحة، وتقويم إقفال متفق عليه.'
       ] },
       { p: 'تحدد {lat}MFT{/lat} نطاق مسك الحسابات الخارجي للشركات في مصر بالعربية والإنجليزية، حول الإقفال الشهري ومطابقة القيمة المضافة بالمنظومة وتقرير [[services/virtual-cfo/|المدير المالي الافتراضي]]، مع إعداد الإقرارات عبر [[services/tax-solutions/|فريق الحلول الضريبية]] بتفويض منك. وإن أردت أولًا أن تعرف مدى بُعد دفاترك عن الموثوقية، فاقرأ [[blog/signs-company-accounts-unreliable/|علامات أن حسابات شركتك غير موثوقة]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية. القوانين الضريبية ولوائحها التنفيذية تتغير؛ فتأكد من النص الساري لدى مصلحة الضرائب المصرية أو مع مستشار مرخص قبل التصرف.' }
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والقوانين الضريبية ولوائحها التنفيذية تتغير، فتأكد من النص الساري لدى مصلحة الضرائب المصرية أو مع مستشار مرخص قبل التصرف.' }
     ],
     faq: [
-      { q: 'هل يجوز للشركات المصرية الاستعانة بمحاسبة خارجية؟', a: 'نعم. يجوز للشركة التعاقد مع جهة خارجية لمسك دفاترها وإعداد ملفاتها الضريبية. وتبقى الالتزامات القانونية، ومنها تقديم الإقرارات وسداد الضريبة والاحتفاظ بالسجلات، على الشركة؛ لذا احتفظ بالنظام وحسابات المنظومة وصلاحية البنك باسم الشركة.' },
+      { q: 'هل يجوز للشركات المصرية الاستعانة بمحاسبة خارجية؟', a: 'نعم. يجوز للشركة التعاقد مع جهة خارجية لمسك دفاترها وإعداد ملفاتها الضريبية. وتبقى الالتزامات القانونية، ومنها تقديم الإقرارات وسداد الضريبة والاحتفاظ بالسجلات، على الشركة. لذا احتفظ بالنظام وحسابات المنظومة وصلاحية البنك باسم الشركة.' },
       { q: 'كم تكلفة مسك الحسابات الخارجي في مصر؟', a: 'لا يوجد سعر سوقي منشور. تعتمد الأتعاب على حجم المعاملات وعدد الكيانات وعدد العاملين وتعقيد القيمة المضافة والفاتورة الإلكترونية ودورية التقارير وحالة الدفاتر. اطلب من مقدمي الخدمة أن يسعّروا على أساس هذه العوامل وقائمة مكتوبة بالمخرجات الشهرية.' },
       { q: 'هل يمكن لمن يمسك دفاترنا أن يراجعها؟', a: 'لا. مراقب الحسابات يجب أن يكون مستقلًا عن الحسابات التي يراجعها، فلا يجوز لمن يعد دفاترك أن يوقع رأي المراجعة. لكنه يستطيع إعداد قائمة طلبات المراجع والرد على أسئلته.' },
       { q: 'هل ما زالت الشركات الصغيرة تحتاج دفاتر بعد قوانين {lat}2026{/lat}؟', a: 'وفق {lat}PwC{/lat}، يُلزم القانون رقم {lat}150{/lat} لسنة {lat}2026{/lat} بإمساك الدفاتر أيًا كان رقم الأعمال، ووفق {lat}Andersen{/lat} يلغي القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} سند المحاسبة التقديرية بدءًا من الفترة الضريبية {lat}2028{/lat}. لذا تحتاج الشركات الصغيرة دفاتر تسند إقراراتها.' },
