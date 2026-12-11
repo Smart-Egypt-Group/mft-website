@@ -6,7 +6,7 @@
     <atom:link href="https://www.seg-audit.com/ar/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>كتابات عملية من MFT عن المراجعة الداخلية والأهمية النسبية والامتثال لهيئة الزكاة والضريبة والجمارك السعودية والفوترة الإلكترونية المصرية وتشغيل Odoo كنظام مالي.</description>
     <language>ar</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:20:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:48:34 GMT</lastBuildDate>
     <item>
       <title>خطة المراجعة الداخلية (التدقيق الداخلي) وتقريرها وفق لائحة حوكمة الشركات: ما المطلوب من الشركات المدرجة في السعودية</title>
       <link>https://www.seg-audit.com/ar/blog/saudi-cma-internal-audit-plan-report/</link>
@@ -92,7 +92,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</guid>
       <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
-      <description>استخدام الذكاء الاصطناعي مع البيانات المالية والشخصية وفق قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020 ونظام حماية البيانات الشخصية السعودي: بيانات الدفاتر، والنقل عبر الحدود، وقائمة فحص.</description>
+      <description>الذكاء الاصطناعي والبيانات المالية والشخصية وفق القانون المصري رقم 151 لسنة 2020 ونظام حماية البيانات الشخصية السعودي: النقل عبر الحدود وقائمة فحص.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -100,7 +100,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-real-estate-tax-companies/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-real-estate-tax-companies/</guid>
       <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
-      <description>الضريبة العقارية على الشركات في مصر: القانون 196 لسنة 2008 والقانون 3 لسنة 2026، وسعر 10% وخصم 32%، والمصانع والمباني الإدارية، والإقرارات، وموعد 2 أبريل 2027.</description>
+      <description>الضريبة العقارية على الشركات في مصر: القانون 196 لسنة 2008 والقانون 3 لسنة 2026، وسعر 10% وخصم 32%، والمصانع، والإقرارات، وموعد 2 أبريل 2027.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -132,7 +132,7 @@
       <link>https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-close-checklist-egypt-saudi/</guid>
       <pubDate>Sat, 21 Nov 2026 09:00:00 GMT</pubDate>
-      <description>قائمة عملية لإقفال السنة المالية في مصر والسعودية: جدول زمني من T-60 حتى التقديم، والمسؤوليات، وجرد المخزون والنقدية، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.</description>
+      <description>قائمة إقفال السنة المالية في مصر والسعودية: جدول زمني من T-60 حتى التقديم، والمسؤوليات، والجرد، والمصادقات، والفاتورة الإلكترونية، والمواعيد النظامية.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
@@ -324,7 +324,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-new-tax-laws-2025-2026/</guid>
       <pubDate>Sat, 31 Oct 2026 09:00:00 GMT</pubDate>
-      <description>التعديلات الضريبية الجديدة في مصر 2025 و2026: حزمتا التسهيلات الضريبية، والنظام المبسط للمشروعات الصغيرة، والقانون 7 لسنة 2025، وتعديلات القيمة المضافة 157 لسنة 2025 و149 لسنة 2026، وإنهاء المنازعات.</description>
+      <description>التعديلات الضريبية الجديدة في مصر 2025 و2026: حزمتا التسهيلات، والنظام المبسط، وسقف مقابل التأخير، وتعديلات القيمة المضافة، وإنهاء المنازعات الضريبية.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -332,7 +332,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-disputes-objection-appeal/</guid>
       <pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
-      <description>الطعن الضريبي في مصر وفق قانون الإجراءات الضريبية الموحد 206 لسنة 2020: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وإنهاء المنازعات، والأخطاء الإجرائية التي تُضيّع القضايا.</description>
+      <description>الطعن الضريبي في مصر وفق القانون 206 لسنة 2020: ميعاد الطعن على نموذج الربط، واللجنة الداخلية، ولجان الطعن، والمحكمة، وإنهاء المنازعات الضريبية.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -380,7 +380,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-roadmap-finance-function-cfo/</guid>
       <pubDate>Tue, 13 Oct 2026 09:00:00 GMT</pubDate>
-      <description>خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة 30-60-90 يومًا، والأدوار والمهارات، والحوكمة، وقياس العائد بأمانة، ومنطق الموازنة، ورسالة مجلس الإدارة.</description>
+      <description>خارطة طريق الذكاء الاصطناعي للإدارة المالية: محفظة حالات الاستخدام، وخطة 30-60-90 يومًا، والأدوار، والحوكمة، وقياس العائد بأمانة، ورسالة مجلس الإدارة.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -404,7 +404,7 @@
       <link>https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/erp-data-readiness-for-ai/</guid>
       <pubDate>Fri, 09 Oct 2026 09:00:00 GMT</pubDate>
-      <description>جاهزية بيانات ERP للذكاء الاصطناعي: تصميم دليل الحسابات، وتنظيف بيانات الموردين والعملاء والأصناف، وأكواد الضريبة، ومراكز التكلفة، والمرفقات، وملكية البيانات، وبطاقة قياس الجودة.</description>
+      <description>جاهزية بيانات ERP للذكاء الاصطناعي: دليل الحسابات، وتنظيف بيانات الموردين والعملاء والأصناف، وأكواد الضريبة، والمرفقات، وملكية البيانات، وبطاقة قياس الجودة.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -412,7 +412,7 @@
       <link>https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/process-mining-audit-p2p-o2c/</guid>
       <pubDate>Thu, 08 Oct 2026 09:00:00 GMT</pubDate>
-      <description>التنقيب في العمليات (Process mining) للمراجعين: بناء سجل الأحداث من نظام مثل Odoo، واكتشاف دورتي الشراء حتى السداد والبيع حتى التحصيل كما حدثتا، واختبار المطابقة وتعارض المهام.</description>
+      <description>التنقيب في العمليات (Process mining) للمراجعين: بناء سجل الأحداث من Odoo، واكتشاف دورتي الشراء والبيع كما حدثتا، واختبار المطابقة وتعارض المهام.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -420,7 +420,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-cash-flow-forecasting-treasury/</guid>
       <pubDate>Wed, 07 Oct 2026 09:00:00 GMT</pubDate>
-      <description>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس MAPE والانحياز، والحوكمة، وخطة 30-60-90 يومًا.</description>
+      <description>التنبؤ بالتدفقات النقدية بالذكاء الاصطناعي: الطريقة المباشرة وغير المباشرة، وأثر رمضان والعيد، والاختبار الرجعي، ومقياس MAPE والانحياز، وخطة 30-60-90 يومًا.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -428,7 +428,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-payable-invoice-automation/</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في الحسابات الدائنة: قراءة فواتير الموردين، والمطابقة مع أمر الشراء والاستلام، وكشف التكرار، والاعتمادات، والاستثناءات، والمؤشرات، وأثر الفاتورة الإلكترونية.</description>
+      <description>الذكاء الاصطناعي في الحسابات الدائنة: قراءة فواتير الموردين، ومطابقتها مع أمر الشراء والاستلام، وكشف التكرار، والاستثناءات، وأثر الفاتورة الإلكترونية.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -436,7 +436,7 @@
       <link>https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/year-end-adjusting-entries-audit-ready/</guid>
       <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
-      <description>شرح قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري وصافي القيمة البيعية والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة PBC وخطوات Odoo.</description>
+      <description>قيود التسوية الجردية في نهاية السنة: المستحقات والفصل الدوري والمخزون والخسائر الائتمانية والمخصصات ونهاية الخدمة والضريبة والعملات، مع قائمة PBC وخطوات Odoo.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
@@ -692,7 +692,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-simplified-tax-regime-law-6-2025/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-simplified-tax-regime-law-6-2025/</guid>
       <pubDate>Fri, 07 Aug 2026 09:00:00 GMT</pubDate>
-      <description>النظام الضريبي المبسط وفق القانون 6 لسنة 2025: حد 20 مليون جنيه، ونسب من 0.4% إلى 1.5%، ونموذج 1/10، وشرط الفاتورة الإلكترونية، والتزام خمس سنوات، والدفاتر المطلوبة.</description>
+      <description>النظام الضريبي المبسط (القانون 6 لسنة 2025): حد 20 مليون جنيه، ونسب 0.4% إلى 1.5%، ونموذج 1/10، وشرط الفاتورة الإلكترونية، والتزام خمس سنوات، والدفاتر المطلوبة.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -700,7 +700,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-problems-legal-solutions/</guid>
       <pubDate>Thu, 06 Aug 2026 09:00:00 GMT</pubDate>
-      <description>المشاكل الضريبية للشركات في مصر وحلولها: الربط التقديري، ورفض خصم ضريبة المدخلات بلا فاتورة إلكترونية، والخصم والإضافة، والمرتبات، والغرامات، والدمغة، وتسعير المعاملات، مع السند القانوني والعلاج والوقاية.</description>
+      <description>المشاكل الضريبية للشركات في مصر وحلولها: الربط التقديري، ورفض خصم ضريبة المدخلات بلا فاتورة إلكترونية، والخصم والمرتبات والغرامات والدمغة، مع السند والعلاج.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -724,7 +724,7 @@
       <link>https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/egypt-tax-inspection-readiness/</guid>
       <pubDate>Mon, 03 Aug 2026 09:00:00 GMT</pubDate>
-      <description>الاستعداد للفحص الضريبي في مصر: السنوات المفتوحة والتقادم، وإخطار الفحص، ومطابقة إقرارات القيمة المضافة بالفواتير الإلكترونية والدفاتر، والمرتبات بالتأمينات، ونماذج الخصم، والرد على نتائج الفحص، وقائمة مراجعة.</description>
+      <description>الاستعداد للفحص الضريبي في مصر: السنوات المفتوحة، وإخطار الفحص، ومطابقات القيمة المضافة والفواتير الإلكترونية والمرتبات والخصم، والرد على النتائج بالأدلة.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -796,7 +796,7 @@
       <link>https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-new-laws-2025-2026-companies/</guid>
       <pubDate>Sun, 05 Jul 2026 09:00:00 GMT</pubDate>
-      <description>الأنظمة الجديدة للشركات في السعودية 2025 و2026: لائحة الزكاة، وتعديلات القيمة المضافة، والتصرفات العقارية، وموجات الفوترة، ونظام الاستثمار، والسجل التجاري، ومبادرة الغرامات.</description>
+      <description>الأنظمة الجديدة للشركات في السعودية 2025 و2026: لائحة الزكاة، وتعديلات القيمة المضافة، والتصرفات العقارية، وموجات الفوترة، ونظام الاستثمار، ومبادرة الغرامات.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -812,7 +812,7 @@
       <link>https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-penalties-audit-readiness/</guid>
       <pubDate>Fri, 03 Jul 2026 09:00:00 GMT</pubDate>
-      <description>غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص والزيارة الميدانية، والسجلات والمطابقات، والتصحيح الطوعي، وقائمة جاهزية.</description>
+      <description>غرامات هيئة الزكاة والضريبة والجمارك في القيمة المضافة والزكاة والاستقطاع والفوترة الإلكترونية، وكيف يجري الفحص، والسجلات والمطابقات، وقائمة جاهزية.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -820,7 +820,7 @@
       <link>https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zatca-objection-appeal-gstc/</guid>
       <pubDate>Thu, 02 Jul 2026 09:00:00 GMT</pubDate>
-      <description>كيف تعترض على الربط الزكوي أو الضريبي: مهلة 60 يومًا للاعتراض، وبتّ الهيئة خلال 90 يومًا، والتسوية، ودوائر الفصل، ولجنة الاستئناف، والمواعيد والمستندات المطلوبة.</description>
+      <description>كيف تعترض على الربط الزكوي أو الضريبي: مهلة 60 يومًا للاعتراض، وبتّ الهيئة خلال 90 يومًا، والتسوية، ودوائر الفصل، ولجنة الاستئناف، والمستندات.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -828,7 +828,7 @@
       <link>https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/saudi-zakat-tax-problems-legal-solutions/</guid>
       <pubDate>Wed, 01 Jul 2026 09:00:00 GMT</pubDate>
-      <description>مشاكل الزكاة والضرائب الشائعة للشركات في السعودية: الوعاء الزكوي، والملكية المختلطة، وضريبة المدخلات، وفاتورة، وضريبة الاستقطاع، والتصرفات العقارية، وأسعار التحويل، وحلولها النظامية.</description>
+      <description>مشاكل الزكاة والضرائب للشركات في السعودية: الوعاء الزكوي، والملكية المختلطة، وضريبة المدخلات، وفاتورة، والاستقطاع، والتصرفات العقارية، وأسعار التحويل، وحلولها.</description>
       <category>الضرائب والتشريعات</category>
     </item>
     <item>
@@ -1180,7 +1180,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-prompts-for-accountants-auditors/</guid>
       <pubDate>Thu, 12 Feb 2026 09:00:00 GMT</pubDate>
-      <description>أوامر الذكاء الاصطناعي (البرومبت) للمحاسبين والمراجعين: بنية من خمسة أجزاء، و18 أمرًا جاهزًا للتسويات والانحرافات والسياسات وملاحظات المراجعة والبحث الضريبي، مع الضوابط.</description>
+      <description>أوامر الذكاء الاصطناعي (البرومبت) للمحاسبين والمراجعين: بنية من خمسة أجزاء، و18 أمرًا جاهزًا للتسويات والانحرافات والسياسات وملاحظات المراجعة والضرائب.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -1188,7 +1188,7 @@
       <link>https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/auditing-ai-systems-governance-frameworks/</guid>
       <pubDate>Mon, 09 Feb 2026 09:00:00 GMT</pubDate>
-      <description>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار IIA لمراجعة الذكاء الاصطناعي، وNIST AI RMF، وISO/IEC 42001، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.</description>
+      <description>كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار IIA وNIST AI RMF وISO/IEC 42001، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -1196,7 +1196,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-internal-audit-risk-assessment-planning/</guid>
       <pubDate>Thu, 05 Feb 2026 09:00:00 GMT</pubDate>
-      <description>كيف تستخدم الذكاء الاصطناعي في تقييم المخاطر وإعداد خطة المراجعة الداخلية المبنية على المخاطر: مجتمع المراجعة، ومؤشرات الخطر من الدفاتر، وبرامج العمل، ومتطلبات معايير IIA، والضوابط.</description>
+      <description>كيف تستخدم الذكاء الاصطناعي في تقييم المخاطر وإعداد خطة المراجعة الداخلية: مجتمع المراجعة، ومؤشرات الخطر من الدفاتر، وبرامج العمل، ومعايير IIA، والضوابط.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -1212,7 +1212,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-tax-compliance-vat-einvoicing-review/</guid>
       <pubDate>Mon, 02 Feb 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: مطابقة إقرار ضريبة القيمة المضافة مع الدفاتر، والتحقق من بيانات الفاتورة الإلكترونية في مصر والسعودية، وفحوص ضريبة الخصم، ومسار التدقيق.</description>
+      <description>الذكاء الاصطناعي في مراجعة الالتزام الضريبي: مطابقة إقرار القيمة المضافة مع الدفاتر، وفحص الفاتورة الإلكترونية في مصر والسعودية، وفحوص ضريبة الخصم.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -1220,7 +1220,7 @@
       <link>https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/ai-accounts-receivable-collections/</guid>
       <pubDate>Thu, 29 Jan 2026 09:00:00 GMT</pubDate>
-      <description>الذكاء الاصطناعي في الذمم المدينة وتحصيل المديونيات: توقع السداد، وترتيب قائمة التحصيل، وتقييم خطر العملاء، ومطابقة التحصيلات، وخطابات المطالبة، والربط بالمعيار IFRS 9.</description>
+      <description>الذكاء الاصطناعي في الذمم المدينة وتحصيل المديونيات: توقع السداد، وترتيب قائمة التحصيل، ومطابقة التحصيلات، وخطابات المطالبة، والربط بالمعيار IFRS 9.</description>
       <category>الذكاء الاصطناعي في المحاسبة</category>
     </item>
     <item>
@@ -1236,7 +1236,7 @@
       <link>https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/internal-audit-vs-external-audit/</guid>
       <pubDate>Sun, 25 Jan 2026 09:00:00 GMT</pubDate>
-      <description>الفرق بين المراجعة الداخلية والمراجعة الخارجية: الهدف والتبعية والتعيين والاستقلال والمعايير والنطاق والمخرجات والمؤهلات، وكيف تعمل المراجعتان معًا وأيهما تحتاجه شركتك أولًا.</description>
+      <description>الفرق بين المراجعة الداخلية والمراجعة الخارجية في الهدف والتبعية والتعيين والاستقلال والمعايير والنطاق، وكيف تعملان معًا وأيهما تحتاجه شركتك أولًا.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>
@@ -1244,7 +1244,7 @@
       <link>https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/ar/blog/why-internal-audit-matters/</guid>
       <pubDate>Thu, 22 Jan 2026 09:00:00 GMT</pubDate>
-      <description>أهمية المراجعة الداخلية للمالك ومجلس الإدارة: حماية النقدية والأصول، واكتشاف ضعف الرقابة مبكرًا، وأرقام موثوقة للبنوك، ومتطلبات الحوكمة، والاستعداد للنمو والاستثمار.</description>
+      <description>أهمية المراجعة الداخلية للمالك ومجلس الإدارة: حماية النقدية والأصول، واكتشاف ضعف الرقابة مبكرًا، وأرقام موثوقة للبنوك، ومتطلبات الحوكمة، والاستعداد للنمو.</description>
       <category>المراجعة الداخلية</category>
     </item>
     <item>

@@ -6,7 +6,7 @@
     <atom:link href="https://www.seg-audit.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical writing from MFT on internal audit, materiality, Saudi ZATCA and Egyptian e-invoicing compliance, and running Odoo as a finance system.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:20:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:48:34 GMT</lastBuildDate>
     <item>
       <title>Internal audit plan and report under the CMA Corporate Governance Regulations: what listed companies in Saudi Arabia must do</title>
       <link>https://www.seg-audit.com/en/blog/saudi-cma-internal-audit-plan-report/</link>
@@ -436,7 +436,7 @@
       <link>https://www.seg-audit.com/en/blog/year-end-adjusting-entries-audit-ready/</link>
       <guid isPermaLink="true">https://www.seg-audit.com/en/blog/year-end-adjusting-entries-audit-ready/</guid>
       <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
-      <description>Year-end adjusting entries explained: accruals, cut-off, inventory, credit losses, provisions, end of service, tax and FX, with the evidence, PBC list and Odoo steps.</description>
+      <description>Year-end adjusting entries: accruals, cut-off, inventory, credit losses, provisions, end of service, tax and FX, with the evidence, PBC list and Odoo steps.</description>
       <category>Internal audit</category>
     </item>
     <item>
