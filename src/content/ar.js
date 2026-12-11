@@ -174,24 +174,22 @@ module.exports = {
       cta: { label: 'افحص ميزانك مجانًا', href: SIGNUP },
       secondary: { label: 'تعرّف على الخدمات', href: 'services/' },
       risk: {
-        // Every counter means something real (Dec 2026): platform figures read from the seg-audit code, not sample findings.
-        title: 'ما يحدث لدفاترك عند الفحص. مع ربط {lat}Odoo{/lat} تمر على الفحوص كلها، وملف الميزان وحده يغطي جزءًا منها.',
-        badge: 'أرقام المنصة الفعلية',
-        scanning: 'جارٍ الفحص',
-        done: 'اكتمل الفحص',
+        // Gains the customer feels (Dec 2026): each counter is a commitment already written in a service
+        // (Virtual CFO: 13-week cash forecast, monthly reports; support page: 4 working hours when work stops).
+        title: 'ما يتغيّر عندك بعد أن تعمل معنا',
+        badge: 'من التزامات خدماتنا',
         findings: [
-          { text: 'أمثلة لما يكشفه الفحص، مرتبة حسب خطورتها:', tag: '', level: 'head' },
-          { text: 'فاتورة المورّد نفسها دُفعت مرتين', tag: 'حرجة', level: 'critical' },
-          { text: 'مورّد واحد مسجّل باسمين مختلفين', tag: 'عالية', level: 'high' },
-          { text: 'قيد مُرحّل بعد إقفال الفترة', tag: 'عالية', level: 'high' },
-          { text: 'فاتورة مورّد بلا أمر شراء', tag: 'متوسطة', level: 'medium' }
+          { text: 'إقرارك الضريبي مطابق لدفاترك قبل أن يُقدَّم', tag: 'أمام الضرائب', level: 'good' },
+          { text: 'كل ملاحظة تصلك ومعها دليلها ومسؤولها', tag: 'أمام المراجع', level: 'good' },
+          { text: 'تقرير إداري تقرؤه وتقرر منه، لا جداول خام', tag: 'أمام البنك', level: 'good' },
+          { text: 'مسؤول واحد بالاسم من جانبنا حتى الإغلاق', tag: 'راحة بالك', level: 'good' }
         ],
         counters: [
-          { value: F.checks, label: 'فحصًا تمر عليها دفاترك', level: 'brand' },
-          { value: F.reports, label: 'تقريرًا جاهزًا لقرارك', level: 'brand' },
-          { value: 0, label: 'تعديل في نظامك: قراءة فقط', level: 'safe' }
+          { value: 13, label: 'أسبوعًا ترى فيها كاشك مقدّمًا', level: 'brand' },
+          { value: 12, label: 'تقريرًا في السنة، تقرير كل شهر', level: 'brand' },
+          { value: 4, label: 'ساعات عمل أقصى رد لو شغلك واقف', level: 'brand' }
         ],
-        caption: 'لكل ملاحظة دليلها من دفاترك، ومحاسب مرخّص يعتمدها قبل أن تصلك.'
+        caption: 'كلها التزامات مكتوبة في نطاق خدماتنا، وتختلف حسب الخدمة التي تختارها.'
       }
     },
 

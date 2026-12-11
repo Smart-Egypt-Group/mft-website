@@ -174,24 +174,22 @@ module.exports = {
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
       risk: {
-        // Every counter means something real (Dec 2026): platform figures read from the seg-audit code, not sample findings.
-        title: 'What happens to your books in a check. With Odoo connected they go through every check; a trial-balance file alone covers part of them.',
-        badge: 'Real platform figures',
-        scanning: 'Scanning',
-        done: 'Check complete',
+        // Gains the customer feels (Dec 2026): each counter is a commitment already written in a service
+        // (Virtual CFO: 13-week cash forecast, monthly reports; support page: 4 working hours when work stops).
+        title: 'What changes for you when you work with us',
+        badge: 'From our service commitments',
         findings: [
-          { text: 'Examples of what a check finds, ranked by severity:', tag: '', level: 'head' },
-          { text: 'Same vendor bill paid twice', tag: 'Critical', level: 'critical' },
-          { text: 'One vendor registered under two names', tag: 'High', level: 'high' },
-          { text: 'Entry posted after the period was closed', tag: 'High', level: 'high' },
-          { text: 'Vendor bill with no purchase order', tag: 'Medium', level: 'medium' }
+          { text: 'Your tax return matches your books before it is filed', tag: 'Tax authority', level: 'good' },
+          { text: 'Every finding reaches you with its evidence and an owner', tag: 'Auditor', level: 'good' },
+          { text: 'A management report you can decide from, not raw tables', tag: 'Bank', level: 'good' },
+          { text: 'One named person on our side until the work is closed', tag: 'Peace of mind', level: 'good' }
         ],
         counters: [
-          { value: F.checks, label: 'checks your books go through', level: 'brand' },
-          { value: F.reports, label: 'reports ready for your decisions', level: 'brand' },
-          { value: 0, label: 'changes to your system: read-only', level: 'safe' }
+          { value: 13, label: 'weeks of cash visible ahead', level: 'brand' },
+          { value: 12, label: 'reports a year, one every month', level: 'brand' },
+          { value: 4, label: 'working hours, max reply if work stops', level: 'brand' }
         ],
-        caption: 'Every finding comes with its evidence from your books, and a licensed accountant approves it before it reaches you.'
+        caption: 'All written commitments in our service scopes; what applies depends on the service you choose.'
       }
     },
 
