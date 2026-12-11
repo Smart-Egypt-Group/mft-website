@@ -68,7 +68,7 @@ module.exports = {
         'Rate applied to the wrong transaction type: a service coded as a supply (1% instead of 3%), or a commission coded as a service. The supplier sees a different figure from yours.',
         'Withholding taken on the gross amount including VAT in some lines and on the net in others.',
         'Withholding recorded on invoices in one quarter but paid in another, so the form and the ledger cover different periods.',
-        'Lines for suppliers under the advance payments system, or for payments below EGP 300, that should not be on the form at all.',
+        'Lines for suppliers under the advance payments system, or for payments of EGP 300 or less, that should not be on the form at all.',
         'Credit notes and cancelled invoices: withholding was taken on an invoice that was later reduced, and nobody adjusted the next form.',
         'A previous quarter still open or amended, which affects the following one.'
       ] },

@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Cash controls in retail branches: till counts, cash-up, deposits, voids and refunds',
     metaTitle: 'Retail Cash Controls for Branches: Till to Bank',
-    dek: 'In a multi-branch retailer, cash passes through many hands every day before it reaches the bank. Here is a practical control set from opening float to bank deposit: blind cash-up, deposits, card settlements, voids, refunds and discounts monitoring, and the daily reconciliation across branches, with Odoo Point of Sale.',
+    dek: 'In a multi-branch retailer, cash passes through many hands every day before it reaches the bank. Each hand-off from opening float to bank deposit needs a count, a signature and a reconciliation that someone outside the branch reviews.',
     description: 'Retail cash controls for branches: till float, blind cash-up, cash over and short, deposits, card settlements, voids and refunds monitoring, and Odoo POS.',
     keywords: [
       'retail cash controls',
@@ -31,9 +31,9 @@ module.exports = {
       'Reconcile every branch daily at head office: POS sales, cash counted, deposits, card settlements and differences, with open items followed up.'
     ],
     body: [
-      { p: 'Many shops, restaurants and pharmacies in Egypt and Saudi Arabia still take cash alongside cards and digital wallets. In a chain, it moves through cashiers, supervisors, branch managers, cash-in-transit and the bank before it is reconciled, often days later at head office. Every hand-off is a point where errors and losses can occur and go unnoticed. This guide sets out a practical control set from the opening float to the bank statement, written for finance managers and internal auditors, as of 9 December 2026.' },
+      { p: 'Cash still arrives at the tills of shops, restaurants and pharmacies in Egypt and Saudi Arabia, alongside cards and digital wallets. In a chain, it moves through cashiers, supervisors, branch managers, cash-in-transit and the bank before it is reconciled, often days later at head office. Each hand-off is a point where errors and losses can occur and go unnoticed.' },
       { h2: 'What are the essential retail cash controls and cash handling procedures?' },
-      { p: 'Good cash control rests on four principles that apply in any retail format: each amount of cash has one accountable person at any moment; every hand-off is counted and signed by both parties; the people who handle cash do not record or reconcile it; and differences are reported, not absorbed. The procedures below put those principles into the daily routine.' },
+      { p: 'Good cash control rests on four principles that apply in any retail format. Each amount of cash has one accountable person at any moment. Each hand-off is counted and signed by both parties. The people who handle cash do not record or reconcile it. And differences are reported, not absorbed. The procedures below put those principles into the daily routine.' },
       { table: {
         caption: 'The daily cash cycle in a branch and the control at each step',
         head: ['Step', 'Control', 'Evidence'],
@@ -47,17 +47,17 @@ module.exports = {
         ]
       } },
       { h2: 'How should a till count and cash-up work?' },
-      { p: 'The cash-up is the control that matters most, and it fails when the cashier knows the expected figure before counting. In a blind count, the cashier counts the drawer and enters the amount by denomination without seeing what the system expects. The supervisor then recounts, compares with the system and records the difference. Card, wallet and voucher totals are reconciled to the terminal batch reports at the same time.' },
+      { p: 'This is the control that matters most, and it fails when the cashier knows the expected figure before counting. In a blind count, the cashier counts the drawer and enters the amount by denomination without seeing what the system expects. The supervisor then recounts, compares with the system and records the difference. Card, wallet and voucher totals are reconciled to the terminal batch reports at the same time.' },
       { ol: [
         'Remove the float first and confirm it equals the fixed amount.',
-        'Count cash by denomination and record it; count vouchers, coupons and paid-out slips separately.',
+        'Count cash by denomination and record it. Count vouchers, coupons and paid-out slips separately.',
         'Print or export the card terminal batch total and compare it with POS card sales.',
-        'Enter the counted amounts in the POS closing screen; only then compare with expected totals.',
-        'Record any difference with a reason and have the supervisor approve it; do not allow cashiers to make up shortages from their own pocket or keep overages.',
+        'Enter the counted amounts in the POS closing screen, and only then compare with expected totals.',
+        'Record any difference with a reason and have the supervisor approve it. Do not allow cashiers to make up shortages from their own pocket or keep overages.',
         'Bag the cash for deposit with a slip, seal it and record the bag number.'
       ] },
-      { h2: 'What should you do about cash over and short?' },
-      { p: 'Small differences happen. What matters is that every difference is recorded in a cash over and short account, by cashier and session, not hidden. A cashier who is always exactly right every day can be as interesting as one who is often short, because constant exact balances can indicate that differences are being absorbed or adjusted outside the system. Set a threshold above which a difference is escalated the same day, and review the pattern by cashier monthly. A repeated pattern is a red flag that needs explanation; it is not proof of anything until it is investigated.' },
+      { h2: 'Cash over and short: record every difference' },
+      { p: 'Small differences happen. What matters is that each one is recorded openly in a cash over and short account, by cashier and session. A cashier who is always exactly right every day can be as interesting as one who is often short, because constant exact balances can indicate that differences are being absorbed or adjusted outside the system. Set a threshold above which a difference is escalated the same day, and review the pattern by cashier monthly. A repeated pattern is a red flag that needs explanation, and it proves nothing until it is investigated.' },
       { h2: 'How do you monitor voids, refunds and discounts at the POS?' },
       { p: 'Most cash losses at the till do not show as a cash shortage, because the transaction itself is changed: a sale is voided after the customer pays, a refund is issued without a returned item, a discount or price override is applied without reason, or the drawer is opened without a sale. The cash then balances to a smaller expected amount. That is why exception reports on POS transactions are as important as the cash count.' },
       { ul: [
@@ -70,11 +70,11 @@ module.exports = {
       ] },
       { p: 'Exceptions should be reviewed by someone outside the branch, typically finance or internal audit, at least weekly. The Academy explains what POS data reveals in [[blog/academy-pos-sales/|the point of sale report]], and our guide to [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]] covers the role design behind these approvals.' },
       { quote: 'The till balances to whatever the system expects. The question is who changed what the system expects, and whether anyone looked.' },
-      { h2: 'How do you control deposits and card settlements?' },
-      { p: 'Cash should be deposited intact, meaning the full takings, without paying expenses out of the drawer, and promptly, ideally daily. Petty cash and supplier payments run through a separate imprest fund, so that takings and expenses never mix. Each deposit should carry the branch and session reference so the bank line can be matched without guesswork.' },
-      { p: 'Card and wallet sales arrive in the bank net of fees and often a day or more later, and sometimes batched across branches. Match settlement reports from the acquirer to POS card sales by branch and day, and record fees explicitly. Unmatched settlements and chargebacks are followed up, not left in a suspense account. The bank side of this work is covered in [[blog/bank-reconciliation-controls/|bank reconciliation controls]].' },
-      { h2: 'How do you reconcile cash across many branches?' },
-      { p: 'Head office should reconcile every branch every day, not at month end. The daily reconciliation brings together, for each branch and session, the POS sales by payment method, the cash counted, the deposit, the card settlement and the differences. Anything that does not match becomes an open item with an owner and a date.' },
+      { h2: 'Deposits and card settlements' },
+      { p: 'The full takings should go to the bank intact, without paying expenses out of the drawer, and promptly, ideally daily. Petty cash and supplier payments run through a separate imprest fund, so that takings and expenses never mix. Each deposit should carry the branch and session reference so the bank line can be matched without guesswork.' },
+      { p: 'Card and wallet sales arrive in the bank net of fees and often a day or more later, and sometimes batched across branches. Match settlement reports from the acquirer to POS card sales by branch and day, and record fees explicitly. Unmatched settlements and chargebacks get followed up instead of sitting in a suspense account. The bank side of this work is covered in [[blog/bank-reconciliation-controls/|bank reconciliation controls]].' },
+      { h2: 'A daily reconciliation for every branch' },
+      { p: 'Head office should check each branch daily. The reconciliation brings together, for each branch and session, the POS sales by payment method, the cash counted, the deposit, the card settlement and the differences. Anything that does not match becomes an open item with an owner and a date.' },
       { table: {
         caption: 'Daily multi-branch reconciliation: columns and what a mismatch means',
         head: ['Column', 'Matched to', 'A mismatch usually means'],
@@ -87,10 +87,10 @@ module.exports = {
           ['Open sessions', 'Session close time', 'Session not closed the same day']
         ]
       } },
-      { h2: 'Where do e-receipts and e-invoicing fit?' },
-      { p: 'In Egypt, B2C sales fall under the Egyptian Tax Authority’s e-receipt system, and in Saudi Arabia retail sales are documented with simplified tax invoices under ZATCA’s e-invoicing (FATOORA) rules. Both create an independent record of each sale. Reconciling the e-receipt or e-invoice totals to POS sales and to cash and card takings adds a strong check: a sale voided in the POS but reported to the authority, or the reverse, becomes visible. See [[blog/egypt-e-receipt-b2c/|the Egyptian e-receipt for B2C sales]] and [[blog/zatca-phase-two-odoo-checklist/|the ZATCA Phase 2 checklist for Odoo]].' },
+      { h2: 'E-receipts and e-invoices as an independent check' },
+      { p: 'As of 9 December 2026, B2C sales in Egypt fall under the Egyptian Tax Authority’s e-receipt system, and in Saudi Arabia retail sales are documented with simplified tax invoices under ZATCA’s e-invoicing (FATOORA) rules. Both create an independent record of each sale. Reconciling the e-receipt or e-invoice totals to POS sales and to cash and card takings adds a strong check. A sale voided in the POS but reported to the authority, or the reverse, becomes visible. See [[blog/egypt-e-receipt-b2c/|the Egyptian e-receipt for B2C sales]] and [[blog/zatca-phase-two-odoo-checklist/|the ZATCA Phase 2 checklist for Odoo]].' },
       { h2: 'How do you set up cash control in Odoo Point of Sale?' },
-      { p: 'Odoo Point of Sale opens each session with an opening cash control step, where the opening balance is counted, and closes it with a closing count by payment method; Odoo records the difference between expected and counted cash when the session closes. Cash in and out movements during the session can be recorded with a reason. Behaviour, screen names and the accounting of differences vary between versions, so test them in yours.' },
+      { p: 'Odoo Point of Sale opens each session with an opening cash control step, where the opening balance is counted, and closes it with a closing count by payment method. Odoo records the difference between expected and counted cash when the session closes. Cash in and out movements during the session can be recorded with a reason. Behaviour, screen names and the accounting of differences vary between versions, so test them in yours.' },
       { ol: [
         'Configure each branch POS with its own cash journal, so deposits and differences are traceable by branch.',
         'Require opening and closing counts, and close every session the same day.',
@@ -99,8 +99,8 @@ module.exports = {
         'Record deposits against the branch cash journal with the session reference, and reconcile them to bank statements.',
         'Report voids, refunds and discounts by cashier and branch weekly.'
       ] },
-      { h2: 'Where does MFT fit?' },
-      { p: 'MFT designs cash and point-of-sale controls for retail chains in Odoo: branch journals, session closing rules, refund and discount approvals, the daily multi-branch reconciliation and exception reports. Internal audit can perform surprise cash counts, test refunds and voids, and report control weaknesses to management. The SEG platform checks point-of-sale controls in Odoo read-only, such as sessions not closed the same day. In Saudi Arabia our role is controls design, Odoo, internal audit support and platform checks, not bookkeeping. MFT does not sign statutory audit opinions and does not conclude on fraud; findings are reported for management to investigate.' }
+      { h2: 'MFT’s role in branch cash controls' },
+      { p: 'MFT designs cash and point-of-sale controls for retail chains in Odoo, covering branch journals, session closing rules, refund and discount approvals, the daily multi-branch reconciliation and exception reports. Internal audit can perform surprise cash counts, test refunds and voids, and report control weaknesses to management. The SEG platform checks point-of-sale controls in Odoo read-only, such as sessions not closed the same day. In Saudi Arabia our role covers controls design, Odoo, internal audit support and platform checks, and excludes bookkeeping. MFT does not sign statutory audit opinions and does not conclude on fraud. Findings are reported for management to investigate.' }
     ],
     faq: [
       { q: 'What is a blind cash count?', a: 'A count where the cashier records the cash in the drawer without seeing the amount the system expects. It prevents the count from being adjusted to match, and the supervisor then compares and records the difference.' },
@@ -125,7 +125,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'الرقابة على النقدية في فروع التجزئة: جرد الخزينة والإقفال والإيداع والإلغاءات والمرتجعات',
     metaTitle: 'الرقابة على النقدية في فروع التجزئة: من الكاشير للبنك',
-    dek: 'في سلسلة تجزئة متعددة الفروع تمر النقدية بأيدٍ كثيرة كل يوم قبل أن تصل إلى البنك. هنا مجموعة ضوابط عملية من عهدة الافتتاح إلى الإيداع البنكي: الجرد الأعمى عند الإقفال، والإيداع، وتسويات البطاقات، ومراقبة الإلغاءات والمرتجعات والخصومات، والمطابقة اليومية بين الفروع، مع نقاط بيع {lat}Odoo{/lat}.',
+    dek: 'في سلسلة تجزئة متعددة الفروع تمر النقدية بأيدٍ كثيرة كل يوم قبل أن تصل إلى البنك. وكل تسليم من عهدة الافتتاح إلى الإيداع البنكي يحتاج عدًّا وتوقيعًا ومطابقة يراجعها شخص من خارج الفرع.',
     description: 'الرقابة على النقدية في فروع التجزئة: عهدة الكاشير، والجرد الأعمى، وعجز وزيادة الخزينة، والإيداع، وتسويات البطاقات، ومراقبة الإلغاءات، ونقاط بيع {lat}Odoo{/lat}.',
     keywords: [
       'الرقابة على النقدية في الفروع',
@@ -146,7 +146,7 @@ module.exports = {
       'طابق كل فرع يوميًا في المركز الرئيسي: المبيعات والنقدية المعدودة والإيداعات وتسويات البطاقات والفروق، مع متابعة البنود المعلقة.'
     ],
     body: [
-      { p: 'ما زالت محلات ومطاعم وصيدليات كثيرة في مصر والسعودية تتحصل نقدًا إلى جانب البطاقات والمحافظ الرقمية. وفي السلاسل تمر النقدية بالكاشير والمشرف ومدير الفرع وشركة نقل الأموال والبنك قبل أن تُطابق، وكثيرًا ما يحدث ذلك بعد أيام في المركز الرئيسي. وكل عملية تسليم نقطة قد يقع فيها خطأ أو فقد دون أن يلاحظه أحد. يعرض هذا الدليل مجموعة ضوابط عملية من عهدة الافتتاح إلى كشف الحساب البنكي، موجهة للمديرين الماليين والمراجعين الداخليين، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'ما زالت محلات ومطاعم وصيدليات كثيرة في مصر والسعودية تتحصل نقدًا إلى جانب البطاقات والمحافظ الرقمية. وفي السلاسل تمر النقدية بالكاشير والمشرف ومدير الفرع وشركة نقل الأموال والبنك قبل أن تُطابق، وكثيرًا ما يحدث ذلك بعد أيام في المركز الرئيسي. وكل عملية تسليم نقطة قد يقع فيها خطأ أو فقد دون أن يلاحظه أحد.' },
       { h2: 'ما الإجراءات الأساسية للرقابة على النقدية في الفروع ومحلات التجزئة؟' },
       { p: 'تقوم الرقابة الجيدة على النقدية على أربعة مبادئ تنطبق على أي نوع من التجزئة: لكل مبلغ نقدي شخص واحد مسؤول عنه في كل لحظة، وكل تسليم يُعد ويوقعه الطرفان، ومن يتعامل مع النقدية لا يسجلها ولا يطابقها، والفروق يُبلغ عنها ولا تُستوعب. والإجراءات التالية تحوّل هذه المبادئ إلى روتين يومي.' },
       { table: {
@@ -161,7 +161,7 @@ module.exports = {
           ['مطابقة المركز الرئيسي', 'مطابقة الإيداعات وتسويات البطاقات مع جلسات نقاط البيع يوميًا', 'المطابقة اليومية للفرع، وكشف الحساب البنكي']
         ]
       } },
-      { h2: 'كيف يتم جرد الخزينة اليومي وإقفال الكاشير؟' },
+      { h2: 'كيف تجرد الخزينة يوميًا وتقفل الكاشير؟' },
       { p: 'إقفال النقدية هو أهم الضوابط، ويفشل حين يعرف الكاشير الرقم المتوقع قبل العد. ففي الجرد الأعمى يعد الكاشير الدرج ويدخل المبلغ حسب الفئات دون أن يرى ما يتوقعه النظام، ثم يعيد المشرف العد ويقارن بالنظام ويسجل الفرق. وفي الوقت نفسه تُطابق إجماليات البطاقات والمحافظ والقسائم مع تقارير دفعات أجهزة الدفع.' },
       { ol: [
         'افصل العهدة أولًا وتأكد أنها تساوي المبلغ الثابت.',
@@ -171,8 +171,8 @@ module.exports = {
         'سجل أي فرق بسببه واجعل المشرف يعتمده، ولا تسمح للكاشير بتغطية العجز من جيبه أو الاحتفاظ بالزيادة.',
         'عبئ النقدية للإيداع مع قسيمة، واختم الكيس وسجل رقمه.'
       ] },
-      { h2: 'كيف تتعامل مع عجز وزيادة الكاشير؟' },
-      { p: 'الفروق الصغيرة تحدث، والمهم أن يُسجل كل فرق في حساب عجز وزيادة النقدية حسب الكاشير والجلسة دون إخفاء. والكاشير الذي يطابق تمامًا كل يوم قد يستحق الانتباه مثل الذي يعجز كثيرًا، لأن المطابقة الدائمة قد تعني أن الفروق تُستوعب أو تُعدّل خارج النظام. حدد حدًا يُصعّد فوقه الفرق في اليوم نفسه، وراجع النمط لكل كاشير شهريًا. والنمط المتكرر مؤشر يحتاج إلى تفسير، وليس دليلًا على شيء قبل التحقيق فيه.' },
+      { h2: 'عجز الكاشير وزيادته: سجّل كل فرق' },
+      { p: 'الفروق الصغيرة تحدث، والمهم أن يظهر كل منها علنًا في حساب عجز وزيادة النقدية حسب الكاشير والجلسة. والكاشير الذي يطابق تمامًا كل يوم قد يستحق الانتباه مثل الذي يعجز كثيرًا، لأن المطابقة الدائمة قد تعني أن الفروق تُستوعب أو تُعدّل خارج النظام. حدد حدًا يُصعّد فوقه الفرق في اليوم نفسه، وراجع النمط لكل كاشير شهريًا. والنمط المتكرر مؤشر يحتاج إلى تفسير، ولا يثبت شيئًا قبل التحقيق فيه.' },
       { h2: 'كيف تراقب الإلغاءات والمرتجعات والخصومات في نقاط البيع؟' },
       { p: 'معظم خسائر النقدية عند الكاشير لا تظهر عجزًا في النقدية، لأن العملية نفسها تتغير: يُلغى بيع بعد أن يدفع العميل، أو يُصرف مرتجع دون إرجاع صنف، أو يُطبق خصم أو تعديل سعر دون سبب، أو يُفتح الدرج دون بيع. فتتطابق النقدية مع مبلغ متوقع أصغر. ولهذا تساوي تقارير الاستثناءات على عمليات نقاط البيع جرد النقدية أهمية.' },
       { ul: [
@@ -185,11 +185,11 @@ module.exports = {
       ] },
       { p: 'ويراجع الاستثناءات شخص من خارج الفرع، عادة المالية أو المراجعة الداخلية، أسبوعيًا على الأقل. وتشرح الأكاديمية ما تكشفه بيانات نقاط البيع في [[blog/academy-pos-sales/|تقرير نقاط البيع]]، ويغطي دليلنا عن [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]] تصميم الأدوار وراء هذه الاعتمادات.' },
       { quote: 'الخزينة تتطابق مع ما يتوقعه النظام. السؤال: من غيّر ما يتوقعه النظام، وهل نظر أحد؟' },
-      { h2: 'كيف تضبط الإيداعات وتسويات البطاقات؟' },
-      { p: 'يجب إيداع النقدية كاملة، أي المتحصلات كلها دون صرف مصروفات من الدرج، وفورًا ويفضل يوميًا. وتمر النثريات ومدفوعات الموردين عبر عهدة نثرية مستقلة، حتى لا تختلط المتحصلات بالمصروفات أبدًا. ويحمل كل إيداع مرجع الفرع والجلسة ليُطابق سطر البنك دون تخمين.' },
-      { p: 'ومبيعات البطاقات والمحافظ تصل إلى البنك بعد خصم العمولات وكثيرًا ما تتأخر يومًا أو أكثر، وأحيانًا مجمعة لعدة فروع. طابق تقارير التسوية من البنك المحصّل مع مبيعات البطاقات في نقاط البيع حسب الفرع واليوم، وسجل العمولات صراحة. وتُتابع التسويات غير المطابقة والمبالغ المستردة من العملاء ولا تُترك في حساب معلق. والجانب البنكي مشروح في [[blog/bank-reconciliation-controls/|ضوابط التسوية البنكية]].' },
-      { h2: 'كيف تطابق النقدية بين الفروع؟' },
-      { p: 'يجب أن يطابق المركز الرئيسي كل فرع كل يوم لا في نهاية الشهر. وتجمع المطابقة اليومية لكل فرع وجلسة مبيعات نقاط البيع حسب طريقة الدفع، والنقدية المعدودة، والإيداع، وتسوية البطاقات، والفروق. وكل ما لا يتطابق يصبح بندًا معلقًا له مسؤول وتاريخ.' },
+      { h2: 'ضبط الإيداعات وتسويات البطاقات' },
+      { p: 'تذهب المتحصلات إلى البنك كاملة، دون صرف مصروفات من الدرج، وبسرعة، ويفضل أن يكون ذلك يوميًا. وتمر النثريات ومدفوعات الموردين عبر عهدة نثرية مستقلة، حتى لا تختلط المتحصلات بالمصروفات أبدًا. ويحمل كل إيداع مرجع الفرع والجلسة ليُطابق سطر البنك دون تخمين.' },
+      { p: 'ومبيعات البطاقات والمحافظ تصل إلى البنك بعد خصم العمولات وكثيرًا ما تتأخر يومًا أو أكثر، وأحيانًا مجمعة لعدة فروع. طابق تقارير التسوية من البنك المحصّل مع مبيعات البطاقات في نقاط البيع حسب الفرع واليوم، وسجل العمولات صراحة. وتُتابع التسويات غير المطابقة والمبالغ المستردة من العملاء بدل تركها في حساب معلق. والجانب البنكي مشروح في [[blog/bank-reconciliation-controls/|ضوابط التسوية البنكية]].' },
+      { h2: 'مطابقة يومية لكل فرع' },
+      { p: 'يتولى المركز الرئيسي هذه المطابقة لكل فرع في كل يوم. وتجمع المطابقة لكل فرع وجلسة مبيعات نقاط البيع حسب طريقة الدفع، والنقدية المعدودة، والإيداع، وتسوية البطاقات، والفروق. وكل ما لا يتطابق يصبح بندًا معلقًا له مسؤول وتاريخ.' },
       { table: {
         caption: 'المطابقة اليومية للفروع: الأعمدة ومعنى عدم التطابق',
         head: ['العمود', 'يُطابق مع', 'عدم التطابق يعني عادة'],
@@ -202,8 +202,8 @@ module.exports = {
           ['الجلسات المفتوحة', 'وقت إقفال الجلسة', 'جلسة لم تُقفل في اليوم نفسه']
         ]
       } },
-      { h2: 'أين يقع الإيصال الإلكتروني والفوترة الإلكترونية؟' },
-      { p: 'في مصر تخضع مبيعات المستهلكين لمنظومة الإيصال الإلكتروني لدى مصلحة الضرائب المصرية، وفي السعودية تُوثق مبيعات التجزئة بفواتير ضريبية مبسطة وفق قواعد الفوترة الإلكترونية (فاتورة) لدى هيئة الزكاة والضريبة والجمارك. وكلتاهما تنشئ سجلًا مستقلًا لكل عملية بيع. ومطابقة إجماليات الإيصالات أو الفواتير الإلكترونية مع مبيعات نقاط البيع ومع متحصلات النقدية والبطاقات تضيف فحصًا قويًا: فالبيع الملغى في نقاط البيع والمبلغ عنه للجهة، أو العكس، يصبح ظاهرًا. راجع [[blog/egypt-e-receipt-b2c/|الإيصال الإلكتروني لمبيعات المستهلكين في مصر]] و[[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية من الفوترة الإلكترونية في {lat}Odoo{/lat}]].' },
+      { h2: 'الإيصال والفاتورة الإلكترونية فحص مستقل' },
+      { p: 'حتى {lat}9{/lat} ديسمبر {lat}2026{/lat} تخضع مبيعات المستهلكين في مصر لمنظومة الإيصال الإلكتروني لدى مصلحة الضرائب المصرية، وفي السعودية تُوثق مبيعات التجزئة بفواتير ضريبية مبسطة وفق قواعد الفوترة الإلكترونية (فاتورة) لدى هيئة الزكاة والضريبة والجمارك. وكلتاهما تنشئ سجلًا مستقلًا لكل عملية بيع. ومطابقة إجماليات الإيصالات أو الفواتير الإلكترونية مع مبيعات نقاط البيع ومع متحصلات النقدية والبطاقات تضيف فحصًا قويًا: فالبيع الملغى في نقاط البيع والمبلغ عنه للجهة، أو العكس، يصبح ظاهرًا. راجع [[blog/egypt-e-receipt-b2c/|الإيصال الإلكتروني لمبيعات المستهلكين في مصر]] و[[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية من الفوترة الإلكترونية في {lat}Odoo{/lat}]].' },
       { h2: 'كيف تضبط الرقابة على النقدية في نقاط بيع {lat}Odoo{/lat}؟' },
       { p: 'تفتح نقاط بيع {lat}Odoo{/lat} كل جلسة بخطوة رقابة نقدية الافتتاح حيث يُعد الرصيد الافتتاحي، وتقفلها بعدّ إقفال لكل طريقة دفع، ويسجل {lat}Odoo{/lat} الفرق بين النقدية المتوقعة والمعدودة عند الإقفال. ويمكن تسجيل حركات إدخال النقدية وإخراجها خلال الجلسة مع سبب. ويختلف السلوك وأسماء الشاشات والمعالجة المحاسبية للفروق بين الإصدارات، فاختبرها في إصدارك.' },
       { ol: [
@@ -214,8 +214,8 @@ module.exports = {
         'سجل الإيداعات على دفتر نقدية الفرع بمرجع الجلسة، وطابقها مع كشوف البنك.',
         'أصدر تقريرًا أسبوعيًا بالإلغاءات والمرتجعات والخصومات حسب الكاشير والفرع.'
       ] },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
-      { p: 'تصمم {lat}MFT{/lat} ضوابط النقدية ونقاط البيع لسلاسل التجزئة في {lat}Odoo{/lat}: دفاتر الفروع، وقواعد إقفال الجلسات، واعتمادات المرتجعات والخصومات، والمطابقة اليومية للفروع، وتقارير الاستثناءات. ويمكن للمراجعة الداخلية إجراء جرد مفاجئ للنقدية واختبار المرتجعات والإلغاءات ورفع نقاط ضعف الضوابط إلى الإدارة. وتفحص منصة {lat}SEG{/lat} ضوابط نقاط البيع في {lat}Odoo{/lat} للقراءة فقط، مثل الجلسات غير المقفلة في اليوم نفسه. وفي المملكة يقتصر دورنا على تصميم الضوابط و{lat}Odoo{/lat} ودعم التدقيق الداخلي وفحوص المنصة، دون مسك الدفاتر. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية ولا تصدر أحكامًا بالاحتيال؛ فالنتائج تُرفع للإدارة لتبحثها.' }
+      { h2: 'دور {lat}MFT{/lat} في ضوابط نقدية الفروع' },
+      { p: 'تصمم {lat}MFT{/lat} ضوابط النقدية ونقاط البيع لسلاسل التجزئة في {lat}Odoo{/lat}: دفاتر الفروع، وقواعد إقفال الجلسات، واعتمادات المرتجعات والخصومات، والمطابقة اليومية للفروع، وتقارير الاستثناءات. ويمكن للمراجعة الداخلية إجراء جرد مفاجئ للنقدية واختبار المرتجعات والإلغاءات ورفع نقاط ضعف الضوابط إلى الإدارة. وتفحص منصة {lat}SEG{/lat} ضوابط نقاط البيع في {lat}Odoo{/lat} للقراءة فقط، مثل الجلسات غير المقفلة في اليوم نفسه. وفي المملكة يقتصر دورنا على تصميم الضوابط و{lat}Odoo{/lat} ودعم التدقيق الداخلي وفحوص المنصة، دون مسك الدفاتر. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية ولا تصدر أحكامًا بالاحتيال، فالنتائج تُرفع للإدارة لتبحثها.' }
     ],
     faq: [
       { q: 'ما هو الجرد الأعمى للنقدية؟', a: 'عدّ يسجل فيه الكاشير النقدية في الدرج دون أن يرى المبلغ الذي يتوقعه النظام، فلا يُعدّل العد ليطابق. ثم يقارن المشرف ويسجل الفرق.' },

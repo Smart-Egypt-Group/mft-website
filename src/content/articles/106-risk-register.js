@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Risk register: how to build one that management actually uses, with scoring, owners, KRIs and a template structure',
     metaTitle: 'Risk Register: How to Build One, With a Template',
-    dek: 'A risk register is only useful if it changes decisions. Here is how to identify risks, score them on likelihood and impact, assign owners, attach key risk indicators and run a review cycle, with a column-by-column template structure for a mid-size company.',
+    dek: 'A risk register is only useful if it changes decisions. That depends on clear risk descriptions, written scoring scales, named owners, key risk indicators with thresholds and a review cycle people keep to.',
     description: 'How to build a risk register: identifying risks, likelihood and impact scoring, risk owners, key risk indicators, review cycle and a template structure.',
     keywords: [
       'risk register',
@@ -24,20 +24,19 @@ module.exports = {
     about: ['Risk register', 'Enterprise risk management', 'COSO ERM (2017)', 'ISO 31000:2018', 'Key risk indicators'],
     answer: 'A risk register is a structured record of the risks that could stop a company meeting its objectives, with each risk’s cause, likelihood and impact score, owner, existing controls, residual score, planned response and key risk indicators. Management updates it regularly, the board or audit committee reviews it, and internal audit uses it to plan its work.',
     takeaways: [
-      'Write each risk as cause, event and consequence; a one-word risk like “liquidity” cannot be owned or measured.',
+      'Write each risk as cause, event and consequence. A one-word risk like “liquidity” cannot be owned or measured.',
       'Score inherent risk before controls and residual risk after them, on a scale with written definitions for every level.',
-      'Every risk has one named owner at management level, not a department.',
-      'Key risk indicators look forward and have thresholds that trigger action; they are not the same as KPIs.',
+      'Every risk has one named owner at management level, a person rather than a department.',
+      'Key risk indicators look forward, have thresholds that trigger action, and serve a different purpose from KPIs.',
       'Review the top risks monthly or quarterly, the full register at least yearly, and after any major change.'
     ],
     body: [
-      { p: 'Many companies have a risk register that was built once for a board meeting, an investor or a lender, and then left in a shared folder. It lists twenty risks with colours, but nobody can say what changed since last year, who is acting on which risk, or how anyone would know a risk was getting worse. A register like that satisfies a request; it does not manage anything.' },
-      { p: 'This guide explains how to build a risk register that management uses: how to identify and describe risks, how to score them, who owns them, how key risk indicators work, and how to keep the register alive. It closes with a template structure you can copy into a spreadsheet or a governance tool.' },
+      { p: 'A risk register gets built for a board meeting, an investor or a lender, and then sits in a shared folder. The pattern is a common one. The register lists twenty risks with colours, but nobody can say what changed since last year, who is acting on which risk, or how anyone would know a risk was getting worse. A register like that satisfies a request and manages nothing.' },
       { h2: 'What is a risk register?' },
-      { p: 'A risk register is a record of information about identified risks. For each risk it holds a description, the objective it threatens, an assessment of likelihood and impact, the owner, the existing controls, the remaining (residual) risk, the planned response and the indicators used to monitor it. ISO 31000:2018 defines risk as the effect of uncertainty on objectives, so a register only makes sense once the objectives are clear.' },
-      { p: 'In COSO’s Enterprise Risk Management: Integrating with Strategy and Performance (2017), identifying, assessing, prioritising and responding to risk sit in the Performance component, and reporting on risk sits in the Information, Communication and Reporting component. In COSO’s internal control framework, risk assessment is one of the five components; see our guide to the [[blog/coso-internal-control-framework/|COSO internal control framework]]. The register is the working document behind both.' },
+      { p: 'It is a record of information about identified risks. For each risk it holds a description, the objective it threatens, an assessment of likelihood and impact, the owner, the existing controls, the remaining (residual) risk, the planned response and the indicators used to monitor it. ISO 31000:2018 defines risk as the effect of uncertainty on objectives, so a register only makes sense once the objectives are clear.' },
+      { p: 'In COSO’s Enterprise Risk Management: Integrating with Strategy and Performance (2017), identifying, assessing, prioritising and responding to risk sit in the Performance component, and reporting on risk sits in the Information, Communication and Reporting component. In COSO’s internal control framework, risk assessment is one of the five components, as our guide to the [[blog/coso-internal-control-framework/|COSO internal control framework]] explains. The register is the working document behind both.' },
       { h2: 'How do you identify risks for the register?' },
-      { p: 'Start from objectives, not from a generic list. Take the company’s strategic and operating objectives for the year and ask, for each one, what could stop it, make it late or make it more expensive. Then add the risks that every company carries: financial reporting, tax compliance, cash and liquidity, fraud, technology and data, key people, and legal and regulatory change.' },
+      { p: 'Start from objectives rather than a generic list. Take the company’s strategic and operating objectives for the year and ask, for each one, what could stop it, make it late or make it more expensive. Then add the risks that every company carries: financial reporting, tax compliance, cash and liquidity, fraud, technology and data, key people, and legal and regulatory change.' },
       { ul: [
         'Workshops with each function head, using the objectives as the agenda.',
         'Past events: losses, near misses, audit findings, tax assessments, customer complaints.',
@@ -47,24 +46,24 @@ module.exports = {
       ] },
       { p: 'Describe each risk in three parts: cause, event and consequence. “Liquidity risk” is a category. “Because two customers account for a large share of receivables and pay late, the company may be unable to meet supplier payments in peak season, leading to supply interruptions and penalty costs” is a risk that someone can own, score and act on.' },
       { h2: 'How do you score risks with a likelihood and impact matrix?' },
-      { p: 'Score each risk on likelihood and impact using a scale with written definitions, then combine the two. A five-point scale for each is common; the definitions below are an illustration and should be calibrated to your company, especially the impact levels, which should be linked to materiality and to the board’s risk appetite.' },
+      { p: 'Use a scale with written definitions for each dimension, then combine the two. A five-point scale for each is common. The definitions below are an illustration. Calibrate them to your company, especially the impact levels, which should be linked to materiality and to the board’s risk appetite.' },
       { table: {
         caption: 'Illustrative likelihood and impact scales (calibrate to your company)',
         head: ['Score', 'Likelihood (over the planning horizon)', 'Impact (choose the highest that applies)'],
         rows: [
-          ['1', 'Rare: not expected, could happen in exceptional circumstances', 'Minor: absorbed in normal operations; no external visibility'],
-          ['2', 'Unlikely: could happen, but not expected', 'Moderate: noticeable effect on one objective; handled within budget'],
-          ['3', 'Possible: has happened before here or in peers', 'Significant: delays an objective; management attention needed'],
+          ['1', 'Rare: not expected, could happen in exceptional circumstances', 'Minor: absorbed in normal operations, no external visibility'],
+          ['2', 'Unlikely: could happen, but not expected', 'Moderate: noticeable effect on one objective, handled within budget'],
+          ['3', 'Possible: has happened before here or in peers', 'Significant: delays an objective, management attention needed'],
           ['4', 'Likely: expected to happen at some point', 'Major: material effect on results, a regulator or a key customer'],
           ['5', 'Almost certain: expected to happen, or already happening', 'Severe: threatens a strategic objective, licence or financing']
         ]
       } },
-      { p: 'Multiply or combine the two scores to rank risks, and plot them on a five by five heat map. Two cautions. A score is a ranking tool, not a measurement: two risks with the same score can need very different responses. And define what each band means for action, for example which scores need a board-approved response plan and which can be accepted by the owner.' },
+      { p: 'Multiply or combine the two scores to rank risks, and plot them on a five by five heat map. Two cautions. A score is a ranking tool. Two risks with the same score can need very different responses. And define what each band means for action, for example which scores need a board-approved response plan and which can be accepted by the owner.' },
       { h3: 'Inherent and residual risk' },
-      { p: 'Score each risk twice. Inherent risk is the level before considering controls; residual risk is the level after existing controls. The gap between the two shows how much the company relies on its controls, which tells internal audit where testing matters most. If residual risk is above appetite, the register must show a planned response with an owner and a date.' },
-      { h2: 'Who owns each risk, and what does a risk owner do?' },
-      { p: 'Each risk has one owner: a named manager with the authority to act on it, not a department or a committee. The owner keeps the description and scores current, makes sure the controls operate, delivers the response plan, watches the key risk indicators and reports changes. Control owners can be different people; the risk owner is accountable for the whole picture.' },
-      { p: 'This follows the IIA’s Three Lines Model: management (first line) owns and manages risk; specialist functions such as risk, compliance or finance (second line) support and challenge; internal audit (third line) gives independent assurance to the governing body. A register maintained only by the risk or audit function, with no management owners, breaks that model.' },
+      { p: 'Score each risk twice. Inherent risk is the level before considering controls. Residual risk is the level after existing controls. The gap between the two shows how much the company relies on its controls, which tells internal audit where testing matters most. If residual risk is above appetite, the register must show a planned response with an owner and a date.' },
+      { h2: 'One owner per risk, with a defined job' },
+      { p: 'The owner is a named manager with the authority to act on the risk. A department or a committee cannot fill the role. The owner keeps the description and scores current, makes sure the controls operate, delivers the response plan, watches the key risk indicators and reports changes. Control owners can be different people. The risk owner remains accountable for the whole picture.' },
+      { p: 'This follows the IIA’s Three Lines Model. Management (first line) owns and manages risk. Specialist functions such as risk, compliance or finance (second line) support and challenge. Internal audit (third line) gives independent assurance to the governing body. A register maintained only by the risk or audit function, with no management owners, breaks that model.' },
       { h2: 'What are key risk indicators, with examples?' },
       { p: 'Key risk indicators (KRIs) are metrics that give early warning that a risk is increasing. COSO’s thought paper on developing KRIs distinguishes them from key performance indicators: KPIs mostly report past performance, while KRIs are chosen to signal changes in risk exposure ahead of time. Each KRI needs a definition, a data source, a frequency, a threshold and an action when the threshold is crossed.' },
       { table: {
@@ -80,8 +79,8 @@ module.exports = {
         ]
       } },
       { p: 'Where the data sits in the ERP, KRIs can be calculated automatically, which keeps them honest. A KRI updated by hand once a quarter tends to be updated when someone remembers.' },
-      { h2: 'What should a risk register template include?' },
-      { p: 'The template structure below covers what most mid-size companies need. Keep it on one sheet per risk category or one row per risk; what matters is that every column is filled for the top risks.' },
+      { h2: 'A template structure, column by column' },
+      { p: 'The columns below cover what most mid-size companies need. Keep it on one sheet per risk category or one row per risk. What matters is that every column is filled for the top risks.' },
       { table: {
         caption: 'Risk register: a template structure, column by column',
         head: ['Column', 'What to write'],
@@ -97,23 +96,23 @@ module.exports = {
           ['Appetite and response', 'Accept, reduce, transfer or avoid, and why'],
           ['Action plan', 'Actions, owner, due date and status'],
           ['KRIs and thresholds', 'Indicator, source, frequency, threshold, current value'],
-          ['Trend and last review', 'Up, stable or down since last review; date and reviewer']
+          ['Trend and last review', 'Up, stable or down since last review, with date and reviewer']
         ]
       } },
-      { h2: 'How often should a risk register be reviewed?' },
+      { h2: 'A review cycle that keeps the register alive' },
       { p: 'A practical cycle for a mid-size company:' },
       { ul: [
-        'Monthly: owners update KRIs and action status for the top risks; the finance or risk lead consolidates exceptions.',
+        'Monthly: owners update KRIs and action status for the top risks, and the finance or risk lead consolidates exceptions.',
         'Quarterly: the management committee reviews the top risks, threshold breaches and overdue actions, and decides on changes.',
-        'Quarterly or at each meeting: the audit committee or board reviews the top risks and the trend, as its charter should require; see our [[blog/audit-committee-charter-template/|audit committee charter template]].',
+        'Quarterly or at each meeting: the audit committee or board reviews the top risks and the trend, as its charter should require. Our [[blog/audit-committee-charter-template/|audit committee charter template]] includes that duty.',
         'Yearly: a full refresh against the new objectives and budget, and a check that the scales and appetite still fit.',
         'Ad hoc: after a major event, such as an acquisition, an ERP change, a significant loss or a new regulation.'
       ] },
-      { p: 'For Saudi listed companies, the CMA Corporate Governance Regulations include a chapter on the risk management committee and its duties; check the current text for what applies to your company. For other companies the cycle above is good practice, not a legal requirement.' },
+      { p: 'For Saudi listed companies, the CMA Corporate Governance Regulations include a chapter on the risk management committee and its duties. Check the current text for what applies to your company. For other companies the cycle above is good practice rather than a legal requirement.' },
       { quote: 'A risk register that has not changed in a year is not describing the company. It is describing the meeting where it was written.' },
-      { h2: 'How does internal audit use the risk register?' },
-      { p: 'Internal audit uses the register as one input to its risk-based plan, not as a substitute for its own assessment. It tests whether the controls listed as key actually work, challenges scores that look optimistic, and reports when residual risk is understated. The approach is explained in [[blog/why-internal-audit-matters/|why internal audit matters]], and the use of data and AI in planning in [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit risk assessment and planning]].' },
-      { h2: 'What are the most common risk register mistakes?' },
+      { h2: 'What internal audit does with the register' },
+      { p: 'The register is one input to internal audit’s risk-based plan, alongside its own independent assessment. It tests whether the controls listed as key actually work, challenges scores that look optimistic, and reports when residual risk is understated. The approach is explained in [[blog/why-internal-audit-matters/|why internal audit matters]], and the use of data and AI in planning in [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit risk assessment and planning]].' },
+      { h2: 'Seven ways a register stops working' },
       { ul: [
         'Risks described in one word, with no cause or consequence.',
         'Scores with no written definitions, so every manager scores differently.',
@@ -123,8 +122,8 @@ module.exports = {
         'A register updated once a year for the board pack and never used in decisions.',
         'Authority to accept risk not linked to the [[blog/delegation-of-authority-matrix/|delegation of authority matrix]], so risks are accepted by people who cannot approve them.'
       ] },
-      { p: 'MFT’s [[services/internal-audit/|internal audit team]] facilitates risk workshops, builds risk registers and KRIs from ERP data, and uses the register to plan risk-based internal audit for companies in Egypt and Saudi Arabia. Related templates are on our [[tools/templates/|free templates]] page.' },
-      { p: 'This article is general information as of 9 December 2026. The scales and examples are illustrations; calibrate them to your company and to any regulatory requirements that apply to it.' }
+      { p: 'In Egypt and Saudi Arabia, MFT’s [[services/internal-audit/|internal audit team]] facilitates risk workshops, builds risk registers and KRIs from ERP data, and uses the register to plan risk-based internal audit. Related templates are on our [[tools/templates/|free templates]] page.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. The scales and examples are illustrations, so calibrate them to your company and to any regulatory requirements that apply to it.' }
     ],
     faq: [
       { q: 'What is the difference between a risk register and a risk matrix?', a: 'The risk matrix (or heat map) is the grid used to score and display risks by likelihood and impact. The risk register is the full record: descriptions, owners, controls, scores, responses and indicators. The matrix is one view of what the register holds.' },
@@ -152,7 +151,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'سجل المخاطر: كيف تبني سجلًا تستخدمه الإدارة فعلًا، مع التقييم والملّاك ومؤشرات المخاطر الرئيسية ونموذج جاهز للهيكل',
     metaTitle: 'سجل المخاطر: طريقة إعداده ونموذج لهيكله',
-    dek: 'سجل المخاطر لا قيمة له إن لم يغيّر القرارات. نشرح هنا كيف تحدد المخاطر، وتقيّمها بالاحتمالية والأثر، وتسند كل خطر إلى مالك، وتربطه بمؤشرات مخاطر رئيسية، وتديره بدورة مراجعة منتظمة، مع هيكل نموذجي عمودًا بعمود لشركة متوسطة.',
+    dek: 'سجل المخاطر لا قيمة له إن لم يغيّر القرارات. ويتوقف ذلك على وصف واضح للمخاطر، ومقاييس تقييم مكتوبة، وملّاك مسمَّين، ومؤشرات مخاطر رئيسية لها حدود، ودورة مراجعة يلتزم بها الجميع.',
     description: 'سجل المخاطر: طريقة إعداده، وتحديد المخاطر، ومصفوفة الاحتمالية والأثر، وملّاك المخاطر، ومؤشرات المخاطر الرئيسية، ودورة المراجعة، ونموذج للهيكل.',
     keywords: [
       'سجل المخاطر',
@@ -166,20 +165,19 @@ module.exports = {
     about: ['سجل المخاطر', 'إدارة المخاطر المؤسسية', 'إطار {lat}COSO ERM{/lat} ({lat}2017{/lat})', 'المعيار {lat}ISO 31000:2018{/lat}', 'مؤشرات المخاطر الرئيسية'],
     answer: 'سجل المخاطر سجل منظم للمخاطر التي قد تمنع المنشأة من تحقيق أهدافها، يتضمن لكل خطر سببه ودرجة احتماليته وأثره، ومالكه، والضوابط القائمة، والدرجة المتبقية، والاستجابة المخططة، ومؤشرات المخاطر الرئيسية. تحدّثه الإدارة بانتظام، ويراجعه المجلس أو لجنة المراجعة، وتستخدمه المراجعة الداخلية في تخطيط أعمالها.',
     takeaways: [
-      'اكتب كل خطر بصيغة السبب والحدث والنتيجة؛ فخطر من كلمة واحدة مثل «السيولة» لا يمكن تملكه ولا قياسه.',
+      'اكتب كل خطر بصيغة السبب والحدث والنتيجة، فخطر من كلمة واحدة مثل «السيولة» لا يمكن تملكه ولا قياسه.',
       'قيّم الخطر المتأصل قبل الضوابط والخطر المتبقي بعدها، على مقياس له تعريف مكتوب لكل مستوى.',
-      'لكل خطر مالك واحد مسمى على مستوى الإدارة، لا إدارة أو قسم.',
+      'لكل خطر مالك واحد مسمى على مستوى الإدارة، وهو شخص بعينه.',
       'مؤشرات المخاطر الرئيسية استشرافية ولها حدود تستدعي التصرف عند تجاوزها، وهي غير مؤشرات الأداء.',
       'راجع المخاطر الكبرى شهريًا أو ربع سنويًا، والسجل كاملًا مرة سنويًا على الأقل وبعد أي تغيير كبير.'
     ],
     body: [
-      { p: 'لدى كثير من الشركات سجل مخاطر أُعدّ مرة واحدة لاجتماع مجلس أو لمستثمر أو لبنك، ثم تُرك في مجلد مشترك. يسرد عشرين خطرًا بألوان مختلفة، لكن أحدًا لا يستطيع أن يقول ما الذي تغير منذ العام الماضي، ولا من يعالج أي خطر، ولا كيف سيعرف أحد أن خطرًا ما يتفاقم. سجل كهذا يلبي طلبًا، لكنه لا يدير شيئًا.' },
-      { p: 'يشرح هذا الدليل كيف تبني سجل مخاطر تستخدمه الإدارة فعلًا: كيف تحدد المخاطر وتصفها، وكيف تقيّمها، ومن يملكها، وكيف تعمل مؤشرات المخاطر الرئيسية، وكيف تبقي السجل حيًا. ويختم بهيكل نموذجي يمكنك نقله إلى جدول بيانات أو أداة حوكمة.' },
+      { p: 'سجل مخاطر أُعدّ مرة واحدة لاجتماع مجلس أو لمستثمر أو لبنك، ثم تُرك في مجلد مشترك: صورة مألوفة في شركات كثيرة. يسرد عشرين خطرًا بألوان مختلفة، لكن أحدًا لا يستطيع أن يقول ما الذي تغير منذ العام الماضي، ولا من يعالج أي خطر، ولا كيف سيعرف أحد أن خطرًا ما يتفاقم. سجل كهذا يلبي طلبًا، لكنه لا يدير شيئًا.' },
       { h2: 'ما سجل المخاطر؟' },
-      { p: 'سجل المخاطر سجل للمعلومات المتعلقة بالمخاطر المحددة. ويتضمن لكل خطر وصفه، والهدف الذي يهدده، وتقييم احتماليته وأثره، ومالكه، والضوابط القائمة، والخطر المتبقي، والاستجابة المخططة، والمؤشرات المستخدمة لمتابعته. ويعرّف المعيار {lat}ISO 31000:2018{/lat} الخطر بأنه أثر عدم التأكد على الأهداف، فلا معنى للسجل قبل أن تتضح الأهداف.' },
-      { p: 'وفي إطار إدارة المخاطر المؤسسية الصادر عن {lat}COSO{/lat} عام {lat}2017{/lat}، يقع تحديد المخاطر وتقييمها وترتيب أولوياتها والاستجابة لها ضمن مكون الأداء، ويقع الإبلاغ عن المخاطر ضمن مكون المعلومات والاتصال وإعداد التقارير. وفي إطار {lat}COSO{/lat} للرقابة الداخلية يُعد تقييم المخاطر أحد المكونات الخمسة؛ راجع دليلنا عن [[blog/coso-internal-control-framework/|إطار {lat}COSO{/lat} للرقابة الداخلية]]. والسجل هو وثيقة العمل وراء الإطارين.' },
-      { h2: 'كيف تحدد المخاطر التي تدخل السجل؟' },
-      { p: 'ابدأ من الأهداف لا من قائمة عامة. خذ الأهداف الاستراتيجية والتشغيلية للسنة، واسأل عن كل هدف: ما الذي قد يمنعه، أو يؤخره، أو يرفع كلفته؟ ثم أضف المخاطر التي تحملها كل منشأة: التقارير المالية، والالتزام الضريبي، والنقدية والسيولة، والاحتيال، والتقنية والبيانات، والأشخاص الرئيسيون، والتغيرات القانونية والتنظيمية.' },
+      { p: 'هو سجل للمعلومات المتعلقة بالمخاطر المحددة. ويتضمن لكل خطر وصفه، والهدف الذي يهدده، وتقييم احتماليته وأثره، ومالكه، والضوابط القائمة، والخطر المتبقي، والاستجابة المخططة، والمؤشرات المستخدمة لمتابعته. ويعرّف المعيار {lat}ISO 31000:2018{/lat} الخطر بأنه أثر عدم التأكد على الأهداف، فلا معنى للسجل قبل أن تتضح الأهداف.' },
+      { p: 'وفي إطار إدارة المخاطر المؤسسية الصادر عن {lat}COSO{/lat} عام {lat}2017{/lat}، يقع تحديد المخاطر وتقييمها وترتيب أولوياتها والاستجابة لها ضمن مكون الأداء، ويقع الإبلاغ عن المخاطر ضمن مكون المعلومات والاتصال وإعداد التقارير. وفي إطار {lat}COSO{/lat} للرقابة الداخلية يُعد تقييم المخاطر أحد المكونات الخمسة، كما يشرح دليلنا عن [[blog/coso-internal-control-framework/|إطار {lat}COSO{/lat} للرقابة الداخلية]]. والسجل هو وثيقة العمل وراء الإطارين.' },
+      { h2: 'من أين تأتي المخاطر' },
+      { p: 'ابدأ من الأهداف بدل القوائم العامة. خذ الأهداف الاستراتيجية والتشغيلية للسنة، واسأل عن كل هدف: ما الذي قد يمنعه، أو يؤخره، أو يرفع كلفته؟ ثم أضف المخاطر التي تحملها كل منشأة: التقارير المالية، والالتزام الضريبي، والنقدية والسيولة، والاحتيال، والتقنية والبيانات، والأشخاص الرئيسيون، والتغيرات القانونية والتنظيمية.' },
       { ul: [
         'ورش عمل مع رؤساء الإدارات، يكون جدول أعمالها الأهداف نفسها.',
         'الأحداث السابقة: الخسائر، والحوادث التي كادت تقع، وملاحظات المراجعة، والربوط الضريبية، وشكاوى العملاء.',
@@ -189,26 +187,26 @@ module.exports = {
       ] },
       { p: 'وصف كل خطر بثلاثة أجزاء: السبب والحدث والنتيجة. فعبارة «خطر السيولة» فئة لا خطر. أما عبارة «لأن عميلين يمثلان حصة كبيرة من الذمم المدينة ويتأخران في السداد، قد تعجز المنشأة عن سداد الموردين في موسم الذروة، فتتعطل الإمدادات وتتحمل غرامات» فهي خطر يمكن لشخص أن يملكه ويقيّمه ويتصرف حياله.' },
       { h2: 'كيف تقيّم المخاطر بمصفوفة الاحتمالية والأثر؟' },
-      { p: 'قيّم كل خطر من حيث الاحتمالية والأثر على مقياس له تعريفات مكتوبة، ثم اجمع بينهما. والمقياس الخماسي لكل منهما شائع؛ والتعريفات الآتية للتوضيح فقط، وينبغي معايرتها على منشأتك، وخاصة مستويات الأثر التي يجب ربطها بالأهمية النسبية وبشهية المخاطر التي يعتمدها المجلس.' },
+      { p: 'استخدم لكل بُعد مقياسًا له تعريفات مكتوبة، ثم اجمع بينهما. والمقياس الخماسي لكل منهما شائع، والتعريفات الآتية للتوضيح فقط. عايرها على منشأتك، وخاصة مستويات الأثر التي يجب ربطها بالأهمية النسبية وبشهية المخاطر التي يعتمدها المجلس.' },
       { table: {
         caption: 'مقياسا الاحتمالية والأثر على سبيل التوضيح (عايرهما على منشأتك)',
         head: ['الدرجة', 'الاحتمالية (خلال أفق التخطيط)', 'الأثر (اختر أعلى ما ينطبق)'],
         rows: [
-          ['{lat}1{/lat}', 'نادر: غير متوقع، وقد يقع في ظروف استثنائية', 'طفيف: تستوعبه العمليات المعتادة؛ لا يظهر خارجيًا'],
-          ['{lat}2{/lat}', 'غير مرجح: قد يقع لكنه غير متوقع', 'متوسط: أثر ملحوظ على هدف واحد؛ يُعالج ضمن الموازنة'],
-          ['{lat}3{/lat}', 'ممكن: وقع من قبل في المنشأة أو لدى نظيراتها', 'كبير: يؤخر هدفًا؛ يحتاج إلى اهتمام الإدارة'],
+          ['{lat}1{/lat}', 'نادر: غير متوقع، وقد يقع في ظروف استثنائية', 'طفيف: تستوعبه العمليات المعتادة، ولا يظهر خارجيًا'],
+          ['{lat}2{/lat}', 'غير مرجح: قد يقع لكنه غير متوقع', 'متوسط: أثر ملحوظ على هدف واحد، ويُعالج ضمن الموازنة'],
+          ['{lat}3{/lat}', 'ممكن: وقع من قبل في المنشأة أو لدى نظيراتها', 'كبير: يؤخر هدفًا، ويحتاج إلى اهتمام الإدارة'],
           ['{lat}4{/lat}', 'مرجح: يُتوقع وقوعه في وقت ما', 'جسيم: أثر جوهري على النتائج أو على علاقة بجهة رقابية أو عميل رئيسي'],
           ['{lat}5{/lat}', 'شبه مؤكد: متوقع الوقوع أو واقع فعلًا', 'حرج: يهدد هدفًا استراتيجيًا أو ترخيصًا أو تمويلًا']
         ]
       } },
-      { p: 'اضرب الدرجتين أو اجمع بينهما لترتيب المخاطر، وضعها على خريطة حرارية خمسة في خمسة. ومع ذلك تنبيهان. الدرجة أداة ترتيب لا قياس: فخطران بالدرجة نفسها قد يحتاجان إلى استجابتين مختلفتين تمامًا. وحدد ما يعنيه كل نطاق من حيث التصرف، مثل الدرجات التي تحتاج إلى خطة استجابة يعتمدها المجلس، والدرجات التي يجوز للمالك قبولها.' },
+      { p: 'اضرب الدرجتين أو اجمع بينهما لترتيب المخاطر، وضعها على خريطة حرارية خمسة في خمسة. ومع ذلك تنبيهان. الدرجة أداة ترتيب. فخطران بالدرجة نفسها قد يحتاجان إلى استجابتين مختلفتين تمامًا. وحدد ما يعنيه كل نطاق من حيث التصرف، مثل الدرجات التي تحتاج إلى خطة استجابة يعتمدها المجلس، والدرجات التي يجوز للمالك قبولها.' },
       { h3: 'المخاطر المتأصلة والمتبقية' },
       { p: 'قيّم كل خطر مرتين. الخطر المتأصل هو المستوى قبل مراعاة الضوابط، والخطر المتبقي هو المستوى بعد الضوابط القائمة. والفرق بينهما يُظهر مدى اعتماد المنشأة على ضوابطها، وهو ما يدل المراجعة الداخلية على المواضع التي يهم فيها الاختبار أكثر. وإذا كان الخطر المتبقي أعلى من الشهية المعتمدة، وجب أن يُظهر السجل استجابة مخططة بمالك وتاريخ.' },
       { h2: 'من يملك كل خطر، وما دور مالك المخاطر؟' },
-      { p: 'لكل خطر مالك واحد: مدير مسمى يملك صلاحية التصرف فيه، لا إدارة ولا لجنة. ويحافظ المالك على حداثة الوصف والدرجات، ويتأكد من تشغيل الضوابط، وينفذ خطة الاستجابة، ويتابع مؤشرات المخاطر الرئيسية، ويبلغ عن التغيرات. وقد يكون ملّاك الضوابط أشخاصًا آخرين، لكن مالك الخطر مسؤول عن الصورة كاملة.' },
-      { p: 'وهذا ما يقرره نموذج الخطوط الثلاثة الصادر عن معهد المراجعين الداخليين: الإدارة (الخط الأول) تملك المخاطر وتديرها؛ والوظائف المتخصصة كالمخاطر والالتزام والمالية (الخط الثاني) تدعم وتتحدى؛ والمراجعة الداخلية (الخط الثالث) تقدم تأكيدًا مستقلًا للجهة الحاكمة. والسجل الذي تحتفظ به إدارة المخاطر أو المراجعة وحدها، دون ملّاك من الإدارة، يكسر هذا النموذج.' },
-      { h2: 'ما مؤشرات المخاطر الرئيسية، مع أمثلة؟' },
-      { p: 'مؤشرات المخاطر الرئيسية مقاييس تعطي إنذارًا مبكرًا بأن خطرًا ما يتزايد. وتميز ورقة {lat}COSO{/lat} البحثية عن تطوير هذه المؤشرات بينها وبين مؤشرات الأداء الرئيسية: فمؤشرات الأداء تعكس في الغالب أداءً سابقًا، أما مؤشرات المخاطر فتُختار لتنبه مسبقًا إلى تغير التعرض للخطر. ويحتاج كل مؤشر إلى تعريف، ومصدر بيانات، وتكرار، وحد، وإجراء عند تجاوز الحد.' },
+      { p: 'المالك مدير مسمى واحد يملك صلاحية التصرف في الخطر، ولا تصلح إدارة أو لجنة لهذا الدور. ويحافظ المالك على حداثة الوصف والدرجات، ويتأكد من تشغيل الضوابط، وينفذ خطة الاستجابة، ويتابع مؤشرات المخاطر الرئيسية، ويبلغ عن التغيرات. وقد يكون ملّاك الضوابط أشخاصًا آخرين، لكن مالك الخطر مسؤول عن الصورة كاملة.' },
+      { p: 'وهذا ما يقرره نموذج الخطوط الثلاثة الصادر عن معهد المراجعين الداخليين. فالإدارة (الخط الأول) تملك المخاطر وتديرها، والوظائف المتخصصة كالمخاطر والالتزام والمالية (الخط الثاني) تدعم وتتحدى. أما المراجعة الداخلية (الخط الثالث) تقدم تأكيدًا مستقلًا للجهة الحاكمة. والسجل الذي تحتفظ به إدارة المخاطر أو المراجعة وحدها، دون ملّاك من الإدارة، يكسر هذا النموذج.' },
+      { h2: 'مؤشرات المخاطر الرئيسية: إنذار مبكر بحدود واضحة' },
+      { p: 'هي مقاييس تنبه مبكرًا إلى أن خطرًا ما يتزايد. وتميز ورقة {lat}COSO{/lat} البحثية عن تطوير هذه المؤشرات بينها وبين مؤشرات الأداء الرئيسية: فمؤشرات الأداء تعكس في الغالب أداءً سابقًا، أما مؤشرات المخاطر فتُختار لتنبه مسبقًا إلى تغير التعرض للخطر. ويحتاج كل مؤشر إلى تعريف، ومصدر بيانات، وتكرار، وحد، وإجراء عند تجاوز الحد.' },
       { table: {
         caption: 'أمثلة لمؤشرات المخاطر الرئيسية لمخاطر مالية شائعة (تحدد كل منشأة حدودها)',
         head: ['الخطر', 'مثال للمؤشر', 'المصدر المعتاد'],
@@ -223,7 +221,7 @@ module.exports = {
       } },
       { p: 'وحيث تقع البيانات في النظام المحاسبي، يمكن احتساب المؤشرات آليًا، وهو ما يحفظ صدقها. فالمؤشر الذي يُحدَّث يدويًا كل ربع سنة يُحدَّث غالبًا حين يتذكره أحد.' },
       { h2: 'ماذا يتضمن نموذج سجل المخاطر؟' },
-      { p: 'يغطي الهيكل الآتي ما تحتاجه معظم الشركات المتوسطة. احتفظ به في ورقة لكل فئة مخاطر أو سطر لكل خطر؛ المهم أن تُملأ كل الأعمدة للمخاطر الكبرى.' },
+      { p: 'يغطي الهيكل الآتي ما تحتاجه معظم الشركات المتوسطة. احتفظ به في ورقة لكل فئة مخاطر أو سطر لكل خطر، والمهم أن تُملأ كل الأعمدة للمخاطر الكبرى.' },
       { table: {
         caption: 'سجل المخاطر: هيكل نموذجي عمودًا بعمود',
         head: ['العمود', 'ما يُكتب فيه'],
@@ -239,23 +237,23 @@ module.exports = {
           ['الشهية والاستجابة', 'قبول، أو تخفيف، أو نقل، أو تجنب، مع السبب'],
           ['خطة العمل', 'الإجراءات والمالك وتاريخ الاستحقاق والحالة'],
           ['المؤشرات وحدودها', 'المؤشر والمصدر والتكرار والحد والقيمة الحالية'],
-          ['الاتجاه وآخر مراجعة', 'صاعد أو مستقر أو هابط منذ آخر مراجعة؛ التاريخ والمراجِع']
+          ['الاتجاه وآخر مراجعة', 'صاعد أو مستقر أو هابط منذ آخر مراجعة، مع التاريخ والمراجِع']
         ]
       } },
-      { h2: 'كم مرة يُراجَع سجل المخاطر؟' },
+      { h2: 'دورة مراجعة تبقي السجل حيًا' },
       { p: 'دورة عملية لشركة متوسطة:' },
       { ul: [
         'شهريًا: يحدّث الملّاك المؤشرات وحالة الإجراءات للمخاطر الكبرى، ويجمع مسؤول المالية أو المخاطر الاستثناءات.',
         'ربع سنويًا: تراجع اللجنة الإدارية المخاطر الكبرى وتجاوزات الحدود والإجراءات المتأخرة، وتقرر التعديلات.',
-        'ربع سنويًا أو في كل اجتماع: تراجع لجنة المراجعة أو المجلس المخاطر الكبرى واتجاهها، كما ينبغي أن تنص لائحتها؛ راجع [[blog/audit-committee-charter-template/|نموذج لائحة عمل لجنة المراجعة]].',
+        'ربع سنويًا أو في كل اجتماع: تراجع لجنة المراجعة أو المجلس المخاطر الكبرى واتجاهها، كما ينبغي أن تنص لائحتها، وانظر [[blog/audit-committee-charter-template/|نموذج لائحة عمل لجنة المراجعة]].',
         'سنويًا: تحديث كامل وفق الأهداف والموازنة الجديدة، والتحقق من أن المقاييس والشهية ما زالت مناسبة.',
         'عند الحاجة: بعد حدث كبير، كاستحواذ أو تغيير النظام أو خسارة كبيرة أو تنظيم جديد.'
       ] },
-      { p: 'وفي الشركات السعودية المدرجة، تتضمن لائحة حوكمة الشركات الصادرة عن هيئة السوق المالية فصلًا عن لجنة إدارة المخاطر واختصاصاتها؛ فتحقق من النص الساري لما ينطبق على منشأتك. أما في غيرها فالدورة السابقة ممارسة جيدة لا التزام نظامي.' },
+      { p: 'وفي الشركات السعودية المدرجة، تتضمن لائحة حوكمة الشركات الصادرة عن هيئة السوق المالية فصلًا عن لجنة إدارة المخاطر واختصاصاتها. فتحقق من النص الساري لما ينطبق على منشأتك. أما في غيرها فالدورة السابقة ممارسة جيدة دون أن تكون التزامًا نظاميًا.' },
       { quote: 'سجل مخاطر لم يتغير منذ عام لا يصف المنشأة. إنه يصف الاجتماع الذي كُتب فيه.' },
-      { h2: 'كيف تستخدم المراجعة الداخلية سجل المخاطر؟' },
-      { p: 'تستخدم المراجعة الداخلية (التدقيق الداخلي) السجل مدخلًا من مدخلات خطتها المبنية على المخاطر، لا بديلًا عن تقييمها الخاص. فهي تختبر هل تعمل الضوابط المدرجة بوصفها رئيسية، وتتحدى الدرجات التي تبدو متفائلة، وتبلغ حين يكون الخطر المتبقي أقل من حقيقته. ويشرح مقال [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]] هذا النهج، ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تقييم المخاطر وتخطيط المراجعة الداخلية]] استخدام البيانات في التخطيط.' },
-      { h2: 'ما أشيع أخطاء سجل المخاطر؟' },
+      { h2: 'السجل في يد المراجعة الداخلية' },
+      { p: 'تعامل المراجعة الداخلية (التدقيق الداخلي) السجل مدخلًا من مدخلات خطتها المبنية على المخاطر، إلى جانب تقييمها المستقل. فهي تختبر هل تعمل الضوابط المدرجة بوصفها رئيسية، وتتحدى الدرجات التي تبدو متفائلة، وتبلغ حين يكون الخطر المتبقي أقل من حقيقته. ويشرح مقال [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]] هذا النهج، ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تقييم المخاطر وتخطيط المراجعة الداخلية]] استخدام البيانات في التخطيط.' },
+      { h2: 'سبعة أسباب تُميت السجل' },
       { ul: [
         'مخاطر موصوفة بكلمة واحدة دون سبب أو نتيجة.',
         'درجات بلا تعريفات مكتوبة، فيقيّم كل مدير بطريقته.',
@@ -265,8 +263,8 @@ module.exports = {
         'سجل يُحدَّث مرة في السنة لحزمة المجلس ولا يُستخدم في القرارات.',
         'صلاحية قبول الخطر غير مرتبطة بـ[[blog/delegation-of-authority-matrix/|مصفوفة الصلاحيات المالية]]، فيقبل المخاطر من لا يملك اعتمادها.'
       ] },
-      { p: 'يدير فريق [[services/internal-audit/|المراجعة الداخلية]] في {lat}MFT{/lat} ورش المخاطر، ويبني سجلات المخاطر ومؤشراتها من بيانات النظام، ويستخدم السجل في تخطيط المراجعة الداخلية المبنية على المخاطر للشركات في مصر والسعودية. وتجد نماذج مرتبطة في صفحة [[tools/templates/|النماذج المجانية]].' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}. والمقاييس والأمثلة للتوضيح؛ فعايرها على منشأتك وعلى أي متطلبات تنظيمية تنطبق عليها.' }
+      { p: 'في مصر والسعودية يدير فريق [[services/internal-audit/|المراجعة الداخلية]] في {lat}MFT{/lat} ورش المخاطر، ويبني سجلات المخاطر ومؤشراتها من بيانات النظام، ويستخدم السجل في تخطيط المراجعة الداخلية المبنية على المخاطر. وتجد نماذج مرتبطة في صفحة [[tools/templates/|النماذج المجانية]].' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والمقاييس والأمثلة للتوضيح، فعايرها على منشأتك وعلى أي متطلبات تنظيمية تنطبق عليها.' }
     ],
     faq: [
       { q: 'ما الفرق بين سجل المخاطر ومصفوفة المخاطر؟', a: 'مصفوفة المخاطر (أو الخريطة الحرارية) هي الشبكة المستخدمة لتقييم المخاطر وعرضها حسب الاحتمالية والأثر. أما سجل المخاطر فهو السجل الكامل: الأوصاف والملّاك والضوابط والدرجات والاستجابات والمؤشرات. والمصفوفة عرض واحد لما يحتويه السجل.' },
