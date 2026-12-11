@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Odoo Manufacturing Costing: BoM, Work Centres, WIP | MFT</title>
+  <meta name="description" content="Odoo manufacturing costing: BoM cost, work centre and employee rates, MO cost vs real cost, WIP entries, landed costs and valuation journal entries.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-manufacturing-costing/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/odoo-manufacturing-costing/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Odoo Manufacturing Costing: BoM, Work Centres, WIP | MFT">
+  <meta property="og:description" content="Odoo manufacturing costing: BoM cost, work centre and employee rates, MO cost vs real cost, WIP entries, landed costs and valuation journal entries.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/odoo-manufacturing-costing-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing version steps rising to the target release, marked with a flag in cyan.">
+  <meta property="article:published_time" content="2026-09-17">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Odoo Manufacturing Costing: BoM, Work Centres, WIP | MFT">
+  <meta name="twitter:description" content="Odoo manufacturing costing: BoM cost, work centre and employee rates, MO cost vs real cost, WIP entries, landed costs and valuation journal entries.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/odoo-manufacturing-costing-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing version steps rising to the target release, marked with a flag in cyan.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/","name":"Odoo Manufacturing Costing: BoM, Work Centres, WIP | MFT","description":"Odoo manufacturing costing: BoM cost, work centre and employee rates, MO cost vs real cost, WIP entries, landed costs and valuation journal entries.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"Odoo Manufacturing Costing: BoM, Work Centres, WIP","item":"https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Odoo manufacturing costing: BoM cost, work centres, WIP and valuation entries","description":"Odoo manufacturing costing: BoM cost, work centre and employee rates, MO cost vs real cost, WIP entries, landed costs and valuation journal entries.","inLanguage":"en","datePublished":"2026-09-17","dateModified":"2026-12-09","wordCount":1521,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-manufacturing-costing-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing version steps rising to the target release, marked with a flag in cyan."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-manufacturing-costing-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing version steps rising to the target release, marked with a flag in cyan."}],"abstract":"Odoo manufacturing costing builds each manufacturing order’s cost from component costs and quantities on the bill of materials plus operation time multiplied by work centre and employee hourly rates. Odoo shows a planned MO cost and a real cost, updates the product’s average cost after each completed order, and posts valuation entries through a cost of production account under perpetual valuation. WIP entries are posted manually.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"Odoo manufacturing costing, Odoo BoM cost, Odoo work center cost per hour, Odoo MO cost vs real cost, Odoo work in progress accounting entry, Odoo landed costs, Odoo cost of production account","about":[{"@type":"Thing","name":"Odoo Manufacturing"},{"@type":"Thing","name":"Bill of materials (BoM)"},{"@type":"Thing","name":"Work centres and operations"},{"@type":"Thing","name":"Work in progress (WIP)"},{"@type":"Thing","name":"Landed costs"},{"@type":"Thing","name":"IAS 2 Inventories"}],"citation":[{"@type":"CreativeWork","name":"Odoo documentation 20.0, Manufacturing order costs (MO cost, real cost, work centre and employee cost)","url":"https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html"},{"@type":"CreativeWork","name":"Odoo documentation 20.0, Work-in-progress costs","url":"https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/work_in_progress.html"},{"@type":"CreativeWork","name":"Odoo documentation 20.0, Inventory valuation (accounting: perpetual and periodic, cost of production account)","url":"https://www.odoo.com/documentation/20.0/applications/finance/accounting/get_started/inventory_valuation.html"},{"@type":"CreativeWork","name":"Odoo documentation 20.0, Inventory valuation cheat sheet","url":"https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/inventory_valuation/cheat_sheet.html"},{"@type":"CreativeWork","name":"Odoo documentation 20.0, Landed costs","url":"https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/inventory_valuation/landed_costs.html"},{"@type":"CreativeWork","name":"Odoo documentation 19.0, Bills of materials (by-products)","url":"https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html"},{"@type":"CreativeWork","name":"IFRS Foundation, IAS 2 Inventories","url":"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"},{"@type":"CreativeWork","name":"IFRS Foundation, Use of IFRS Standards by jurisdiction: Egypt","url":"https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/egypt/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/","url":"https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/","name":"Odoo manufacturing costing: BoM cost, work centres, WIP and valuation entries","inLanguage":"en","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between MO cost and real cost in Odoo?","acceptedAnswer":{"@type":"Answer","text":"The MO cost is the planned cost from the bill of materials, using BoM quantities, default durations and the work centre’s per-employee rate. The real cost uses quantities actually consumed, real durations and each employee’s own hourly cost. When the order is produced, the MO cost updates to match the real cost."}},{"@type":"Question","name":"Does Odoo include labour and overhead in product cost?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the BoM has operations and the work centres have a cost per hour and a per-employee cost. Without operations or rates, the product cost includes materials only."}},{"@type":"Question","name":"Does Odoo post work in progress automatically?","acceptedAnswer":{"@type":"Answer","text":"No. Odoo documentation states that WIP entries must be posted manually from the manufacturing order, reflect costs incurred at that moment, and are reversed, by default the next day."}},{"@type":"Question","name":"Why does Compute Price from BoM not keep my cost?","acceptedAnswer":{"@type":"Answer","text":"Because Odoo keeps averaging the real cost of each completed manufacturing order into the product cost. The button resets the cost to the BoM estimate only until the next order is produced."}},{"@type":"Question","name":"Can landed costs be used with standard cost in Odoo?","acceptedAnswer":{"@type":"Answer","text":"Odoo documentation states that products on the original purchase order must use a FIFO or AVCO costing method for a landed cost to be applied from a vendor bill."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/odoo-manufacturing-costing/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Odoo</li></ol></nav>
+      <p class="eyebrow">Odoo</p>
+      <h1>Odoo manufacturing costing: BoM cost, work centres, WIP and valuation entries</h1>
+      <p class="lead">Odoo computes a planned and a real cost for every manufacturing order and feeds the result into the product’s cost. Whether that number is right depends on the bill of materials, the work centre rates and the valuation settings. Here is how each piece works and what accountants should check.</p>
+      <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-17"><span class="lat">17 September 2026</span></time><span><span class="lat">7</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-09"><span class="lat">9 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/odoo-manufacturing-costing-800.webp 800w, /assets/img/blog/odoo-manufacturing-costing-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/odoo-manufacturing-costing-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing version steps rising to the target release, marked with a flag in cyan." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">Odoo manufacturing costing builds each manufacturing order’s cost from component costs and quantities on the bill of materials plus operation time multiplied by work centre and employee hourly rates. Odoo shows a planned MO cost and a real cost, updates the product’s average cost after each completed order, and posts valuation entries through a cost of production account under perpetual valuation. WIP entries are posted manually.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>As documented in Odoo 19 and 20 documentation as of 9 December 2026, the MO cost is the planned cost from the BoM; the real cost uses actual component quantities, actual durations and each employee’s own hourly cost.</li><li>Work centre cost per hour and the per-employee rate drive the operations cost; if they are zero, the product cost is materials only.</li><li>After each completed order, the product’s cost moves towards the average of real costs; Compute Price from BoM resets it only until the next order.</li><li>Under Anglo-Saxon perpetual valuation, a validated manufacturing order debits finished goods and credits components, with the cost of production account set on the production location as the counterpart.</li><li>WIP entries are not automatic: they are posted manually from the manufacturing order and reversed, by default the next day.</li><li>Landed costs such as freight and customs need FIFO or AVCO product categories; set the split method deliberately.</li></ul></aside>
+      <p>For a manufacturer, product cost is the number behind almost every decision: price lists, margins by customer, make or buy, and the inventory value on the balance sheet. Odoo calculates it automatically, which is both the strength and the risk: the calculation is only as good as the data behind it. This guide explains how Odoo manufacturing costing works as documented in Odoo 19 and 20 documentation as of 9 December 2026, and the checks we run for factories in Egypt and Saudi Arabia before trusting the figures.</p>
+<p>If you have not yet chosen a costing method, start with our guide to <a href="/en/blog/odoo-inventory-valuation-fifo-avco/">inventory valuation in Odoo: FIFO, AVCO and standard cost</a>, and for the accounting changes in the latest version, <a href="/en/blog/odoo-20-inventory-valuation-changes/">Odoo 20 inventory valuation changes</a>.</p>
+<h2>How does Odoo calculate manufacturing cost?</h2>
+<p>Odoo calculates manufacturing cost from the configuration of the bill of materials (BoM): the cost and quantity of each component, plus the cost of each operation, which is the operation’s duration multiplied by the hourly cost of the work centre where it is carried out and the hourly cost of the employees who work on it. Odoo then tracks two figures for every manufacturing order (MO).</p>
+<div class="table-wrap" role="region" aria-label="MO cost and real cost in Odoo, as documented in Odoo 19 and 20 documentation as of 9 December 2026" tabindex="0"><table class="data-table">
+  <caption>MO cost and real cost in Odoo, as documented in Odoo 19 and 20 documentation as of 9 December 2026</caption>
+  <thead><tr><th scope="col">Element</th><th scope="col">MO cost (planned)</th><th scope="col">Real cost (actual)</th></tr></thead>
+  <tbody><tr><th scope="row">Components</th><td>BoM quantities at the component cost</td><td>Quantities actually consumed at the component cost</td></tr><tr><th scope="row">Operation time</th><td>Default duration on the BoM operation</td><td>Real duration recorded on the work orders</td></tr><tr><th scope="row">Work centre rate</th><td>Cost per hour set on the work centre</td><td>Same rate, for the real duration</td></tr><tr><th scope="row">Labour rate</th><td>Per-employee cost set on the work centre</td><td>Hourly cost on each employee’s own record</td></tr><tr><th scope="row">After completion</th><td>Updated to match the real cost when the MO is produced</td><td>Feeds the product’s average manufacturing cost</td></tr></tbody>
+</table></div>
+<p>Before work starts, both columns show the same estimate. Once production begins, they diverge if more material is used, operations take longer, or the employee’s rate differs from the work centre’s per-employee rate. The MO overview flags significant differences in red or green, which makes it a useful daily review screen for the production controller.</p>
+<h2>How do you set up BoM cost and component cost?</h2>
+<p>A BoM needs two things for costing to work: every component with its quantity, and every operation with its work centre and default duration. Missing operations are the most common reason a product looks cheaper in Odoo than on the factory floor.</p>
+<ul class="check-list"><li>Component cost comes from the product’s Cost field, computed from purchase history under the costing method of its category. A manually typed cost is overwritten by later purchases for automatically computed costs.</li><li>Default duration can be set manually or computed from tracked time over a number of past work orders; computed durations keep the standard close to reality.</li><li>By-products can be added to a BoM once the feature is enabled; decide how their value is treated, because it changes the main product’s cost.</li><li>Scrap during production reduces stock and value; recurring scrap should be reflected in BoM quantities, not left as a surprise in the variance.</li></ul>
+<h2>How do work centre costs work in Odoo?</h2>
+<p>Work centre costs in Odoo are set per work centre as a cost per hour for the work centre itself and a cost per hour per employee. The work centre rate is how machine running costs and production overheads are absorbed into the product; the employee rate absorbs direct labour.</p>
+<p>Odoo applies the per-employee rate on the work centre to the planned MO cost, but the real cost uses each employee’s own hourly cost from the Employees app. If an employee’s hourly cost is blank or outdated, the real cost of every order they work on is wrong. Review the employee rates whenever payroll changes, and link the work centre overhead rate to your budget: budgeted production overheads divided by expected productive hours gives a rate you can defend.</p>
+<p>Accounting standards set the frame. IAS 2 requires inventories to include conversion costs, with fixed production overheads allocated on the basis of normal capacity, and abnormal waste expensed rather than capitalised. Saudi companies apply IFRS as endorsed by SOCPA; Egyptian companies apply Egyptian Accounting Standards, which have their own inventories standard. Odoo applies whatever rate you give it; the standard decides whether that rate is acceptable.</p>
+<h2>Why does the product cost change after each manufacturing order?</h2>
+<p>The product cost changes because Odoo tracks an average manufacturing cost across completed orders. When an MO is produced, its real cost is averaged into the product’s Cost field. Odoo’s own example shows a product with a BoM cost of 65 whose first order costs 70 because operations ran ten minutes longer; the product cost then shows 67.50.</p>
+<p>The Compute Price from BoM button resets the cost to the BoM estimate, but Odoo states that this is not permanent: the next completed order moves the average again. If management wants a fixed standard for pricing, record it separately from the valuation cost, and analyse the difference rather than overwriting it.</p>
+<h2>What journal entries does manufacturing create in Odoo?</h2>
+<p>The entries depend on the valuation method set in the Accounting settings. Odoo’s documentation describes Periodic (at closing), where inventory value is updated only when the stock closing entry is generated, and Perpetual (at invoicing), combined with the closing process for movements not yet invoiced.</p>
+<p>Under the Anglo-Saxon standard with perpetual valuation, the valuation accounts for finished products and components are updated when the MO is validated, and the cost of production account set on the production location is the counterpart for both. Odoo’s cheat sheet illustrates it as follows:</p>
+<div class="table-wrap" role="region" aria-label="Manufacturing order entry under Anglo-Saxon perpetual valuation, from Odoo’s inventory valuation cheat sheet (Odoo 20 documentation)" tabindex="0"><table class="data-table">
+  <caption>Manufacturing order entry under Anglo-Saxon perpetual valuation, from Odoo’s inventory valuation cheat sheet (Odoo 20 documentation)</caption>
+  <thead><tr><th scope="col">Account</th><th scope="col">Debit</th><th scope="col">Credit</th></tr></thead>
+  <tbody><tr><th scope="row">Manufactured products inventory</th><td>52</td><td></td></tr><tr><th scope="row">Cost of production</th><td></td><td>52</td></tr><tr><th scope="row">Raw materials inventory</th><td></td><td>50</td></tr><tr><th scope="row">Cost of production</th><td>50</td><td></td></tr></tbody>
+</table></div>
+<p>In this example, the 2 difference is the operations cost absorbed into the finished product. Our reading, which you should confirm with your partner on your own database, is that the cost of production account then carries the absorbed labour and overhead, which should be compared each month with actual labour and overhead incurred: the gap is your under- or over-absorption, to be analysed and treated under your accounting policy. Under periodic valuation, manufacturing orders are not posted directly; production variations appear at closing.</p>
+<h3>Work in progress entries</h3>
+<p>For long production runs, Odoo lets you post a WIP entry from the MO, valuing components, work centre and labour costs already incurred at real cost. Odoo’s documentation is explicit that WIP entries are not tied to MO progress automatically: they reflect costs at the moment they are posted, must be posted manually, and are reversed, by default with a reversal scheduled for the next day. The default accounts are a WIP account and a WIP overhead account, both configurable. For a month-end balance sheet, post WIP for open orders at the closing date and confirm the reversal in the next period.</p>
+<h2>How do landed costs affect manufacturing cost in Odoo?</h2>
+<p>Landed costs add freight, insurance, customs duties and similar charges to the value of received products. In Odoo, you enable Landed Costs in the Inventory settings, choose a journal, and create landed cost products of the Service type with a default split method: equal, by quantity, by current cost, by weight or by volume. Products on the original purchase order must belong to a category using FIFO or AVCO.</p>
+<p>For an importer that manufactures, landed costs matter twice: they raise the component cost, and that cost flows into every MO that consumes the component. Customs duties are a cost of the material; recoverable VAT on import is not, so keep it out of the landed cost lines.</p>
+<blockquote class="pull"><p>Odoo will cost every order to the cent. The question is whether the rates behind it were set by someone who knows the factory.</p></blockquote>
+<h2>What should accountants check in Odoo manufacturing costing?</h2>
+<ol class="steps-list"><li>Every active BoM has operations with work centres and realistic durations; products with materials-only cost are listed and justified.</li><li>Work centre and employee hourly costs are reviewed at least annually against payroll and the overhead budget.</li><li>The production location has a cost of production account under perpetual valuation, and its balance is analysed monthly.</li><li>MOs with large differences between MO cost and real cost are reviewed weekly, with the cause recorded.</li><li>Open MOs at month end are listed, and WIP is posted and reversed in the right periods.</li><li>Product categories use the intended costing method, and landed costs are applied before the goods are consumed where possible.</li><li>The inventory valuation report reconciles to the general ledger, and a physical count supports the quantities; our <a href="/en/blog/inventory-count-audit-program/">inventory count audit programme</a> covers the count.</li></ol>
+<p>Analytic accounting can add a cost centre view of production overheads; see <a href="/en/blog/odoo-analytic-accounting-budgets/">analytic accounting and budgets in Odoo</a>. Manufacturing usually adds weeks to an implementation; the <a href="/en/tools/odoo-scope-estimator/">Odoo scope estimator</a> treats it as a separate driver.</p>
+<p>MFT’s <a href="/en/services/odoo-erp/">Odoo team</a> configures manufacturing and costing for factories in Egypt and supports Saudi manufacturers with Odoo configuration and readiness reviews. Our <a href="/en/services/internal-audit/">internal audit team</a> tests the production and inventory cycle, including BoM changes and cost variances.</p>
+<p>This article is general information as of 9 December 2026. Odoo behaviour depends on version, edition and settings; test any accounting flow in a copy of your database before relying on it.</p>
+      <aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">A free tool for this topic</p><p class="tool-callout-name">Odoo project scope estimator</p><p>Eight questions give you a first scope profile: apps, integrations, complexity and what drives the cost.</p><p class="cta-row"><a class="btn btn-ghost btn-sm" href="/en/tools/odoo-scope-estimator/">Open the tool</a></p></aside>
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html" rel="noopener" target="_blank">Odoo documentation 20.0, Manufacturing order costs (MO cost, real cost, work centre and employee cost)</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/work_in_progress.html" rel="noopener" target="_blank">Odoo documentation 20.0, Work-in-progress costs</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/finance/accounting/get_started/inventory_valuation.html" rel="noopener" target="_blank">Odoo documentation 20.0, Inventory valuation (accounting: perpetual and periodic, cost of production account)</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/inventory_valuation/cheat_sheet.html" rel="noopener" target="_blank">Odoo documentation 20.0, Inventory valuation cheat sheet</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/inventory_valuation/landed_costs.html" rel="noopener" target="_blank">Odoo documentation 20.0, Landed costs</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html" rel="noopener" target="_blank">Odoo documentation 19.0, Bills of materials (by-products)</a></li><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" rel="noopener" target="_blank">IFRS Foundation, IAS 2 Inventories</a></li><li><a href="https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/egypt/" rel="noopener" target="_blank">IFRS Foundation, Use of IFRS Standards by jurisdiction: Egypt</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=odoo-erp#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fodoo-manufacturing-costing%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>What is the difference between MO cost and real cost in Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>The MO cost is the planned cost from the bill of materials, using BoM quantities, default durations and the work centre’s per-employee rate. The real cost uses quantities actually consumed, real durations and each employee’s own hourly cost. When the order is produced, the MO cost updates to match the real cost.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Does Odoo include labour and overhead in product cost?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Yes, if the BoM has operations and the work centres have a cost per hour and a per-employee cost. Without operations or rates, the product cost includes materials only.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Does Odoo post work in progress automatically?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. Odoo documentation states that WIP entries must be posted manually from the manufacturing order, reflect costs incurred at that moment, and are reversed, by default the next day.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Why does Compute Price from BoM not keep my cost?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Because Odoo keeps averaging the real cost of each completed manufacturing order into the product cost. The button resets the cost to the BoM estimate only until the next order is produced.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>Can landed costs be used with standard cost in Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Odoo documentation states that products on the original purchase order must use a FIFO or AVCO costing method for a landed cost to be applied from a vendor bill.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-accounting-implementation-steps/">Odoo accounting implementation steps, and the mistakes that cost the most</a></h2>
+    <p>Installing Odoo takes an afternoon. An implementation an auditor will accept takes phases, and each one ends in a reconciliation.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-21"><span class="lat">21 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-inventory-valuation-fifo-avco/">FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</a></h2>
+    <p>The costing method decides the gross margin the board sees every month. It is easy to choose during setup and expensive to change later.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-01-18"><span class="lat">18 January 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/month-end-close-checklist-odoo/">Month-end close checklist for Odoo that a reviewer can sign</a></h2>
+    <p>Most of the tools are already in Odoo. What is usually missing is the order, the evidence and the sign-off.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20Odoo%20Manufacturing%20Costing%3A%20BoM%2C%20Work%20Centres%2C%20WIP" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>

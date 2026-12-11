@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Standard Costing and Variance Analysis Guide | MFT</title>
+  <meta name="description" content="Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/standard-costing-variance-analysis/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/standard-costing-variance-analysis/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Standard Costing and Variance Analysis Guide | MFT">
+  <meta property="og:description" content="Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/standard-costing-variance-analysis-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stock-level chart that falls and is replenished in a sawtooth above a dashed safety stock line, the reorder point highlighted in cyan.">
+  <meta property="article:published_time" content="2026-11-01">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Standard Costing and Variance Analysis Guide | MFT">
+  <meta name="twitter:description" content="Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/standard-costing-variance-analysis-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stock-level chart that falls and is replenished in a sawtooth above a dashed safety stock line, the reorder point highlighted in cyan.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/","name":"Standard Costing and Variance Analysis Guide | MFT","description":"Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"Standard Costing and Variance Analysis Guide","item":"https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Standard costing and variance analysis: material, labour and overhead variances explained","description":"Standard costing and variance analysis for manufacturers: material price and usage, labour rate and efficiency, overhead variances, IAS 2 rules and Odoo set-up.","inLanguage":"en","datePublished":"2026-11-01","dateModified":"2026-12-09","wordCount":1623,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/standard-costing-variance-analysis-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stock-level chart that falls and is replenished in a sawtooth above a dashed safety stock line, the reorder point highlighted in cyan."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/standard-costing-variance-analysis-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stock-level chart that falls and is replenished in a sawtooth above a dashed safety stock line, the reorder point highlighted in cyan."}],"abstract":"Standard costing and variance analysis compares what production should have cost, at standard prices and quantities for the actual output, with what it did cost. The difference is split into material price and usage, labour rate and efficiency, and overhead spending and volume variances, so each one can be traced to purchasing, production or capacity. IAS 2 allows standard costs for inventory only if the result approximates actual cost.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"standard costing and variance analysis, material price variance and usage variance, labour rate and efficiency variance, fixed overhead volume variance, standard cost IAS 2, Odoo standard price manufacturing, how to calculate cost variances","about":[{"@type":"Thing","name":"Standard costing"},{"@type":"Thing","name":"Variance analysis"},{"@type":"Thing","name":"IAS 2 Inventories"},{"@type":"Thing","name":"Manufacturing cost accounting"},{"@type":"Thing","name":"Odoo Manufacturing"}],"citation":[{"@type":"CreativeWork","name":"IFRS Foundation, IAS 2 Inventories (standard page and summary)","url":"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"},{"@type":"CreativeWork","name":"IFRS Foundation, IAS 2 Inventories, full text (2026 issued standards)","url":"https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html"},{"@type":"CreativeWork","name":"IFRS Foundation, Egypt jurisdiction profile (use of IFRS Accounting Standards)","url":"https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/egypt-ifrs-profile.pdf"},{"@type":"CreativeWork","name":"Odoo, Manufacturing order costs (Odoo 19.0 documentation)","url":"https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html"},{"@type":"CreativeWork","name":"King Saud University, faculty material on material and labour variance models (Arabic)","url":"https://faculty.ksu.edu.sa/sites/default/files/lfsl_lsds-nmwdhj_nhrft_lmwd.pdf"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/","url":"https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/","name":"Standard costing and variance analysis: material, labour and overhead variances explained","inLanguage":"en","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between standard costing and actual costing?","acceptedAnswer":{"@type":"Answer","text":"Actual costing values production at the costs actually incurred, which arrive late and fluctuate. Standard costing values production at predetermined costs and records the difference as variances. Many manufacturers use standard costs for daily valuation and analyse variances monthly."}},{"@type":"Question","name":"Is a favourable variance always good?","acceptedAnswer":{"@type":"Answer","text":"No. A favourable material price variance from cheaper, lower-quality material can cause a larger adverse usage variance, and a favourable labour variance can come from skipping quality checks. Read variances together."}},{"@type":"Question","name":"Can we value inventory at standard cost in the financial statements?","acceptedAnswer":{"@type":"Answer","text":"IAS 2 allows the standard cost method if the result approximates actual cost, and requires standards to be reviewed regularly and revised where needed. If standards are outdated, update them or allocate variances between inventory and cost of sales."}},{"@type":"Question","name":"Where do variances go in the financial statements?","acceptedAnswer":{"@type":"Answer","text":"Normal variances are generally included in cost of sales or allocated between cost of sales and inventory so that inventory approximates cost. Unabsorbed fixed overhead from low production and abnormal waste are expensed in the period."}},{"@type":"Question","name":"How often should standard costs be updated?","acceptedAnswer":{"@type":"Answer","text":"IAS 2 does not set a frequency; it requires regular review. In practice many manufacturers review annually and update earlier when material prices, exchange rates or recipes change significantly."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/standard-costing-variance-analysis/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Odoo</li></ol></nav>
+      <p class="eyebrow">Odoo</p>
+      <h1>Standard costing and variance analysis: material, labour and overhead variances explained</h1>
+      <p class="lead">A standard cost is only useful if someone reads the variances every month and acts on them. Here is how standard costing works in a factory, the formulas for material, labour and overhead variances with a worked example, what IAS 2 says about standard costs, and how to run it in Odoo.</p>
+      <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-11-01"><span class="lat">1 November 2026</span></time><span><span class="lat">7</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-09"><span class="lat">9 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/standard-costing-variance-analysis-800.webp 800w, /assets/img/blog/standard-costing-variance-analysis-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/standard-costing-variance-analysis-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a stock-level chart that falls and is replenished in a sawtooth above a dashed safety stock line, the reorder point highlighted in cyan." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">Standard costing and variance analysis compares what production should have cost, at standard prices and quantities for the actual output, with what it did cost. The difference is split into material price and usage, labour rate and efficiency, and overhead spending and volume variances, so each one can be traced to purchasing, production or capacity. IAS 2 allows standard costs for inventory only if the result approximates actual cost.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>A standard cost is a target per unit: quantity of each input multiplied by a standard price, set for normal efficiency and capacity.</li><li>Material variances split into price (purchasing) and usage (production); labour into rate and efficiency; fixed overhead into spending and volume.</li><li>Compute variances on the actual output, not the budgeted output, or the numbers mix volume effects with efficiency.</li><li>IAS 2 permits standard costs for measuring inventory only if the result approximates cost, and requires standards to be reviewed regularly.</li><li>Large, persistent variances mean the standard is wrong or the process is out of control; both need a decision, not just a report.</li></ul></aside>
+      <p>Manufacturers in Egypt and Saudi Arabia often set a product cost once, when the bill of materials is first built, and then leave it. Raw material prices move with the exchange rate, recipes change, machines slow down, and the cost on the system drifts away from reality. Standard costing done properly turns that drift into information: every month, the gap between standard and actual is split into variances that point to a specific cause and a specific owner. This guide explains the method, the formulas, a worked example and the accounting rules that apply, as of 9 December 2026.</p>
+<h2>What is standard costing and variance analysis?</h2>
+<p>A standard cost is the expected cost of one unit of product under normal conditions. It is built from the bill of materials and the routing: the standard quantity of each material multiplied by its standard price, the standard hours of labour or machine time multiplied by a standard rate, and an overhead absorption rate. The standard cost card for a product lists each of these lines.</p>
+<p>Standard costing has three uses. It values inventory and cost of sales quickly, without waiting for every actual cost to arrive. It gives sales and pricing a stable reference. And it creates the basis for variance analysis, which is where most of the management value lies.</p>
+<div class="table-wrap" role="region" aria-label="Illustrative standard cost card for one unit (hypothetical figures, in currency units)" tabindex="0"><table class="data-table">
+  <caption>Illustrative standard cost card for one unit (hypothetical figures, in currency units)</caption>
+  <thead><tr><th scope="col">Cost element</th><th scope="col">Standard quantity</th><th scope="col">Standard price or rate</th><th scope="col">Standard cost per unit</th></tr></thead>
+  <tbody><tr><th scope="row">Direct material</th><td>2.0 kg</td><td>40 per kg</td><td>80</td></tr><tr><th scope="row">Direct labour</th><td>0.5 hours</td><td>30 per hour</td><td>15</td></tr><tr><th scope="row">Fixed production overhead</th><td>1 unit</td><td>50 per unit (budget 60,000 for 1,200 units)</td><td>50</td></tr><tr><th scope="row">Total standard cost</th><td></td><td></td><td>145</td></tr></tbody>
+</table></div>
+<h2>What does IAS 2 say about standard costs?</h2>
+<p>IAS 2 Inventories allows techniques such as the standard cost method to be used for convenience if the results approximate cost. It adds that standard costs take into account normal levels of materials and supplies, labour, efficiency and capacity utilisation, and that they are regularly reviewed and, if necessary, revised in the light of current conditions. Egyptian Accounting Standard No. 2 is based on IAS 2; check the Egyptian text for any local differences.</p>
+<p>The practical consequence is that a standard cost is not a free choice. If material prices have risen and the standard has not, inventory valued at standard is understated and the variances sitting in the profit and loss account belong partly in inventory. At each reporting date, either update the standards or allocate material variances between inventory and cost of sales so that inventory approximates actual cost. Abnormal amounts, such as abnormal waste, stay in the profit and loss account; IAS 2 excludes them from inventory cost.</p>
+<h2>How do you calculate material price and usage variances?</h2>
+<p>Material variances answer two separate questions: did we pay the standard price, and did we use the standard quantity for what we actually produced? The formulas below use the convention that a positive result is favourable and a negative result is adverse.</p>
+<ul class="check-list"><li>Material price variance = (standard price minus actual price) multiplied by actual quantity. Owner: purchasing, plus treasury where the exchange rate drives the price.</li><li>Material usage variance = (standard quantity for actual output minus actual quantity used) multiplied by standard price. Owner: production.</li><li>Total material variance = standard cost of actual output minus actual material cost. It equals price plus usage.</li></ul>
+<p>Many companies calculate the price variance when material is purchased rather than when it is used, so that inventory is held at standard price from the start. That is the logic behind a price difference account in most ERP systems. Either way, define the point of calculation once and keep it consistent.</p>
+<h2>How do you calculate labour rate and efficiency variances?</h2>
+<p>Labour variances follow the same pattern, with hours instead of kilograms. The rate variance is (standard rate minus actual rate) multiplied by actual hours; it usually reflects overtime, grade mix or a pay change. The efficiency variance is (standard hours for actual output minus actual hours) multiplied by standard rate; it reflects downtime, training, poor materials or a routing that no longer matches the floor. Where machines drive the process, apply the same logic to machine hours.</p>
+<h2>How are overhead variances calculated?</h2>
+<p>Fixed production overhead is absorbed into products at a predetermined rate based on normal capacity. When actual overhead or actual output differ from the budget, overhead is under- or over-absorbed, and the difference splits into two variances.</p>
+<ul class="check-list"><li>Fixed overhead spending (expenditure) variance = budgeted fixed overhead minus actual fixed overhead.</li><li>Fixed overhead volume variance = (actual output minus budgeted output) multiplied by the standard absorption rate per unit.</li><li>Variable overhead variances follow the material and labour pattern: a spending variance on the actual hours, and an efficiency variance on the hours saved or lost.</li></ul>
+<p>The volume variance is where cost accounting meets IAS 2. If the budgeted output equals normal capacity and actual output falls below it, the adverse volume variance represents unallocated overhead. IAS 2 says fixed overhead allocated to each unit is not increased because of low production; the unallocated amount is expensed in the period. We cover the allocation rules in detail in <a href="/en/blog/manufacturing-overhead-allocation/">overhead allocation and work in progress in manufacturing</a>.</p>
+<h2>Worked example: variances for one month</h2>
+<p>Using the hypothetical standard cost card above, the factory produced 1,000 units in the month (budget 1,200). It used 2,150 kg of material bought at 42 per kg, worked 540 labour hours at 32 per hour, and incurred fixed overhead of 62,000. All figures are illustrative.</p>
+<div class="table-wrap" role="region" aria-label="Variance analysis for the month (hypothetical figures; A = adverse, F = favourable)" tabindex="0"><table class="data-table">
+  <caption>Variance analysis for the month (hypothetical figures; A = adverse, F = favourable)</caption>
+  <thead><tr><th scope="col">Variance</th><th scope="col">Calculation</th><th scope="col">Result</th></tr></thead>
+  <tbody><tr><th scope="row">Material price</th><td>(40 minus 42) x 2,150 kg</td><td>4,300 A</td></tr><tr><th scope="row">Material usage</th><td>(2,000 kg minus 2,150 kg) x 40</td><td>6,000 A</td></tr><tr><th scope="row">Labour rate</th><td>(30 minus 32) x 540 hours</td><td>1,080 A</td></tr><tr><th scope="row">Labour efficiency</th><td>(500 hours minus 540 hours) x 30</td><td>1,200 A</td></tr><tr><th scope="row">Fixed overhead spending</th><td>60,000 minus 62,000</td><td>2,000 A</td></tr><tr><th scope="row">Fixed overhead volume</th><td>(1,000 minus 1,200 units) x 50</td><td>10,000 A</td></tr><tr><th scope="row">Total</th><td>Standard cost of 1,000 units 145,000 vs actual 169,580</td><td>24,580 A</td></tr></tbody>
+</table></div>
+<p>Read together, the variances tell a story. Material cost overran by 10,300, of which 6,000 came from usage, not price: the factory used 7.5 percent more material than the recipe allows, which is a production and quality question before it is a purchasing one. The largest single variance is volume: 200 units below budget left 10,000 of fixed overhead unabsorbed. If 1,200 units is the normal capacity, that 10,000 is an expense of the month and does not belong in the closing inventory.</p>
+<blockquote class="pull"><p>A variance report that nobody signs off is just arithmetic. The value is in the conversation it forces between purchasing, production and finance.</p></blockquote>
+<h2>Why do variances often mislead?</h2>
+<ul class="check-list"><li>Outdated standards: if the standard price is a year old, the price variance measures inflation and exchange rates, not purchasing performance.</li><li>Wrong base: calculating usage on budgeted output instead of actual output mixes volume and efficiency.</li><li>Trade-offs hidden across lines: a cheaper material can produce a favourable price variance and a larger adverse usage variance.</li><li>Bill of materials errors: missing scrap allowances or wrong units of measure create permanent usage variances that nobody investigates.</li><li>Timing: materials issued to orders that are still open sit in work in progress, so variances appear only when orders close.</li></ul>
+<h2>How do you run standard costing in Odoo?</h2>
+<p>In Odoo, the costing method is set on the product category: Standard Price, Average Cost (AVCO) or First In First Out (FIFO). Under Standard Price, products are valued at the cost on the product form. Odoo’s manufacturing documentation distinguishes the MO cost, which reflects the bill of materials configuration, from the real cost recalculated after production from actual component quantities, work order durations and hourly costs. Work centre hourly costs are set on the work centre form.</p>
+<ol class="steps-list"><li>Decide the costing method per product category with your accountant; mixing methods across categories is allowed but must be deliberate.</li><li>Keep bills of materials and routings current, including scrap allowances, so the standard reflects the real recipe.</li><li>Set work centre hourly costs and employee costs to standard rates reviewed at least annually.</li><li>Use the MO cost analysis to compare expected and real cost per order, and review orders with large differences.</li><li>With automated inventory valuation, configure the price difference account and review it monthly; it is where purchase price variances accumulate.</li><li>At each reporting date, review standards against recent actual costs and update them, or allocate variances, so inventory approximates cost.</li></ol>
+<p>Field names and accounting flows differ between Odoo versions, so confirm them in the version you run. The choice between standard, AVCO and FIFO is explained in <a href="/en/blog/odoo-inventory-valuation-fifo-avco/">inventory valuation in Odoo: FIFO vs AVCO</a>, and the newer behaviour in <a href="/en/blog/odoo-20-inventory-valuation-changes/">the inventory valuation changes in Odoo 20</a>.</p>
+<h2>What should the monthly variance review cover?</h2>
+<ul class="check-list"><li>A one-page variance summary by element and by product line, with the top five variances explained by their owners.</li><li>A threshold for investigation, set by management, and a log of explanations and actions.</li><li>A check that open manufacturing orders and work in progress reconcile to the ledger before variances are read.</li><li>A quarterly decision on which standards to update, approved by finance and operations.</li><li>A link to the margin report, so sales sees product cost at a current standard.</li></ul>
+<p>Manufacturing controls in Odoo are also covered in the <a href="/en/blog/academy-manufacturing-quality/">Academy guide to manufacturing and quality controls</a>, and the close sequence in <a href="/en/blog/month-end-close-checklist-odoo/">the month-end close checklist in Odoo</a>.</p>
+<h2>Where does MFT fit?</h2>
+<p>MFT sets up product costing in Odoo Manufacturing, builds standard cost cards from your bills of materials and routings, designs the monthly variance report and reconciles work in progress and inventory to the ledger. Internal audit can test whether standards are reviewed and variances investigated. The SEG platform checks manufacturing-related controls in Odoo read-only, such as active bills of materials, work orders on manufacturing orders and a separate work-in-progress account. MFT does not sign statutory audit opinions.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" rel="noopener" target="_blank">IFRS Foundation, IAS 2 Inventories (standard page and summary)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html" rel="noopener" target="_blank">IFRS Foundation, IAS 2 Inventories, full text (2026 issued standards)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/egypt-ifrs-profile.pdf" rel="noopener" target="_blank">IFRS Foundation, Egypt jurisdiction profile (use of IFRS Accounting Standards)</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html" rel="noopener" target="_blank">Odoo, Manufacturing order costs (Odoo 19.0 documentation)</a></li><li><a href="https://faculty.ksu.edu.sa/sites/default/files/lfsl_lsds-nmwdhj_nhrft_lmwd.pdf" rel="noopener" target="_blank">King Saud University, faculty material on material and labour variance models (Arabic)</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=odoo-erp#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fstandard-costing-variance-analysis%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>What is the difference between standard costing and actual costing?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Actual costing values production at the costs actually incurred, which arrive late and fluctuate. Standard costing values production at predetermined costs and records the difference as variances. Many manufacturers use standard costs for daily valuation and analyse variances monthly.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>Is a favourable variance always good?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>No. A favourable material price variance from cheaper, lower-quality material can cause a larger adverse usage variance, and a favourable labour variance can come from skipping quality checks. Read variances together.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Can we value inventory at standard cost in the financial statements?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>IAS 2 allows the standard cost method if the result approximates actual cost, and requires standards to be reviewed regularly and revised where needed. If standards are outdated, update them or allocate variances between inventory and cost of sales.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Where do variances go in the financial statements?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Normal variances are generally included in cost of sales or allocated between cost of sales and inventory so that inventory approximates cost. Unabsorbed fixed overhead from low production and abnormal waste are expensed in the period.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>How often should standard costs be updated?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>IAS 2 does not set a frequency; it requires regular review. In practice many manufacturers review annually and update earlier when material prices, exchange rates or recipes change significantly.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-accounting-implementation-steps/">Odoo accounting implementation steps, and the mistakes that cost the most</a></h2>
+    <p>Installing Odoo takes an afternoon. An implementation an auditor will accept takes phases, and each one ends in a reconciliation.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-21"><span class="lat">21 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-inventory-valuation-fifo-avco/">FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</a></h2>
+    <p>The costing method decides the gross margin the board sees every month. It is easy to choose during setup and expensive to change later.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-01-18"><span class="lat">18 January 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/month-end-close-checklist-odoo/">Month-end close checklist for Odoo that a reviewer can sign</a></h2>
+    <p>Most of the tools are already in Odoo. What is usually missing is the order, the evidence and the sign-off.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20Standard%20Costing%20and%20Variance%20Analysis%20Guide" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>

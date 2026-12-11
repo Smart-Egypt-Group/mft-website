@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manufacturing Overhead Allocation and WIP Valuation | MFT</title>
+  <meta name="description" content="Manufacturing overhead allocation and WIP valuation: IAS 2 and EAS 2 conversion costs, normal capacity, absorption vs activity-based costing, and Odoo WIP.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/manufacturing-overhead-allocation/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/manufacturing-overhead-allocation/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Manufacturing Overhead Allocation and WIP Valuation | MFT">
+  <meta property="og:description" content="Manufacturing overhead allocation and WIP valuation: IAS 2 and EAS 2 conversion costs, normal capacity, absorption vs activity-based costing, and Odoo WIP.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/manufacturing-overhead-allocation-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a master-data table with two duplicate records merging into one and a missing field, the cleaned record highlighted in cyan.">
+  <meta property="article:published_time" content="2026-02-28">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manufacturing Overhead Allocation and WIP Valuation | MFT">
+  <meta name="twitter:description" content="Manufacturing overhead allocation and WIP valuation: IAS 2 and EAS 2 conversion costs, normal capacity, absorption vs activity-based costing, and Odoo WIP.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/manufacturing-overhead-allocation-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a master-data table with two duplicate records merging into one and a missing field, the cleaned record highlighted in cyan.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/","name":"Manufacturing Overhead Allocation and WIP Valuation | MFT","description":"Manufacturing overhead allocation and WIP valuation: IAS 2 and EAS 2 conversion costs, normal capacity, absorption vs activity-based costing, and Odoo WIP.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"Manufacturing Overhead Allocation and WIP Valuation","item":"https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Manufacturing overhead allocation and work in progress: absorption, ABC and IAS 2","description":"Manufacturing overhead allocation and WIP valuation: IAS 2 and EAS 2 conversion costs, normal capacity, absorption vs activity-based costing, and Odoo WIP.","inLanguage":"en","datePublished":"2026-02-28","dateModified":"2026-12-09","wordCount":1525,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/manufacturing-overhead-allocation-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a master-data table with two duplicate records merging into one and a missing field, the cleaned record highlighted in cyan."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/manufacturing-overhead-allocation-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a master-data table with two duplicate records merging into one and a missing field, the cleaned record highlighted in cyan."}],"abstract":"Manufacturing overhead allocation assigns indirect production costs to products. Under IAS 2, and EAS 2 in Egypt, variable production overhead is allocated on actual use of facilities and fixed production overhead on normal capacity; overhead left unallocated in low-production periods is expensed. Work in progress carries materials and conversion costs to date, measured by equivalent units, and must reconcile to the ledger every month.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"manufacturing overhead allocation, overhead absorption rate normal capacity, work in progress valuation, IAS 2 conversion costs, activity-based costing vs absorption costing, equivalent units work in progress, unabsorbed overhead IAS 2","about":[{"@type":"Thing","name":"IAS 2 Inventories"},{"@type":"Thing","name":"Egyptian Accounting Standard No. 2 Inventories"},{"@type":"Thing","name":"Absorption costing"},{"@type":"Thing","name":"Activity-based costing"},{"@type":"Thing","name":"Work in progress"},{"@type":"Thing","name":"Odoo Manufacturing"}],"citation":[{"@type":"CreativeWork","name":"IFRS Foundation, IAS 2 Inventories (standard page and summary)","url":"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"},{"@type":"CreativeWork","name":"IFRS Foundation, IAS 2 Inventories, full text (2026 issued standards)","url":"https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html"},{"@type":"CreativeWork","name":"IFRS Foundation, Egypt jurisdiction profile (use of IFRS Accounting Standards)","url":"https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/egypt-ifrs-profile.pdf"},{"@type":"CreativeWork","name":"IFRS Foundation, Saudi Arabia jurisdiction profile (IFRS as endorsed by SOCPA)","url":"https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/saudi-arabia-ifrs-profile.pdf"},{"@type":"CreativeWork","name":"Odoo, Manufacturing order costs (Odoo 19.0 documentation)","url":"https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/","url":"https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/","name":"Manufacturing overhead allocation and work in progress: absorption, ABC and IAS 2","inLanguage":"en","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between normal capacity and actual capacity?","acceptedAnswer":{"@type":"Answer","text":"Normal capacity is the average production expected over several periods under normal circumstances, allowing for planned maintenance. Actual capacity is what was produced in the period. IAS 2 allocates fixed overhead on normal capacity, and actual production only if it approximates normal capacity."}},{"@type":"Question","name":"What happens to unabsorbed overhead?","acceptedAnswer":{"@type":"Answer","text":"Where production is below normal capacity, the fixed overhead not allocated to units is recognised as an expense in the period. It is not added to inventory."}},{"@type":"Question","name":"Can we use activity-based costing for inventory valuation?","acceptedAnswer":{"@type":"Answer","text":"Yes, provided only production overheads are allocated, on a systematic basis, and the normal-capacity rule and IAS 2 exclusions are respected. Many companies use ABC for decisions and a simpler basis for the ledger."}},{"@type":"Question","name":"Are administrative salaries part of product cost?","acceptedAnswer":{"@type":"Answer","text":"Generally not. IAS 2 excludes administrative overheads that do not contribute to bringing inventories to their present location and condition. Factory management and supervision are production overhead; head office administration is not."}},{"@type":"Question","name":"How often should work in progress be reconciled?","acceptedAnswer":{"@type":"Answer","text":"Every month. Reconcile the WIP account to open manufacturing orders and their costs, and investigate old or inactive orders before closing."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/manufacturing-overhead-allocation/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Odoo</li></ol></nav>
+      <p class="eyebrow">Odoo</p>
+      <h1>Manufacturing overhead allocation and work in progress: absorption, ABC and IAS 2</h1>
+      <p class="lead">Two factories with the same costs can report different margins and inventory values because they allocate overhead differently. Here is how overhead allocation works under IAS 2 and EAS 2, absorption and activity-based costing, how to value work in progress, and how to keep WIP reconciled in Odoo.</p>
+      <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-02-28"><span class="lat">28 February 2026</span></time><span><span class="lat">7</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-09"><span class="lat">9 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/manufacturing-overhead-allocation-800.webp 800w, /assets/img/blog/manufacturing-overhead-allocation-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/manufacturing-overhead-allocation-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a master-data table with two duplicate records merging into one and a missing field, the cleaned record highlighted in cyan." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">Manufacturing overhead allocation assigns indirect production costs to products. Under IAS 2, and EAS 2 in Egypt, variable production overhead is allocated on actual use of facilities and fixed production overhead on normal capacity; overhead left unallocated in low-production periods is expensed. Work in progress carries materials and conversion costs to date, measured by equivalent units, and must reconcile to the ledger every month.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>Inventory cost under IAS 2 includes conversion costs: direct labour plus a systematic allocation of fixed and variable production overhead.</li><li>Fixed production overhead is allocated on normal capacity; low production does not increase the cost per unit, and the unallocated amount is expensed.</li><li>Administrative overhead that does not bring inventory to its present location and condition, selling costs, abnormal waste and most storage costs are excluded.</li><li>Activity-based costing assigns overhead by the activities that cause it; it is a management tool and must still respect the IAS 2 cost boundaries for inventory.</li><li>Work in progress is valued with equivalent units and must reconcile to open manufacturing orders and the ledger before the books close.</li></ul></aside>
+      <p>In most factories, overhead is the cost line nobody owns. Depreciation of machines, factory rent, supervision, maintenance, energy and quality control do not attach to a single unit of product, yet they are often a large part of product cost. How they are allocated decides product margins, pricing decisions and the value of closing inventory. It is also an area where auditors and tax inspectors ask questions, because a change in the allocation basis moves profit between periods. This guide sets out the rules and methods, as of 9 December 2026, and complements our guide to <a href="/en/blog/standard-costing-variance-analysis/">standard costing and variance analysis</a>.</p>
+<h2>How does manufacturing overhead allocation work under IAS 2?</h2>
+<p>IAS 2 Inventories says the cost of inventories comprises costs of purchase, costs of conversion and other costs incurred in bringing the inventories to their present location and condition. Costs of conversion include costs directly related to the units of production, such as direct labour, and a systematic allocation of fixed and variable production overheads incurred in converting materials into finished goods.</p>
+<p>Fixed production overheads are indirect costs that stay relatively constant regardless of volume, such as depreciation and maintenance of factory buildings and equipment and factory management and administration. Variable production overheads vary directly, or nearly directly, with volume, such as indirect materials and indirect labour. Egypt applies Egyptian Accounting Standard No. 2 Inventories, which is based on IAS 2; the IFRS Foundation’s profile notes that Egyptian standards are close to IFRS Accounting Standards but not identical, so check the Egyptian text for differences. In Saudi Arabia, IAS 2 applies as endorsed by SOCPA for entities reporting under IFRS.</p>
+<h2>How is fixed overhead allocated on normal capacity?</h2>
+<p>IAS 2 requires the allocation of fixed production overheads to be based on the normal capacity of the production facilities. Normal capacity is the production expected to be achieved on average over a number of periods or seasons under normal circumstances, taking into account the loss of capacity from planned maintenance. Actual production may be used if it approximates normal capacity.</p>
+<ul class="check-list"><li>Low production: the amount of fixed overhead allocated to each unit is not increased. Unallocated overheads are recognised as an expense in the period in which they are incurred.</li><li>Abnormally high production: the amount allocated to each unit is decreased, so that inventories are not measured above cost.</li><li>Variable production overheads are allocated to each unit on the basis of the actual use of the production facilities.</li></ul>
+<div class="table-wrap" role="region" aria-label="Normal capacity in practice (hypothetical figures, in currency units)" tabindex="0"><table class="data-table">
+  <caption>Normal capacity in practice (hypothetical figures, in currency units)</caption>
+  <thead><tr><th scope="col">Scenario</th><th scope="col">Machine hours</th><th scope="col">Fixed overhead incurred</th><th scope="col">Rate used</th><th scope="col">Absorbed into inventory</th><th scope="col">Expensed directly</th></tr></thead>
+  <tbody><tr><th scope="row">Normal capacity</th><td>10,000</td><td>500,000</td><td>50 per hour</td><td>500,000</td><td>0</td></tr><tr><th scope="row">Low production</th><td>8,000</td><td>500,000</td><td>50 per hour (not raised)</td><td>400,000</td><td>100,000</td></tr><tr><th scope="row">Abnormally high production</th><td>12,000</td><td>500,000</td><td>About 41.67 per hour (reduced)</td><td>500,000</td><td>0</td></tr></tbody>
+</table></div>
+<p>The low-production row is the one companies get wrong. Dividing actual overhead by actual low output gives a higher cost per unit and pushes idle-capacity cost into inventory, which inflates profit in the period of low activity. IAS 2 does not allow that: the idle-capacity cost is an expense of the period.</p>
+<h2>Which costs are excluded from inventory?</h2>
+<p>IAS 2 lists costs excluded from the cost of inventories and recognised as expenses when incurred. The boundary matters as much as the allocation method.</p>
+<ul class="check-list"><li>Abnormal amounts of wasted materials, labour or other production costs.</li><li>Storage costs, unless they are necessary in the production process before a further production stage.</li><li>Administrative overheads that do not contribute to bringing inventories to their present location and condition.</li><li>Selling costs.</li></ul>
+<p>Normal scrap that is part of the process belongs in product cost; abnormal scrap does not. That distinction needs a defined normal scrap rate per product, recorded in the bill of materials, so that anything above it is visible and expensed.</p>
+<h2>Absorption costing vs activity-based costing: which should you use?</h2>
+<p>Traditional absorption costing uses one or a few cost pools and a volume-based driver, such as machine hours or labour hours. It is simple and works well when products consume overhead roughly in proportion to volume. Activity-based costing (ABC) groups overhead by activity, such as machine set-ups, quality inspections or material handling, and assigns each activity pool by its own driver, such as the number of set-ups or inspections.</p>
+<div class="table-wrap" role="region" aria-label="Set-up cost under two methods (hypothetical figures, in currency units)" tabindex="0"><table class="data-table">
+  <caption>Set-up cost under two methods (hypothetical figures, in currency units)</caption>
+  <thead><tr><th scope="col">Product</th><th scope="col">Machine hours share</th><th scope="col">Set-ups</th><th scope="col">Absorption (by machine hours)</th><th scope="col">ABC (by set-ups)</th></tr></thead>
+  <tbody><tr><th scope="row">Product A: many short runs</th><td>50%</td><td>25</td><td>30,000</td><td>50,000</td></tr><tr><th scope="row">Product B: few long runs</th><td>50%</td><td>5</td><td>30,000</td><td>10,000</td></tr><tr><th scope="row">Total set-up pool</th><td></td><td>30</td><td>60,000</td><td>60,000</td></tr></tbody>
+</table></div>
+<p>The total is the same; the product margins are not. Under volume-based absorption, Product B subsidises Product A, and pricing decisions can follow the wrong signal. ABC is a management tool. For inventory measurement it is acceptable as long as it allocates only production overheads, on a systematic basis, and respects the normal-capacity rule. Many manufacturers use a simple absorption basis for the ledger and ABC analysis for pricing and product decisions.</p>
+<h2>How do you value work in progress?</h2>
+<p>Work in progress (WIP) is production started but not finished at the reporting date. It carries the materials issued and the conversion costs incurred to date. In process manufacturing, where units are similar, WIP is valued using equivalent units: partly finished units expressed as the number of finished units they represent for each cost element.</p>
+<div class="table-wrap" role="region" aria-label="Equivalent units: a one-month process example (hypothetical figures, in currency units)" tabindex="0"><table class="data-table">
+  <caption>Equivalent units: a one-month process example (hypothetical figures, in currency units)</caption>
+  <thead><tr><th scope="col">Item</th><th scope="col">Materials</th><th scope="col">Conversion</th></tr></thead>
+  <tbody><tr><th scope="row">Units completed (800)</th><td>800</td><td>800</td></tr><tr><th scope="row">Closing WIP (200 units; materials 100%, conversion 50%)</th><td>200</td><td>100</td></tr><tr><th scope="row">Equivalent units</th><td>1,000</td><td>900</td></tr><tr><th scope="row">Costs of the month</th><td>100,000</td><td>90,000</td></tr><tr><th scope="row">Cost per equivalent unit</th><td>100</td><td>100</td></tr><tr><th scope="row">Value of completed units</th><td>80,000</td><td>80,000</td></tr><tr><th scope="row">Value of closing WIP</th><td>20,000</td><td>10,000</td></tr></tbody>
+</table></div>
+<p>Completed goods transfer to finished goods at 160,000 and closing WIP stays at 30,000; together they account for the 190,000 of costs. The stage of completion is the judgement that drives the number, so document how it is estimated and have production sign it. In job or order-based manufacturing, WIP is simply the costs charged to each open order, and the control question is whether those orders are real and still active.</p>
+<h2>Why does WIP fail to reconcile?</h2>
+<ul class="check-list"><li>Manufacturing orders left open for months after the goods were produced, so costs stay in WIP and finished goods are understated.</li><li>Components consumed but not recorded, or recorded on the wrong order, so WIP and raw materials are both wrong.</li><li>Labour and overhead absorbed at the wrong rate, or not at all, because work centre costs are missing.</li><li>Manual journal entries to the WIP account that do not correspond to any order.</li><li>Cancelled orders that leave residual balances.</li></ul>
+<p>Each of these is a red flag that needs explanation, not a conclusion. A monthly reconciliation of the WIP account to the list of open orders and their costs catches most of them early.</p>
+<h2>How do you control overhead and WIP in Odoo?</h2>
+<p>In Odoo Manufacturing, conversion costs come mainly from work centres: an hourly cost per work centre and, depending on version and settings, employee hourly costs, multiplied by the duration recorded on work orders. Odoo’s documentation describes the MO cost based on the bill of materials configuration and the real cost recalculated from actual component quantities, work order durations and hourly costs. The SEG platform’s manufacturing checks look for active bills of materials, work orders on manufacturing orders and a separate work-in-progress account, because those are the foundations of a traceable product cost.</p>
+<ol class="steps-list"><li>Build the overhead budget per work centre from the cost centres that serve production, excluding administration and selling.</li><li>Set work centre hourly rates on normal capacity hours, not on last month’s actual hours.</li><li>Use a separate WIP account and post component consumption and conversion costs to it through the manufacturing flow.</li><li>Close manufacturing orders promptly; review open orders older than a set age every month.</li><li>Reconcile the WIP account to open orders at month end, and investigate differences before closing.</li><li>Compare absorbed overhead with actual overhead monthly; report under- or over-absorption and expense idle-capacity cost.</li></ol>
+<p>Accounting flows for WIP differ between Odoo versions and valuation settings, so confirm them in your version. The broader inventory setting is in <a href="/en/blog/odoo-inventory-valuation-fifo-avco/">inventory valuation in Odoo: FIFO vs AVCO</a>; the Academy explains what manufacturing orders reveal in <a href="/en/blog/academy-manufacturing-quality/">the manufacturing and quality report</a>; and the year-end count that proves WIP and finished goods exist is in <a href="/en/blog/inventory-count-audit-program/">the inventory count audit program</a>.</p>
+<blockquote class="pull"><p>Overhead allocation does not change what the factory spent. It changes which period and which product carries it, and that is exactly why it needs a written policy.</p></blockquote>
+<h2>What should the overhead policy document say?</h2>
+<ul class="check-list"><li>Which costs are production overhead and which are administrative, selling or abnormal.</li><li>The cost pools, the allocation drivers and how normal capacity is determined and reviewed.</li><li>How under- and over-absorbed overhead is treated at month end and year end.</li><li>How the stage of completion of WIP is measured and who approves it.</li><li>The normal scrap rate per product family and how abnormal scrap is identified.</li></ul>
+<h2>Where does MFT fit?</h2>
+<p>MFT designs product costing in Odoo Manufacturing: overhead budgets and work centre rates, normal capacity, WIP accounts and the monthly reconciliation of WIP and inventory to the ledger. Our internal audit work tests whether the overhead policy is applied and whether idle-capacity cost is expensed. MFT does not sign statutory audit opinions; we prepare the books, controls and evidence your auditor will test.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" rel="noopener" target="_blank">IFRS Foundation, IAS 2 Inventories (standard page and summary)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html" rel="noopener" target="_blank">IFRS Foundation, IAS 2 Inventories, full text (2026 issued standards)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/egypt-ifrs-profile.pdf" rel="noopener" target="_blank">IFRS Foundation, Egypt jurisdiction profile (use of IFRS Accounting Standards)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/saudi-arabia-ifrs-profile.pdf" rel="noopener" target="_blank">IFRS Foundation, Saudi Arabia jurisdiction profile (IFRS as endorsed by SOCPA)</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/manufacturing/basic_setup/mo_costs.html" rel="noopener" target="_blank">Odoo, Manufacturing order costs (Odoo 19.0 documentation)</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=odoo-erp#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fmanufacturing-overhead-allocation%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>What is the difference between normal capacity and actual capacity?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Normal capacity is the average production expected over several periods under normal circumstances, allowing for planned maintenance. Actual capacity is what was produced in the period. IAS 2 allocates fixed overhead on normal capacity, and actual production only if it approximates normal capacity.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>What happens to unabsorbed overhead?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Where production is below normal capacity, the fixed overhead not allocated to units is recognised as an expense in the period. It is not added to inventory.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>Can we use activity-based costing for inventory valuation?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Yes, provided only production overheads are allocated, on a systematic basis, and the normal-capacity rule and IAS 2 exclusions are respected. Many companies use ABC for decisions and a simpler basis for the ledger.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Are administrative salaries part of product cost?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Generally not. IAS 2 excludes administrative overheads that do not contribute to bringing inventories to their present location and condition. Factory management and supervision are production overhead; head office administration is not.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>How often should work in progress be reconciled?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Every month. Reconcile the WIP account to open manufacturing orders and their costs, and investigate old or inactive orders before closing.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-accounting-implementation-steps/">Odoo accounting implementation steps, and the mistakes that cost the most</a></h2>
+    <p>Installing Odoo takes an afternoon. An implementation an auditor will accept takes phases, and each one ends in a reconciliation.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-21"><span class="lat">21 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-inventory-valuation-fifo-avco/">FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</a></h2>
+    <p>The costing method decides the gross margin the board sees every month. It is easy to choose during setup and expensive to change later.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-01-18"><span class="lat">18 January 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/month-end-close-checklist-odoo/">Month-end close checklist for Odoo that a reviewer can sign</a></h2>
+    <p>Most of the tools are already in Odoo. What is usually missing is the order, the evidence and the sign-off.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20Manufacturing%20Overhead%20Allocation%20and%20WIP%20Valuation" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>

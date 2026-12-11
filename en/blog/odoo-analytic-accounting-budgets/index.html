@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Odoo Analytic Accounting and Budgets: Setup Guide | MFT</title>
+  <meta name="description" content="Odoo analytic accounting and budgets: analytic plans, cost centres, mandatory distribution, distribution models and budget vs actual reporting.">
+  <link rel="canonical" href="https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-analytic-accounting-budgets/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/odoo-analytic-accounting-budgets/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="Odoo Analytic Accounting and Budgets: Setup Guide | MFT">
+  <meta property="og:description" content="Odoo analytic accounting and budgets: analytic plans, cost centres, mandatory distribution, distribution models and budget vs actual reporting.">
+  <meta property="og:url" content="https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/odoo-analytic-accounting-budgets-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a rollout track of three phases with gates, the final phase in cyan.">
+  <meta property="article:published_time" content="2026-09-16">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Odoo Analytic Accounting and Budgets: Setup Guide | MFT">
+  <meta name="twitter:description" content="Odoo analytic accounting and budgets: analytic plans, cost centres, mandatory distribution, distribution models and budget vs actual reporting.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/odoo-analytic-accounting-budgets-og.jpg">
+  <meta name="twitter:image:alt" content="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a rollout track of three phases with gates, the final phase in cyan.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="Insights | Modern Financial Technology" href="https://www.seg-audit.com/en/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/","name":"Odoo Analytic Accounting and Budgets: Setup Guide | MFT","description":"Odoo analytic accounting and budgets: analytic plans, cost centres, mandatory distribution, distribution models and budget vs actual reporting.","inLanguage":"en","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.seg-audit.com/en/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://www.seg-audit.com/en/blog/"},{"@type":"ListItem","position":3,"name":"Odoo Analytic Accounting and Budgets: Setup Guide","item":"https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Odoo analytic accounting and budgets: plans, cost centres and budget vs actual","description":"Odoo analytic accounting and budgets: analytic plans, cost centres, mandatory distribution, distribution models and budget vs actual reporting.","inLanguage":"en","datePublished":"2026-09-16","dateModified":"2026-12-09","wordCount":1432,"articleSection":"Odoo","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/"},"author":{"@type":"Person","name":"Ahmed Ashraf Mostafa Ahmed","jobTitle":"Founder and CEO, Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-analytic-accounting-budgets-og.jpg","width":1200,"height":630,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a rollout track of three phases with gates, the final phase in cyan."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/odoo-analytic-accounting-budgets-1600.jpg","width":1600,"height":900,"caption":"Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a rollout track of three phases with gates, the final phase in cyan."}],"abstract":"Odoo analytic accounting and budgets work together: analytic plans group analytic accounts such as departments, projects or branches; each journal item carries an analytic distribution, which can be mandatory and filled automatically by distribution models; analytic budgets then compare budgeted amounts with committed and achieved figures, while financial budgets sit on the profit and loss report by general ledger account.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"Odoo analytic accounting and budgets, Odoo analytic plans, cost centres in Odoo, Odoo analytic distribution model, Odoo budget vs actual report, Odoo analytic budget committed achieved, Odoo financial budget profit and loss","about":[{"@type":"Thing","name":"Odoo analytic accounting"},{"@type":"Thing","name":"Odoo analytic plans and distribution models"},{"@type":"Thing","name":"Odoo analytic budgets"},{"@type":"Thing","name":"Odoo financial budgets"},{"@type":"Thing","name":"Management accounting and cost centres"}],"citation":[{"@type":"CreativeWork","name":"Odoo documentation 20.0, Analytic accounting (plans, applicability, distribution, distribution models)","url":"https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/analytic_accounting.html"},{"@type":"CreativeWork","name":"Odoo documentation 20.0, Budgets (analytic budgets, committed and achieved, financial budgets)","url":"https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/budget.html"},{"@type":"CreativeWork","name":"Odoo documentation 19.0, Analytic accounting","url":"https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/analytic_accounting.html"},{"@type":"CreativeWork","name":"Odoo documentation 19.0, Budgets","url":"https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/budget.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/","url":"https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/","name":"Odoo analytic accounting and budgets: plans, cost centres and budget vs actual","inLanguage":"en","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"MFT audit and Odoo practice","description":"Audit and Odoo implementation team, Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between an analytic plan and an analytic account in Odoo?","acceptedAnswer":{"@type":"Answer","text":"An analytic plan is an axis of analysis, such as departments or projects. Analytic accounts are the items inside it, such as Finance or Project A. Each plan must contain at least one analytic account, and plans can have subplans for a hierarchy."}},{"@type":"Question","name":"How do I make cost centres mandatory in Odoo?","acceptedAnswer":{"@type":"Answer","text":"Set the plan’s default applicability to Mandatory, or add applicability lines that make it mandatory for specific account prefixes, documents or product categories. Entries without an analytic account in that plan then cannot be confirmed."}},{"@type":"Question","name":"What does Committed mean in an Odoo budget?","acceptedAnswer":{"@type":"Answer","text":"Committed is the achieved amount from confirmed journal entries plus confirmed purchase orders that have not yet been billed. It shows spending already agreed but not yet recorded in the ledger."}},{"@type":"Question","name":"Can I compare budget and actual by general ledger account in Odoo?","acceptedAnswer":{"@type":"Answer","text":"Yes. Financial budgets are created on the profit and loss report by account, and show a budget column and a percentage column beside the actual balance. Analytic budgets compare by analytic account instead."}},{"@type":"Question","name":"Can one invoice line be split across a department and a project at the same time?","acceptedAnswer":{"@type":"Answer","text":"Yes. Analytic distribution percentages apply independently per plan, so a line can be 100% in one department and split across two projects, with each plan totalling 100%."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/en/" aria-label="Modern Financial Technology: Home">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul><li><a href="/en/services/">Services</a></li><li><a href="/en/industries/">Industries</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/about/">About</a></li><li><a href="/en/blog/" aria-current="page">Insights</a></li><li><a href="/en/tools/">Tools</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Training</a></li><li><a href="/en/contact/">Contact</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/ar/blog/odoo-analytic-accounting-budgets/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        <a class="btn btn-primary btn-sm" href="/en/contact/">Talk to Us</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/blog/">Insights</a></li><li aria-current="page">Odoo</li></ol></nav>
+      <p class="eyebrow">Odoo</p>
+      <h1>Odoo analytic accounting and budgets: plans, cost centres and budget vs actual</h1>
+      <p class="lead">Analytic accounting is how Odoo answers the questions the general ledger cannot: which branch, which project, which product line made money. Budgets then compare plan with actual. Here is how plans, distribution and budgets work, and the design rules that keep the reports trustworthy.</p>
+      <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-16"><span class="lat">16 September 2026</span></time><span><span class="lat">7</span> min read</span></p>
+      <p class="post-meta reviewed-by"><span>Reviewed by MFT audit and Odoo practice</span><span>last reviewed <time datetime="2026-12-09"><span class="lat">9 December 2026</span></time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/odoo-analytic-accounting-budgets-800.webp 800w, /assets/img/blog/odoo-analytic-accounting-budgets-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/odoo-analytic-accounting-budgets-1600.jpg" width="1600" height="900" alt="Illustration: scattered transactions flow through a glowing white core onto a white ledger page showing a rollout track of three phases with gates, the final phase in cyan." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">Short answer</p><p class="answer-text">Odoo analytic accounting and budgets work together: analytic plans group analytic accounts such as departments, projects or branches; each journal item carries an analytic distribution, which can be mandatory and filled automatically by distribution models; analytic budgets then compare budgeted amounts with committed and achieved figures, while financial budgets sit on the profit and loss report by general ledger account.</p><p class="takeaways-title">Key takeaways</p><ul class="check-list"><li>As documented in Odoo 19 and 20 documentation as of 9 December 2026, analytic plans can be optional, mandatory or unavailable, and applicability rules can target account prefixes, document types, product categories and companies.</li><li>Distribution percentages apply per plan: each plan totals 100% on its own, so one line can be split by department and by project at the same time.</li><li>Distribution models fill the analytic distribution automatically from the account prefix, partner, product, categories or company, which is the main defence against blank or wrong tags.</li><li>Analytic budgets show Budgeted, Committed (achieved plus confirmed purchase orders not yet billed) and Achieved; purchase order lines that exceed an open budget are highlighted in red.</li><li>Financial budgets are entered on the profit and loss report by account and show a percentage column against actual.</li><li>Design the analytic structure before go-live; tagging history afterwards is slow and rarely complete.</li></ul></aside>
+      <p>Every owner eventually asks a question the chart of accounts cannot answer: is the Jeddah branch profitable, what did the new product line really cost, which project is eating the margin? Adding more ledger accounts is the wrong answer; it makes the chart unreadable and the tax mapping fragile. Odoo analytic accounting and budgets answer these questions in a second dimension. This guide explains how they work as documented in Odoo 19 and 20 documentation as of 9 December 2026, and the design rules we apply for companies in Egypt and Saudi Arabia.</p>
+<h2>What is analytic accounting in Odoo?</h2>
+<p>Analytic accounting in Odoo is a second classification of journal items, separate from the general ledger account, that tracks costs and revenues by department, project, branch, product line or any other axis you define. You enable it in the Accounting settings under Analytics, and from then on invoices, bills and journal entries can carry an analytic distribution.</p>
+<p>The general ledger answers “what kind of cost is this”; the analytic distribution answers “who or what is it for”. Keep the two separate. Our guide to <a href="/en/blog/odoo-chart-of-accounts-egypt-saudi/">the Odoo chart of accounts for Egypt and Saudi Arabia</a> explains why branch or project codes should not be built into the account code.</p>
+<h2>How do analytic plans work in Odoo?</h2>
+<p>Analytic plans in Odoo group analytic accounts into axes of analysis. A company might have a Departments plan (finance, sales, production), a Projects plan, and a Branches plan (Cairo, Alexandria, Riyadh). Each plan must contain at least one analytic account, and plans can have subplans for a hierarchy, such as region above branch.</p>
+<div class="table-wrap" role="region" aria-label="Analytic plan settings in Odoo, as documented in Odoo 19 and 20 documentation as of 9 December 2026" tabindex="0"><table class="data-table">
+  <caption>Analytic plan settings in Odoo, as documented in Odoo 19 and 20 documentation as of 9 December 2026</caption>
+  <thead><tr><th scope="col">Setting</th><th scope="col">What it does</th><th scope="col">How we use it</th></tr></thead>
+  <tbody><tr><th scope="row">Default applicability</th><td>Optional, Mandatory or Unavailable when creating journal entries</td><td>Mandatory for the plan management reports depend on, usually cost centre</td></tr><tr><th scope="row">Applicability lines: domain</th><td>Limits the rule to certain accounting documents</td><td>Mandatory on vendor bills and expense entries, optional on customer invoices if revenue is tracked differently</td></tr><tr><th scope="row">Applicability lines: financial account prefixes</th><td>Applies the rule to accounts beginning with given digits</td><td>Mandatory for expense account prefixes, unavailable for balance sheet prefixes</td></tr><tr><th scope="row">Applicability lines: product category</th><td>Applies the rule by product category</td><td>Mandatory for categories that drive project or product line profitability</td></tr><tr><th scope="row">Company</th><td>Restricts the plan to one company in a multi-company database</td><td>Shared plans for group-wide departments, company plans for local projects</td></tr><tr><th scope="row">Subplans</th><td>Parent and child plans</td><td>Region above branch, or programme above project</td></tr></tbody>
+</table></div>
+<p>Applicability lines always override the default. That gives precise control: an analytic tag can be required on every expense, forbidden on bank and VAT accounts, and optional elsewhere. Forbidding analytic tags on balance sheet accounts removes a frequent source of noise in management reports.</p>
+<h2>How does analytic distribution work?</h2>
+<p>Analytic distribution in Odoo splits the amount of a journal item across one or more analytic accounts by percentage. In the analytic window, each plan appears as a column and the percentages apply independently per plan, so each plan totals 100% on its own. A single rent line can therefore be split 70% Cairo and 30% Alexandria in the Branches plan, and 100% Administration in the Departments plan.</p>
+<p>Distribution can be entered on invoices and bills, or applied in bulk to selected journal items from the journal items list. Bulk editing is useful for corrections; it should not be the normal process, because it happens after the fact and depends on someone remembering.</p>
+<h3>Analytic distribution models: tagging without relying on memory</h3>
+<p>Analytic distribution models apply a distribution automatically when all the conditions you set are met. Conditions can include account prefixes, partner, product, company, partner category and product category, and models can be combined and sequenced across different plans. Odoo’s own example distributes every item posted to a utilities account 60% to manufacturing, 30% to marketing and 10% to administration.</p>
+<ul class="check-list"><li>Use account prefixes for allocations that follow the type of cost, such as utilities or rent.</li><li>Use the partner for shared services billed by one supplier, such as a cloud or telecom provider.</li><li>Use the product or product category when the item itself tells you the project or product line.</li><li>Review the models every quarter; an outdated split is applied silently to every new bill.</li></ul>
+<h2>How do budgets work in Odoo?</h2>
+<p>Budgets in Odoo come in two kinds. Analytic budgets track departments, projects or other groups through analytic accounts. Financial budgets are tied to general ledger accounts on the profit and loss report and look at the company as a whole. Analytic budgets need Budget Management enabled in the Accounting settings, and plans and accounts configured first.</p>
+<h3>Analytic budgets: budgeted, committed, achieved</h3>
+<p>An analytic budget has a name, a period, a type and budget lines, one per analytic account, with the amount in the Budgeted column. Once the budget is opened, Odoo adds two columns computed from the analytic distribution of journal items in the period:</p>
+<ul class="check-list"><li>Achieved: the actual result from confirmed journal entries for that analytic account.</li><li>Committed: the achieved amount plus confirmed purchase orders that have not yet been billed.</li><li>Theoretical (optional column): what should have been spent or received by today, given the budget dates.</li></ul>
+<p>Committed is the column finance managers in growing companies most often lack. It shows spending that is already agreed but not yet in the ledger, so the budget owner sees the overrun before the bill arrives. Odoo also highlights in red a purchase order line that exceeds an open budget, and shows a Budget smart button on requests for quotation and purchase orders that carry an analytic distribution. Combined with the approval rules in our guide to <a href="/en/blog/segregation-of-duties-odoo/">segregation of duties in Odoo</a>, this turns the budget into a control rather than a report.</p>
+<p>Budgets can be revised: Reset to Draft overwrites the open budget, while Revise creates a new version and marks the original as revised, which keeps an audit trail of budget changes. The Generate option creates monthly, quarterly or yearly budgets between two dates for the selected plans. The Budget Report under Accounting reporting lets you filter, group, drill down to transactions and export.</p>
+<h3>Financial budgets on the profit and loss</h3>
+<p>A financial budget is created from the profit and loss report: choose the period, click Budget, name it, and enter amounts per account. A budget column appears beside the balance, with a percentage column showing progress. Several financial budgets can be created for comparison, such as an original budget and a reforecast.</p>
+<h2>How do you report budget vs actual in Odoo?</h2>
+<p>You report budget vs actual in Odoo from the Budget Report for analytic budgets, and from the profit and loss report with the budget column for financial budgets. The figures are only as good as the tagging underneath, so we run three checks before any budget review meeting.</p>
+<ol class="steps-list"><li>Untagged items: filter journal items on expense accounts with no analytic distribution for the mandatory plan, and correct them before the review.</li><li>Distribution totals: compare total expenses by plan with total expenses in the ledger; a difference means items are missing from the plan.</li><li>Committed reality: review open purchase orders included in Committed, and close those that will never be billed, or the budget looks spent when it is not.</li></ol>
+<blockquote class="pull"><p>A budget report that nobody trusts is worse than none: people stop reading it and start keeping their own spreadsheet.</p></blockquote>
+<h2>What design rules make Odoo analytic reports reliable?</h2>
+<ul class="check-list"><li>Limit the number of plans to the questions management actually asks; three well-kept plans beat eight half-used ones.</li><li>Make the core plan mandatory on expense accounts from day one, and unavailable on balance sheet accounts.</li><li>Name analytic accounts the way managers speak, and give each a responsible owner.</li><li>Align the budget structure with the analytic structure, so every budget line maps to accounts that are actually tagged.</li><li>In a group, decide which plans are shared across companies and which are local; our guide to <a href="/en/blog/odoo-multi-company-consolidation/">Odoo multi-company consolidation</a> covers the group side.</li><li>Allocate payroll cost through the analytic distribution of payroll entries rather than manual journals, so the <a href="/en/blog/month-end-close-checklist-odoo/">month-end close</a> does not depend on a spreadsheet.</li></ul>
+<p>Manufacturing companies use the same tools for production cost centres; our guide to <a href="/en/blog/odoo-manufacturing-costing/">manufacturing costing in Odoo</a> shows where analytic accounting meets work centre costs. The <a href="/en/tools/odoo-scope-estimator/">Odoo scope estimator</a> helps size the analytic and budgeting work in a new implementation.</p>
+<p>MFT’s <a href="/en/services/odoo-erp/">Odoo team</a> designs analytic structures, budgets and management reports for companies in Egypt and Saudi Arabia. Our <a href="/en/services/virtual-cfo/">virtual CFO service</a> then uses them in monthly budget reviews for Egyptian clients.</p>
+<p>This article is general information as of 9 December 2026. Menus and features vary between Odoo versions and editions; confirm them in your own database before relying on a step.</p>
+      <aside class="tool-callout" aria-labelledby="tool-callout-title"><p class="eyebrow" id="tool-callout-title">A free tool for this topic</p><p class="tool-callout-name">Odoo project scope estimator</p><p>Eight questions give you a first scope profile: apps, integrations, complexity and what drives the cost.</p><p class="cta-row"><a class="btn btn-ghost btn-sm" href="/en/tools/odoo-scope-estimator/">Open the tool</a></p></aside>
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ol><li><a href="https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/analytic_accounting.html" rel="noopener" target="_blank">Odoo documentation 20.0, Analytic accounting (plans, applicability, distribution, distribution models)</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/budget.html" rel="noopener" target="_blank">Odoo documentation 20.0, Budgets (analytic budgets, committed and achieved, financial budgets)</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/analytic_accounting.html" rel="noopener" target="_blank">Odoo documentation 19.0, Analytic accounting</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/budget.html" rel="noopener" target="_blank">Odoo documentation 19.0, Budgets</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/en/contact/?service=odoo-erp#lead-form">Talk to MFT about this</a></p>
+      <p class="article-freecheck">Or start on your own: a free check of your trial balance on the SEG platform (free account, upload a CSV or XLSX file). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/en/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fodoo-analytic-accounting-budgets%2F" data-track="lead">Check your trial balance free</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>What is the difference between an analytic plan and an analytic account in Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>An analytic plan is an axis of analysis, such as departments or projects. Analytic accounts are the items inside it, such as Finance or Project A. Each plan must contain at least one analytic account, and plans can have subplans for a hierarchy.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>How do I make cost centres mandatory in Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Set the plan’s default applicability to Mandatory, or add applicability lines that make it mandatory for specific account prefixes, documents or product categories. Entries without an analytic account in that plan then cannot be confirmed.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>What does Committed mean in an Odoo budget?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Committed is the achieved amount from confirmed journal entries plus confirmed purchase orders that have not yet been billed. It shows spending already agreed but not yet recorded in the ledger.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>Can I compare budget and actual by general ledger account in Odoo?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. Financial budgets are created on the profit and loss report by account, and show a budget column and a percentage column beside the actual balance. Analytic budgets compare by analytic account instead.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>Can one invoice line be split across a department and a project at the same time?</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. Analytic distribution percentages apply independently per plan, so a line can be 100% in one department and split across two projects, with each plan totalling 100%.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">About the author</p>
+        <h2>Ahmed Ashraf Mostafa Ahmed</h2>
+        <p class="author-role">Founder and CEO, Modern Financial Technology</p>
+        <p>Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">Related articles</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-20"><span class="lat">20 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-accounting-implementation-steps/">Odoo accounting implementation steps, and the mistakes that cost the most</a></h2>
+    <p>Installing Odoo takes an afternoon. An implementation an auditor will accept takes phases, and each one ends in a reconciliation.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-09-21"><span class="lat">21 September 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/odoo-inventory-valuation-fifo-avco/">FIFO vs AVCO in Odoo: choosing an inventory valuation method you can live with</a></h2>
+    <p>The costing method decides the gross margin the board sees every month. It is easy to choose during setup and expensive to change later.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">Odoo</span><span>By Ahmed Ashraf Mostafa Ahmed</span><time datetime="2026-01-18"><span class="lat">18 January 2026</span></time><span><span class="lat">6</span> min read</span></p>
+    <h2><a href="/en/blog/month-end-close-checklist-odoo/">Month-end close checklist for Odoo that a reviewer can sign</a></h2>
+    <p>Most of the tools are already in Odoo. What is usually missing is the order, the evidence and the sign-off.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/en/blog/">All articles</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">See also</h2>
+    <ul class="see-also-list"><li><a href="/en/services/odoo-erp/">Services</a></li><li><a href="/en/intelligence/">MFT Intelligence</a></li><li><a href="/en/egypt/">Egypt</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">Talk to a CPA, not a sales rep.</h2>
+      <p>A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/en/contact/">Request a call</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Services</h2>
+        <ul><li><a href="/en/services/odoo-erp/">Odoo ERP Solutions</a></li><li><a href="/en/services/tax-solutions/">Innovative Tax Solutions</a></li><li><a href="/en/services/internal-audit/">Internal Audit</a></li><li><a href="/en/services/virtual-cfo/">Virtual CFO</a></li><li><a href="/en/services/financial-consulting/">Financial Consulting</a></li><li><a href="/en/services/business-analysis/">Business Analysis</a></li><li><a href="/en/services/claude-team/">Claude for teams</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Industries</h2>
+        <ul><li><a href="/en/industries/#trading">Trading &amp; Distribution</a></li><li><a href="/en/industries/#retail">Retail &amp; Point of Sale</a></li><li><a href="/en/industries/#manufacturing">Manufacturing</a></li><li><a href="/en/industries/#services">Services &amp; Projects</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Where we work</h2>
+        <ul><li><a href="/en/egypt/">Egypt: Odoo, audit and Virtual CFO</a></li><li><a href="/en/saudi-arabia/">Saudi Arabia: ZATCA-ready Odoo and audit</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">Company</h2>
+        <ul><li><a href="/en/about/">About MFT</a></li><li><a href="/en/intelligence/">MFT Intelligence AI Agents</a></li><li><a href="/en/careers/">Careers</a></li><li><a href="/en/training/">Graduate Program</a></li><li><a href="/en/request-quote/">Request a quote</a></li><li><a href="/en/tools/">Free tools and templates</a></li><li><a href="/en/blog/">Insights (blog)</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/en/privacy/">Privacy</a></li><li><a href="/en/trust/">Trust &amp; security</a></li><li><a href="/en/partners/">Partners</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">SEG platform</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">Our office</h2>
+        <ul><li>Egypt: <span class="muted">Korba, Heliopolis, Cairo</span></li><li class="muted">We work in Egypt and Saudi Arabia, expanding to the US</li></ul>
+        <h2 class="footer-title">Follow</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Modern Financial Technology. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=Hello%2C%20I%20am%20asking%20from%20the%20MFT%20website%20about%3A%20Odoo%20Analytic%20Accounting%20and%20Budgets%3A%20Setup%20Guide" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">Chat on WhatsApp</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>

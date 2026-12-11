@@ -215,7 +215,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .nav-toggle-bars::before { top: -6px; }
 .nav-toggle-bars::after { top: 6px; }
 
-@media (max-width: 899px) {
+@media (max-width: 1079px) {
   :root { --header-h: 64px; }
   .brand img { height: 34px; }
   .nav-toggle { display: inline-flex; }

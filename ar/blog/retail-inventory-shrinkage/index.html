@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة | MFT</title>
+  <meta name="description" content="عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات Odoo.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/retail-inventory-shrinkage/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة | MFT">
+  <meta property="og:description" content="عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات Odoo.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/retail-inventory-shrinkage-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مخزونًا على رفوف مستودع مع إعادة تقييم صنف واحد باللون السماوي ومنحنى تقييم فوقه.">
+  <meta property="article:published_time" content="2026-03-07">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة | MFT">
+  <meta name="twitter:description" content="عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات Odoo.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/retail-inventory-shrinkage-og.jpg">
+  <meta name="twitter:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مخزونًا على رفوف مستودع مع إعادة تقييم صنف واحد باللون السماوي ومنحنى تقييم فوقه.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/","name":"عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة | MFT","description":"عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات Odoo.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"عجز المخزون في التجزئة: الأسباب والضوابط والمعالجة","item":"https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"عجز المخزون في متاجر التجزئة: الأسباب وطريقة القياس والضوابط والمعالجة المحاسبية","description":"عجز المخزون في متاجر التجزئة: الأسباب، وحساب نسبة الفاقد، والضوابط حسب الفرع والصنف، والمعالجة المحاسبية لخسائر المخزون وفق المعيار، وتسويات Odoo.","inLanguage":"ar","datePublished":"2026-03-07","dateModified":"2026-12-09","wordCount":1137,"articleSection":"المراجعة الداخلية","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/retail-inventory-shrinkage-og.jpg","width":1200,"height":630,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مخزونًا على رفوف مستودع مع إعادة تقييم صنف واحد باللون السماوي ومنحنى تقييم فوقه."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/retail-inventory-shrinkage-1600.jpg","width":1600,"height":900,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مخزونًا على رفوف مستودع مع إعادة تقييم صنف واحد باللون السماوي ومنحنى تقييم فوقه."}],"abstract":"عجز المخزون في التجزئة هو نقص المخزون الفعلي عما تظهره السجلات، وأسبابه أخطاء الاستلام والتلف وانتهاء الصلاحية وأخطاء الإجراءات والتسعير والسرقة. ويُقاس بالفرق بين الرصيد الدفتري والفعلي بالتكلفة مقسومًا على مبيعات الفترة نفسها، لكل فرع وفئة. ووفق معيار المخزون تُعترف خسائر المخزون مصروفًا في الفترة التي تحدث فيها.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"عجز المخزون في التجزئة, فاقد المخزون, حساب نسبة عجز المخزون, أسباب عجز المخزون, كيفية الحد من الفاقد في السوبر ماركت, المعالجة المحاسبية لعجز المخزون, تسوية الجرد في أودو","about":[{"@type":"Thing","name":"عجز المخزون"},{"@type":"Thing","name":"الرقابة على مخزون التجزئة"},{"@type":"Thing","name":"معيار المحاسبة الدولي IAS 2 المخزون"},{"@type":"Thing","name":"الجرد الدوري"},{"@type":"Thing","name":"مخزون ونقاط بيع Odoo"}],"citation":[{"@type":"CreativeWork","name":"مؤسسة IFRS، معيار المحاسبة الدولي IAS 2 المخزون (صفحة المعيار والملخص)","url":"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/"},{"@type":"CreativeWork","name":"مؤسسة IFRS، النص الكامل لمعيار IAS 2 (إصدار المعايير 2026)","url":"https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html"},{"@type":"CreativeWork","name":"Odoo، تسويات المخزون (وثائق الإصدار 19.0)","url":"https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/count_products.html"},{"@type":"CreativeWork","name":"Odoo، نقاط البيع (وثائق الإصدار 18.0)","url":"https://www.odoo.com/documentation/18.0/applications/sales/point_of_sale.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/","url":"https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/","name":"عجز المخزون في متاجر التجزئة: الأسباب وطريقة القياس والضوابط والمعالجة المحاسبية","inLanguage":"ar","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما نسبة العجز الطبيعية في التجزئة؟","acceptedAnswer":{"@type":"Answer","text":"لا توجد نسبة طبيعية واحدة، فهي تتوقف على نوع المتجر والفئات وطريقة القياس. تابع نسبتك بثبات حسب الفرع والفئة، وقارنها بتاريخك وبالفروع المشابهة لا بمتوسطات مجهولة المصدر."}},{"@type":"Question","name":"هل كل عجز المخزون سببه السرقة؟","acceptedAnswer":{"@type":"Answer","text":"لا. أخطاء الاستلام والتلف وانتهاء الصلاحية غير المسجلين والمسح الخاطئ وأخطاء وحدات القياس والتحويلات غير المستلمة كلها تخلق عجزًا. استبعدها قبل معاملة العجز على أنه سرقة."}},{"@type":"Question","name":"كيف يُسجل عجز المخزون في الحسابات؟","acceptedAnswer":{"@type":"Answer","text":"يشترط IAS 2 الاعتراف بكل خسائر المخزون مصروفًا في الفترة التي تقع فيها. ويُدرج العجز العادي عادة في تكلفة المبيعات، وكثيرًا ما تُعرض الخسائر غير العادية منفصلة."}},{"@type":"Question","name":"كم مرة يجرد متجر التجزئة مخزونه؟","acceptedAnswer":{"@type":"Answer","text":"جرد شامل مرة في السنة على الأقل، مدعوم بجرد دوري خلالها. وكثيرًا ما تُجرد الأصناف عالية القيمة وعالية العجز أسبوعيًا أو شهريًا."}},{"@type":"Question","name":"هل يجوز تكوين مخصص للعجز بين عمليات الجرد؟","acceptedAnswer":{"@type":"Answer","text":"يكوّن كثير من المتاجر مخصصًا تقديريًا على أساس النسب التاريخية حتى لا تتضخم الهوامش الشهرية. راجع التقدير مقابل كل جرد وعدّله."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/tools/">الأدوات</a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">التدريب</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/retail-inventory-shrinkage/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page">المراجعة الداخلية</li></ol></nav>
+      <p class="eyebrow">المراجعة الداخلية</p>
+      <h1>عجز المخزون في متاجر التجزئة: الأسباب وطريقة القياس والضوابط والمعالجة المحاسبية</h1>
+      <p class="lead">عجز المخزون هو الفرق بين ما يقول النظام إنه لديك وما على الرف فعلًا. وفي التجزئة نادرًا ما يكون مشكلة واحدة: أخطاء استلام وتلف وانتهاء صلاحية وأخطاء إجرائية وسرقة مختلطة معًا. هنا كيف تقيسه، وتعرف مصدره، وتضبطه، وتعالجه محاسبيًا، مع <span class="lat">Odoo</span>.</p>
+      <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-03-07">7 مارس 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-12-09">9 ديسمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/retail-inventory-shrinkage-800.webp 800w, /assets/img/blog/retail-inventory-shrinkage-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/retail-inventory-shrinkage-1600.jpg" width="1600" height="900" alt="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر مخزونًا على رفوف مستودع مع إعادة تقييم صنف واحد باللون السماوي ومنحنى تقييم فوقه." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">عجز المخزون في التجزئة هو نقص المخزون الفعلي عما تظهره السجلات، وأسبابه أخطاء الاستلام والتلف وانتهاء الصلاحية وأخطاء الإجراءات والتسعير والسرقة. ويُقاس بالفرق بين الرصيد الدفتري والفعلي بالتكلفة مقسومًا على مبيعات الفترة نفسها، لكل فرع وفئة. ووفق معيار المخزون تُعترف خسائر المخزون مصروفًا في الفترة التي تحدث فيها.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>العجز عَرَض له أسباب متعددة؛ استبعد أخطاء الاستلام والتسجيل والإجراءات والتلف غير المسجل قبل التفكير في السرقة.</li><li>قِس نسبة العجز بطريقة ثابتة: الرصيد الدفتري ناقص الفعلي بالتكلفة، مقسومًا على مبيعات الفترة، لكل فرع وفئة.</li><li>الجرد الدوري للأصناف عالية المخاطر والاستلام المضبوط ومراقبة التسويات أهم من جرد شامل مرة في السنة.</li><li>يشترط <span class="lat">IAS 2</span> الاعتراف بكل خسائر المخزون مصروفًا في الفترة التي تقع فيها، فالعجز المكتشف في الجرد يخص تلك الفترة.</li><li>نمط العجز غير المفسر مؤشر يحتاج إلى تفسير ومراجعة للضوابط، لا إلى حكم مسبق.</li></ul></aside>
+      <p>كل متجر تجزئة لديه عجز في المخزون. السوبر ماركت والصيدليات ومتاجر الملابس والمطاعم كلها تفقد جزءًا من البضاعة بين رصيف الاستلام والكاشير، وقد يختفي هامش يبدو جيدًا في النظام عند جرد نهاية السنة. والصعوبة أن العجز رقم واحد يخفي مشكلات مختلفة، لكل منها مسؤول وعلاج مختلف. يشرح هذا الدليل كيف تقيس العجز، وتقسمه حسب أسبابه، وتصمم ضوابط تقلله، وتعالجه محاسبيًا بشكل صحيح، كما في <span class="lat">9</span> ديسمبر <span class="lat">2026</span>.</p>
+<h2>ما هو عجز المخزون في التجزئة؟</h2>
+<p>عجز المخزون هو الفرق بين المخزون المسجل في الدفاتر والمخزون الموجود فعليًا حين تكون الكمية الفعلية أقل. ويُكتشف عادة في الجرد الفعلي أو الجرد الدوري، حين تُقارن الكميات المعدودة بكميات النظام وتُرحّل الفروق تسويات.</p>
+<p>وليس كل فرق سالب خسارة حقيقية. فالاستلام المسجل مرتين، أو البيع الممسوح على صنف خاطئ، أو خطأ وحدة القياس، كلها تخلق عجزًا ظاهريًا في صنف وزيادة ظاهرية في آخر. ولهذا يُحلل العجز بالصافي وبالإجمالي: الصافي يُظهر الأثر المالي، والإجمالي (الزيادات والعجوزات كلٌّ على حدة) يُظهر دقة السجلات.</p>
+<h2>ما أسباب عجز المخزون؟</h2>
+<div class="table-wrap" role="region" aria-label="الأسباب الرئيسية للعجز وأين تظهر ومن المسؤول عنها" tabindex="0"><table class="data-table">
+  <caption>الأسباب الرئيسية للعجز وأين تظهر ومن المسؤول عنها</caption>
+  <thead><tr><th scope="col">السبب</th><th scope="col">الدليل المعتاد</th><th scope="col">المسؤول</th></tr></thead>
+  <tbody><tr><th scope="row">أخطاء الاستلام</th><td>قبول توريد ناقص على أنه كامل، أو ترحيل الاستلام دون عد، أو عدم طلب إشعار دائن من المورد</td><td>الاستلام والمشتريات</td></tr><tr><th scope="row">التلف وانتهاء الصلاحية والهدر</th><td>إعدام بضاعة تالفة أو منتهية دون سجل شطب</td><td>تشغيل الفروع</td></tr><tr><th scope="row">أخطاء الإجراءات والتسعير</th><td>مسح صنف خاطئ، أو وحدة قياس خاطئة، أو تحويلات بين الفروع لم تُستلم</td><td>تشغيل الفروع وتقنية المعلومات</td></tr><tr><th scope="row">المرتجعات والاستردادات</th><td>استرداد دون إرجاع البضاعة، أو بضاعة مرتجعة لم تُعد للرف ولم تُشطب</td><td>إدارة الفروع والمالية</td></tr><tr><th scope="row">السرقة الخارجية</th><td>خسائر مركزة في أصناف صغيرة عالية القيمة قرب المخارج</td><td>منع الفاقد</td></tr><tr><th scope="row">المخالفات الداخلية</th><td>إلغاءات أو استردادات أو خصومات مركزة على كاشير أو وردية، أو تسويات من المستخدم نفسه الذي يجرد</td><td>الإدارة والمراجعة الداخلية</td></tr></tbody>
+</table></div>
+<p>والترتيب مهم. قبل معاملة العجز على أنه سرقة، استبعد أسباب الاستلام والتسجيل والإجراءات، لأنها شائعة وقابلة للعلاج. وحين يظل النمط يشير إلى شخص أو وردية، فعامله مؤشرًا يحتاج إلى تفسير، واجمع الأدلة وأشرك الإدارة، ولا تصفه بأي حكم قبل التحقيق.</p>
+<h2>كيف تحسب نسبة عجز المخزون؟</h2>
+<p>المقياس الأشيع هو العجز نسبةً إلى المبيعات: (الرصيد الدفتري بالتكلفة ناقص الرصيد الفعلي بالتكلفة) مقسومًا على صافي مبيعات الفترة نفسها. وبعض المتاجر تقيس بسعر البيع بدل التكلفة، وبعضها يقسم على تكلفة المبيعات. وكل ذلك صالح إن استُخدم بثبات وبالأساس نفسه بين الفروع والفترات.</p>
+<div class="table-wrap" role="region" aria-label="حساب العجز لفرع واحد وربع سنة (أرقام افتراضية بوحدات نقدية)" tabindex="0"><table class="data-table">
+  <caption>حساب العجز لفرع واحد وربع سنة (أرقام افتراضية بوحدات نقدية)</caption>
+  <thead><tr><th scope="col">البند</th><th scope="col">المبلغ</th></tr></thead>
+  <tbody><tr><th scope="row">الرصيد الدفتري بالتكلفة قبل الجرد</th><td><span class="lat">820,000</span></td></tr><tr><th scope="row">الرصيد الفعلي بالتكلفة بعد الجرد</th><td><span class="lat">803,600</span></td></tr><tr><th scope="row">صافي العجز بالتكلفة</th><td><span class="lat">16,400</span></td></tr><tr><th scope="row">صافي مبيعات الربع</th><td><span class="lat">1,640,000</span></td></tr><tr><th scope="row">نسبة العجز (صافي العجز ÷ صافي المبيعات)</th><td><span class="lat">1.0%</span></td></tr></tbody>
+</table></div>
+<p>ونسبة الفرع نقطة بداية لا إجابة. قسّمها حسب الفئة والصنف، وقارنها بالفرع نفسه في الفترات السابقة وبالفروع المشابهة. فالفئة التي يقفز عجزها بعد تغيير مورد أو ترتيب أو موظفين تخبرك أين تبحث. ولا تقارن نسبتك بمتوسطات منشورة ما لم تعرف المصدر والطريقة والسنة، فالتعريفات تختلف كثيرًا.</p>
+<h2>كيف تحد متاجر التجزئة من الفاقد؟</h2>
+<p>الضوابط الفعالة هي التي تُظهر الخسارة بسرعة وتحدد مسؤولًا عنها. فالجرد الشامل مرة في السنة يُظهر إجمالي الخسارة بعد شهور من وقوعها، والجرد الدوري المتكرر للأصناف المناسبة يُظهرها خلال أيام.</p>
+<ul class="check-list"><li>الاستلام: عُدّ مقابل أمر الشراء عند الباب، وسجل النقص قبل التوقيع، وطابق الاستلام مع الفاتورة. ويغطي دليلنا عن <a href="/ar/blog/three-way-match-purchase-controls/">المطابقة الثلاثية</a> جانب المشتريات.</li><li>الجرد الدوري: اجرد الأصناف عالية القيمة وعالية العجز وسريعة الحركة أسبوعيًا أو شهريًا، بأشخاص لم يستلموها ولم يبيعوها، وبالعد الأعمى قدر الإمكان.</li><li>التلف وانتهاء الصلاحية: سجل كل شطب بسبب واعتماد، واحتفظ بسجل للهدر وراجعه مقابل المبيعات.</li><li>التحويلات: اشترط تأكيد الفرع المستلم، وراجع التحويلات المرسلة غير المستلمة.</li><li>ضوابط الكاشير: راقب الإلغاءات والاستردادات والخصومات وفتح الدرج دون بيع لكل كاشير ووردية؛ والجانب النقدي في <a href="/ar/blog/retail-cash-controls-branches/">الرقابة على النقدية في فروع التجزئة</a>.</li><li>التسويات: قيّد من يحق له ترحيل تسويات المخزون، واشترط رمز سبب، وراجع التسويات فوق حد معين.</li><li>الأمن المادي: أمّن الأصناف عالية المخاطر، واضبط مداخل الموظفين والمخازن، ووجّه الكاميرات إلى الأصناف الأكثر فقدًا.</li></ul>
+<h2>ما المعالجة المحاسبية لعجز المخزون؟</h2>
+<p>يشترط معيار المحاسبة الدولي <span class="lat">IAS 2</span> «المخزون» الاعتراف بمبلغ أي تخفيض للمخزون إلى صافي القيمة القابلة للتحقق وبكل خسائر المخزون مصروفًا في الفترة التي يقع فيها التخفيض أو الخسارة. فالعجز المكتشف في الجرد مصروف للفترة التي أُجري فيها الجرد، ما لم يمكن ربطه بفترة سابقة فقد يتأثر عندها حساب تلك الفترة. ومعيار المحاسبة المصري رقم <span class="lat">2</span> مبني على <span class="lat">IAS 2</span>.</p>
+<ul class="check-list"><li>العجز العادي المتكرر يُعرض عادة ضمن تكلفة المبيعات، ليعكس مجمل الربح التكلفة الحقيقية للبيع.</li><li>الخسائر غير العادية، كحريق أو غرق أو سرقة كبيرة، كثيرًا ما يُفصح عنها منفصلة؛ كما يستبعد المعيار المبالغ غير العادية من المواد المهدرة من تكلفة المخزون.</li><li>بين عمليات الجرد، يكوّن بعض المتاجر مخصصًا تقديريًا للعجز على أساس النسب التاريخية، حتى لا تتضخم الهوامش الشهرية حتى الجرد، مع مراجعة التقدير مقابل نتائج الجرد الفعلية.</li><li>تعويضات التأمين تُعترف منفصلة وفقط حين يصبح التعويض شبه مؤكد وفق المعيار المنطبق، ولا تخفض الخسارة المسجلة مسبقًا.</li></ul>
+<p>والمتاجر التي تقيس التكلفة بطريقة سعر التجزئة، التي يسمح بها المعيار لأعداد كبيرة من الأصناف سريعة التغير ذات الهوامش المتقاربة حين يتعذر استخدام طرق أخرى، عليها مراجعة نسبة الهامش بانتظام، لأن النسبة القديمة تشوه قيمة المخزون ورقم العجز معًا.</p>
+<p>والمعالجة الضريبية تحتاج إلى أدلة. فقد تسأل مصلحة الضرائب المصرية وهيئة الزكاة والضريبة والجمارك عن طريقة تحديد خسائر المخزون واعتمادها وتوثيقها. احتفظ بأوراق الجرد واعتمادات الشطب ومذكرات البحث لكل تسوية مهمة؛ ويشرح دليلنا عن <a href="/ar/blog/egypt-tax-inspection-readiness/">الاستعداد للفحص الضريبي في مصر</a> الملف الذي يتوقعه المأمور.</p>
+<blockquote class="pull"><p>نسبة العجز ليست تكلفة طبيعية للنشاط حتى تعرف ما بداخلها، وكثيرًا ما يكون جزء منها مشكلة سجلات لا مشكلة بضاعة.</p></blockquote>
+<h2>كيف تتابع عجز المخزون في <span class="lat">Odoo</span>؟</h2>
+<p>في الإصدارات الحديثة من <span class="lat">Odoo</span> يُسجل الجرد الفعلي والدوري في شاشة الجرد الفعلي في تطبيق المخزون: تُدخل الكميات المعدودة وتُراجع الفروق وتُطبق التسويات بمرجع. وتسجل أوامر الإتلاف البضاعة التالفة أو المنتهية منفصلة عن فروق الجرد. وترحّل جلسات نقاط البيع المبيعات إلى المخزون، فتنتقل أخطاء المسح والمرتجعات إلى الكميات. وتختلف أسماء الشاشات بين الإصدارات.</p>
+<ol class="steps-list"><li>أنشئ رموز أسباب أو مواقع مستقلة للإتلاف والتلف وانتهاء الصلاحية، حتى لا تختلط بفروق الجرد غير المفسرة.</li><li>جدول الجرد الدوري حسب فئة المنتج والموقع، مع أولوية الأصناف عالية القيمة وعالية العجز.</li><li>قيّد صلاحيات تسوية المخزون، وافصل بين من يجرد ومن يطبق التسوية.</li><li>أصدر تقريرًا شهريًا بالتسويات حسب الفرع والفئة والصنف والمستخدم، وابحث الأكبر والأكثر تكرارًا.</li><li>طابق تقييم المخزون مع دفتر الأستاذ العام بعد كل جرد.</li><li>راجع استردادات ومرتجعات نقاط البيع مقابل سجلات الإعادة للرف والإتلاف.</li></ol>
+<p>وتشرح الأكاديمية ما تكشفه بيانات نقاط البيع في <a href="/ar/blog/academy-pos-sales/">تقرير نقاط البيع</a>، وخيارات التقييم في <a href="/ar/blog/odoo-inventory-valuation-fifo-avco/">تقييم المخزون في <span class="lat">Odoo</span>: الوارد أولًا ومتوسط التكلفة</a>، وجرد نهاية السنة في <a href="/ar/blog/inventory-count-audit-program/">برنامج مراجعة الجرد الفعلي للمخزون</a>.</p>
+<h2>ماذا ترى الإدارة كل شهر؟</h2>
+<ul class="check-list"><li>نسبة العجز حسب الفرع والفئة، مقارنة بالفترات السابقة والفروع المشابهة.</li><li>أعلى الأصناف عجزًا بالقيمة وبتكرار التسويات.</li><li>الشطب بسبب التلف وانتهاء الصلاحية مع الأسباب.</li><li>التسويات حسب المستخدم، مع إبراز أي مستخدم يجرد ويسوّي معًا.</li><li>البنود المعلقة: تحويلات لم تُستلم، واستلامات دون فواتير، واستردادات دون إعادة للرف.</li></ul>
+<h2>أين تقف <span class="lat">MFT</span>؟</h2>
+<p>تصمم <span class="lat">MFT</span> ضوابط المخزون ونقاط البيع في <span class="lat">Odoo</span> لسلاسل التجزئة، وتُعد الجرد الدوري ورموز الأسباب، وتبني تقرير العجز، وتطابق المخزون مع الدفاتر. ويمكن للمراجعة الداخلية حضور الجرد واختبار الاستلام والتسويات والاستردادات ورفع نقاط ضعف الضوابط إلى الإدارة. وتراجع منصة <span class="lat">SEG</span> ضوابط المخزون ونقاط البيع في <span class="lat">Odoo</span> للقراءة فقط، مثل الجلسات غير المقفلة في اليوم نفسه أو المخزون غير المقيم آليًا. ولا توقع <span class="lat">MFT</span> تقارير المراجعة القانونية، ولا تصدر أحكامًا بالاحتيال؛ فالنتائج تُرفع مؤشرات تبحثها الإدارة.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">المصادر</h2><ol><li><a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/" rel="noopener" target="_blank">مؤسسة <span class="lat">IFRS</span>، معيار المحاسبة الدولي <span class="lat">IAS 2</span> المخزون (صفحة المعيار والملخص)</a></li><li><a href="https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html" rel="noopener" target="_blank">مؤسسة <span class="lat">IFRS</span>، النص الكامل لمعيار <span class="lat">IAS 2</span> (إصدار المعايير <span class="lat">2026</span>)</a></li><li><a href="https://www.odoo.com/documentation/19.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/count_products.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، تسويات المخزون (وثائق الإصدار <span class="lat">19.0</span>)</a></li><li><a href="https://www.odoo.com/documentation/18.0/applications/sales/point_of_sale.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، نقاط البيع (وثائق الإصدار <span class="lat">18.0</span>)</a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/contact/?service=internal-audit#lead-form">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+      <p class="article-freecheck">أو ابدأ بنفسك: فحص مجاني لميزان المراجعة على منصة <span class="lat">SEG</span> (حساب مجاني، وترفع ملف <span class="lat">CSV</span> أو <span class="lat">XLSX</span>). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/ar/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fretail-inventory-shrinkage%2F" data-track="lead">افحص ميزانك مجانًا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>ما نسبة العجز الطبيعية في التجزئة؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لا توجد نسبة طبيعية واحدة، فهي تتوقف على نوع المتجر والفئات وطريقة القياس. تابع نسبتك بثبات حسب الفرع والفئة، وقارنها بتاريخك وبالفروع المشابهة لا بمتوسطات مجهولة المصدر.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>هل كل عجز المخزون سببه السرقة؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>لا. أخطاء الاستلام والتلف وانتهاء الصلاحية غير المسجلين والمسح الخاطئ وأخطاء وحدات القياس والتحويلات غير المستلمة كلها تخلق عجزًا. استبعدها قبل معاملة العجز على أنه سرقة.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>كيف يُسجل عجز المخزون في الحسابات؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>يشترط <span class="lat">IAS 2</span> الاعتراف بكل خسائر المخزون مصروفًا في الفترة التي تقع فيها. ويُدرج العجز العادي عادة في تكلفة المبيعات، وكثيرًا ما تُعرض الخسائر غير العادية منفصلة.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>كم مرة يجرد متجر التجزئة مخزونه؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>جرد شامل مرة في السنة على الأقل، مدعوم بجرد دوري خلالها. وكثيرًا ما تُجرد الأصناف عالية القيمة وعالية العجز أسبوعيًا أو شهريًا.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>هل يجوز تكوين مخصص للعجز بين عمليات الجرد؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>يكوّن كثير من المتاجر مخصصًا تقديريًا على أساس النسب التاريخية حتى لا تتضخم الهوامش الشهرية. راجع التقدير مقابل كل جرد وعدّله.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-01-04">4 يناير 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/materiality-isa-320-threshold/">الأهمية النسبية في المراجعة وفق <span class="lat">ISA 320</span>: منهج لا رقم مدوّر</a></h2>
+    <p>كيف يحوّل معيار <span class="lat">ISA 320</span> سؤال «ما الذي يهم» إلى حد يطبّقه فريقك كل يوم، ولماذا الرقم الثابت المدوّر إجابة خاطئة لكل الشركات في وقت واحد.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-05-20">20 مايو 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/continuous-audit-eleven-months/">المراجعة المستمرة: الأشهر الأحد عشر التي لا تراها مراجعتك السنوية</a></h2>
+    <p>العينة مرة في السنة خيار تصميمي من عصر الورق. ما الذي تجده المراجعة الداخلية المستمرة، وكيف تبدأها في ربع سنة، وكيف تغيّر علاقتك بمراجعك الخارجي.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag">المراجعة الداخلية</span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-04-25">25 أبريل 2026</time><span><span class="lat">7</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/what-is-internal-audit/">ما هي المراجعة الداخلية؟ التعريف والمعايير وكيف تسير مهمة المراجعة</a></h2>
+    <p>المراجعة الداخلية ليست مراجعة خارجية مصغّرة. إنها تجيب عن سؤال مختلف، لقارئ مختلف، وفق جدول زمني مختلف. هنا تعريفها، والمعايير التي تحكمها، وما تُنتجه مهمة مراجعة حقيقية.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/services/internal-audit/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">اطلب مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">برنامج التدريب</a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/tools/">أدوات وقوالب مجانية</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/tools/">الأدوات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20MFT%20%D8%B9%D9%86%3A%20%D8%B9%D8%AC%D8%B2%20%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%88%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9%3A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8%20%D9%88%D8%A7%D9%84%D8%B6%D9%88%D8%A7%D8%A8%D8%B7%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9" target="_blank" rel="noopener" aria-label="تواصل على واتساب"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">تواصل على واتساب</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>

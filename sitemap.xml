@@ -296,6 +296,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/auditing-ai-systems-governance-frameworks/"/>
   </url>
   <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-analytic-accounting-budgets/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-analytic-accounting-budgets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-manufacturing-costing/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-manufacturing-costing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-data-migration/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-data-migration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-data-migration/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-restaurant-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-restaurant-pos/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/delegation-of-authority-matrix/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/delegation-of-authority-matrix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/delegation-of-authority-matrix/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/coso-internal-control-framework/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/coso-internal-control-framework/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/coso-internal-control-framework/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/risk-register/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/risk-register/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/risk-register/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/esg-sustainability-reporting-saudi-egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/esg-sustainability-reporting-saudi-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/esg-sustainability-reporting-saudi-egypt/"/>
+  </url>
+  <url>
     <loc>https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ai-financial-data-privacy-egypt-saudi/"/>
@@ -554,6 +594,191 @@
     <loc>https://www.seg-audit.com/ar/blog/iia-topical-requirements-cybersecurity-third-party/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/iia-topical-requirements-cybersecurity-third-party/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/iia-topical-requirements-cybersecurity-third-party/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/financial-kpis-for-business-owners/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-kpis-for-business-owners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-kpis-for-business-owners/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/financial-ratio-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-ratio-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-ratio-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/monthly-management-report/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/monthly-management-report/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/monthly-management-report/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/how-to-prepare-annual-budget/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/how-to-prepare-annual-budget/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/how-to-prepare-annual-budget/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/financial-feasibility-study/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-feasibility-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-feasibility-study/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/break-even-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/break-even-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/break-even-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/product-pricing-cost-plus/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/product-pricing-cost-plus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/product-pricing-cost-plus/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/working-capital-cash-conversion-cycle/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/working-capital-cash-conversion-cycle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/working-capital-cash-conversion-cycle/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/board-reporting-pack/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/board-reporting-pack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/board-reporting-pack/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/customer-product-profitability-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/claude-for-finance-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/claude-for-finance-teams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/claude-for-finance-teams/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/ai-financial-data-security-rules/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ai-financial-data-security-rules/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ai-financial-data-security-rules/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/standard-costing-variance-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/standard-costing-variance-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/manufacturing-overhead-allocation/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/manufacturing-overhead-allocation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/landed-cost-import-egypt-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/landed-cost-import-egypt-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/landed-cost-import-egypt-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/retail-inventory-shrinkage/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/retail-cash-controls-branches/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/retail-cash-controls-branches/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/retail-cash-controls-branches/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/project-accounting-service-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/project-accounting-service-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/project-accounting-service-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/ifrs-15-revenue-recognition/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-15-revenue-recognition/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-15-revenue-recognition/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/foreign-exchange-differences-ias-21/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/foreign-exchange-differences-ias-21/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/foreign-exchange-differences-ias-21/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/ifrs-16-leases/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-16-leases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-16-leases/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/ifrs-9-expected-credit-loss/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-9-expected-credit-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-9-expected-credit-loss/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/deferred-tax-ias-12/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/deferred-tax-ias-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/deferred-tax-ias-12/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/inventory-net-realisable-value/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/inventory-net-realisable-value/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/inventory-net-realisable-value/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egyptian-accounting-standards-vs-ifrs/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egyptian-accounting-standards-vs-ifrs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egyptian-accounting-standards-vs-ifrs/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egypt-stamp-duty/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-stamp-duty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-stamp-duty/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egypt-dividends-capital-gains-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-dividends-capital-gains-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-dividends-capital-gains-tax/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egypt-real-estate-tax-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-real-estate-tax-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-real-estate-tax-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egypt-investment-law-incentives-golden-license/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-investment-law-incentives-golden-license/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-investment-law-incentives-golden-license/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/egypt-social-insurance-employer/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-social-insurance-employer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-social-insurance-employer/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/saudi-corporate-income-tax-foreign-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-corporate-income-tax-foreign-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-corporate-income-tax-foreign-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/saudi-excise-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-excise-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-excise-tax/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/saudi-vat-refund/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-vat-refund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-vat-refund/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/saudi-rhq-program-tax-incentives/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-rhq-program-tax-incentives/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-rhq-program-tax-incentives/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/simplified-tax-invoice-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/simplified-tax-invoice-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/simplified-tax-invoice-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-payroll-egypt-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-payroll-egypt-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-payroll-egypt-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/ar/blog/odoo-multi-company-consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-multi-company-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-multi-company-consolidation/"/>
   </url>
   <url>
     <loc>https://www.seg-audit.com/ar/blog/academy-ledger-integrity/</loc>
@@ -1051,6 +1276,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/auditing-ai-systems-governance-frameworks/"/>
   </url>
   <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-analytic-accounting-budgets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-analytic-accounting-budgets/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-manufacturing-costing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-manufacturing-costing/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-data-migration/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-data-migration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-data-migration/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-restaurant-pos/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-restaurant-pos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-restaurant-pos/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/delegation-of-authority-matrix/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/delegation-of-authority-matrix/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/delegation-of-authority-matrix/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/coso-internal-control-framework/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/coso-internal-control-framework/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/coso-internal-control-framework/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/risk-register/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/risk-register/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/risk-register/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/esg-sustainability-reporting-saudi-egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/esg-sustainability-reporting-saudi-egypt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/esg-sustainability-reporting-saudi-egypt/"/>
+  </url>
+  <url>
     <loc>https://www.seg-audit.com/en/blog/ai-financial-data-privacy-egypt-saudi/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ai-financial-data-privacy-egypt-saudi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ai-financial-data-privacy-egypt-saudi/"/>
@@ -1309,6 +1574,191 @@
     <loc>https://www.seg-audit.com/en/blog/iia-topical-requirements-cybersecurity-third-party/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/iia-topical-requirements-cybersecurity-third-party/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/iia-topical-requirements-cybersecurity-third-party/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/financial-kpis-for-business-owners/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-kpis-for-business-owners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-kpis-for-business-owners/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/financial-ratio-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-ratio-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-ratio-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/monthly-management-report/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/monthly-management-report/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/monthly-management-report/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/how-to-prepare-annual-budget/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/how-to-prepare-annual-budget/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/how-to-prepare-annual-budget/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/financial-feasibility-study/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/financial-feasibility-study/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/financial-feasibility-study/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/break-even-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/break-even-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/break-even-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/product-pricing-cost-plus/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/product-pricing-cost-plus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/product-pricing-cost-plus/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/working-capital-cash-conversion-cycle/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/working-capital-cash-conversion-cycle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/working-capital-cash-conversion-cycle/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/board-reporting-pack/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/board-reporting-pack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/board-reporting-pack/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/customer-product-profitability-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/customer-product-profitability-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/claude-for-finance-teams/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/claude-for-finance-teams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/claude-for-finance-teams/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/ai-financial-data-security-rules/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ai-financial-data-security-rules/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ai-financial-data-security-rules/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/standard-costing-variance-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/standard-costing-variance-analysis/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/manufacturing-overhead-allocation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/manufacturing-overhead-allocation/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/landed-cost-import-egypt-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/landed-cost-import-egypt-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/landed-cost-import-egypt-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/retail-inventory-shrinkage/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/retail-inventory-shrinkage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/retail-inventory-shrinkage/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/retail-cash-controls-branches/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/retail-cash-controls-branches/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/retail-cash-controls-branches/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/project-accounting-service-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/project-accounting-service-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/project-accounting-service-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/ifrs-15-revenue-recognition/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-15-revenue-recognition/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-15-revenue-recognition/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/foreign-exchange-differences-ias-21/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/foreign-exchange-differences-ias-21/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/foreign-exchange-differences-ias-21/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/ifrs-16-leases/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-16-leases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-16-leases/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/ifrs-9-expected-credit-loss/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/ifrs-9-expected-credit-loss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/ifrs-9-expected-credit-loss/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/deferred-tax-ias-12/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/deferred-tax-ias-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/deferred-tax-ias-12/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/inventory-net-realisable-value/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/inventory-net-realisable-value/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/inventory-net-realisable-value/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egyptian-accounting-standards-vs-ifrs/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egyptian-accounting-standards-vs-ifrs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egyptian-accounting-standards-vs-ifrs/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egypt-stamp-duty/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-stamp-duty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-stamp-duty/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egypt-dividends-capital-gains-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-dividends-capital-gains-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-dividends-capital-gains-tax/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egypt-real-estate-tax-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-real-estate-tax-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-real-estate-tax-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egypt-investment-law-incentives-golden-license/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-investment-law-incentives-golden-license/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-investment-law-incentives-golden-license/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/egypt-social-insurance-employer/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/egypt-social-insurance-employer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/egypt-social-insurance-employer/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/saudi-corporate-income-tax-foreign-companies/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-corporate-income-tax-foreign-companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-corporate-income-tax-foreign-companies/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/saudi-excise-tax/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-excise-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-excise-tax/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/saudi-vat-refund/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-vat-refund/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-vat-refund/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/saudi-rhq-program-tax-incentives/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/saudi-rhq-program-tax-incentives/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/saudi-rhq-program-tax-incentives/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/simplified-tax-invoice-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/simplified-tax-invoice-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/simplified-tax-invoice-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-payroll-egypt-saudi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-payroll-egypt-saudi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-payroll-egypt-saudi/"/>
+  </url>
+  <url>
+    <loc>https://www.seg-audit.com/en/blog/odoo-multi-company-consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/odoo-multi-company-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/odoo-multi-company-consolidation/"/>
   </url>
   <url>
     <loc>https://www.seg-audit.com/en/blog/academy-ledger-integrity/</loc>

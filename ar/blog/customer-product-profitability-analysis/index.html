@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تحليل ربحية العملاء والمنتجات وتكلفة خدمة العميل | MFT</title>
+  <meta name="description" content="كيف تحلل ربحية العملاء والمنتجات: هامش المساهمة، وتكلفة خدمة العميل، وخيارات توزيع التكاليف، وبيانات الحسابات التحليلية في Odoo، وماذا تفعل بالنتائج.">
+  <link rel="canonical" href="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/">
+  <link rel="alternate" hreflang="ar" href="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/">
+  <link rel="alternate" hreflang="en" href="https://www.seg-audit.com/en/blog/customer-product-profitability-analysis/">
+  <link rel="alternate" hreflang="x-default" href="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Modern Financial Technology">
+  <meta property="og:title" content="تحليل ربحية العملاء والمنتجات وتكلفة خدمة العميل | MFT">
+  <meta property="og:description" content="كيف تحلل ربحية العملاء والمنتجات: هامش المساهمة، وتكلفة خدمة العميل، وخيارات توزيع التكاليف، وبيانات الحسابات التحليلية في Odoo، وماذا تفعل بالنتائج.">
+  <meta property="og:url" content="https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:image" content="https://www.seg-audit.com/assets/img/blog/customer-product-profitability-analysis-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر خريطة عملية بخطوات مترابطة ومسار رئيسي وحلقات، والمسار المنحرف الوحيد على الخط الذهبي مُبرَز باللون السماوي.">
+  <meta property="article:published_time" content="2026-10-25">
+  <meta property="article:modified_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تحليل ربحية العملاء والمنتجات وتكلفة خدمة العميل | MFT">
+  <meta name="twitter:description" content="كيف تحلل ربحية العملاء والمنتجات: هامش المساهمة، وتكلفة خدمة العميل، وخيارات توزيع التكاليف، وبيانات الحسابات التحليلية في Odoo، وماذا تفعل بالنتائج.">
+  <meta name="twitter:image" content="https://www.seg-audit.com/assets/img/blog/customer-product-profitability-analysis-og.jpg">
+  <meta name="twitter:image:alt" content="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر خريطة عملية بخطوات مترابطة ومسار رئيسي وحلقات، والمسار المنحرف الوحيد على الخط الذهبي مُبرَز باللون السماوي.">
+  <meta name="theme-color" content="#0D1B3E">
+  <link rel="alternate" type="application/rss+xml" title="المقالات | Modern Financial Technology" href="https://www.seg-audit.com/ar/blog/feed.xml">
+  <link rel="icon" href="/assets/logo/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/assets/logo/favicon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/cairo-arabic-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=mxi8p4br">
+  
+  <script src="/assets/js/pre.js?v=mxi8p4br"></script>
+  
+  <script src="/assets/js/pixel.js?v=mxi8p4br" async data-meta-pixel="775138718613961" data-tiktok-pixel="DBSBSCRC77UC811K5M10" data-linkedin-partner="11376257" data-linkedin-lead="33059177" data-hosts="www.seg-audit.com seg-audit.com"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness","Organization"],"name":"Modern Financial Technology","alternateName":"MFT","url":"https://www.seg-audit.com","logo":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png","email":"info@seg-audit.com","telephone":"+201062399941","areaServed":[{"@type":"Country","name":"Egypt","identifier":"EG"},{"@type":"Country","name":"Saudi Arabia","identifier":"SA"}],"knowsLanguage":["ar","en"],"address":{"@type":"PostalAddress","streetAddress":"Dr. Sayed Abdel Wahed Street, Korba, Heliopolis","addressLocality":"Cairo","addressRegion":"Cairo Governorate","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.0879,"longitude":31.3241},"contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+201062399941","email":"info@seg-audit.com","availableLanguage":["ar","en"],"areaServed":["EG","SA"]}],"sameAs":["https://www.linkedin.com/company/92779112","https://www.facebook.com/Fintech2030","https://www.instagram.com/modernfintech/"],"knowsAbout":["Odoo ERP implementation","Internal audit","Virtual CFO","ISA 320 materiality","ZATCA e-invoicing","Egyptian e-invoicing (ETA)","AI agents for finance"],"@id":"https://www.seg-audit.com/#organization","brand":[{"@type":"Brand","name":"Standard Enterprise Governance (SEG)"},{"@type":"Brand","name":"SEG Audit"}]},{"@type":"WebSite","@id":"https://www.seg-audit.com/#website","url":"https://www.seg-audit.com","name":"Modern Financial Technology","inLanguage":["ar","en"],"publisher":{"@id":"https://www.seg-audit.com/#organization"}},{"@type":"WebPage","url":"https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/","name":"تحليل ربحية العملاء والمنتجات وتكلفة خدمة العميل | MFT","description":"كيف تحلل ربحية العملاء والمنتجات: هامش المساهمة، وتكلفة خدمة العميل، وخيارات توزيع التكاليف، وبيانات الحسابات التحليلية في Odoo، وماذا تفعل بالنتائج.","inLanguage":"ar","isPartOf":{"@id":"https://www.seg-audit.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.seg-audit.com/ar/"},{"@type":"ListItem","position":2,"name":"المقالات","item":"https://www.seg-audit.com/ar/blog/"},{"@type":"ListItem","position":3,"name":"تحليل ربحية العملاء والمنتجات وتكلفة خدمة العميل","item":"https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"تحليل ربحية العملاء والمنتجات: من يربحك فعلًا ومن يكلفك","description":"كيف تحلل ربحية العملاء والمنتجات: هامش المساهمة، وتكلفة خدمة العميل، وخيارات توزيع التكاليف، وبيانات الحسابات التحليلية في Odoo، وماذا تفعل بالنتائج.","inLanguage":"ar","datePublished":"2026-10-25","dateModified":"2026-12-09","wordCount":1150,"articleSection":"MFT Intelligence","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/"},"author":{"@type":"Person","name":"أحمد أشرف مصطفى أحمد","jobTitle":"المؤسس والرئيس التنفيذي، Modern Financial Technology","url":"https://www.linkedin.com/company/92779112","worksFor":{"@id":"https://www.seg-audit.com/#organization"}},"publisher":{"@type":"Organization","@id":"https://www.seg-audit.com/#organization","name":"Modern Financial Technology","logo":{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/logo/mft-lockup-navy.png"}},"image":[{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/customer-product-profitability-analysis-og.jpg","width":1200,"height":630,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر خريطة عملية بخطوات مترابطة ومسار رئيسي وحلقات، والمسار المنحرف الوحيد على الخط الذهبي مُبرَز باللون السماوي."},{"@type":"ImageObject","url":"https://www.seg-audit.com/assets/img/blog/customer-product-profitability-analysis-1600.jpg","width":1600,"height":900,"caption":"رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر خريطة عملية بخطوات مترابطة ومسار رئيسي وحلقات، والمسار المنحرف الوحيد على الخط الذهبي مُبرَز باللون السماوي."}],"abstract":"تحليل ربحية العملاء يقيس ما يساهم به كل عميل بعد كل التكاليف التي يسببها، لا بعد تكلفة البضاعة فقط. ابدأ بهامش المساهمة لكل عميل ومنتج (الإيرادات ناقص التكاليف المتغيرة)، ثم اطرح تكلفة خدمة العميل: الخصومات والمرتجعات والتوصيل والائتمان وجهد الخدمة. وفي Odoo تتيح الخطط التحليلية ونماذج التوزيع وسم هذه التكاليف عند التسجيل، فيأتي التحليل من الدفاتر.","speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer-text","h1"]},"keywords":"تحليل ربحية العملاء, ربحية المنتجات, تكلفة خدمة العميل, هامش المساهمة لكل عميل, الربحية حسب المنتج والعميل, الحسابات التحليلية في أودو, العملاء غير المربحين","about":[{"@type":"Thing","name":"تحليل ربحية العملاء"},{"@type":"Thing","name":"هامش المساهمة"},{"@type":"Thing","name":"تكلفة خدمة العميل"},{"@type":"Thing","name":"المحاسبة التحليلية في Odoo"},{"@type":"Thing","name":"المحاسبة الإدارية"}],"citation":[{"@type":"CreativeWork","name":"Odoo، المحاسبة التحليلية (Analytic accounting، وثائق الإصدار 19.0)","url":"https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/analytic_accounting.html"},{"@type":"CreativeWork","name":"Odoo، المحاسبة التحليلية (Analytic accounting، وثائق الإصدار 20.0)","url":"https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/analytic_accounting.html"},{"@type":"CreativeWork","name":"Corporate Finance Institute، Contribution Margin: overview and guide","url":"https://corporatefinanceinstitute.com/resources/accounting/contribution-margin-overview/"},{"@type":"CreativeWork","name":"Corporate Finance Institute، Contribution Analysis: overview and formula","url":"https://corporatefinanceinstitute.com/resources/accounting/contribution-analysis/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/","url":"https://www.seg-audit.com/ar/blog/customer-product-profitability-analysis/","name":"تحليل ربحية العملاء والمنتجات: من يربحك فعلًا ومن يكلفك","inLanguage":"ar","lastReviewed":"2026-12-09","reviewedBy":{"@type":"Organization","name":"فريق المراجعة وOdoo في MFT","description":"فريق المراجعة وتنفيذ Odoo، Modern Financial Technology","parentOrganization":{"@id":"https://www.seg-audit.com/#organization"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما الفرق بين ربحية العميل والقيمة الدائمة للعميل؟","acceptedAnswer":{"@type":"Answer","text":"ربحية العميل تقيس النتائج الفعلية لفترة مضت. والقيمة الدائمة للعميل توقع للمساهمة المستقبلية طوال العلاقة المتوقعة. ابدأ بالربحية: فهي مبنية على بيانات مسجلة وتبين أين تتصرف الآن."}},{"@type":"Question","name":"هل توزع المصروفات الثابتة على العملاء؟","acceptedAnswer":{"@type":"Answer","text":"في القرارات التشغيلية غالبًا لا. فتوزيع الإيجار أو رواتب المركز الرئيسي حسب الإيراد لا يتغير حين تخسر عميلًا أو تكسبه، فيشوه القرار. اعرض المساهمة بعد تكلفة الخدمة، وأظهر المصروفات الثابتة إجمالًا تحتها."}},{"@type":"Question","name":"كم مرة نجري التحليل؟","acceptedAnswer":{"@type":"Answer","text":"التحليل الكامل كل ربع سنة يكفي معظم الشركات، مع عرض المساهمة حسب العميل والمنتج في التقرير الشهري بعد وسم البيانات عند المصدر."}},{"@type":"Question","name":"هل يمكن تنفيذ ذلك دون Odoo؟","acceptedAnswer":{"@type":"Answer","text":"نعم. أي نظام ERP أو نظام محاسبي يسجل العميل والمنتج في سطور الفواتير يوفر جانب الإيرادات. وقد تأتي تكاليف الخدمة في البداية من سجلات التوصيل أو الدعم أو من تقديرات. والتقاطها عند الترحيل، كما تتيح المحاسبة التحليلية في Odoo، يزيل معظم العمل اليدوي."}},{"@type":"Question","name":"ما هو تحليل تكلفة خدمة العميل؟","acceptedAnswer":{"@type":"Answer","text":"هو قياس التكاليف التي تختلف بين العملاء بسبب طريقة شرائهم وسدادهم، كنمط التوصيل والمرتجعات والمناولة الخاصة وآجال السداد وجهد الدعم، وطرحها من هامش المساهمة لإظهار الربح الذي يحققه كل عميل فعلًا."}}]}</script>
+</head>
+<body class="page-article">
+<a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/ar/" aria-label="Modern Financial Technology: الرئيسية">
+      <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" decoding="async" fetchpriority="high"></picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">القائمة</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="القائمة">
+      <ul><li><a href="/ar/services/">الخدمات</a></li><li><a href="/ar/industries/">القطاعات</a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/about/">عن الشركة</a></li><li><a href="/ar/blog/" aria-current="page">المقالات</a></li><li><a href="/ar/tools/">الأدوات</a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">التدريب</a></li><li><a href="/ar/contact/">تواصل معنا</a></li></ul>
+      <div class="nav-actions">
+        <a class="lang-switch" href="/en/blog/customer-product-profitability-analysis/" lang="en" hreflang="en" dir="ltr">English</a>
+        <a class="btn btn-primary btn-sm" href="/ar/contact/">تحدث معنا</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="article">
+  <header class="page-header">
+    <div class="container narrow">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/ar/">الرئيسية</a></li><li><a href="/ar/blog/">المقالات</a></li><li aria-current="page"><span class="lat">MFT Intelligence</span></li></ol></nav>
+      <p class="eyebrow"><span class="lat">MFT Intelligence</span></p>
+      <h1>تحليل ربحية العملاء والمنتجات: من يربحك فعلًا ومن يكلفك</h1>
+      <p class="lead">ترتيب العملاء حسب الإيراد يقول لك من يشتري أكثر. أما تحليل ربحية العملاء فيقول لك من يترك لك أكثر بعد الخصومات والمرتجعات والتوصيل والائتمان والخدمة، والإجابة كثيرًا ما تختلف.</p>
+      <p class="post-meta"><span class="topic-tag"><span class="lat">MFT Intelligence</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-10-25">25 أكتوبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+      <p class="post-meta reviewed-by"><span>راجعه فريق المراجعة و<span class="lat">Odoo</span> في <span class="lat">MFT</span></span><span>آخر مراجعة <time datetime="2026-12-09">9 ديسمبر 2026</time></span></p>
+      <figure class="article-hero">
+      <picture>
+        <source type="image/webp" srcset="/assets/img/blog/customer-product-profitability-analysis-800.webp 800w, /assets/img/blog/customer-product-profitability-analysis-1600.webp 1600w" sizes="(max-width: 860px) calc(100vw - 32px), 820px">
+        <img src="/assets/img/blog/customer-product-profitability-analysis-1600.jpg" width="1600" height="900" alt="رسم توضيحي: معاملات متناثرة تتدفق عبر نواة بيضاء مضيئة إلى صفحة دفتر بيضاء تُظهر خريطة عملية بخطوات مترابطة ومسار رئيسي وحلقات، والمسار المنحرف الوحيد على الخط الذهبي مُبرَز باللون السماوي." fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+    </div>
+  </header>
+  <section class="section">
+    <div class="container narrow prose article-body">
+      <aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">الإجابة المختصرة</p><p class="answer-text">تحليل ربحية العملاء يقيس ما يساهم به كل عميل بعد كل التكاليف التي يسببها، لا بعد تكلفة البضاعة فقط. ابدأ بهامش المساهمة لكل عميل ومنتج (الإيرادات ناقص التكاليف المتغيرة)، ثم اطرح تكلفة خدمة العميل: الخصومات والمرتجعات والتوصيل والائتمان وجهد الخدمة. وفي <span class="lat">Odoo</span> تتيح الخطط التحليلية ونماذج التوزيع وسم هذه التكاليف عند التسجيل، فيأتي التحليل من الدفاتر.</p><p class="takeaways-title">أهم النقاط</p><ul class="check-list"><li>هامش المساهمة هو الإيرادات ناقص التكاليف المتغيرة، وهو الطبقة الأولى الصحيحة لقرارات المنتجات والعملاء.</li><li>تكلفة خدمة العميل تشمل ما يختلف بين العملاء: الخصومات والحوافز، والمرتجعات، والتوصيل، وآجال السداد، والمناولة الخاصة، وجهد المبيعات والدعم.</li><li>وزّع فقط التكاليف التي يسببها العميل أو المنتج فعلًا، واترك المصروفات الثابتة الحقيقية دون توزيع بدل نشرها حسب الإيراد.</li><li>الخطط التحليلية ونماذج التوزيع والإلزام بالتوزيع التحليلي في <span class="lat">Odoo</span>، كما تصفها وثائق <span class="lat">Odoo</span>، تتيح التقاط البيانات عند الترحيل بدل إعادة بنائها في جداول البيانات.</li><li>الناتج قائمة قرارات: إعادة تسعير، أو تغيير شروط، أو تغيير نموذج الخدمة، أو نمو، أو خروج، ولكل قرار مسؤول.</li></ul></aside>
+      <p>اسأل مدير المبيعات عن أهم العملاء فستحصل على قائمة مرتبة حسب الإيراد. واسأل الإدارة المالية عن العملاء الأكثر ربحًا، وكثيرًا ما لا يعرف أحد. والقائمتان تختلفان لأن بعض كبار العملاء يحصلون على خصومات كبيرة، ويرجعون بضاعة، ويطلبون توصيلات صغيرة متكررة، ويتأخرون في السداد، ويستهلكون ساعات من وقت المبيعات والدعم. وهذه التكاليف موجودة في الدفاتر، لكنها موزعة على حسابات لا يربطها أحد بالعميل الذي سببها.</p>
+<p>يشرح هذا الدليل كيف تبني ربحية العملاء والمنتجات خطوة بخطوة، وأي التكاليف تدخل، وكيف توزعها دون دقة زائفة، وكيف تستخدم بيانات <span class="lat">Odoo</span> التحليلية حتى يأتي التحليل من الدفاتر. وهو جزء من العمل الإداري الشهري الذي يصفه دليلنا <a href="/ar/blog/virtual-cfo-vs-full-time-cfo/">المدير المالي الافتراضي أم المتفرغ</a>.</p>
+<h2>ما هو تحليل ربحية العملاء؟</h2>
+<p>تحليل ربحية العملاء يخصص الإيرادات والتكاليف التي يسببها كل عميل لذلك العميل، ليُظهر الربح أو الخسارة التي يحققها فعلًا خلال فترة. وتحليل ربحية المنتجات يفعل الشيء نفسه حسب المنتج أو خط المنتجات. والتحليلان وجهان لبيانات واحدة: فالعميل يشتري مزيجًا من المنتجات، والمنتج يُباع لمزيج من العملاء، فالصورة الكاملة مصفوفة.</p>
+<h2>لماذا لا يكفي مجمل الربح؟</h2>
+<p>مجمل الربح يطرح تكلفة البضاعة المبيعة فقط. فيعامل عميلًا يطلب منصات كاملة ويستلمها بنفسه ويسدد خلال ثلاثين يومًا معاملة عميل يطلب كراتين مفردة، ويحتاج توصيلًا إلى خمسة فروع، ويرجع جزءًا من البضاعة، ويسدد خلال مائة وعشرين يومًا. أما هامش المساهمة، الذي يعرّفه معهد تمويل الشركات <span class="lat">(Corporate Finance Institute)</span> بأنه الإيرادات ناقص التكاليف المتغيرة، فيذهب أبعد بطرح تكاليف البيع المتغيرة أيضًا. وتكلفة خدمة العميل تضيف التكاليف التي تتغير بسلوك العميل لا بالكمية وحدها.</p>
+<div class="table-wrap" role="region" aria-label="طبقات تحليل ربحية العملاء" tabindex="0"><table class="data-table">
+  <caption>طبقات تحليل ربحية العملاء</caption>
+  <thead><tr><th scope="col">الطبقة</th><th scope="col">ما يُطرح</th><th scope="col">السؤال الذي تجيب عنه</th></tr></thead>
+  <tbody><tr><th scope="row">صافي الإيرادات</th><td>خصومات الفاتورة والحوافز والمرتجعات والإشعارات الدائنة</td><td>ماذا بعنا فعلًا؟</td></tr><tr><th scope="row">مجمل الربح</th><td>تكلفة البضاعة المبيعة بطريقة تكلفة ثابتة</td><td>هل سعر المنتج أعلى من تكلفته؟</td></tr><tr><th scope="row">هامش المساهمة</th><td>تكاليف البيع المتغيرة: العمولات والتغليف والشحن لكل طلب ورسوم الدفع</td><td>هل تضيف كل عملية بيع إلى الربح؟</td></tr><tr><th scope="row">مساهمة العميل بعد تكلفة الخدمة</th><td>نمط التوصيل، والمناولة الخاصة، وتكلفة تمويل آجال السداد، ووقت المبيعات والدعم المخصص</td><td>هل يستحق هذا العميل الخدمة بهذه الشروط؟</td></tr><tr><th scope="row">الربح التشغيلي (اختياري)</th><td>حصة من المصروفات الثابتة</td><td>استخدمه بحذر: توزيع التكاليف الثابتة قد يضلل القرار</td></tr></tbody>
+</table></div>
+<h2>ما التكاليف التي تدخل في تحليل تكلفة خدمة العميل؟</h2>
+<p>أدخل التكاليف التي تختلف بين العملاء والتي تتغير إذا تغير سلوك العميل. وهذه قائمة عملية لأنشطة التجارة والتوزيع والخدمات:</p>
+<ul class="check-list"><li>الشروط التجارية: الخصومات خارج الفاتورة، وحوافز نهاية السنة، والبضاعة المجانية، ورسوم الإدراج أو الترويج.</li><li>المرتجعات والمطالبات: الإشعارات الدائنة، وتكلفة مناولة البضاعة المرتجعة، وأي إعدام لمخزون مرتجع.</li><li>الخدمات اللوجستية: تكرار التوصيل، وحجم الشحنة، والمسافة أو عدد نقاط التسليم، والشحن العاجل.</li><li>الائتمان: تكلفة تمويل آجال السداد الطويلة والتأخر، ومخصص الديون المشكوك فيها الخاص بالعميل.</li><li>الجهد: إدارة كبار العملاء، وموظفو المبيعات المخصصون، وطلبات الدعم، والتقارير أو التغليف المخصص.</li><li>متطلبات الامتثال: صيغ فواتير خاصة، أو الرفع على بوابات العميل، أو مستندات يطلبها.</li></ul>
+<p>وتكلفة الائتمان غالبًا أكبر مفاجأة. فالعميل الذي يسدد خلال مائة وعشرين يومًا بدل ثلاثين يحبس ثلاثة أشهر إضافية من المستحقات. اضرب متوسط رصيده في تكلفة التمويل لديك لتضع لها رقمًا؛ ويبين <a href="/ar/blog/working-capital-cash-conversion-cycle/">دليل دورة التحويل النقدي</a> كيف تتحول أيام التحصيل إلى نقد.</p>
+<h2>كيف توزع التكاليف دون دقة زائفة؟</h2>
+<p>التوزيع هو الموضع الذي تفشل فيه معظم التحليلات. فنشر المصروفات العامة حسب الإيراد يعيد ببساطة إنتاج ترتيب الإيرادات. والقاعدة التي نستخدمها: خصص مباشرة ما تستطيع، ووزّع بمحرك تكلفة حقيقي ما يلزم، واترك الباقي دون توزيع.</p>
+<div class="table-wrap" role="region" aria-label="خيارات التوزيع لمجمعات التكلفة الشائعة" tabindex="0"><table class="data-table">
+  <caption>خيارات التوزيع لمجمعات التكلفة الشائعة</caption>
+  <thead><tr><th scope="col">مجمع التكلفة</th><th scope="col">الطريقة المفضلة</th><th scope="col">محرك التكلفة إن لزم التوزيع</th></tr></thead>
+  <tbody><tr><th scope="row">الخصومات والحوافز والمرتجعات</th><td>مباشر: موجودة أصلًا في فواتير العميل وإشعاراته الدائنة</td><td>لا حاجة</td></tr><tr><th scope="row">الشحن والتوصيل</th><td>مباشر إذا وُسمت الشحنات بالعميل</td><td>عدد التوصيلات أو نقاط التسليم</td></tr><tr><th scope="row">المناولة في المستودع</th><td>توزيع</td><td>عدد بنود الطلبات المجهزة، أو المنصات مقابل الكراتين</td></tr><tr><th scope="row">تكلفة فريق المبيعات</th><td>مباشر لمديري الحسابات المخصصين</td><td>عدد الزيارات أو سجلات الوقت للموظفين المشتركين</td></tr><tr><th scope="row">دعم العملاء</th><td>توزيع</td><td>عدد الطلبات أو الحالات لكل عميل</td></tr><tr><th scope="row">تكلفة الائتمان</th><td>حساب</td><td>متوسط رصيد العميل × تكلفة التمويل</td></tr><tr><th scope="row">مصروفات المركز الرئيسي</th><td>دون توزيع</td><td>لا شيء: تُعرض أسفل مساهمة العملاء</td></tr></tbody>
+</table></div>
+<p>اجعل الطريقة بسيطة بحيث يتابعها مدير المبيعات. فالنموذج الذي لا يفهمه أحد سيُجادَل فيه، ولن يُعمل به.</p>
+<h2>كيف تبني الربحية حسب المنتج والعميل في <span class="lat">Odoo</span>؟</h2>
+<p>يصبح التحليل أسهل كثيرًا حين تُلتقط البيانات لحظة الترحيل، والمحاسبة التحليلية في <span class="lat">Odoo</span> مصممة لذلك. فوفق وثائق <span class="lat">Odoo</span>، تجمع الخطط التحليلية الحسابات التحليلية حتى تتابع الشركة التكاليف والإيرادات حسب أبعاد كالمشروع أو الإدارة؛ ويمكن جعل كل خطة اختيارية أو إلزامية أو غير متاحة لمستندات وحسابات معينة؛ وتطبق نماذج التوزيع التحليلي تقسيمًا محددًا مسبقًا تلقائيًا حين تتحقق شروطها، كالشريك أو المنتج أو بادئة الحساب.</p>
+<ol class="steps-list"><li>صمم الأبعاد: مثلًا خطة لخطوط المنتجات وأخرى لشرائح العملاء أو القنوات، واجعل كل خطة صغيرة وثابتة.</li><li>اجعل التوزيع التحليلي إلزاميًا على حسابات المصروفات التي تغذي تكلفة الخدمة، كالشحن والتغليف والعمولات، حتى لا يُرحّل شيء دون وسم.</li><li>أنشئ نماذج توزيع لوسم التكاليف المتكررة تلقائيًا، كفواتير شركة الشحن موزعة على القناة التي تخدمها.</li><li>تأكد أن الإيرادات والخصومات والإشعارات الدائنة تحمل المنتج والعميل في كل سطر، وهو ما يحدث حين تصدر الفواتير من أوامر البيع.</li><li>تحقق من التكلفة: تكلفة البضاعة لكل منتج تعتمد على طريقة تقييم المخزون وصحة الاستلامات وتكاليف الشحن الواصل؛ راجع <a href="/ar/blog/odoo-inventory-valuation-fifo-avco/">تقييم المخزون بطريقتي <span class="lat">FIFO</span> و<span class="lat">AVCO</span> في <span class="lat">Odoo</span></a>.</li><li>كل شهر، صدّر الإيرادات وتكلفة البضاعة والتكاليف التحليلية حسب العميل والمنتج، وأضف تكلفة الائتمان والمجمعات الموزعة، وابنِ المصفوفة.</li></ol>
+<p>ولا تفيد الوسوم التحليلية إلا إذا كان دليل الحسابات يفصل التكاليف أصلًا. ويبين دليلنا عن <a href="/ar/blog/odoo-chart-of-accounts-egypt-saudi/">دليل الحسابات في <span class="lat">Odoo</span> لمصر والسعودية</a> كيف تُبقي الشحن والتغليف والعمولات في حسابات مستقلة. ولاحظ أن إعداد المحاسبة التحليلية يختلف بين إصدارات <span class="lat">Odoo</span>، فتحقق من الشاشات في وثائق إصدارك.</p>
+<h2>كيف تقرأ نتائج تحليل ربحية العملاء؟</h2>
+<p>رتّب العملاء حسب المساهمة بعد تكلفة الخدمة لا حسب الإيراد، وضع كلًا منهم على محورين: الإيراد ونسبة هامش المساهمة. وتظهر عادة أربع مجموعات.</p>
+<div class="table-wrap" role="region" aria-label="قراءة مصفوفة العملاء" tabindex="0"><table class="data-table">
+  <caption>قراءة مصفوفة العملاء</caption>
+  <thead><tr><th scope="col">المجموعة</th><th scope="col">النمط</th><th scope="col">الإجراء المعتاد</th></tr></thead>
+  <tbody><tr><th scope="row">الأساسيون</th><td>إيراد مرتفع ومساهمة جيدة</td><td>حماية العلاقة ومستوى الخدمة</td></tr><tr><th scope="row">كبار مكلفون</th><td>إيراد مرتفع ومساهمة ضعيفة أو سالبة</td><td>إعادة التفاوض على الخصومات أو شروط التوصيل أو آجال السداد</td></tr><tr><th scope="row">جواهر مخفية</th><td>إيراد منخفض ومساهمة مرتفعة</td><td>النمو بجهد بيعي موجه</td></tr><tr><th scope="row">الذيل</th><td>إيراد منخفض ومساهمة منخفضة</td><td>نموذج خدمة أقل تكلفة، أو حد أدنى للطلب، أو موزع</td></tr></tbody>
+</table></div>
+<p>وافعل الشيء نفسه للمنتجات: الأصناف ذات المساهمة المنخفضة بعد المرتجعات والمناولة الخاصة مرشحة لإعادة التسعير أو حد أدنى للكميات أو التقليص. وقبل أي إجراء اختبر النتيجة: هل الخسارة سببها مطالبة غير متكررة، أو خطأ في التكلفة، أو إشعار دائن مرحّل خطأ؟ فعدد غير قليل من العملاء «غير المربحين» يتضح أنهم أخطاء في الدفاتر، وهذا سبب إضافي لتطبيق <a href="/ar/blog/month-end-close-checklist-odoo/">قائمة الإقفال الشهري</a> أولًا.</p>
+<h2>ماذا تفعل مع العميل غير المربح؟</h2>
+<ul class="check-list"><li>اعرض على العميل محركات التكلفة التي يمكن تغييرها معًا: حجم الطلب، وتكرار التوصيل، وآجال السداد.</li><li>استبدل الخصومات الشاملة بخصومات مشروطة بالكمية أو السداد المبكر أو الطلب بمنصات كاملة.</li><li>أدخل حدًا أدنى لقيمة الطلب أو رسوم توصيل للشحنات الصغيرة.</li><li>انقل العميل إلى موزع أو قناة خدمة ذاتية إن تعذر جعل النموذج المباشر مربحًا.</li><li>اجعل الخروج آخر خطوة، وبعد التأكد أن التكاليف الثابتة التي يحملها ستنخفض فعلًا أو تُستوعب.</li></ul>
+<blockquote class="pull"><p>الإيراد يقول لك من هم أكبر عملائك. والمساهمة بعد تكلفة الخدمة تقول لك من هم أفضلهم.</p></blockquote>
+<p>تتضمن <a href="/ar/services/virtual-cfo/">خدمة المدير المالي الافتراضي من <span class="lat">MFT</span></a> الربحية حسب المنتج والعميل في التقرير الإداري الشهري، ويُعد <a href="/ar/services/odoo-erp/">فريق <span class="lat">Odoo</span> لدينا</a> الهيكل التحليلي حتى تأتي الأرقام من الدفاتر لا من جداول البيانات. وتغذي النتائج أيضًا صفحة المؤشرات في <a href="/ar/blog/board-reporting-pack/">التقارير المالية لمجلس الإدارة</a>.</p>
+<p>هذا المقال معلومات عامة كما في <span class="lat">9</span> ديسمبر <span class="lat">2026</span>. وتختلف خصائص <span class="lat">Odoo</span> حسب الإصدار والنسخة؛ فتحقق منها في وثائق <span class="lat">Odoo</span> لإصدارك قبل تصميم الإعداد.</p>
+      
+      <section class="sources" aria-labelledby="sources-title"><h2 id="sources-title">المصادر</h2><ol><li><a href="https://www.odoo.com/documentation/19.0/applications/finance/accounting/reporting/analytic_accounting.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، المحاسبة التحليلية (<span class="lat">Analytic accounting</span>، وثائق الإصدار <span class="lat">19.0</span>)</a></li><li><a href="https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/analytic_accounting.html" rel="noopener" target="_blank"><span class="lat">Odoo</span>، المحاسبة التحليلية (<span class="lat">Analytic accounting</span>، وثائق الإصدار <span class="lat">20.0</span>)</a></li><li><a href="https://corporatefinanceinstitute.com/resources/accounting/contribution-margin-overview/" rel="noopener" target="_blank"><span class="lat">Corporate Finance Institute</span>، <span class="lat">Contribution Margin</span>: <span class="lat">overview and guide</span></a></li><li><a href="https://corporatefinanceinstitute.com/resources/accounting/contribution-analysis/" rel="noopener" target="_blank"><span class="lat">Corporate Finance Institute</span>، <span class="lat">Contribution Analysis</span>: <span class="lat">overview and formula</span></a></li></ol></section>
+      <p class="cta-row article-cta"><a class="btn btn-primary" href="/ar/contact/#lead-form">تحدّث مع <span class="lat">MFT</span> عن هذا</a></p>
+      <p class="article-freecheck">أو ابدأ بنفسك: فحص مجاني لميزان المراجعة على منصة <span class="lat">SEG</span> (حساب مجاني، وترفع ملف <span class="lat">CSV</span> أو <span class="lat">XLSX</span>). <a class="btn btn-ghost btn-sm" href="https://app.seg-audit.com/ar/signup?utm_source=website&amp;utm_medium=owned&amp;utm_campaign=free-check&amp;utm_content=blog%2Fcustomer-product-profitability-analysis%2F" data-track="lead">افحص ميزانك مجانًا</a></p>
+    </div>
+  </section>
+  <section class="section section-mist faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details class="faq-item reveal" style="--i:0" open><summary><h3>ما الفرق بين ربحية العميل والقيمة الدائمة للعميل؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>ربحية العميل تقيس النتائج الفعلية لفترة مضت. والقيمة الدائمة للعميل توقع للمساهمة المستقبلية طوال العلاقة المتوقعة. ابدأ بالربحية: فهي مبنية على بيانات مسجلة وتبين أين تتصرف الآن.</p></details><details class="faq-item reveal" style="--i:1"><summary><h3>هل توزع المصروفات الثابتة على العملاء؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>في القرارات التشغيلية غالبًا لا. فتوزيع الإيجار أو رواتب المركز الرئيسي حسب الإيراد لا يتغير حين تخسر عميلًا أو تكسبه، فيشوه القرار. اعرض المساهمة بعد تكلفة الخدمة، وأظهر المصروفات الثابتة إجمالًا تحتها.</p></details><details class="faq-item reveal" style="--i:2"><summary><h3>كم مرة نجري التحليل؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>التحليل الكامل كل ربع سنة يكفي معظم الشركات، مع عرض المساهمة حسب العميل والمنتج في التقرير الشهري بعد وسم البيانات عند المصدر.</p></details><details class="faq-item reveal" style="--i:3"><summary><h3>هل يمكن تنفيذ ذلك دون <span class="lat">Odoo</span>؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>نعم. أي نظام <span class="lat">ERP</span> أو نظام محاسبي يسجل العميل والمنتج في سطور الفواتير يوفر جانب الإيرادات. وقد تأتي تكاليف الخدمة في البداية من سجلات التوصيل أو الدعم أو من تقديرات. والتقاطها عند الترحيل، كما تتيح المحاسبة التحليلية في <span class="lat">Odoo</span>، يزيل معظم العمل اليدوي.</p></details><details class="faq-item reveal" style="--i:4"><summary><h3>ما هو تحليل تكلفة خدمة العميل؟</h3><span class="faq-icon" aria-hidden="true"></span></summary><p>هو قياس التكاليف التي تختلف بين العملاء بسبب طريقة شرائهم وسدادهم، كنمط التوصيل والمرتجعات والمناولة الخاصة وآجال السداد وجهد الدعم، وطرحها من هامش المساهمة لإظهار الربح الذي يحققه كل عميل فعلًا.</p></details>
+    </div>
+  </div>
+</section>
+  <section class="section" aria-labelledby="author-title">
+    <div class="container narrow">
+      <div class="author-box">
+        <p class="eyebrow" id="author-title">عن الكاتب</p>
+        <h2>أحمد أشرف مصطفى أحمد</h2>
+        <p class="author-role">المؤسس والرئيس التنفيذي، <span class="lat">Modern Financial Technology</span></p>
+        <p>مراجع مرخّص ومؤسس <span class="lat">MFT</span>. بنى الشركة من ممارسة للتدقيق المالي إلى أعمال تنفيذ <span class="lat">Odoo</span> والمدير المالي الافتراضي تخدم مصر والسعودية، وما زال يقود تعاقدات العملاء بنفسه. يكتب عمّا يُظهره دفتر الأستاذ فعلًا.</p>
+        <p><a class="btn btn-link" href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</article>
+<section class="section related-posts" aria-labelledby="related-posts-title">
+  <div class="container narrow">
+    <h2 id="related-posts-title" class="footer-title">مقالات ذات صلة</h2>
+    <ol class="post-list compact"><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">MFT Intelligence</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-16">16 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/agents-draft-people-approve/">الوكلاء يُعدّون المسودة والبشر يعتمدون: ضوابط اعتماد الذكاء الاصطناعي في المحاسبة</a></h2>
+    <p>القاعدة الوحيدة في <span class="lat">MFT Intelligence</span> غير القابلة للتفاوض، وكيف تحوّل الذكاء الاصطناعي من مولّد تقارير إلى جزء محكوم من الإقفال، والأسئلة التي تطرحها على أي أداة تلمس دفترك.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">MFT Intelligence</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-09-24">24 سبتمبر 2026</time><span><span class="lat">6</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/odoo-20-ai-agents-finance-controls/">وكلاء الذكاء الاصطناعي في <span class="lat">Odoo 20</span> للمالية: مفيدون، بتكلفة، ويحتاجون إلى معتمِد</a></h2>
+    <p>يسمح <span class="lat">Odoo 20</span> لوكلاء الذكاء الاصطناعي بالعمل من الإجراءات الآلية والمجدولة، لا بالإجابة في المحادثة فقط. وهذا يضعهم داخل بيئة الرقابة لديك، ويجب أن يُحكموا على هذا الأساس.</p>
+  </li><li class="post-card">
+    <p class="post-meta"><span class="topic-tag"><span class="lat">MFT Intelligence</span></span><span>بقلم أحمد أشرف مصطفى أحمد</span><time datetime="2026-01-19">19 يناير 2026</time><span><span class="lat">8</span> دقائق قراءة</span></p>
+    <h2><a href="/ar/blog/financial-kpis-for-business-owners/">مؤشرات الأداء المالي لأصحاب الشركات: <span class="lat">12</span> مؤشرًا وكيف تحسبها من دفاترك</a></h2>
+    <p>يحصل معظم أصحاب الشركات إما على رقم ربح واحد أو على لوحة من أربعين رسمًا بيانيًا، ولا يفيد أي منهما. إليك مؤشرات الأداء المالي الاثني عشر التي نعرضها على أصحاب الشركات في مصر والسعودية، ومعادلة كل مؤشر، ومصدر كل رقم في أودو أو في الدفتر العام.</p>
+  </li></ol>
+    <p class="section-foot"><a class="btn btn-link" href="/ar/blog/">كل المقالات</a></p>
+  </div>
+</section>
+<nav class="section see-also" aria-labelledby="see-also-title">
+  <div class="container">
+    <h2 id="see-also-title" class="footer-title">اقرأ أيضًا</h2>
+    <ul class="see-also-list"><li><a href="/ar/intelligence/">الخدمات</a></li><li><a href="/ar/intelligence/"><span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/egypt/">مصر</a></li><li><a href="/ar/saudi-arabia/">السعودية</a></li></ul>
+  </div>
+</nav>
+<section class="cta-band" aria-labelledby="cta-band-title">
+  <div class="container cta-band-inner">
+    <div>
+      <h2 id="cta-band-title">تحدث مع محاسب معتمد، لا مع مندوب مبيعات.</h2>
+      <p>مكالمة <span class="lat">30</span> دقيقة لفهم كيانك وأنظمتك وما يجب أن يبدو عليه الإقفال الجاهز للقرار. مجانًا، وتخرج منها بخطوة عملية واحدة محددة.</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="/ar/contact/">اطلب مكالمة</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <picture><source type="image/webp" srcset="/assets/logo/mft-lockup-white-360.webp"><img src="/assets/logo/mft-lockup-white-360.png" alt="Modern Financial Technology" width="360" height="123" loading="lazy" decoding="async"></picture>
+        <p>شركة تكنولوجيا مالية ومراجعة بقيادة محاسب قانوني مقيّد. <span class="lat">Odoo ERP</span> والمراجعة الداخلية والمدير المالي الافتراضي من فريق واحد وبأرقام واحدة.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">الخدمات</h2>
+        <ul><li><a href="/ar/services/odoo-erp/">حلول <span class="lat">Odoo ERP</span></a></li><li><a href="/ar/services/tax-solutions/">حلول ضريبية مبتكرة</a></li><li><a href="/ar/services/internal-audit/">المراجعة الداخلية</a></li><li><a href="/ar/services/virtual-cfo/">المدير المالي الافتراضي</a></li><li><a href="/ar/services/financial-consulting/">الاستشارات المالية</a></li><li><a href="/ar/services/business-analysis/">تحليل الأعمال</a></li><li><a href="/ar/services/claude-team/">تنفيذ <span class="lat">Claude</span> للفرق</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">القطاعات</h2>
+        <ul><li><a href="/ar/industries/#trading">التجارة والتوزيع</a></li><li><a href="/ar/industries/#retail">التجزئة ونقاط البيع</a></li><li><a href="/ar/industries/#manufacturing">التصنيع</a></li><li><a href="/ar/industries/#services">الخدمات والمشروعات</a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">أين نعمل</h2>
+        <ul><li><a href="/ar/egypt/">مصر: <span class="lat">Odoo</span> والمراجعة والمدير المالي الافتراضي</a></li><li><a href="/ar/saudi-arabia/">السعودية: <span class="lat">Odoo</span> ومراجعة متوافقة مع <span class="lat">ZATCA</span></a></li></ul>
+      </div><div class="footer-col">
+        <h2 class="footer-title">الشركة</h2>
+        <ul><li><a href="/ar/about/">عن <span class="lat">MFT</span></a></li><li><a href="/ar/intelligence/">وكلاء <span class="lat">MFT Intelligence</span></a></li><li><a href="/ar/careers/">الوظائف</a></li><li><a href="/ar/training/">برنامج التدريب</a></li><li><a href="/ar/request-quote/">اطلب عرض سعر</a></li><li><a href="/ar/tools/">أدوات وقوالب مجانية</a></li><li><a href="/ar/blog/">المقالات</a></li><li><a href="/ar/tools/">الأدوات</a></li><li><a href="/ar/contact/">تواصل معنا</a></li><li><a href="/ar/privacy/">الخصوصية</a></li><li><a href="/ar/trust/">الثقة والأمان</a></li><li><a href="/ar/partners/">الشركاء</a></li><li><a href="https://app.seg-audit.com" rel="noopener" target="_blank">منصة <span class="lat">SEG</span></a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">التواصل</h2>
+        <ul>
+          <li><a href="mailto:info@seg-audit.com" class="lat">info@seg-audit.com</a></li>
+          <li><a href="tel:+201062399941" class="lat">+20 106 239 9941</a></li><li><a href="tel:+201040057520" class="lat">+20 104 005 7520</a></li>
+        </ul>
+        <h2 class="footer-title">مكتبنا</h2>
+        <ul><li>مصر: <span class="muted">الكوربة، مصر الجديدة، القاهرة</span></li><li class="muted">نعمل في مصر والسعودية، والتوسع في الولايات المتحدة</li></ul>
+        <h2 class="footer-title">تابعنا</h2><ul><li><a href="https://www.linkedin.com/company/92779112" rel="noopener" target="_blank" class="lat">LinkedIn</a></li><li><a href="https://www.facebook.com/Fintech2030" rel="noopener" target="_blank" class="lat">Facebook</a></li><li><a href="https://www.instagram.com/modernfintech/" rel="noopener" target="_blank" class="lat">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <span class="lat">Modern Financial Technology</span>. جميع الحقوق محفوظة.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/201062399941?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20MFT%20%D8%B9%D9%86%3A%20%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%B1%D8%A8%D8%AD%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%88%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84" target="_blank" rel="noopener" aria-label="تواصل على واتساب"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-float-label">تواصل على واتساب</span></a>
+<script src="/assets/js/vendor/gsap.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
+<script src="/assets/js/motion.js?v=mxi8p4br" defer></script>
+<script src="/assets/js/main.js?v=mxi8p4br" defer></script>
+
+</body>
+</html>
