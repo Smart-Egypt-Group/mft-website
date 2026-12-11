@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'IFRS 15 revenue recognition: the five-step model with examples for services, contracting and trading',
     metaTitle: 'IFRS 15 Revenue Recognition: Five Steps and Examples',
-    dek: 'Revenue is the largest number in most income statements and one of the most audited. Here is the IFRS 15 five-step model explained with worked examples for a service company, a contractor and a trading company, the points that trip companies up, and how EAS 48 applies the same model in Egypt.',
+    dek: 'Revenue is the largest number in most income statements and one of the most audited. The IFRS 15 five-step model decides when it is earned. The worked examples cover a service company, a contractor and a trading company, and EAS 48 applies the same model in Egypt.',
     description: 'IFRS 15 revenue recognition: the five-step model with examples for service, contracting and trading companies, EAS 48 in Egypt and IFRS 15 in Saudi Arabia.',
     keywords: [
       'IFRS 15 revenue recognition',
@@ -26,17 +26,17 @@ module.exports = {
     answer: 'IFRS 15 revenue recognition follows five steps: identify the contract with the customer, identify the performance obligations, determine the transaction price, allocate it to the obligations by relative stand-alone selling prices, and recognise revenue when or as each obligation is satisfied. It applies in Saudi Arabia as endorsed by SOCPA, and in Egypt through EAS 48, which is based on IFRS 15.',
     takeaways: [
       'Revenue follows the transfer of control of goods or services to the customer, not the invoice or the cash.',
-      'A contract can contain several performance obligations; each distinct good or service gets its share of the price and its own timing.',
+      'A contract can contain several performance obligations, and each distinct good or service gets its share of the price and its own timing.',
       'Variable consideration, such as rebates, discounts and returns, is estimated and included only to the extent a significant reversal is highly probable not to occur.',
-      'Revenue is recognised over time if one of three criteria is met; otherwise at the point in time control transfers.',
-      'Egypt applies EAS 48 Revenue from Contracts with Customers, based on IFRS 15; Saudi entities reporting under IFRS apply IFRS 15 as endorsed by SOCPA.'
+      'Revenue is recognised over time if one of three criteria is met, and otherwise at the point in time control transfers.',
+      'Egypt applies EAS 48 Revenue from Contracts with Customers, based on IFRS 15. Saudi entities reporting under IFRS apply IFRS 15 as endorsed by SOCPA.'
     ],
     body: [
-      { p: 'Revenue is where auditors start. ISA 240 tells them to presume a risk of fraud in revenue recognition unless rebutted, and tax authorities in Egypt and Saudi Arabia reconcile declared revenue to e-invoices. Yet many companies still recognise revenue when they issue an invoice, which is right only when the invoice happens to coincide with the transfer of goods or services. IFRS 15 Revenue from Contracts with Customers replaces that habit with a five-step model. This guide explains each step with examples for service, contracting and trading companies, as of 9 December 2026.' },
+      { p: 'Revenue is where auditors start. ISA 240 tells them to presume a risk of fraud in revenue recognition unless rebutted, and tax authorities in Egypt and Saudi Arabia reconcile declared revenue to e-invoices. Yet many companies still recognise revenue when they issue an invoice, which is right only when the invoice happens to coincide with the transfer of goods or services. IFRS 15 Revenue from Contracts with Customers replaces that habit with a five-step model, described here as of 9 December 2026.' },
       { h2: 'What is IFRS 15 revenue recognition and where does it apply?' },
-      { p: 'IFRS 15 was issued by the IASB in May 2014 and is effective for annual reporting periods beginning on or after 1 January 2018. It replaced IAS 11 Construction Contracts and IAS 18 Revenue and related interpretations, and sets one model for revenue from contracts with customers, except for areas such as leases, insurance contracts and financial instruments, which have their own standards.' },
-      { p: 'In Saudi Arabia, publicly accountable entities report under IFRS Accounting Standards as endorsed by SOCPA, so IFRS 15 applies with any SOCPA endorsement requirements. Small and medium-sized entities generally use the IFRS for SMEs Accounting Standard as endorsed in the Kingdom; its third edition, issued by the IASB in February 2025 and effective for periods beginning on or after 1 January 2027, rewrites Section 23 on the basis of IFRS 15. Confirm the endorsed effective date with SOCPA.' },
-      { p: 'In Egypt, Egyptian Accounting Standard No. 48 Revenue from Contracts with Customers, issued in 2019 as part of the update that aligned Egyptian standards with IFRS 15 and IFRS 16, replaced EAS 11 Revenue and EAS 8 Construction Contracts. Its application was deferred and, according to published studies and press reports, became mandatory from 1 January 2021; confirm the decree and any transition provisions in the official text published by the Financial Regulatory Authority. The IFRS Foundation notes that Egyptian standards are close to IFRS but not identical, so check EAS 48 for local differences.' },
+      { p: 'IFRS 15 was issued by the IASB in May 2014 and is effective for annual reporting periods beginning on or after 1 January 2018. It replaced IAS 11 Construction Contracts and IAS 18 Revenue and related interpretations. It sets one model for revenue from contracts with customers, except for areas such as leases, insurance contracts and financial instruments, which have their own standards.' },
+      { p: 'In Saudi Arabia, publicly accountable entities report under IFRS Accounting Standards as endorsed by SOCPA, so IFRS 15 applies with any SOCPA endorsement requirements. Small and medium-sized entities generally use the IFRS for SMEs Accounting Standard as endorsed in the Kingdom. Its third edition, issued by the IASB in February 2025 and effective for periods beginning on or after 1 January 2027, rewrites Section 23 on the basis of IFRS 15. Confirm the endorsed effective date with SOCPA.' },
+      { p: 'Egypt issued Egyptian Accounting Standard No. 48 Revenue from Contracts with Customers in 2019, as part of the update that aligned Egyptian standards with IFRS 15 and IFRS 16. It replaced EAS 11 Revenue and EAS 8 Construction Contracts. Its application was deferred and, according to published studies and press reports, became mandatory from 1 January 2021. Confirm the decree and any transition provisions in the official text published by the Financial Regulatory Authority. The IFRS Foundation notes that Egyptian standards are close to IFRS but not identical, so check EAS 48 for local differences.' },
       { h2: 'What are the five steps of IFRS 15?' },
       { table: {
         caption: 'The IFRS 15 five-step model and the key question at each step',
@@ -49,16 +49,16 @@ module.exports = {
           ['5. Recognise revenue', 'When or as each obligation is satisfied', 'Does control transfer over time or at a point in time?']
         ]
       } },
-      { h2: 'Step 1: when is there a contract?' },
-      { p: 'A contract exists for IFRS 15 when the parties have approved it and are committed to perform, each party’s rights and the payment terms can be identified, it has commercial substance, and it is probable that the entity will collect the consideration. A contract can be written, oral or implied by customary business practice, so accepted purchase orders and side letters count. Contract modifications, such as change orders on a project, are assessed to decide whether they are a separate contract or a change to the existing one.' },
+      { h2: 'Step 1: an agreement both sides can enforce' },
+      { p: 'A contract exists for IFRS 15 when the parties have approved it and are committed to perform, and each party’s rights and the payment terms can be identified. It must also have commercial substance, and it must be probable that the entity will collect the consideration. A contract can be written, oral or implied by customary business practice, so accepted purchase orders and side letters count. Contract modifications, such as change orders on a project, are assessed to decide whether they are a separate contract or a change to the existing one.' },
       { h2: 'Step 2: how do you identify performance obligations?' },
-      { p: 'A performance obligation is a promise to transfer a good or service that is distinct: the customer can benefit from it on its own or with readily available resources, and it is separately identifiable from other promises in the contract. Equipment and a standard installation are usually distinct; an integration that significantly modifies the equipment may combine them. Extended warranties that provide a service beyond assurance that the product works are separate obligations; assurance-type warranties are not.' },
-      { h2: 'Step 3: how is the transaction price determined?' },
-      { p: 'The transaction price is the consideration the entity expects to be entitled to, excluding amounts collected for third parties such as VAT. Variable consideration, including volume rebates, prompt payment discounts, performance bonuses, penalties and rights of return, is estimated using the expected value or the most likely amount, whichever better predicts it. It is included only to the extent it is highly probable that a significant reversal of revenue will not occur when the uncertainty is resolved. A significant financing component is adjusted for when payment timing gives a significant financing benefit, with a practical expedient where the period between transfer and payment is one year or less.' },
-      { h2: 'Step 4: how is the price allocated?' },
-      { p: 'The transaction price is allocated to each performance obligation in proportion to its stand-alone selling price: the price at which the entity would sell the good or service separately. If it is not observable, it is estimated, for example by an adjusted market assessment or expected cost plus a margin. Discounts are allocated proportionately unless there is evidence they relate to specific obligations.' },
+      { p: 'Look for each promise to transfer a good or service that is distinct. Distinct means the customer can benefit from it on its own or with readily available resources, and it is separately identifiable from other promises in the contract. Equipment and a standard installation are usually distinct, whereas an integration that significantly modifies the equipment may combine them. Extended warranties that provide a service beyond assurance that the product works are separate obligations. Assurance-type warranties are not separate obligations.' },
+      { h2: 'Step 3: the price after rebates, returns and financing' },
+      { p: 'The transaction price is the consideration the entity expects to be entitled to, excluding amounts collected for third parties such as VAT. Variable consideration, including volume rebates, prompt payment discounts, performance bonuses, penalties and rights of return, is estimated using the expected value or the most likely amount, whichever better predicts it. It is included only to the extent it is highly probable that a significant reversal of revenue will not occur when the uncertainty is resolved. A significant financing component is adjusted for when payment timing gives a significant financing benefit. A practical expedient applies where the period between transfer and payment is one year or less.' },
+      { h2: 'Step 4: sharing the price across the obligations' },
+      { p: 'Allocation follows stand-alone selling prices. Each performance obligation takes a share of the transaction price in proportion to the price at which the entity would sell that good or service separately. If that price is not observable, it is estimated, for example by an adjusted market assessment or expected cost plus a margin. Discounts are allocated proportionately unless there is evidence they relate to specific obligations.' },
       { h2: 'Step 5: over time or at a point in time?' },
-      { p: 'Revenue is recognised over time if one of three criteria is met: the customer simultaneously receives and consumes the benefits as the entity performs; the entity’s performance creates or enhances an asset that the customer controls as it is created; or the performance does not create an asset with an alternative use to the entity and the entity has an enforceable right to payment for performance completed to date. Otherwise revenue is recognised at the point in time when the customer obtains control, considering indicators such as a present right to payment, legal title, physical possession, the transfer of significant risks and rewards, and customer acceptance.' },
+      { p: 'Three criteria decide it, and meeting any one of them means revenue is recognised over time. The first is that the customer simultaneously receives and consumes the benefits as the entity performs. The second is that the entity’s performance creates or enhances an asset that the customer controls as it is created. The third is that the performance does not create an asset with an alternative use to the entity, and the entity has an enforceable right to payment for performance completed to date. In every other case revenue is recognised at the point in time when the customer obtains control. Indicators of that point include a present right to payment, legal title, physical possession, the transfer of significant risks and rewards, and customer acceptance.' },
       { h2: 'Example 1: a service company selling equipment, installation and maintenance' },
       { p: 'An IT company sells a package for 120,000: equipment, standard installation and 12 months of maintenance. Each is distinct. Stand-alone selling prices are equipment 105,000, installation 15,000 and maintenance 30,000, a total of 150,000, so the package carries a 20% discount allocated proportionately. All figures are hypothetical, in currency units.' },
       { table: {
@@ -85,18 +85,18 @@ module.exports = {
           ['Contract asset', '3,750,000 minus 3,400,000', '350,000']
         ]
       } },
-      { p: 'Retentions withheld by the customer need care: whether they are a receivable or part of a contract asset depends on whether the right to them is unconditional. If estimated costs rise above the contract price, the contract may be onerous under IAS 37.' },
+      { p: 'Retentions withheld by the customer need care. Whether they are a receivable or part of a contract asset depends on whether the right to them is unconditional. If estimated costs rise above the contract price, the contract may be onerous under IAS 37.' },
       { h2: 'Example 3: a trading company with rebates and returns' },
       { p: 'A distributor sells goods to a retailer at 100 per unit and grants a 5% retrospective rebate if annual purchases exceed a volume threshold. Based on history and orders, reaching the threshold is highly likely. The retailer also has a 30-day right of return, and the distributor expects 2% of goods to be returned based on experience.' },
       { ul: [
         'For a sale of 1,000 units, invoiced at 100,000, the distributor recognises revenue net of the expected rebate and the expected returns.',
-        'The expected rebate of 5,000 is a refund liability, not a selling expense.',
+        'The expected rebate of 5,000 is deducted from revenue and carried as a refund liability. It does not pass through selling expenses.',
         'Expected returns reduce revenue and are recorded as a refund liability, with an asset for the right to recover the goods measured at the former carrying amount less expected recovery costs.',
         'If the distributor only arranges supply from a third party and never controls the goods, it is an agent and recognises only its commission or net margin as revenue.'
       ] },
-      { p: 'Principal versus agent turns on whether the entity controls the good or service before it is transferred; indicators include responsibility for fulfilment, inventory risk and pricing discretion.' },
-      { quote: 'An invoice is evidence of a sale; it is not the rule for when revenue exists. IFRS 15 asks when the customer got what it paid for.' },
-      { h2: 'What are the common IFRS 15 mistakes?' },
+      { p: 'Principal versus agent turns on whether the entity controls the good or service before it is transferred. Indicators include responsibility for fulfilment, inventory risk and pricing discretion.' },
+      { quote: 'An invoice is evidence of a sale, but it does not decide when revenue exists. IFRS 15 asks when the customer got what it paid for.' },
+      { h2: 'Common IFRS 15 mistakes' },
       { ul: [
         'Recognising revenue on invoicing for advance billings, annual contracts and milestone invoices that run ahead of work.',
         'Recording rebates and volume discounts as expenses instead of reducing revenue.',
@@ -104,10 +104,10 @@ module.exports = {
         'Grossing up revenue where the company acts as an agent.',
         'Missing disclosures: disaggregation of revenue, contract balances, remaining performance obligations and significant judgements.'
       ] },
-      { h2: 'How does IFRS 15 connect to the ERP and the audit?' },
-      { p: 'Most ERP systems, including Odoo, post revenue when an invoice is validated. IFRS 15 adjustments for deferred revenue, unbilled revenue, rebate accruals and returns are then month-end entries or configured features, such as deferred revenue schedules. The adjustments must be supported by contract data, progress measures and estimates that an auditor can test. Revenue cut-off testing and journal entry testing are where weak support shows; see [[blog/journal-entry-testing-checklist/|the journal entry testing checklist]], [[blog/isa-240-revised-fraud-standard/|the revised ISA 240 fraud standard]] and [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].' },
-      { h2: 'Where does MFT fit?' },
-      { p: 'MFT reviews revenue contracts against IFRS 15 and EAS 48, designs revenue policies and month-end adjustment schedules, configures Odoo for deferred revenue, rebates and project revenue, and prepares the support your auditor will test. MFT does not sign statutory audit opinions. In Saudi Arabia our role is readiness reviews, Odoo, internal audit support and SEG platform checks, not bookkeeping.' }
+      { h2: 'IFRS 15 in the ERP and in the audit file' },
+      { p: 'Most ERP systems, including Odoo, post revenue when an invoice is validated. IFRS 15 adjustments for deferred revenue, unbilled revenue, rebate accruals and returns are then month-end entries or configured features, such as deferred revenue schedules. The adjustments must be supported by contract data, progress measures and estimates that an auditor can test. Revenue cut-off testing and journal entry testing are where weak support shows. See [[blog/journal-entry-testing-checklist/|the journal entry testing checklist]], [[blog/isa-240-revised-fraud-standard/|the revised ISA 240 fraud standard]] and [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].' },
+      { h2: 'What MFT does on revenue' },
+      { p: 'MFT reviews revenue contracts against IFRS 15 and EAS 48, and designs revenue policies and month-end adjustment schedules. We configure Odoo for deferred revenue, rebates and project revenue, and prepare the support your auditor will test. MFT does not sign statutory audit opinions. In Saudi Arabia our role is limited to readiness reviews, Odoo, internal audit support and SEG platform checks, and we do not offer bookkeeping there.' }
     ],
     faq: [
       { q: 'What are the five steps of IFRS 15?', a: 'Identify the contract, identify the performance obligations, determine the transaction price, allocate the price to the obligations, and recognise revenue when or as each obligation is satisfied.' },
@@ -139,7 +139,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'الاعتراف بالإيراد وفق المعيار الدولي {lat}IFRS 15{/lat}: الخطوات الخمس مع أمثلة للخدمات والمقاولات والتجارة',
     metaTitle: 'الاعتراف بالإيراد وفق {lat}IFRS 15{/lat}: الخطوات الخمس',
-    dek: 'الإيراد أكبر رقم في معظم قوائم الدخل ومن أكثرها خضوعًا للمراجعة. هنا نموذج الخطوات الخمس في {lat}IFRS 15{/lat} مشروحًا بأمثلة محسوبة لشركة خدمات ومقاول وشركة تجارية، والنقاط التي تتعثر فيها الشركات، وكيف يطبق معيار المحاسبة المصري رقم {lat}48{/lat} النموذج نفسه في مصر.',
+    dek: 'الإيراد أكبر رقم في معظم قوائم الدخل ومن أكثرها خضوعًا للمراجعة. ويحدد نموذج الخطوات الخمس في {lat}IFRS 15{/lat} متى يُكتسب، ونطبقه بأمثلة محسوبة على شركة خدمات ومقاول وشركة تجارية، ويأخذ معيار المحاسبة المصري رقم {lat}48{/lat} بالنموذج نفسه في مصر.',
     description: 'الاعتراف بالإيراد وفق {lat}IFRS 15{/lat}: الخطوات الخمس بأمثلة لشركات الخدمات والمقاولات والتجارة، والمعيار المصري {lat}48{/lat}، وتطبيق المعيار في السعودية.',
     keywords: [
       'الاعتراف بالإيراد وفق IFRS 15',
@@ -161,11 +161,11 @@ module.exports = {
       'تطبق مصر معيار المحاسبة المصري رقم {lat}48{/lat} المبني على {lat}IFRS 15{/lat}، وتطبق المنشآت السعودية التي تعد قوائمها وفق المعايير الدولية {lat}IFRS 15{/lat} كما اعتمدته الهيئة.'
     ],
     body: [
-      { p: 'الإيراد هو المكان الذي يبدأ منه المراجعون. فمعيار المراجعة {lat}ISA 240{/lat} يطلب منهم افتراض وجود خطر غش في الاعتراف بالإيراد ما لم يُدحض، والجهات الضريبية في مصر والسعودية تطابق الإيراد المقر به مع الفواتير الإلكترونية. ومع ذلك ما زالت شركات كثيرة تعترف بالإيراد عند إصدار الفاتورة، وهذا صحيح فقط حين تتزامن الفاتورة مع نقل السلع أو الخدمات. ويستبدل المعيار الدولي {lat}IFRS 15{/lat} «الإيراد من العقود مع العملاء» هذه العادة بنموذج من خمس خطوات. يشرح هذا الدليل كل خطوة بأمثلة لشركات الخدمات والمقاولات والتجارة، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'الإيراد هو المكان الذي يبدأ منه المراجعون. فمعيار المراجعة {lat}ISA 240{/lat} يطلب منهم افتراض وجود خطر غش في الاعتراف بالإيراد ما لم يُدحض، والجهات الضريبية في مصر والسعودية تطابق الإيراد المقر به مع الفواتير الإلكترونية. ومع ذلك ما زالت شركات كثيرة تعترف بالإيراد عند إصدار الفاتورة، وهذا صحيح فقط حين تتزامن الفاتورة مع نقل السلع أو الخدمات. ويستبدل المعيار الدولي {lat}IFRS 15{/lat} «الإيراد من العقود مع العملاء» هذه العادة بنموذج من خمس خطوات، نعرضه هنا كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
       { h2: 'ما هو الاعتراف بالإيراد وفق {lat}IFRS 15{/lat} وأين يُطبق؟' },
       { p: 'أصدر مجلس معايير المحاسبة الدولية {lat}IFRS 15{/lat} في مايو {lat}2014{/lat}، ويسري على الفترات السنوية التي تبدأ في {lat}1{/lat} يناير {lat}2018{/lat} أو بعده. وحل محل {lat}IAS 11{/lat} «عقود الإنشاء» و{lat}IAS 18{/lat} «الإيراد» والتفسيرات المرتبطة بهما، ووضع نموذجًا واحدًا للإيراد من العقود مع العملاء، باستثناء مجالات لها معاييرها كالإيجارات وعقود التأمين والأدوات المالية.' },
-      { p: 'وفي السعودية تعد المنشآت ذات المساءلة العامة قوائمها وفق المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، فيُطبق {lat}IFRS 15{/lat} مع أي متطلبات للاعتماد. وتستخدم المنشآت الصغيرة والمتوسطة عمومًا المعيار الدولي للمنشآت الصغيرة والمتوسطة كما اعتُمد في المملكة، وقد أعادت طبعته الثالثة، التي أصدرها المجلس في فبراير {lat}2025{/lat} وتسري دوليًا على الفترات التي تبدأ في {lat}1{/lat} يناير {lat}2027{/lat} أو بعده، كتابة القسم {lat}23{/lat} على أساس {lat}IFRS 15{/lat}. فتأكد من تاريخ السريان المعتمد لدى الهيئة.' },
-      { p: 'وفي مصر صدر معيار المحاسبة المصري رقم {lat}48{/lat} «الإيراد من العقود مع العملاء» عام {lat}2019{/lat} ضمن التحديث الذي قارب المعايير المصرية من {lat}IFRS 15{/lat} و{lat}IFRS 16{/lat}، وحل محل المعيار رقم {lat}11{/lat} «الإيراد» والمعيار رقم {lat}8{/lat} «عقود الإنشاء». وأُجّل تطبيقه، وبحسب دراسات منشورة وتقارير صحفية أصبح إلزاميًا من {lat}1{/lat} يناير {lat}2021{/lat}؛ فتأكد من القرار وأحكام التحول في النص الرسمي المنشور لدى الهيئة العامة للرقابة المالية. وتشير مؤسسة {lat}IFRS{/lat} إلى أن المعايير المصرية قريبة من المعايير الدولية لكنها ليست مطابقة، فراجع المعيار {lat}48{/lat} لأي اختلاف محلي.' },
+      { p: 'وفي السعودية تعد المنشآت ذات المساءلة العامة قوائمها وفق المعايير الدولية كما اعتمدتها الهيئة السعودية للمراجعين والمحاسبين، فيُطبق {lat}IFRS 15{/lat} مع أي متطلبات للاعتماد. وتستخدم المنشآت الصغيرة والمتوسطة عمومًا المعيار الدولي للمنشآت الصغيرة والمتوسطة كما اعتُمد في المملكة. وقد أصدر المجلس طبعته الثالثة في فبراير {lat}2025{/lat}، وتسري دوليًا على الفترات التي تبدأ في {lat}1{/lat} يناير {lat}2027{/lat} أو بعده، وهي تعيد كتابة القسم {lat}23{/lat} على أساس {lat}IFRS 15{/lat}. فتأكد من تاريخ السريان المعتمد لدى الهيئة.' },
+      { p: 'أما مصر فأصدرت معيار المحاسبة المصري رقم {lat}48{/lat} «الإيراد من العقود مع العملاء» عام {lat}2019{/lat}، ضمن التحديث الذي قارب المعايير المصرية من {lat}IFRS 15{/lat} و{lat}IFRS 16{/lat}. وحل المعيار محل المعيار رقم {lat}11{/lat} «الإيراد» والمعيار رقم {lat}8{/lat} «عقود الإنشاء». وأُجّل تطبيقه، وبحسب دراسات منشورة وتقارير صحفية أصبح إلزاميًا من {lat}1{/lat} يناير {lat}2021{/lat}. فتأكد من القرار وأحكام التحول في النص الرسمي المنشور لدى الهيئة العامة للرقابة المالية. وتشير مؤسسة {lat}IFRS{/lat} إلى أن المعايير المصرية قريبة من المعايير الدولية لكنها ليست مطابقة، فراجع المعيار {lat}48{/lat} لأي اختلاف محلي.' },
       { h2: 'ما هي الخطوات الخمس للاعتراف بالإيراد؟' },
       { table: {
         caption: 'نموذج الخطوات الخمس والسؤال الأساسي في كل خطوة',
@@ -179,15 +179,15 @@ module.exports = {
         ]
       } },
       { h2: 'الخطوة الأولى: متى يوجد عقد؟' },
-      { p: 'يوجد عقد لأغراض المعيار حين يعتمده الطرفان ويلتزمان بتنفيذه، ويمكن تحديد حقوق كل طرف وشروط السداد، ويكون له مضمون تجاري، ويكون مرجحًا أن تحصّل المنشأة المقابل. وقد يكون العقد مكتوبًا أو شفهيًا أو ضمنيًا بحكم الممارسة المعتادة. فأوامر الشراء المقبولة ضمن اتفاقيات إطارية، والتجديد بالسلوك، والخطابات الجانبية كلها تُحسب. وتُقيّم تعديلات العقد، كأوامر التغيير في المشروعات، لتحديد هل هي عقد منفصل أم تعديل للعقد القائم.' },
-      { h2: 'الخطوة الثانية: كيف تحدد التزامات الأداء؟' },
-      { p: 'التزام الأداء وعد بنقل سلعة أو خدمة متميزة: يستطيع العميل الاستفادة منها منفردة أو مع موارد متاحة بسهولة، وتكون قابلة للتمييز عن الوعود الأخرى في العقد. فالمعدات وتركيبها المعتاد الذي يستطيع أي طرف تنفيذه متميزان عادة، أما التكامل المعقد الذي يعدّل المعدات تعديلًا جوهريًا فقد يجمعهما في التزام واحد. والضمانات الممتدة التي تقدم خدمة تتجاوز ضمان صلاحية المنتج التزامات منفصلة، أما ضمان الجودة المعتاد فلا.' },
-      { h2: 'الخطوة الثالثة: كيف يُحدد سعر المعاملة؟' },
+      { p: 'يعتد المعيار بالاتفاق حين يعتمده الطرفان ويلتزمان بتنفيذه، ويمكن تحديد حقوق كل طرف وشروط السداد. ويشترط كذلك أن يكون له مضمون تجاري، وأن يكون مرجحًا أن تحصّل المنشأة المقابل. وقد يكون العقد مكتوبًا أو شفهيًا أو ضمنيًا بحكم الممارسة المعتادة. فأوامر الشراء المقبولة ضمن اتفاقيات إطارية، والتجديد بالسلوك، والخطابات الجانبية كلها تُحسب. وتُقيّم تعديلات العقد، كأوامر التغيير في المشروعات، لتحديد هل هي عقد منفصل أم تعديل للعقد القائم.' },
+      { h2: 'الخطوة الثانية: التزامات الأداء المتميزة' },
+      { p: 'ابحث في العقد عن كل وعد بنقل سلعة أو خدمة يستطيع العميل الاستفادة منها منفردة أو مع موارد متاحة بسهولة، وتكون قابلة للتمييز عن الوعود الأخرى في العقد. فالمعدات وتركيبها المعتاد الذي يستطيع أي طرف تنفيذه متميزان عادة، أما التكامل المعقد الذي يعدّل المعدات تعديلًا جوهريًا فقد يجمعهما في التزام واحد. والضمانات الممتدة التي تقدم خدمة تتجاوز ضمان صلاحية المنتج التزامات منفصلة، أما ضمان الجودة المعتاد فلا.' },
+      { h2: 'الخطوة الثالثة: السعر بعد الحوافز والمرتجعات والتمويل' },
       { p: 'سعر المعاملة هو المقابل الذي تتوقع المنشأة استحقاقه، باستثناء المبالغ المحصلة لصالح الغير كضريبة القيمة المضافة. ويُقدّر المقابل المتغير، ومنه حوافز الكميات وخصم السداد المبكر ومكافآت الأداء والغرامات وحق الإرجاع، بالقيمة المتوقعة أو بالمبلغ الأرجح، أيهما أدق في التنبؤ. ولا يُدرج إلا بالقدر الذي يُرجّح بدرجة عالية ألا يحدث عكس جوهري للإيراد عند زوال عدم التأكد. ويُعدّل السعر لمكون التمويل الجوهري حين يمنح توقيت السداد منفعة تمويلية جوهرية، مع حل عملي إذا كانت المدة بين النقل والسداد سنة أو أقل.' },
-      { h2: 'الخطوة الرابعة: كيف يُوزع السعر؟' },
-      { p: 'يُوزع سعر المعاملة على كل التزام أداء بنسبة سعر بيعه المستقل، أي السعر الذي كانت المنشأة ستبيع به السلعة أو الخدمة منفردة. وإن لم يكن ملحوظًا يُقدّر، مثلًا بتقييم السوق المعدل أو بالتكلفة المتوقعة زائد هامش. ويُوزع الخصم بالتناسب ما لم يوجد دليل على ارتباطه بالتزامات محددة.' },
+      { h2: 'الخطوة الرابعة: نصيب كل التزام من السعر' },
+      { p: 'أساس التوزيع سعر البيع المستقل، فيأخذ كل التزام أداء من سعر المعاملة بنسبة السعر الذي كانت المنشأة ستبيع به السلعة أو الخدمة منفردة. وإن لم يكن هذا السعر ملحوظًا يُقدّر، مثلًا بتقييم السوق المعدل أو بالتكلفة المتوقعة زائد هامش. ويُوزع الخصم بالتناسب ما لم يوجد دليل على ارتباطه بالتزامات محددة.' },
       { h2: 'الخطوة الخامسة: على مدى زمني أم في نقطة زمنية؟' },
-      { p: 'يُعترف بالإيراد على مدى زمني إذا تحقق أحد ثلاثة شروط: أن يحصل العميل على المنافع ويستهلكها في الوقت نفسه أثناء الأداء، أو أن ينشئ الأداء أصلًا أو يحسّنه يسيطر عليه العميل أثناء إنشائه، أو ألا ينشئ الأداء أصلًا له استخدام بديل للمنشأة مع حق نافذ في السداد عن الأداء المنجز حتى تاريخه. وإلا يُعترف بالإيراد في النقطة الزمنية التي يحصل فيها العميل على السيطرة، مع النظر في مؤشرات كالحق الحالي في السداد، والملكية القانونية، والحيازة المادية، وانتقال المخاطر والمنافع الجوهرية، وقبول العميل.' },
+      { p: 'تحسم المسألة ثلاثة شروط يكفي تحقق أحدها ليُعترف بالإيراد على مدى زمني. الأول أن يحصل العميل على المنافع ويستهلكها في الوقت نفسه أثناء الأداء. والثاني أن ينشئ الأداء أصلًا أو يحسّنه يسيطر عليه العميل أثناء إنشائه. والثالث ألا ينشئ الأداء أصلًا له استخدام بديل للمنشأة، مع حق نافذ لها في السداد عن الأداء المنجز حتى تاريخه. وفي غير ذلك يُعترف بالإيراد في النقطة الزمنية التي يحصل فيها العميل على السيطرة. ومن مؤشرات هذه النقطة الحق الحالي في السداد، والملكية القانونية، والحيازة المادية، وانتقال المخاطر والمنافع الجوهرية، وقبول العميل.' },
       { h2: 'المثال الأول: شركة خدمات تبيع معدات وتركيبًا وصيانة' },
       { p: 'تبيع شركة تقنية معلومات حزمة بمبلغ {lat}120,000{/lat}: معدات، وتركيب معتاد، وصيانة {lat}12{/lat} شهرًا. وكل منها متميز. وأسعار البيع المستقلة: المعدات {lat}105,000{/lat}، والتركيب {lat}15,000{/lat}، والصيانة {lat}30,000{/lat}، بإجمالي {lat}150,000{/lat}، فتحمل الحزمة خصمًا {lat}20%{/lat} يُوزع بالتناسب. كل الأرقام افتراضية بوحدات نقدية.' },
       { table: {
@@ -214,19 +214,19 @@ module.exports = {
           ['أصل العقد', '{lat}3,750,000{/lat} ناقص {lat}3,400,000{/lat}', '{lat}350,000{/lat}']
         ]
       } },
-      { p: 'وتحتاج المحتجزات التي يستبقيها العميل إلى عناية: فكونها ذمة مدينة أو جزءًا من أصل العقد يتوقف على كون الحق فيها غير مشروط. وتُدرج الأعمال الإضافية والمطالبات في سعر المعاملة فقط حين يُعتمد التعديل أو يستوفي المقابل المتغير قيد التقدير. وإن ارتفعت التكاليف التقديرية فوق سعر العقد فقد يكون العقد مرهقًا وفق {lat}IAS 37{/lat}.' },
+      { p: 'وتحتاج المحتجزات التي يستبقيها العميل إلى عناية، فكونها ذمة مدينة أو جزءًا من أصل العقد يتوقف على كون الحق فيها غير مشروط. وتُدرج الأعمال الإضافية والمطالبات في سعر المعاملة فقط حين يُعتمد التعديل أو يستوفي المقابل المتغير قيد التقدير. وإن ارتفعت التكاليف التقديرية فوق سعر العقد فقد يكون العقد مرهقًا وفق {lat}IAS 37{/lat}.' },
       { h2: 'المثال الثالث: شركة تجارية بحوافز ومرتجعات' },
       { p: 'يبيع موزع بضاعة لتاجر تجزئة بسعر {lat}100{/lat} للوحدة، ويمنح حافزًا بأثر رجعي {lat}5%{/lat} إن تجاوزت المشتريات السنوية حدًا معينًا. وبناءً على التاريخ والطلبات فبلوغ الحد مرجح جدًا. وللتاجر حق إرجاع خلال {lat}30{/lat} يومًا، ويتوقع الموزع من خبرته إرجاع {lat}2%{/lat} من البضاعة.' },
       { ul: [
         'في بيع {lat}1,000{/lat} وحدة مفوترة بمبلغ {lat}100,000{/lat}، يعترف الموزع بالإيراد بالصافي بعد الحافز المتوقع والمرتجعات المتوقعة.',
-        'الحافز المتوقع {lat}5,000{/lat} التزام استرداد لا مصروف بيعي.',
+        'الحافز المتوقع {lat}5,000{/lat} يُخصم من الإيراد ويُسجل التزام استرداد، ولا يمر على المصروفات البيعية.',
         'المرتجعات المتوقعة تخفض الإيراد وتُسجل التزام استرداد، مع أصل لحق استرداد البضاعة يُقاس بقيمتها الدفترية السابقة ناقص تكاليف الاسترداد المتوقعة.',
         'تُحدّث التقديرات في كل تاريخ تقرير، وإن أصبح بلوغ الحد غير مرجح يُعكس تقدير الحافز.',
         'وإن كان الموزع يرتب التوريد من طرف ثالث فقط دون أن يسيطر على البضاعة، فهو وكيل ولا يعترف إيرادًا إلا بعمولته أو صافي هامشه.'
       ] },
       { p: 'ومسألة الأصيل والوكيل متكررة لدى الموزعين والمنصات الإلكترونية وشركات السفر والخدمات اللوجستية. والاختبار هو هل تسيطر المنشأة على السلعة أو الخدمة قبل نقلها إلى العميل، ومن مؤشراته المسؤولية الأساسية عن التنفيذ، ومخاطر المخزون، وحرية تحديد السعر.' },
       { quote: 'الفاتورة دليل على البيع، لكنها ليست قاعدة وجود الإيراد. يسأل {lat}IFRS 15{/lat}: متى حصل العميل على ما دفع مقابله؟' },
-      { h2: 'ما الأخطاء الشائعة في تطبيق {lat}IFRS 15{/lat}؟' },
+      { h2: 'أخطاء تتكرر في تطبيق {lat}IFRS 15{/lat}' },
       { ul: [
         'الاعتراف بالإيراد عند الفوترة في الفواتير المقدمة والعقود السنوية وفواتير المراحل التي تسبق العمل.',
         'تسجيل الحوافز وخصومات الكميات مصروفات بدل تخفيض الإيراد.',
@@ -235,10 +235,10 @@ module.exports = {
         'قياس تقدم العقود بتقديرات تكلفة قديمة، أو إدخال المواد غير المركبة في التقدم.',
         'نقص الإفصاحات: تفصيل الإيراد، وأرصدة العقود، والتزامات الأداء المتبقية، والأحكام الجوهرية.'
       ] },
-      { h2: 'كيف يرتبط {lat}IFRS 15{/lat} بنظام تخطيط الموارد والمراجعة؟' },
-      { p: 'معظم أنظمة تخطيط الموارد، ومنها {lat}Odoo{/lat}، ترحّل الإيراد عند اعتماد الفاتورة. فتكون تسويات {lat}IFRS 15{/lat} للإيرادات المقدمة وغير المفوترة ومستحقات الحوافز والمرتجعات قيودًا في نهاية الشهر أو خصائص مُعدة كجداول الإيرادات المؤجلة. ويجب أن تؤيدها بيانات العقود ومقاييس التقدم وتقديرات يستطيع المراجع اختبارها. واختبار قطع الإيراد واختبار القيود هما حيث يظهر ضعف المؤيدات؛ راجع [[blog/journal-entry-testing-checklist/|قائمة اختبار قيود اليومية]] و[[blog/isa-240-revised-fraud-standard/|معيار الغش المعدل {lat}ISA 240{/lat}]] و[[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].' },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
-      { p: 'تراجع {lat}MFT{/lat} عقود الإيراد مقابل {lat}IFRS 15{/lat} ومعيار المحاسبة المصري رقم {lat}48{/lat}، وتصمم سياسات الإيراد وجداول تسويات نهاية الشهر، وتُعد {lat}Odoo{/lat} للإيرادات المؤجلة والحوافز وإيرادات المشروعات، وتجهز المؤيدات التي سيختبرها مراجع حساباتك. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية. وفي المملكة يقتصر دورنا على مراجعات الجاهزية و{lat}Odoo{/lat} ودعم التدقيق الداخلي (المراجعة الداخلية) وفحوص منصة {lat}SEG{/lat}، دون مسك الدفاتر.' }
+      { h2: 'من النظام المحاسبي إلى ملف المراجعة' },
+      { p: 'معظم أنظمة تخطيط الموارد، ومنها {lat}Odoo{/lat}، ترحّل الإيراد عند اعتماد الفاتورة. فتكون تسويات {lat}IFRS 15{/lat} للإيرادات المقدمة وغير المفوترة ومستحقات الحوافز والمرتجعات قيودًا في نهاية الشهر أو خصائص مُعدة كجداول الإيرادات المؤجلة. ويجب أن تؤيدها بيانات العقود ومقاييس التقدم وتقديرات يستطيع المراجع اختبارها. واختبار قطع الإيراد واختبار القيود هما حيث يظهر ضعف المؤيدات. راجع [[blog/journal-entry-testing-checklist/|قائمة اختبار قيود اليومية]] و[[blog/isa-240-revised-fraud-standard/|معيار الغش المعدل {lat}ISA 240{/lat}]] و[[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].' },
+      { h2: 'ما تقدمه {lat}MFT{/lat} في ملف الإيراد' },
+      { p: 'تراجع {lat}MFT{/lat} عقود الإيراد مقابل {lat}IFRS 15{/lat} ومعيار المحاسبة المصري رقم {lat}48{/lat}، وتصمم سياسات الإيراد وجداول تسويات نهاية الشهر. وتُعد {lat}Odoo{/lat} للإيرادات المؤجلة والحوافز وإيرادات المشروعات، وتجهز المؤيدات التي سيختبرها مراجع حساباتك. ولا توقع {lat}MFT{/lat} تقارير المراجعة القانونية. وفي المملكة يقتصر دورنا على مراجعات الجاهزية و{lat}Odoo{/lat} ودعم التدقيق الداخلي (المراجعة الداخلية) وفحوص منصة {lat}SEG{/lat}، دون مسك الدفاتر.' }
     ],
     faq: [
       { q: 'ما هي الخطوات الخمس في {lat}IFRS 15{/lat}؟', a: 'تحديد العقد، وتحديد التزامات الأداء، وتحديد سعر المعاملة، وتوزيع السعر على الالتزامات، والاعتراف بالإيراد عند الوفاء بكل التزام أو أثناءه.' },

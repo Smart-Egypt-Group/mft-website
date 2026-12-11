@@ -9,7 +9,7 @@ module.exports = {
     date: '2026-02-09',
     title: 'How to audit AI systems in finance: governance frameworks and an audit programme',
     metaTitle: 'How to Audit AI Systems: Frameworks and Programme',
-    dek: 'AI is already posting entries, matching bank lines and drafting findings. Here is how internal audit governs and tests it, using the IIA, NIST and ISO frameworks and a ready audit programme.',
+    dek: 'AI is already posting entries, matching bank lines and drafting findings. Internal audit governs and tests it with the IIA, NIST and ISO frameworks and a ready audit programme.',
     description: 'How to audit AI systems in finance: IIA AI Auditing Framework, NIST AI RMF 1.0, ISO/IEC 42001, model inventory, risk tiers, controls and an audit programme.',
     keywords: [
       'how to audit AI systems',
@@ -29,12 +29,12 @@ module.exports = {
       'The single most important test: for a sample of AI outputs that reached the ledger, can you find the named person who approved each one?'
     ],
     body: [
-      { p: 'A year ago the AI question in most finance teams was whether to use it. Today it is already inside the ERP: suggesting the account on a vendor bill, matching bank lines, drafting a reconciliation note, scoring a transaction as unusual. The board now asks a different question: who checked the machine? This guide answers it for internal auditors and CFOs.' },
-      { p: 'It is the governance companion to our AI series. Where [[blog/ai-in-accounting-guide-2026/|our practical guide to AI in accounting]] explains what AI does in finance, this article explains how to audit AI systems: which frameworks to use, what to test and what evidence to keep.' },
+      { p: 'A year ago the AI question in most finance teams was whether to use it. Today it is already inside the ERP: suggesting the account on a vendor bill, matching bank lines, drafting a reconciliation note, scoring a transaction as unusual. The board now asks a different question: who checked the machine?' },
+      { p: '[[blog/ai-in-accounting-guide-2026/|Our practical guide to AI in accounting]] explains what AI does in finance. The audit side is narrower. It needs a list of what is in use, a risk tier for each system, and evidence that a person stood behind every output.' },
       { h2: 'What does it mean to audit an AI system?' },
-      { p: 'Auditing an AI system means obtaining evidence that the system is governed, that its risks are identified and managed, that its inputs and changes are controlled, and that its outputs are reviewed by accountable people before they affect financial records or decisions. The auditor tests the controls around the model, not the mathematics inside it.' },
+      { p: 'It means obtaining evidence that the system is governed, that its risks are identified and managed, and that its inputs and changes are controlled. It also means showing that accountable people review its outputs before they affect financial records or decisions. The auditor tests the controls around the model, not the mathematics inside it.' },
       { p: 'That distinction keeps the work practical. An internal auditor does not need to rebuild a model to conclude whether a person approves each AI-drafted journal entry, whether prompts and configurations change without approval, or whether the system logs what it did. Those are control questions, and they are answerable from records.' },
-      { h2: 'Which frameworks govern AI auditing?' },
+      { h2: 'The frameworks: IIA, NIST and ISO' },
       { p: 'Three frameworks cover most of what an auditor in finance needs. They overlap deliberately and can be used together.' },
       { table: {
         caption: 'The main AI governance and auditing frameworks compared',
@@ -52,12 +52,12 @@ module.exports = {
         'Measure: methods and metrics to assess, analyse and track those risks, including accuracy and reliability.',
         'Manage: prioritising and treating risks, responding to incidents, and deciding when to stop or change a system.'
       ] },
-      { p: 'NIST also lists characteristics of trustworthy AI: valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; and fair, with harmful bias managed. For generative AI, the NIST AI 600-1 profile names risks such as confabulation, the confident statement of false information, which is exactly the risk that the evidence or silence rule in [[blog/ai-audit-trail-zero-hallucination/|our article on AI provenance]] is designed to control.' },
+      { p: 'NIST also lists the characteristics of trustworthy AI: valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed. For generative AI, the NIST AI 600-1 profile names risks such as confabulation, the confident statement of false information. That is exactly the risk the evidence or silence rule in [[blog/ai-audit-trail-zero-hallucination/|our article on AI provenance]] is designed to control.' },
       { h3: 'ISO/IEC 42001 and the IIA framework' },
       { p: 'ISO/IEC 42001:2023 specifies requirements for establishing, implementing, maintaining and continually improving an AI management system in any organisation that provides or uses AI. Few mid-size companies will seek certification, but its structure is a good checklist: an AI policy, defined roles, risk and impact assessments, controls over data and the lifecycle, and management review. The IIA framework adds the internal audit view, drawing on the Three Lines Model and pointing to the NIST AI RMF as a further resource.' },
       { h2: 'How do you build an AI model inventory?' },
       { p: 'A model inventory is a register of every AI system and AI-enabled feature the company uses, with its owner, purpose, data, risk tier and controls. It is the audit population, and in our experience the first draft usually misses part of what is actually in use, mostly features switched on inside existing software.' },
-      { p: 'Find AI in four places: the ERP (for example, AI features enabled in Odoo and any agents with user accounts), other business software that added AI features, tools staff use directly, such as chat assistants, and in-house scripts and models. Record for each entry:' },
+      { p: 'Look for AI in four places. The first is the ERP (for example, AI features enabled in Odoo and any agents with user accounts). The others are business software that added AI features, tools staff use directly, such as chat assistants, and in-house scripts and models. Record for each entry:' },
       { ul: [
         'Name, vendor or developer, version, and the business owner accountable for it.',
         'Purpose and the decision or record it affects (draft only, posts to the ledger, approves, or advises).',
@@ -65,8 +65,8 @@ module.exports = {
         'Users and system accounts, including any AI agent running under its own login.',
         'Risk tier, controls in place, last review date and known limitations.'
       ] },
-      { h2: 'How do you assign AI risk tiers?' },
-      { p: 'Tier each system by what it can do to the books and to people, not by how advanced it is. A simple three-tier scheme works for most finance functions:' },
+      { h2: 'Risk tiers follow effect on the books' },
+      { p: 'Rank each system by what it can do to the ledger and to people. How advanced the technology is does not decide the tier. A simple three-tier scheme works for most finance functions:' },
       { table: {
         caption: 'A practical risk tiering scheme for AI systems in finance',
         head: ['Tier', 'Typical use', 'Minimum controls'],
@@ -77,8 +77,8 @@ module.exports = {
         ]
       } },
       { p: 'An AI feature that moves from drafting to posting changes tier, and that change should need approval. [[blog/agents-draft-people-approve/|Agents draft, people approve]] sets out why the drafting boundary matters so much in finance.' },
-      { h2: 'Which controls over AI matter most in finance?' },
-      { p: 'Five control areas carry most of the risk, and each maps to a familiar IT general control:' },
+      { h2: 'Five control areas carry most of the risk' },
+      { p: 'Each one maps to a familiar IT general control:' },
       { ol: [
         'Data: inputs are complete, accurate and authorised, and only the data needed is sent. Personal data rules apply in full, as covered in [[blog/ai-financial-data-privacy-egypt-saudi/|AI and financial data privacy in Egypt and Saudi Arabia]].',
         'Access and segregation of duties: an AI agent has its own user with least privilege and cannot both create and approve. See [[blog/ai-segregation-of-duties-internal-controls/|AI and segregation of duties]].',
@@ -87,7 +87,7 @@ module.exports = {
         'Logging and monitoring: inputs, outputs, the version used and the approver are logged and kept, and accuracy and exception rates are monitored over time.'
       ] },
       { h2: 'What does an AI audit programme look like?' },
-      { p: 'Use the table below as a starting audit programme for a high or medium tier AI system. Adapt the tests to the system; keep the structure of objective, test and evidence.' },
+      { p: 'Use the table below as a starting audit programme for a high or medium tier AI system. Adapt the tests to the system and keep the structure of objective, test and evidence.' },
       { table: {
         caption: 'AI audit programme: control objective, test procedure and evidence',
         head: ['Control objective', 'Test procedure', 'Evidence'],
@@ -105,16 +105,16 @@ module.exports = {
         ]
       } },
       { p: 'The test on approvers is the one we would never skip. In an ERP such as Odoo, the creator and the user who posted each entry are recorded, so a query on AI-originated entries quickly shows whether a person stood behind each one. Running the same tests every month instead of once a year turns this programme into [[blog/continuous-auditing-ai-vs-traditional-audit/|continuous auditing]].' },
-      { h2: 'What are the common gaps, and how do you close them?' },
+      { h2: 'Common gaps and how to close them' },
       { ul: [
-        'Shadow AI: staff paste data into personal accounts. Close it with an approved tool and a clear policy, not only a ban.',
+        'Shadow AI: staff paste data into personal accounts. Close it with an approved tool and a clear policy alongside any ban.',
         'Vendor features switched on silently: an upgrade adds AI by default. Close it by making AI features part of upgrade testing, as in [[blog/connect-ai-to-odoo-continuous-audit/|connecting AI to Odoo safely]].',
         'Rubber-stamp review: approvals happen in seconds. Close it with review-time analytics and a sample re-performance.',
         'No owner: IT runs the tool, finance relies on it, nobody is accountable. Close it with a named business owner in the inventory.',
         'Untested prompts: a prompt change alters every output. Close it by treating prompts as configuration under change control.'
       ] },
       { quote: 'Audit the controls around the model the way you audit the controls around a person: who can do what, who checks it, and what record is left behind.' },
-      { p: 'At MFT our own agents draft and people approve, with every AI output tied to the records behind it; our [[services/internal-audit/|internal audit service]] can perform an AI governance review against these frameworks for your finance function. This article is general guidance; for certification or regulatory obligations, rely on the full text of each standard.' }
+      { p: 'At MFT our own agents draft and people approve, with every AI output tied to the records behind it. Our [[services/internal-audit/|internal audit service]] can perform an AI governance review against these frameworks for your finance function. This article is general guidance. For certification or regulatory obligations, rely on the full text of each standard.' }
     ],
     faq: [
       { q: 'Is ISO/IEC 42001 certification mandatory for companies using AI?', a: 'No. ISO/IEC 42001:2023 is a voluntary standard. Some companies seek certification to reassure customers or regulators, but most mid-size finance functions use it as a reference for policies, roles and controls without certifying.' },
@@ -139,8 +139,8 @@ module.exports = {
     date: '2026-02-09',
     title: 'كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: أطر الحوكمة وبرنامج المراجعة',
     metaTitle: 'مراجعة أنظمة الذكاء الاصطناعي: أطر الحوكمة وبرنامج المراجعة',
-    dek: 'الذكاء الاصطناعي يرحّل قيودًا ويطابق حركات البنك ويصوغ ملاحظات بالفعل. هكذا تحكمه المراجعة الداخلية وتختبره، بأطر {lat}IIA{/lat} و{lat}NIST{/lat} و{lat}ISO{/lat} وبرنامج مراجعة جاهز.',
-    description: 'كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار {lat}IIA{/lat} لمراجعة الذكاء الاصطناعي، و{lat}NIST AI RMF{/lat}، و{lat}ISO/IEC 42001{/lat}، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.',
+    dek: 'صار الذكاء الاصطناعي يرحّل قيودًا ويطابق حركات البنك ويصوغ ملاحظات. وتحكمه المراجعة الداخلية وتختبره بأطر {lat}IIA{/lat} و{lat}NIST{/lat} و{lat}ISO{/lat} وببرنامج مراجعة جاهز.',
+    description: 'كيف تراجع أنظمة الذكاء الاصطناعي في الإدارة المالية: إطار {lat}IIA{/lat} و{lat}NIST AI RMF{/lat} و{lat}ISO/IEC 42001{/lat}، وسجل النماذج، ودرجات الخطر، والضوابط، وبرنامج مراجعة.',
     keywords: [
       'مراجعة أنظمة الذكاء الاصطناعي',
       'حوكمة الذكاء الاصطناعي',
@@ -159,13 +159,13 @@ module.exports = {
       'أهم اختبار واحد: لعينة من مخرجات الذكاء الاصطناعي التي وصلت إلى الدفاتر، هل تجد الشخص المسمّى الذي اعتمد كلًّا منها؟'
     ],
     body: [
-      { p: 'قبل عام كان سؤال الذكاء الاصطناعي في معظم الإدارات المالية: هل نستخدمه؟ واليوم هو داخل نظام {lat}ERP{/lat} بالفعل: يقترح الحساب على فاتورة المورد، ويطابق حركات البنك، ويصوغ مذكرة التسوية، ويصنّف المعاملة كغير مألوفة. وصار المجلس يسأل سؤالًا آخر: من راجع الآلة؟ هذا الدليل يجيب عنه للمراجعين الداخليين والمديرين الماليين.' },
-      { p: 'وهو الرفيق الحوكمي لسلسلتنا عن الذكاء الاصطناعي. فبينما يشرح [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]] ما يفعله الذكاء الاصطناعي في المالية، يشرح هذا المقال كيف تراجع أنظمة الذكاء الاصطناعي: أي الأطر تستخدم، وماذا تختبر، وأي أدلة تحتفظ بها.' },
+      { p: 'قبل عام كان سؤال الذكاء الاصطناعي في معظم الإدارات المالية: هل نستخدمه؟ واليوم هو داخل نظام {lat}ERP{/lat} بالفعل: يقترح الحساب على فاتورة المورد، ويطابق حركات البنك، ويصوغ مذكرة التسوية، ويصنّف المعاملة كغير مألوفة. وصار المجلس يسأل سؤالًا آخر: من راجع الآلة؟' },
+      { p: 'يشرح [[blog/ai-in-accounting-guide-2026/|دليلنا العملي للذكاء الاصطناعي في المحاسبة]] ما يفعله الذكاء الاصطناعي في المالية. أما جانب المراجعة فأضيق، ويحتاج إلى ثلاثة أشياء: حصر ما يُستخدم فعلًا، ودرجة خطر لكل نظام، ودليل على أن شخصًا وقف خلف كل مُخرج.' },
       { h2: 'ما معنى مراجعة نظام ذكاء اصطناعي؟' },
-      { p: 'مراجعة نظام الذكاء الاصطناعي تعني الحصول على دليل على أن النظام محكوم، وأن مخاطره محددة ومُدارة، وأن مدخلاته وتغييراته مضبوطة، وأن مخرجاته يراجعها أشخاص مسؤولون قبل أن تؤثر في السجلات المالية أو القرارات. المراجع يختبر الضوابط المحيطة بالنموذج، لا الرياضيات داخله.' },
+      { p: 'معناها الحصول على دليل على أن النظام محكوم، وأن مخاطره محددة ومُدارة، وأن مدخلاته وتغييراته مضبوطة. ومعناها كذلك أن يثبت أن أشخاصًا مسؤولين يراجعون مخرجاته قبل أن تؤثر في السجلات المالية أو القرارات. يختبر المراجع الضوابط المحيطة بالنموذج، لا الرياضيات داخله.' },
       { p: 'هذا التمييز يُبقي العمل عمليًا. فالمراجع الداخلي لا يحتاج إلى إعادة بناء نموذج ليحكم هل يعتمد شخصٌ كل قيد صاغه الذكاء الاصطناعي، وهل تتغير الأوامر والإعدادات دون اعتماد، وهل يسجّل النظام ما فعله. هذه أسئلة ضوابط، وإجاباتها في السجلات.' },
-      { h2: 'ما الأطر التي تحكم مراجعة الذكاء الاصطناعي؟' },
-      { p: 'ثلاثة أطر تغطي معظم ما يحتاجه المراجع في الإدارة المالية، وهي متداخلة عن قصد ويمكن استخدامها معًا.' },
+      { h2: 'الأطر المرجعية: {lat}IIA{/lat} و{lat}NIST{/lat} و{lat}ISO{/lat}' },
+      { p: 'تغطي ثلاثة أطر معظم ما يحتاجه المراجع في الإدارة المالية، وهي متداخلة عن قصد ويمكن استخدامها معًا.' },
       { table: {
         caption: 'مقارنة بين أهم أطر حوكمة الذكاء الاصطناعي ومراجعته',
         head: ['الإطار', 'الجهة والتاريخ', 'ما هو', 'كيف يستخدمه المراجع'],
@@ -182,7 +182,7 @@ module.exports = {
         'القياس ({lat}Measure{/lat}): طرق ومقاييس لتقييم تلك المخاطر وتحليلها وتتبعها، ومنها الدقة والموثوقية.',
         'الإدارة ({lat}Manage{/lat}): ترتيب المخاطر ومعالجتها، والاستجابة للحوادث، وتقرير متى يُوقف النظام أو يُغيَّر.'
       ] },
-      { p: 'ويذكر {lat}NIST{/lat} خصائص الذكاء الاصطناعي الجدير بالثقة: الصحة والموثوقية، والأمان، والحماية والصمود، والمساءلة والشفافية، وقابلية الشرح والتفسير، وتعزيز الخصوصية، والعدالة مع إدارة التحيز الضار. وفي الذكاء الاصطناعي التوليدي يسمّي ملف {lat}NIST AI 600-1{/lat} مخاطر منها «الاختلاق» ({lat}Confabulation{/lat})، أي تقديم معلومة خاطئة بثقة، وهو بالضبط الخطر الذي صُممت قاعدة «الدليل أو الصمت» لضبطه في [[blog/ai-audit-trail-zero-hallucination/|مقالنا عن مصدر مخرجات الذكاء الاصطناعي]].' },
+      { p: 'ويذكر {lat}NIST{/lat} خصائص الذكاء الاصطناعي الجدير بالثقة: الصحة والموثوقية، والأمان، والحماية والصمود، والمساءلة والشفافية، وقابلية الشرح والتفسير، وتعزيز الخصوصية، والعدالة مع إدارة التحيز الضار. وفي الذكاء الاصطناعي التوليدي يسمّي ملف {lat}NIST AI 600-1{/lat} مخاطر منها «الاختلاق» ({lat}Confabulation{/lat})، أي تقديم معلومة خاطئة بثقة. وهذا بالضبط الخطر الذي صُممت قاعدة «الدليل أو الصمت» لضبطه في [[blog/ai-audit-trail-zero-hallucination/|مقالنا عن مصدر مخرجات الذكاء الاصطناعي]].' },
       { h3: 'معيار {lat}ISO/IEC 42001{/lat} وإطار {lat}IIA{/lat}' },
       { p: 'يحدد معيار {lat}ISO/IEC 42001:2023{/lat} متطلبات إنشاء نظام لإدارة الذكاء الاصطناعي وتطبيقه وصيانته وتحسينه باستمرار، في أي منظمة تقدّم الذكاء الاصطناعي أو تستخدمه. قلة من الشركات المتوسطة ستسعى للشهادة، لكن هيكله قائمة فحص جيدة: سياسة للذكاء الاصطناعي، وأدوار محددة، وتقييمات للمخاطر والأثر، وضوابط على البيانات ودورة الحياة، ومراجعة من الإدارة. ويضيف إطار {lat}IIA{/lat} منظور المراجعة الداخلية، مستندًا إلى نموذج الخطوط الثلاثة، ومشيرًا إلى {lat}NIST AI RMF{/lat} كمرجع إضافي.' },
       { h2: 'كيف تبني سجل نماذج الذكاء الاصطناعي؟' },
@@ -195,8 +195,8 @@ module.exports = {
         'المستخدمون وحسابات النظام، ومنها أي وكيل ذكاء اصطناعي يعمل بحساب خاص.',
         'درجة الخطر، والضوابط القائمة، وتاريخ آخر مراجعة، والقيود المعروفة.'
       ] },
-      { h2: 'كيف تحدد درجات خطر أنظمة الذكاء الاصطناعي؟' },
-      { p: 'صنّف كل نظام بما يستطيع فعله بالدفاتر وبالأشخاص، لا بمدى تقدّمه التقني. ويكفي معظم الإدارات المالية تصنيف بسيط من ثلاث درجات:' },
+      { h2: 'تصنيف الأنظمة حسب أثرها في الدفاتر' },
+      { p: 'رتّب كل نظام بما يستطيع فعله بالسجلات المالية وبالأشخاص، فمدى تقدّمه التقني لا يحدد درجته. ويكفي معظم الإدارات المالية تصنيف بسيط من ثلاث درجات:' },
       { table: {
         caption: 'تصنيف عملي لدرجات خطر أنظمة الذكاء الاصطناعي في الإدارة المالية',
         head: ['الدرجة', 'الاستخدام المعتاد', 'الحد الأدنى من الضوابط'],
@@ -207,8 +207,8 @@ module.exports = {
         ]
       } },
       { p: 'خاصية الذكاء الاصطناعي التي تنتقل من الصياغة إلى الترحيل تتغير درجتها، وهذا التغيير يجب أن يحتاج اعتمادًا. ويشرح مقال [[blog/agents-draft-people-approve/|الوكلاء يصوغون والبشر يعتمدون]] لماذا تهم حدود الصياغة كثيرًا في المالية.' },
-      { h2: 'ما أهم ضوابط الذكاء الاصطناعي في الإدارة المالية؟' },
-      { p: 'خمسة مجالات ضوابط تحمل معظم الخطر، وكل منها يقابل ضابطًا مألوفًا من ضوابط تقنية المعلومات العامة:' },
+      { h2: 'خمسة مجالات ضوابط تحمل معظم الخطر' },
+      { p: 'كل مجال منها يقابل ضابطًا مألوفًا من ضوابط تقنية المعلومات العامة:' },
       { ol: [
         'البيانات: المدخلات كاملة ودقيقة ومصرّح بها، ولا يُرسل إلا ما يلزم. وتنطبق قواعد البيانات الشخصية كاملة كما في [[blog/ai-financial-data-privacy-egypt-saudi/|الذكاء الاصطناعي وخصوصية البيانات المالية في مصر والسعودية]].',
         'الصلاحيات والفصل بين المهام: لوكيل الذكاء الاصطناعي مستخدم خاص بأقل صلاحية لازمة، ولا يستطيع أن ينشئ ويعتمد معًا. انظر [[blog/ai-segregation-of-duties-internal-controls/|الذكاء الاصطناعي والفصل بين المهام]].',
@@ -235,16 +235,16 @@ module.exports = {
         ]
       } },
       { p: 'اختبار المعتمِدين هو الذي لا نتجاوزه أبدًا. ففي نظام مثل {lat}Odoo{/lat} يُسجَّل منشئ كل قيد والمستخدم الذي رحّله، فيُظهر استعلام على القيود الناشئة عن الذكاء الاصطناعي بسرعة هل يقف شخصٌ خلف كل منها. وتشغيل الاختبارات نفسها شهريًا بدل مرة في السنة يحوّل هذا البرنامج إلى [[blog/continuous-auditing-ai-vs-traditional-audit/|مراجعة مستمرة]].' },
-      { h2: 'ما الفجوات الشائعة، وكيف تغلقها؟' },
+      { h2: 'الفجوات الشائعة وطريقة إغلاقها' },
       { ul: [
-        'الذكاء الاصطناعي الخفي: موظفون يلصقون بيانات في حسابات شخصية. أغلقها بأداة معتمدة وسياسة واضحة، لا بالمنع وحده.',
+        'الذكاء الاصطناعي الخفي: موظفون يلصقون بيانات في حسابات شخصية. أغلقها بأداة معتمدة وسياسة واضحة إلى جانب أي منع.',
         'خصائص يفعّلها المورد بصمت: ترقية تضيف الذكاء الاصطناعي افتراضيًا. أغلقها بإدخال خصائص الذكاء الاصطناعي في اختبارات الترقية، كما في [[blog/connect-ai-to-odoo-continuous-audit/|ربط الذكاء الاصطناعي بـ{lat}Odoo{/lat} بأمان]].',
         'مراجعة شكلية: اعتمادات تتم في ثوانٍ. أغلقها بتحليل زمن المراجعة وإعادة أداء عينة.',
         'غياب المسؤول: تقنية المعلومات تشغّل الأداة، والمالية تعتمد عليها، ولا أحد مساءَل. أغلقها بمسؤول أعمال مسمّى في السجل.',
         'أوامر غير مختبرة: تغيير أمرٍ واحد يغيّر كل المخرجات. أغلقها بمعاملة الأوامر كإعدادات خاضعة لإدارة التغيير.'
       ] },
       { quote: 'راجع الضوابط المحيطة بالنموذج كما تراجع الضوابط المحيطة بالموظف: من يستطيع فعل ماذا، ومن يراجعه، وأي أثر يبقى.' },
-      { p: 'في {lat}MFT{/lat} وكلاؤنا يصوغون والبشر يعتمدون، وكل مُخرج للذكاء الاصطناعي مربوط بالسجلات التي خلفه؛ ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا أن تجري مراجعة لحوكمة الذكاء الاصطناعي في إدارتك المالية وفق هذه الأطر. وهذا المقال إرشاد عام؛ وفي الشهادة أو الالتزامات التنظيمية اعتمد على النص الكامل لكل معيار.' }
+      { p: 'في {lat}MFT{/lat} وكلاؤنا يصوغون والبشر يعتمدون، وكل مُخرج للذكاء الاصطناعي مربوط بالسجلات التي خلفه. ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا أن تجري مراجعة لحوكمة الذكاء الاصطناعي في إدارتك المالية وفق هذه الأطر. وهذا المقال إرشاد عام، وفي الشهادة أو الالتزامات التنظيمية اعتمد على النص الكامل لكل معيار.' }
     ],
     faq: [
       { q: 'هل شهادة {lat}ISO/IEC 42001{/lat} إلزامية للشركات التي تستخدم الذكاء الاصطناعي؟', a: 'لا. معيار {lat}ISO/IEC 42001:2023{/lat} طوعي. تسعى بعض الشركات للشهادة لطمأنة العملاء أو الجهات الرقابية، لكن معظم الإدارات المالية المتوسطة تستخدمه مرجعًا للسياسات والأدوار والضوابط دون شهادة.' },

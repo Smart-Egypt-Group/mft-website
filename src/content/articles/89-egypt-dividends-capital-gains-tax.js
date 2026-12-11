@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Capital gains and dividend tax in Egypt: listed and unlisted shares after the 2026 changes',
     metaTitle: 'Capital Gains and Dividend Tax in Egypt (2026)',
-    dek: 'Since July 2026, gains on shares listed on the Egyptian Exchange are outside income tax and trades carry a stamp tax instead. Unlisted shares and dividends follow different rules. This guide sets out what a company should apply as of 9 December 2026.',
+    dek: 'Since July 2026, gains on shares listed on the Egyptian Exchange are outside income tax and trades carry a stamp tax instead. Unlisted shares and dividends kept their own rules, as of 9 December 2026.',
     description: 'Capital gains tax in Egypt for companies: listed shares after Law 151 of 2026, unlisted shares at 22.5%, and 10% or 5% withholding on dividends.',
     keywords: [
       'capital gains tax in Egypt',
@@ -32,18 +32,18 @@ module.exports = {
       'Dividends carry withholding tax of 10%, or 5% when paid by a company listed on the Egyptian Exchange; intra-group dividends between resident companies have specific relief whose conditions should be confirmed for each case.'
     ],
     body: [
-      { p: 'For years, capital gains tax on Egyptian listed shares was announced, postponed, amended and postponed again. The second tax facilitation package of July 2026 closed that chapter: gains on listed shares left the income tax, and a stamp tax on trades took their place. Unlisted shares and dividends did not follow the same path. This guide explains capital gains tax in Egypt and dividend tax for companies as of 9 December 2026, and what the books should show for each.' },
-      { p: 'The package as a whole is summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt for 2025 and 2026]], and the stamp tax side is covered in our guide to [[blog/egypt-stamp-duty/|stamp duty in Egypt]]. This article focuses on what a company that holds shares, sells an investment or distributes profits needs to apply.' },
+      { p: 'For years, capital gains tax on Egyptian listed shares was announced, postponed, amended and postponed again. The second tax facilitation package of July 2026 closed that chapter. Gains on listed shares left the income tax, and a stamp tax on trades took their place. Unlisted shares and dividends did not follow the same path, so as of 9 December 2026 a company applies three different treatments and needs records for each.' },
+      { p: 'The package as a whole is summarised in [[blog/egypt-new-tax-laws-2025-2026/|new tax laws in Egypt for 2025 and 2026]], and the stamp tax side is covered in our guide to [[blog/egypt-stamp-duty/|stamp duty in Egypt]].' },
       { h2: 'What changed in capital gains tax on listed shares in 2026?' },
-      { p: 'Law No. 151 of 2026, which amended Income Tax Law No. 91 of 2005, removed gains on securities listed on the Egyptian Exchange from capital gains tax. PwC’s summary gives the effective date as 29 July 2026; a Deloitte note refers to a slightly later publication date, so confirm the date in the Official Gazette if a trade at the end of July 2026 matters to you. Egyptian press reports of the parliamentary approval describe the same change.' },
+      { p: 'Law No. 151 of 2026, which amended Income Tax Law No. 91 of 2005, removed gains on securities listed on the Egyptian Exchange from capital gains tax. PwC’s summary gives the effective date as 29 July 2026. A Deloitte note refers to a slightly later publication date, so confirm the date in the Official Gazette if a trade at the end of July 2026 matters to you. Egyptian press reports of the parliamentary approval describe the same change.' },
       { p: 'Three details matter for a company’s computation:' },
       { ul: [
         'The exemption does not apply where the disposal results in the company’s shares being delisted from the exchange, according to PwC and the published text reported by Egyptian legal sources.',
         'Losses on disposals of listed securities are not deductible and cannot be carried forward, so they should not appear as a deduction in the tax return.',
         'PwC reports that capital gains tax due on disposals of shares listed on the Egyptian Exchange during the period from 16 June 2023 until 29 July 2026 is waived.'
       ] },
-      { p: 'In place of the income tax, Law No. 153 of 2026 imposes stamp tax on the value of sales of listed securities: 0.5 per thousand on each of the buyer and the seller, and 0.25 per thousand on each side for same-day trades, according to PwC and Deloitte. The Financial Regulatory Authority chairman described this, as reported by Ahram Online, as replacing the capital gains tax with a stamp duty on securities transactions.' },
-      { h2: 'How are gains on unlisted shares taxed in Egypt?' },
+      { p: 'In place of the income tax, Law No. 153 of 2026 imposes stamp tax on the value of sales of listed securities. The rate is 0.5 per thousand on each of the buyer and the seller, and 0.25 per thousand on each side for same-day trades, according to PwC and Deloitte. The Financial Regulatory Authority chairman described this, as reported by Ahram Online, as replacing the capital gains tax with a stamp duty on securities transactions.' },
+      { h2: 'Unlisted shares: the gain stays in taxable profit' },
       { p: 'Gains realised by a resident company on the sale of unlisted shares or quotas remain taxable as part of its profits, at the corporate income tax rate of 22.5%, according to PwC and Andersen. The gain is the sale price less the tax cost of the shares, so the cost record is the most important document.' },
       { p: 'Before a sale of an unlisted investment, prepare:' },
       { ol: [
@@ -76,8 +76,8 @@ module.exports = {
         'How the costs related to the dividend income should be added back in the tax computation.'
       ] },
       { p: 'Document the answer in the tax file for the year of the distribution, because an inspector will look at intra-group dividends together with related party balances. Our guide to [[blog/egypt-transfer-pricing-documentation/|transfer pricing documentation in Egypt]] covers the related party side.' },
-      { h2: 'What should the books show for investments and distributions?' },
-      { p: 'Most disputes on capital gains and dividends are about evidence: a cost nobody can prove, a distribution not supported by a resolution, a withholding not remitted. The books should let anyone trace each investment from acquisition to sale and each dividend from resolution to payment:' },
+      { h2: 'The records behind each investment and distribution' },
+      { p: 'Disputes on capital gains and dividends usually turn on evidence: a cost nobody can prove, a distribution not supported by a resolution, a withholding not remitted. The ledger and its files should let anyone trace each investment from acquisition to sale and each dividend from resolution to payment:' },
       { ol: [
         'An investments register showing, for each holding, listed or unlisted status, acquisition date, number of shares, cost and the ledger account.',
         'For listed holdings, monthly broker statements reconciled to the ledger, with the stamp tax shown separately from the trade value.',
@@ -86,9 +86,10 @@ module.exports = {
         'For each disposal, the computation of the gain and the classification (listed, unlisted, delisting case).'
       ] },
       { p: 'These records belong in the annual tax file prepared for the [[blog/egypt-corporate-tax-return-2026/|corporate tax return]] and for [[blog/egypt-tax-inspection-readiness/|tax inspection readiness]]. A company that distributes profits regularly should also add the withholding remittances to its monthly tax calendar.' },
-      { h2: 'What should a company review before the end of 2026?' },
-      { p: 'If your company held or traded listed shares in 2026, split the year at 29 July: trades before that date may need the earlier rules checked, and trades after it carry stamp tax. Confirm whether any tax previously provided for on listed share gains between 16 June 2023 and 29 July 2026 can be released under the waiver PwC describes, and document the basis.' },
-      { p: 'If you plan to sell an unlisted investment or distribute profits in 2027, prepare the cost evidence and the general assembly documents now, and check the dividend relief conditions before the resolution is drafted. MFT’s [[services/tax-solutions/|tax solutions team]] prepares investment registers, gain computations and distribution files with our clients’ advisers. This guide is general information as of 9 December 2026, not legal or tax advice for a specific case; confirm the final text of Laws No. 151 and 153 of 2026 in the Official Gazette before relying on a specific date or rate.' }
+      { h2: 'Year-end checks for 2026' },
+      { p: 'If your company held or traded listed shares in 2026, split the year at 29 July. Trades before that date may need the earlier rules checked, and trades after it carry stamp tax. Confirm whether any tax previously provided for on listed share gains between 16 June 2023 and 29 July 2026 can be released under the waiver PwC describes, and document the basis.' },
+      { p: 'If you plan to sell an unlisted investment or distribute profits in 2027, prepare the cost evidence and the general assembly documents now, and check the dividend relief conditions before the resolution is drafted. MFT’s [[services/tax-solutions/|tax solutions team]] prepares investment registers, gain computations and distribution files with our clients’ advisers.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. It is not legal or tax advice. Confirm the final text of Laws No. 151 and 153 of 2026 in the Official Gazette before relying on a specific date or rate.' }
     ],
     faq: [
       { q: 'Is there capital gains tax on Egyptian listed shares in 2026?', a: 'Not from 29 July 2026, according to PwC. Law No. 151 of 2026 removed gains on securities listed on the Egyptian Exchange from capital gains tax, except where a sale leads to delisting. Trades carry stamp tax of 0.5 per thousand on each side instead.' },
@@ -119,7 +120,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'ضريبة الأرباح الرأسمالية وتوزيعات الأرباح في مصر: الأسهم المقيدة وغير المقيدة بعد تعديلات {lat}2026{/lat}',
     metaTitle: 'ضريبة الأرباح الرأسمالية والتوزيعات في مصر {lat}2026{/lat}',
-    dek: 'منذ يوليو {lat}2026{/lat} خرجت أرباح بيع الأسهم المقيدة في البورصة المصرية من ضريبة الدخل، وحلت محلها ضريبة دمغة على التداول. أما الأسهم غير المقيدة والتوزيعات فلها قواعد أخرى. يعرض هذا الدليل ما تطبقه الشركة حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}.',
+    dek: 'منذ يوليو {lat}2026{/lat} خرجت أرباح بيع الأسهم المقيدة في البورصة المصرية من ضريبة الدخل، وحلت محلها ضريبة دمغة على التداول. أما الأسهم غير المقيدة والتوزيعات فبقيت على قواعدها حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}.',
     description: 'ضريبة الأرباح الرأسمالية في مصر للشركات: الأسهم المقيدة بعد القانون {lat}151{/lat} لسنة {lat}2026{/lat}، وغير المقيدة بسعر {lat}22.5%{/lat}، وضريبة التوزيعات {lat}10%{/lat} أو {lat}5%{/lat}.',
     keywords: [
       'ضريبة الأرباح الرأسمالية في مصر',
@@ -141,8 +142,8 @@ module.exports = {
       'تخضع التوزيعات لضريبة خصم {lat}10%{/lat}، أو {lat}5%{/lat} إذا كانت الشركة الموزعة مقيدة في البورصة المصرية؛ ولتوزيعات الشركات المقيمة فيما بينها معاملة خاصة يجب التأكد من شروطها في كل حالة.'
     ],
     body: [
-      { p: 'ظلت ضريبة الأرباح الرأسمالية على الأسهم المقيدة في مصر سنوات تُعلن ثم تؤجل ثم تُعدّل ثم تؤجل من جديد. وجاءت حزمة التسهيلات الضريبية الثانية في يوليو {lat}2026{/lat} لتغلق هذا الفصل: خرجت أرباح الأسهم المقيدة من ضريبة الدخل، وحلت محلها ضريبة دمغة على التداول. ولم تسلك الأسهم غير المقيدة والتوزيعات الطريق نفسه. يشرح هذا الدليل ضريبة الأرباح الرأسمالية في مصر وضريبة توزيعات الأرباح للشركات حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}، وما يجب أن تُظهره الدفاتر في كل منهما.' },
-      { p: 'تجد ملخص الحزمة كاملة في مقال [[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة في مصر {lat}2025{/lat} و{lat}2026{/lat}]]، وجانب الدمغة في دليلنا عن [[blog/egypt-stamp-duty/|ضريبة الدمغة في مصر]]. ويركز هذا المقال على ما تحتاج الشركة التي تملك أسهمًا أو تبيع استثمارًا أو توزع أرباحًا إلى تطبيقه.' },
+      { p: 'ظلت ضريبة الأرباح الرأسمالية على الأسهم المقيدة في مصر سنوات تُعلن ثم تؤجل ثم تُعدّل ثم تؤجل من جديد. وجاءت حزمة التسهيلات الضريبية الثانية في يوليو {lat}2026{/lat} فأغلقت هذا الفصل. خرجت أرباح الأسهم المقيدة من ضريبة الدخل، وحلت محلها ضريبة دمغة على التداول. أما الأسهم غير المقيدة والتوزيعات فلم تسلك الطريق نفسه، فصارت الشركة حتى {lat}9{/lat} ديسمبر {lat}2026{/lat} تطبق ثلاث معاملات مختلفة وتحتاج إلى سجلات لكل منها.' },
+      { p: 'تجد ملخص الحزمة كاملة في مقال [[blog/egypt-new-tax-laws-2025-2026/|القوانين الضريبية الجديدة في مصر {lat}2025{/lat} و{lat}2026{/lat}]]، وجانب الدمغة في دليلنا عن [[blog/egypt-stamp-duty/|ضريبة الدمغة في مصر]].' },
       { h2: 'ما الذي تغيّر في ضريبة الأرباح الرأسمالية على الأسهم المقيدة في {lat}2026{/lat}؟' },
       { p: 'أخرج القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat}، المعدّل لقانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}، أرباح التصرف في الأوراق المالية المقيدة في البورصة المصرية من ضريبة الأرباح الرأسمالية. ويذكر ملخص {lat}PwC{/lat} أن السريان من {lat}29{/lat} يوليو {lat}2026{/lat}، بينما تشير مذكرة من {lat}Deloitte{/lat} إلى تاريخ نشر لاحق بقليل، فتأكد من التاريخ في الجريدة الرسمية إن كانت عملية في أواخر يوليو {lat}2026{/lat} تهمك. وقد نقلت الصحافة المصرية التعديل نفسه عند موافقة مجلس النواب عليه.' },
       { p: 'وثلاثة تفاصيل تهم حساب الشركة:' },
@@ -151,8 +152,8 @@ module.exports = {
         'خسائر التصرف في الأوراق المالية المقيدة لا تُخصم ولا تُرحّل للسنوات التالية، فلا يجوز أن تظهر خصمًا في الإقرار الضريبي.',
         'تذكر {lat}PwC{/lat} أن ضريبة الأرباح الرأسمالية المستحقة على التصرف في الأسهم المقيدة في البورصة المصرية خلال الفترة من {lat}16{/lat} يونيو {lat}2023{/lat} حتى {lat}29{/lat} يوليو {lat}2026{/lat} قد تُجووز عنها.'
       ] },
-      { p: 'وبدلًا من ضريبة الدخل، فرض القانون رقم {lat}153{/lat} لسنة {lat}2026{/lat} ضريبة دمغة على قيمة عمليات بيع الأوراق المالية المقيدة: {lat}0.5{/lat} في الألف على كل من المشتري والبائع، و{lat}0.25{/lat} في الألف على كل طرف في عمليات اليوم نفسه، وفق {lat}PwC{/lat} و{lat}Deloitte{/lat}. ووصف رئيس الهيئة العامة للرقابة المالية ذلك، كما نشرت الأهرام أونلاين، بأنه استبدال لضريبة الأرباح الرأسمالية بضريبة دمغة على تعاملات الأوراق المالية.' },
-      { h2: 'كيف تُفرض الضريبة على أرباح بيع الأسهم غير المقيدة في مصر؟' },
+      { p: 'وبدلًا من ضريبة الدخل، فرض القانون رقم {lat}153{/lat} لسنة {lat}2026{/lat} ضريبة دمغة على قيمة عمليات بيع الأوراق المالية المقيدة. وسعرها {lat}0.5{/lat} في الألف على كل من المشتري والبائع، و{lat}0.25{/lat} في الألف على كل طرف في عمليات اليوم نفسه، وفق {lat}PwC{/lat} و{lat}Deloitte{/lat}. ووصف رئيس الهيئة العامة للرقابة المالية ذلك، كما نشرت الأهرام أونلاين، بأنه استبدال لضريبة الأرباح الرأسمالية بضريبة دمغة على تعاملات الأوراق المالية.' },
+      { h2: 'الأسهم غير المقيدة: الربح جزء من الوعاء' },
       { p: 'تظل الأرباح التي تحققها الشركة المقيمة من بيع أسهم أو حصص غير مقيدة خاضعة للضريبة ضمن أرباحها، بسعر الضريبة على أرباح الأشخاص الاعتبارية {lat}22.5%{/lat}، وفق {lat}PwC{/lat} و{lat}Andersen{/lat}. والربح هو ثمن البيع مطروحًا منه التكلفة الضريبية للأسهم، فسجل التكلفة هو أهم مستند.' },
       { p: 'قبل بيع استثمار غير مقيد، جهّز:' },
       { ol: [
@@ -176,7 +177,7 @@ module.exports = {
           ['الأسهم المجانية (التوزيع في صورة أسهم)', 'لا تخضع للضريبة، وفق {lat}PwC{/lat}', 'قرار الجمعية العامة وسجل المساهمين المحدّث']
         ]
       } },
-      { h2: 'هل توزيعات الأرباح بين الشركات المصرية خاضعة للضريبة؟' },
+      { h2: 'التوزيعات داخل المجموعة بين شركتين مقيمتين' },
       { p: 'الشركة المقيمة التي تتلقى توزيعات من شركة مقيمة أخرى لا تُدرجها عادة في أرباحها الخاضعة للضريبة. فتذكر {lat}PwC{/lat} أن التوزيعات التي تحصل عليها الشركة المقيمة من شخص اعتباري مقيم تُستبعد من وعاء الضريبة، وتُستبعد معها التكاليف المرتبطة بها. وتصف مصادر ثانوية معاملة خاصة للشركة القابضة التي تملك {lat}25%{/lat} على الأقل من رأس مال التابعة أو حقوق التصويت فيها لمدة سنتين على الأقل.' },
       { p: 'ولم تتفق المصادر التي اطلعنا عليها تمامًا على كيفية تفاعل الخصم عند التوزيع مع هذا الاستبعاد في كل نوع من المساهمات. فقبل أي توزيع داخل المجموعة، تأكد مع مستشارك، من النص الساري للقانون ولائحته التنفيذية، من الآتي:' },
       { ul: [
@@ -185,8 +186,8 @@ module.exports = {
         'كيف تُضاف التكاليف المرتبطة بإيراد التوزيعات في الحساب الضريبي.'
       ] },
       { p: 'وثّق الإجابة في الملف الضريبي لسنة التوزيع، لأن الفاحص سينظر في التوزيعات داخل المجموعة مع أرصدة الأطراف المرتبطة. ويغطي دليلنا عن [[blog/egypt-transfer-pricing-documentation/|مستندات تسعير المعاملات في مصر]] جانب الأطراف المرتبطة.' },
-      { h2: 'ماذا يجب أن تُظهر الدفاتر عن الاستثمارات والتوزيعات؟' },
-      { p: 'معظم المنازعات في الأرباح الرأسمالية والتوزيعات منازعات على الدليل: تكلفة لا يستطيع أحد إثباتها، أو توزيع بلا قرار يسنده، أو خصم لم يُورَّد. ويجب أن تتيح الدفاتر تتبع كل استثمار من الاقتناء إلى البيع، وكل توزيع من القرار إلى السداد:' },
+      { h2: 'سجلات تحسم الخلاف قبل أن يبدأ' },
+      { p: 'تدور المنازعات في الأرباح الرأسمالية والتوزيعات غالبًا حول الدليل: تكلفة لا يستطيع أحد إثباتها، أو توزيع بلا قرار يسنده، أو خصم لم يُورَّد. ويجب أن تتيح الدفاتر تتبع كل استثمار من الاقتناء إلى البيع، وكل توزيع من القرار إلى السداد:' },
       { ol: [
         'سجل للاستثمارات يبيّن لكل مساهمة حالة القيد، وتاريخ الاقتناء، وعدد الأسهم، والتكلفة، وحساب دفتر الأستاذ.',
         'للمساهمات المقيدة: كشوف السمسرة الشهرية مطابقة بدفتر الأستاذ، مع إظهار ضريبة الدمغة مستقلة عن قيمة العملية.',
@@ -196,8 +197,9 @@ module.exports = {
       ] },
       { p: 'ومكان هذه السجلات هو الملف الضريبي السنوي الذي يُعد من أجل [[blog/egypt-corporate-tax-return-2026/|إقرار ضريبة الدخل للشركات]] ومن أجل [[blog/egypt-tax-inspection-readiness/|الاستعداد للفحص الضريبي]]. والشركة التي توزع أرباحًا بانتظام يجب أن تضيف مواعيد توريد ضريبة التوزيعات إلى تقويمها الضريبي الشهري.' },
       { h2: 'ماذا تراجع الشركة قبل نهاية {lat}2026{/lat}؟' },
-      { p: 'إن كانت شركتك قد امتلكت أو تداولت أسهمًا مقيدة في {lat}2026{/lat}، فقسّم السنة عند {lat}29{/lat} يوليو: العمليات السابقة قد تحتاج مراجعة القواعد السابقة، واللاحقة تخضع لضريبة الدمغة. وتأكد هل يمكن رد أي مخصص سبق تكوينه لضريبة أرباح الأسهم المقيدة عن الفترة من {lat}16{/lat} يونيو {lat}2023{/lat} حتى {lat}29{/lat} يوليو {lat}2026{/lat} وفق التجاوز الذي تصفه {lat}PwC{/lat}، ووثّق السند.' },
-      { p: 'وإن كنت تخطط لبيع استثمار غير مقيد أو لتوزيع أرباح في {lat}2027{/lat}، فجهّز مستندات التكلفة ومستندات الجمعية العامة الآن، وتأكد من شروط معاملة التوزيعات قبل صياغة القرار. يُعد [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] سجلات الاستثمارات وحسابات الأرباح وملفات التوزيع مع مستشاري عملائنا. هذا الدليل معلومات عامة حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لحالة بعينها؛ تأكد من النص النهائي للقانونين {lat}151{/lat} و{lat}153{/lat} لسنة {lat}2026{/lat} في الجريدة الرسمية قبل الاعتماد على تاريخ أو سعر محدد.' }
+      { p: 'إن كانت شركتك قد امتلكت أو تداولت أسهمًا مقيدة في {lat}2026{/lat}، فقسّم السنة عند {lat}29{/lat} يوليو. العمليات السابقة قد تحتاج مراجعة القواعد السابقة، واللاحقة تخضع لضريبة الدمغة. وتأكد هل يمكن رد أي مخصص سبق تكوينه لضريبة أرباح الأسهم المقيدة عن الفترة من {lat}16{/lat} يونيو {lat}2023{/lat} حتى {lat}29{/lat} يوليو {lat}2026{/lat} وفق التجاوز الذي تصفه {lat}PwC{/lat}، ووثّق السند.' },
+      { p: 'وإن كنت تخطط لبيع استثمار غير مقيد أو لتوزيع أرباح في {lat}2027{/lat}، فجهّز مستندات التكلفة ومستندات الجمعية العامة الآن، وتأكد من شروط معاملة التوزيعات قبل صياغة القرار. يُعد [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] سجلات الاستثمارات وحسابات الأرباح وملفات التوزيع مع مستشاري عملائنا.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ولا يُعد استشارة قانونية أو ضريبية. تأكد من النص النهائي للقانونين {lat}151{/lat} و{lat}153{/lat} لسنة {lat}2026{/lat} في الجريدة الرسمية قبل الاعتماد على تاريخ أو سعر محدد.' }
     ],
     faq: [
       { q: 'هل توجد ضريبة أرباح رأسمالية على الأسهم المقيدة في البورصة المصرية في {lat}2026{/lat}؟', a: 'لا اعتبارًا من {lat}29{/lat} يوليو {lat}2026{/lat} وفق {lat}PwC{/lat}. فقد أخرج القانون رقم {lat}151{/lat} لسنة {lat}2026{/lat} أرباح الأوراق المالية المقيدة من ضريبة الأرباح الرأسمالية، إلا إذا ترتب على البيع شطب القيد، وتخضع العمليات بدلًا من ذلك لدمغة {lat}0.5{/lat} في الألف على كل طرف.' },

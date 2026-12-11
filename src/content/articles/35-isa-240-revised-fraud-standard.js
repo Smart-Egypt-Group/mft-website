@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Revised ISA 240: what the new fraud standard changes for companies and audit committees',
     metaTitle: 'Revised ISA 240: What Changes for Companies',
-    dek: 'The revised auditing standard on fraud applies to audits of periods beginning on or after 15 December 2026. Your auditor will ask sharper questions, test journal entries harder and talk to the audit committee more. Here is what changes and how to prepare.',
+    dek: 'The revised auditing standard on fraud applies to audits of periods beginning on or after 15 December 2026. Your auditor will ask sharper questions, test journal entries harder and talk to the audit committee more.',
     description: 'Revised ISA 240 on fraud: effective date, what changes in the audit, what auditors will ask management and audit committees, and how to prepare your evidence.',
     keywords: [
       'ISA 240 revised',
@@ -24,17 +24,17 @@ module.exports = {
     answer: 'ISA 240 (Revised), issued by the IAASB in July 2025, applies to audits of financial statements for periods beginning on or after 15 December 2026: for calendar-year companies, usually the 2027 audit. It strengthens the auditor’s fraud risk work, adds an overarching requirement to communicate with management and those charged with governance, tightens the response to management override and adds fraud-related key audit matters.',
     takeaways: [
       'ISA 240 (Revised) is effective for audits of periods beginning on or after 15 December 2026, at the same time as ISA 570 (Revised 2024) on going concern; early adoption is permitted.',
-      'Responsibility for preventing and detecting fraud stays with management and those charged with governance; the revised standard changes what the auditor does and asks, not who owns the risk.',
+      'Responsibility for preventing and detecting fraud stays with management and those charged with governance. The revised standard changes what the auditor does and asks, and ownership of the risk does not move.',
       'Expect more questions earlier in the audit, a new overarching requirement for the auditor to communicate with management and the audit committee, and more focus on journal entries, estimates and unpredictable procedures.',
       'Where key audit matters are reported, the auditor’s report becomes more transparent about matters related to fraud.',
       'Companies that keep a clean, complete journal entry population, documented approvals and a written fraud risk assessment will find the new audit faster and less disruptive.'
     ],
     body: [
-      { p: 'Most finance teams will meet the revised fraud standard indirectly: through a longer list of questions at planning, a request for a full extract of journal entries, and a meeting between the auditor and the audit committee that covers more ground than before. This article explains what ISA 240 (Revised) is, when it applies, what changes in practice, and what management and audit committees in Egypt and Saudi Arabia can prepare now, as of 8 December 2026.' },
-      { p: 'The standard governs the external auditor’s work, not the company’s. But the auditor’s work runs on the company’s evidence. If your ledger, approvals and fraud risk assessment are in order, the revised standard costs you little. If they are not, it will surface the gaps. For the wider distinction between the two audit functions, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
+      { p: 'ISA 240 (Revised) is effective for audits of periods beginning on or after 15 December 2026. Finance teams will meet it indirectly, through a longer list of questions at planning, a request for a full extract of journal entries, and a meeting between the auditor and the audit committee that covers more ground than before.' },
+      { p: 'The standard governs the external auditor’s work, and that work runs on the company’s evidence. If your ledger, approvals and fraud risk assessment are in order, the revised standard costs you little. If they are not, it will surface the gaps. For the wider distinction between the two audit functions, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
       { h2: 'What is ISA 240 (Revised) and when does it apply?' },
-      { p: 'ISA 240 (Revised), The Auditor’s Responsibilities Relating to Fraud in an Audit of Financial Statements, is the International Auditing and Assurance Standards Board’s updated standard on fraud, approved and released in July 2025. According to the IAASB, it is effective for audits of financial statements for periods beginning on or after 15 December 2026, the same effective date as ISA 570 (Revised 2024) on going concern.' },
-      { p: 'For a company with a calendar financial year, the first period beginning after 15 December 2026 is the year starting 1 January 2027, so the first audit performed under the revised standard is normally the audit of the 2027 financial statements, carried out in late 2027 and early 2028. Planning and interim work for that audit, however, starts during 2027, which is when the new questions will arrive. Crowe notes that early adoption is permitted, so some auditors may apply parts of it sooner.' },
+      { p: 'It is the International Auditing and Assurance Standards Board’s updated standard on fraud, titled The Auditor’s Responsibilities Relating to Fraud in an Audit of Financial Statements, approved and released in July 2025. According to the IAASB, it is effective for audits of financial statements for periods beginning on or after 15 December 2026, the same effective date as ISA 570 (Revised 2024) on going concern.' },
+      { p: 'For a company with a calendar financial year, the first period beginning after 15 December 2026 is the year starting 1 January 2027. The first audit performed under the revised standard is therefore normally the audit of the 2027 financial statements, carried out in late 2027 and early 2028. Planning and interim work for that audit, however, starts during 2027, which is when the new questions will arrive. Crowe notes that early adoption is permitted, so some auditors may apply parts of it sooner.' },
       { table: {
         caption: 'ISA 240 (Revised): key dates, as of 8 December 2026',
         head: ['Item', 'Date or status', 'What it means for you'],
@@ -47,19 +47,19 @@ module.exports = {
         ]
       } },
       { h2: 'Does the revised standard apply in Egypt and Saudi Arabia?' },
-      { p: 'It depends on local adoption, so confirm the position with your auditor. In Saudi Arabia, IFAC’s jurisdiction profile reports that SOCPA adopts the ISAs as issued by the IAASB with limited local additions; whether and from when the revised ISA 240 applies depends on SOCPA’s endorsement, which we have not seen published as of 8 December 2026. In Egypt, the new Egyptian Standards on Auditing issued by Prime Minister’s Decree No. 3725 of 2025 replace the 2008 standards from 1 January 2027; we cover them in [[blog/egypt-new-auditing-standards-2027/|Egypt’s new auditing standards from January 2027]]. Groups that report to a parent abroad will often meet the revised ISA 240 through group audit instructions regardless of the local position.' },
-      { h2: 'What actually changes in the audit?' },
+      { p: 'It depends on local adoption, so confirm the position with your auditor. In Saudi Arabia, IFAC’s jurisdiction profile reports that SOCPA adopts the ISAs as issued by the IAASB with limited local additions. Whether and from when the revised ISA 240 applies depends on SOCPA’s endorsement, which we have not seen published as of 8 December 2026. In Egypt, the new Egyptian Standards on Auditing issued by Prime Minister’s Decree No. 3725 of 2025 replace the 2008 standards from 1 January 2027. We cover them in [[blog/egypt-new-auditing-standards-2027/|Egypt’s new auditing standards from January 2027]]. Groups that report to a parent abroad will often meet the revised ISA 240 through group audit instructions regardless of the local position.' },
+      { h2: 'What changes inside the audit' },
       { p: 'The IAASB fact sheet presents the revision as clarifying the auditor’s responsibilities and strengthening how the auditor identifies, assesses and responds to the risk of material misstatement due to fraud. In practical terms, five changes matter most to companies.' },
       { ol: [
-        'Professional skepticism is emphasised throughout: the auditor is expected to stay alert to information that contradicts management’s explanations, not only to look for evidence that supports them.',
+        'Professional skepticism is emphasised throughout: the auditor is expected to stay alert to information that contradicts management’s explanations as well as to evidence that supports them.',
         'Fraud risk identification is more structured, using the auditor’s understanding of the entity and its system of internal control, in line with ISA 315 (Revised 2019).',
         'There is a separate section on management override of controls, covering journal entry testing, review of accounting estimates for indicators of management bias, and unpredictability in the selection of procedures.',
         'There is a new overarching requirement for the auditor to communicate with management and those charged with governance on fraud-related matters.',
         'The auditor’s report becomes more transparent: where key audit matters are communicated, matters related to fraud receive explicit attention.'
       ] },
       { p: 'Commentators also point to a requirement to obtain evidence about the completeness of the journal entry population used for testing. For a company, this means the auditor will want to reconcile the extract you provide back to the trial balance before testing anything, which is exactly where weak ERP extracts fail.' },
-      { h2: 'What will your auditor ask management?' },
-      { p: 'Expect the questions to come earlier, to be more specific, and to be put to more people than the finance director. These are the requests we expect finance teams to receive under the revised approach; prepare written answers and evidence for each.' },
+      { h2: 'The auditor’s requests to management' },
+      { p: 'Expect the questions to come earlier, to be more specific, and to be put to more people than the finance director. These are the requests we expect finance teams to receive under the revised approach. Prepare written answers and evidence for each.' },
       { ul: [
         'Management’s own fraud risk assessment: which risks you identified, by process, and which controls address them.',
         'How allegations, complaints and tips are received, logged, investigated and reported, and the log itself for the period.',
@@ -70,7 +70,7 @@ module.exports = {
         'Significant unusual transactions and related-party transactions, with the business rationale and board approvals.'
       ] },
       { p: 'The journal entry request is where most companies lose time. Our [[blog/journal-entry-testing-checklist/|journal entry testing checklist]] shows how to prepare a complete extract from Odoo and the criteria auditors usually apply, and [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]] shows how to make the posting and approval rights defensible.' },
-      { h2: 'What changes for the audit committee?' },
+      { h2: 'More direct questions about oversight' },
       { p: 'The audit committee, or the board where there is no committee, is part of “those charged with governance”. Under the revised standard the auditor’s communication with this group on fraud becomes an explicit, overarching requirement rather than a set of scattered points. In practice, the committee should expect more direct questions about its own oversight and should be ready to answer them.' },
       { ul: [
         'How does the committee oversee management’s fraud risk assessment, and when did it last review it?',
@@ -81,7 +81,7 @@ module.exports = {
       { p: 'A committee that receives regular internal audit reporting answers these questions with evidence rather than assurances. That is one of the practical arguments in [[blog/why-internal-audit-matters/|why internal audit matters]]: it gives the committee its own line of sight into the controls the external auditor will test.' },
       { quote: 'The revised standard does not move the responsibility for fraud onto the auditor. It makes the auditor ask, more precisely, how management and the board discharge theirs.' },
       { h2: 'Does the revised standard mean the auditor will find more fraud?' },
-      { p: 'Not necessarily, and it is important to describe findings accurately. An audit is designed to obtain reasonable assurance that the financial statements are free of material misstatement, whether due to fraud or error; it is not a forensic investigation. What the revised standard changes is the depth and documentation of the auditor’s fraud work. Unusual entries or patterns the auditor raises are red flags that need explanation, not conclusions. Many have ordinary explanations: a reclassification, a system migration, a correction. Treat each with evidence, and avoid labelling anything as fraud before it has been properly investigated.' },
+      { p: 'Not necessarily, and it is important to describe findings accurately. An audit is designed to obtain reasonable assurance that the financial statements are free of material misstatement, whether due to fraud or error. It is not a forensic investigation. What the revised standard changes is the depth and documentation of the auditor’s fraud work. Unusual entries or patterns the auditor raises are red flags that need explanation, not conclusions. Many have ordinary explanations: a reclassification, a system migration, a correction. Treat each with evidence, and avoid labelling anything as fraud before it has been properly investigated.' },
       { h2: 'How should companies prepare in 2027?' },
       { p: 'Preparation is mostly about evidence that should already exist. The table below sets out a sequence that fits a calendar-year company preparing for its first audit under the revised standard.' },
       { table: {
@@ -96,7 +96,7 @@ module.exports = {
           ['Before year end', 'Agree with the auditor what they will request and when', 'CFO', 'Agreed request list and timetable']
         ]
       } },
-      { h2: 'Where does MFT fit?' },
+      { h2: 'Where MFT fits' },
       { p: 'MFT does not sign statutory audit opinions. We help companies prepare the evidence that the external auditor will test: a documented fraud risk assessment, clean access rights in Odoo, complete and reconciled journal entry extracts, and internal audit reviews of the higher-risk areas. Through the SEG platform we also read Odoo books read-only and check the full population of entries, not a sample, so exceptions are explained before the auditor asks. If you want to start, a short readiness review of your journals and approvals is usually the fastest way to see where you stand.' }
     ],
     faq: [
@@ -124,7 +124,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'معيار المراجعة {lat}ISA 240{/lat} المعدل: ما الذي يتغير للشركات ولجان المراجعة في مواجهة الغش',
     metaTitle: 'معيار {lat}ISA 240{/lat} المعدل: ما الذي يتغير للشركات',
-    dek: 'يسري معيار المراجعة المعدل الخاص بالغش على مراجعة الفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده. سيطرح المراجع الخارجي أسئلة أدق، ويختبر القيود اليومية بعمق أكبر، ويتواصل مع لجنة المراجعة أكثر. هذا ما يتغير وكيف تستعد.',
+    dek: 'يسري معيار المراجعة المعدل الخاص بالغش على مراجعة الفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده. سيطرح المراجع الخارجي أسئلة أدق، ويختبر القيود اليومية بعمق أكبر، ويتواصل مع لجنة المراجعة أكثر.',
     description: 'معيار {lat}ISA 240{/lat} المعدل للغش: تاريخ السريان، وما يتغير في المراجعة، وما سيسأل عنه المراجع الإدارة ولجنة المراجعة، وكيف تجهز أدلتك.',
     keywords: [
       'معيار المراجعة 240 المعدل',
@@ -138,17 +138,17 @@ module.exports = {
     answer: 'أصدر مجلس معايير المراجعة والتأكيد الدولية معيار {lat}ISA 240{/lat} المعدل في يوليو {lat}2025{/lat}، ويسري على مراجعة القوائم المالية للفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده، أي أن أول مراجعة بموجبه لشركة سنتها المالية ميلادية هي عادة مراجعة {lat}2027{/lat}. ويقوي المعيار عمل المراجع في تقييم مخاطر الغش، ويضيف متطلبًا شاملًا للتواصل مع الإدارة والمكلفين بالحوكمة، ويشدد الاستجابة لتجاوز الإدارة للضوابط، ويضيف أمور مراجعة رئيسية متعلقة بالغش.',
     takeaways: [
       'يسري المعيار المعدل على مراجعة الفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده، في التاريخ نفسه لمعيار {lat}ISA 570{/lat} المعدل {lat}2024{/lat} الخاص بالاستمرارية، ويجوز التطبيق المبكر.',
-      'تبقى مسؤولية منع الغش واكتشافه على الإدارة والمكلفين بالحوكمة؛ فالمعيار يغير ما يفعله المراجع وما يسأل عنه، لا من يملك الخطر.',
+      'تبقى مسؤولية منع الغش واكتشافه على الإدارة والمكلفين بالحوكمة. يغير المعيار ما يفعله المراجع وما يسأل عنه، ويبقى الخطر على أصحابه.',
       'توقع أسئلة أكثر في وقت أبكر، ومتطلبًا شاملًا جديدًا لتواصل المراجع مع الإدارة ولجنة المراجعة، وتركيزًا أكبر على القيود اليومية والتقديرات والإجراءات غير المتوقعة.',
       'حين يتضمن تقرير المراجع أمور مراجعة رئيسية، يصبح أكثر شفافية في الأمور المتعلقة بالغش.',
       'الشركة التي تحتفظ بمجتمع قيود كامل ونظيف، واعتمادات موثقة، وتقييم مكتوب لمخاطر الغش، ستجد المراجعة الجديدة أسرع وأقل إرباكًا.'
     ],
     body: [
-      { p: 'ستلتقي معظم الإدارات المالية بالمعيار المعدل بشكل غير مباشر: قائمة أسئلة أطول في مرحلة التخطيط، وطلب استخراج كامل لقيود اليومية، واجتماع بين المراجع الخارجي ولجنة المراجعة يغطي مساحة أوسع من قبل. يشرح هذا المقال ماهية المعيار {lat}ISA 240{/lat} المعدل، ومتى يسري، وما يتغير عمليًا، وما تستطيع الإدارات ولجان المراجعة في مصر والسعودية تجهيزه الآن، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
-      { p: 'المعيار ينظم عمل المراجع الخارجي لا عمل الشركة، لكن عمل المراجع يقوم على أدلة الشركة. فإن كانت دفاترك واعتماداتك وتقييمك لمخاطر الغش منظمة، فلن يكلفك المعيار الكثير، وإن لم تكن فسيكشف الثغرات. وللفرق بين الوظيفتين اقرأ [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية: الفروق المهمة]].' },
+      { p: 'قائمة أسئلة أطول في مرحلة التخطيط، وطلب استخراج كامل لقيود اليومية، واجتماع بين المراجع الخارجي ولجنة المراجعة يغطي مساحة أوسع من قبل. بهذه الصورة غير المباشرة ستلتقي الإدارات المالية بمعيار {lat}ISA 240{/lat} المعدل، الذي يسري على مراجعة الفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده.' },
+      { p: 'ينظم المعيار عمل المراجع الخارجي، لكن هذا العمل يقوم على أدلة الشركة. فإن كانت دفاترك واعتماداتك وتقييمك لمخاطر الغش منظمة، فلن يكلفك المعيار الكثير، وإن لم تكن فسيكشف الثغرات. وللفرق بين الوظيفتين اقرأ [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية: الفروق المهمة]].' },
       { h2: 'ما معيار {lat}ISA 240{/lat} المعدل ومتى يسري؟' },
-      { p: 'معيار {lat}ISA 240{/lat} المعدل، «مسؤوليات المراجع المتعلقة بالغش عند مراجعة القوائم المالية»، هو المعيار المحدث الصادر عن مجلس معايير المراجعة والتأكيد الدولية، وقد اعتُمد ونُشر في يوليو {lat}2025{/lat}. ووفق المجلس، يسري على مراجعة القوائم المالية للفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده، وهو تاريخ سريان معيار {lat}ISA 570{/lat} المعدل {lat}2024{/lat} الخاص بالاستمرارية نفسه.' },
-      { p: 'بالنسبة لشركة سنتها المالية ميلادية، فإن أول فترة تبدأ بعد {lat}15{/lat} ديسمبر {lat}2026{/lat} هي السنة التي تبدأ في أول يناير {lat}2027{/lat}، فتكون أول مراجعة بموجب المعيار المعدل عادة مراجعة قوائم {lat}2027{/lat}، التي تُنفذ في أواخر {lat}2027{/lat} وأوائل {lat}2028{/lat}. لكن التخطيط والأعمال المرحلية لتلك المراجعة تبدأ خلال {lat}2027{/lat}، وحينها تصل الأسئلة الجديدة. وتشير {lat}Crowe{/lat} إلى أن التطبيق المبكر مسموح، فقد يطبق بعض المراجعين أجزاء منه قبل ذلك.' },
+      { p: 'هو المعيار المحدث الخاص بالغش الصادر عن مجلس معايير المراجعة والتأكيد الدولية، وعنوانه «مسؤوليات المراجع المتعلقة بالغش عند مراجعة القوائم المالية»، وقد اعتُمد ونُشر في يوليو {lat}2025{/lat}. ووفق المجلس، يسري على مراجعة القوائم المالية للفترات التي تبدأ في {lat}15{/lat} ديسمبر {lat}2026{/lat} أو بعده، وهو تاريخ سريان معيار {lat}ISA 570{/lat} المعدل {lat}2024{/lat} الخاص بالاستمرارية نفسه.' },
+      { p: 'في شركة سنتها المالية ميلادية، أول فترة تبدأ بعد {lat}15{/lat} ديسمبر {lat}2026{/lat} هي السنة التي تبدأ في أول يناير {lat}2027{/lat}. فتكون أول مراجعة بموجب المعيار المعدل عادة مراجعة قوائم {lat}2027{/lat}، التي تُنفذ في أواخر {lat}2027{/lat} وأوائل {lat}2028{/lat}. لكن التخطيط والأعمال المرحلية لتلك المراجعة تبدأ خلال {lat}2027{/lat}، وحينها تصل الأسئلة الجديدة. وتشير {lat}Crowe{/lat} إلى أن التطبيق المبكر مسموح، فقد يطبق بعض المراجعين أجزاء منه قبل ذلك.' },
       { table: {
         caption: 'المعيار {lat}ISA 240{/lat} المعدل: التواريخ الرئيسية كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}',
         head: ['البند', 'التاريخ أو الحالة', 'ماذا يعني لك'],
@@ -161,11 +161,11 @@ module.exports = {
         ]
       } },
       { h2: 'هل يسري المعيار المعدل في مصر والسعودية؟' },
-      { p: 'يتوقف ذلك على التبني المحلي، فتأكد من موقفك مع مراجعك. في السعودية، يذكر الملف التعريفي للاتحاد الدولي للمحاسبين أن الهيئة السعودية للمراجعين والمحاسبين تتبنى المعايير الدولية للمراجعة كما يصدرها المجلس مع إضافات محلية محدودة؛ أما سريان {lat}ISA 240{/lat} المعدل وتاريخه فيتوقفان على اعتماد الهيئة، ولم نطلع على إعلان منشور بذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. وفي مصر، تحل معايير المراجعة المصرية الجديدة الصادرة بقرار رئيس مجلس الوزراء رقم {lat}3725{/lat} لسنة {lat}2025{/lat} محل معايير {lat}2008{/lat} اعتبارًا من أول يناير {lat}2027{/lat}، وقد تناولناها في [[blog/egypt-new-auditing-standards-2027/|معايير المراجعة المصرية الجديدة من يناير {lat}2027{/lat}]]. والمجموعات التي ترفع تقاريرها إلى شركة أم في الخارج ستلتقي غالبًا بالمعيار المعدل عبر تعليمات مراجعة المجموعة أيًا كان الموقف المحلي.' },
-      { h2: 'ما الذي يتغير فعليًا في المراجعة؟' },
-      { p: 'تعرض النشرة التعريفية الصادرة عن المجلس التعديل على أنه توضيح لمسؤوليات المراجع وتقوية لكيفية تحديده مخاطر التحريف الجوهري الناتج عن الغش وتقييمها والاستجابة لها. وعمليًا، هناك خمسة تغييرات تهم الشركات أكثر من غيرها.' },
+      { p: 'يتوقف ذلك على التبني المحلي، فتأكد من موقفك مع مراجعك. في السعودية، يذكر الملف التعريفي للاتحاد الدولي للمحاسبين أن الهيئة السعودية للمراجعين والمحاسبين تتبنى المعايير الدولية للمراجعة كما يصدرها المجلس مع إضافات محلية محدودة. أما سريان {lat}ISA 240{/lat} المعدل وتاريخه فيتوقفان على اعتماد الهيئة، ولم نطلع على إعلان منشور بذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. وفي مصر، تحل معايير المراجعة المصرية الجديدة الصادرة بقرار رئيس مجلس الوزراء رقم {lat}3725{/lat} لسنة {lat}2025{/lat} محل معايير {lat}2008{/lat} اعتبارًا من أول يناير {lat}2027{/lat}، وقد تناولناها في [[blog/egypt-new-auditing-standards-2027/|معايير المراجعة المصرية الجديدة من يناير {lat}2027{/lat}]]. والمجموعات التي ترفع تقاريرها إلى شركة أم في الخارج ستلتقي غالبًا بالمعيار المعدل عبر تعليمات مراجعة المجموعة أيًا كان الموقف المحلي.' },
+      { h2: 'التغييرات داخل المراجعة نفسها' },
+      { p: 'تعرض النشرة التعريفية الصادرة عن المجلس التعديل على أنه توضيح لمسؤوليات المراجع وتقوية لكيفية تحديده مخاطر التحريف الجوهري الناتج عن الغش وتقييمها والاستجابة لها. وتهم الشركات منه خمسة تغييرات أكثر من غيرها.' },
       { ol: [
-        'التأكيد على النزعة المهنية المتشككة في كل مراحل العمل: يُنتظر من المراجع أن يبقى منتبهًا للمعلومات التي تناقض تفسيرات الإدارة، لا أن يبحث فقط عما يؤيدها.',
+        'التأكيد على النزعة المهنية المتشككة في كل مراحل العمل: يُنتظر من المراجع أن يبقى منتبهًا للمعلومات التي تناقض تفسيرات الإدارة كما ينتبه لما يؤيدها.',
         'تحديد مخاطر الغش بطريقة أكثر انتظامًا، اعتمادًا على فهم المراجع للمنشأة ونظام رقابتها الداخلية، بما يتسق مع {lat}ISA 315{/lat} المعدل {lat}2019{/lat}.',
         'قسم مستقل لتجاوز الإدارة للضوابط، يشمل اختبار القيود اليومية، ومراجعة التقديرات المحاسبية بحثًا عن مؤشرات تحيز الإدارة، وعنصر عدم التوقع في اختيار الإجراءات.',
         'متطلب شامل جديد لتواصل المراجع مع الإدارة والمكلفين بالحوكمة في الأمور المتعلقة بالغش.',
@@ -173,7 +173,7 @@ module.exports = {
       ] },
       { p: 'ويشير معلقون مهنيون كذلك إلى متطلب بالحصول على أدلة حول اكتمال مجتمع القيود المستخدم في الاختبار. ومعنى ذلك للشركة أن المراجع سيطابق الملف الذي تقدمه مع ميزان المراجعة قبل أن يختبر أي شيء، وهنا بالضبط تفشل الملفات المستخرجة من الأنظمة حين تكون ناقصة.' },
       { h2: 'ماذا سيسأل المراجع الإدارة؟' },
-      { p: 'توقع أن تأتي الأسئلة أبكر، وأن تكون أكثر تحديدًا، وأن توجه إلى أشخاص غير المدير المالي وحده. هذه هي الطلبات التي نتوقع أن تتلقاها الإدارات المالية في ظل النهج المعدل؛ جهز لكل منها إجابة مكتوبة ودليلًا.' },
+      { p: 'توقع أن تأتي الأسئلة أبكر، وأن تكون أكثر تحديدًا، وأن توجه إلى أشخاص غير المدير المالي وحده. هذه هي الطلبات التي نتوقع أن تتلقاها الإدارات المالية في ظل النهج المعدل. فجهز لكل منها إجابة مكتوبة ودليلًا.' },
       { ul: [
         'تقييم الإدارة نفسها لمخاطر الغش: ما المخاطر التي حددتموها في كل دورة عمل، وما الضوابط التي تعالجها.',
         'كيف تُستقبل البلاغات والشكاوى والمعلومات وتُسجل ويُحقق فيها ويُرفع عنها، مع السجل نفسه عن الفترة.',
@@ -184,8 +184,8 @@ module.exports = {
         'المعاملات المهمة غير المعتادة ومعاملات الأطراف ذات العلاقة، مع مبرر العمل وموافقات مجلس الإدارة.'
       ] },
       { p: 'طلب القيود اليومية هو المكان الذي تخسر فيه معظم الشركات وقتها. تشرح [[blog/journal-entry-testing-checklist/|قائمة فحص اختبار القيود اليومية]] كيف تجهز ملفًا كاملًا من {lat}Odoo{/lat} والمعايير التي يطبقها المراجعون عادة، ويشرح مقال [[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]] كيف تجعل صلاحيات الترحيل والاعتماد قابلة للدفاع عنها.' },
-      { h2: 'ما الذي يتغير بالنسبة للجنة المراجعة؟' },
-      { p: 'لجنة المراجعة، أو مجلس الإدارة حيث لا توجد لجنة، جزء من «المكلفين بالحوكمة». وفي ظل المعيار المعدل يصبح تواصل المراجع مع هذه الجهة بشأن الغش متطلبًا شاملًا صريحًا، لا نقاطًا متفرقة. وعمليًا، على اللجنة أن تتوقع أسئلة مباشرة أكثر عن إشرافها هي، وأن تكون مستعدة للإجابة.' },
+      { h2: 'أسئلة مباشرة عن الإشراف' },
+      { p: 'لجنة المراجعة، أو مجلس الإدارة حيث لا توجد لجنة، جزء من «المكلفين بالحوكمة». وفي ظل المعيار المعدل يصبح تواصل المراجع مع هذه الجهة بشأن الغش متطلبًا شاملًا صريحًا بدل نقاط متفرقة. وعلى اللجنة أن تتوقع أسئلة مباشرة أكثر عن إشرافها هي، وأن تكون مستعدة للإجابة.' },
       { ul: [
         'كيف تشرف اللجنة على تقييم الإدارة لمخاطر الغش، ومتى راجعته آخر مرة؟',
         'ماذا تعرف اللجنة عن البلاغات أو حالات الاشتباه، وكيف تصلها المعلومات دون أن تمر بالإدارة وحدها؟',
@@ -194,8 +194,8 @@ module.exports = {
       ] },
       { p: 'اللجنة التي تتلقى تقارير منتظمة من المراجعة الداخلية تجيب عن هذه الأسئلة بالأدلة لا بالتطمينات. وهذه إحدى الحجج العملية في [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]]: فهي تمنح اللجنة رؤيتها الخاصة للضوابط التي سيختبرها المراجع الخارجي.' },
       { quote: 'المعيار المعدل لا ينقل مسؤولية الغش إلى المراجع، بل يجعله يسأل بدقة أكبر كيف تؤدي الإدارة ومجلس الإدارة مسؤوليتهما.' },
-      { h2: 'هل يعني المعيار المعدل أن المراجع سيكتشف غشًا أكثر؟' },
-      { p: 'ليس بالضرورة، والمهم وصف النتائج بدقة. صُممت المراجعة للحصول على تأكيد معقول بأن القوائم المالية خالية من التحريف الجوهري سواء كان ناتجًا عن غش أو خطأ، وهي ليست تحقيقًا جنائيًا. ما يغيره المعيار هو عمق عمل المراجع في الغش وتوثيقه. والقيود أو الأنماط غير المعتادة التي يثيرها المراجع مؤشرات تحتاج إلى تفسير لا استنتاجات؛ وكثير منها له تفسير عادي: إعادة تبويب، أو ترحيل بيانات عند تغيير نظام، أو تصحيح. عالج كلًا منها بالدليل، وتجنب وصف أي شيء بالغش قبل التحقيق فيه بشكل سليم.' },
+      { h2: 'المؤشر يحتاج إلى تفسير قبل أي استنتاج' },
+      { p: 'لا يعني المعيار المعدل بالضرورة أن المراجع سيكتشف غشًا أكثر، والمهم وصف النتائج بدقة. صُممت المراجعة للحصول على تأكيد معقول بأن القوائم المالية خالية من التحريف الجوهري سواء كان ناتجًا عن غش أو خطأ، وهي ليست تحقيقًا جنائيًا. ما يغيره المعيار هو عمق عمل المراجع في الغش وتوثيقه. والقيود أو الأنماط غير المعتادة التي يثيرها المراجع مؤشرات تحتاج إلى تفسير، ولم تصبح استنتاجات بعد. وكثير منها له تفسير عادي: إعادة تبويب، أو ترحيل بيانات عند تغيير نظام، أو تصحيح. عالج كلًا منها بالدليل، وتجنب وصف أي شيء بالغش قبل التحقيق فيه بشكل سليم.' },
       { h2: 'كيف تستعد الشركات خلال {lat}2027{/lat}؟' },
       { p: 'الاستعداد في معظمه أدلة يُفترض أنها موجودة أصلًا. يعرض الجدول التالي تسلسلًا يناسب شركة سنتها ميلادية تستعد لأول مراجعة بموجب المعيار المعدل.' },
       { table: {
@@ -210,7 +210,7 @@ module.exports = {
           ['قبل نهاية السنة', 'الاتفاق مع المراجع على ما سيطلبه ومتى', 'المدير المالي', 'قائمة طلبات وجدول زمني متفق عليهما']
         ]
       } },
-      { h2: 'أين تقف {lat}MFT{/lat} من ذلك؟' },
+      { h2: 'دور {lat}MFT{/lat}' },
       { p: 'لا توقع {lat}MFT{/lat} تقارير المراجعة القانونية. نساعد الشركات على تجهيز الأدلة التي سيختبرها المراجع الخارجي: تقييم موثق لمخاطر الغش، وصلاحيات نظيفة في {lat}Odoo{/lat}، وملفات قيود كاملة ومطابقة، ومراجعات داخلية للمجالات الأعلى خطرًا. ومن خلال منصة {lat}SEG{/lat} نقرأ دفاتر {lat}Odoo{/lat} للقراءة فقط ونفحص مجتمع القيود كاملًا لا عينة منه، فتُفسَّر الاستثناءات قبل أن يسأل المراجع. وإن أردت البدء، فمراجعة جاهزية قصيرة لقيودك واعتماداتك هي عادة أسرع طريق لمعرفة موقفك.' }
     ],
     faq: [

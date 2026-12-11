@@ -136,8 +136,20 @@ function build() {
   mkdirp(path.join(DIST, 'assets', 'js', 'vendor'));
   for (const f of ['gsap.min.js', 'ScrollTrigger.min.js']) fs.copyFileSync(path.join(ROOT, 'node_modules', 'gsap', 'dist', f), path.join(DIST, 'assets', 'js', 'vendor', f));
   const gsapVersion = require('./node_modules/gsap/package.json').version;
-  for (const f of fs.readdirSync(path.join(SRC, 'styles'))) write(`assets/css/${f}`, fs.readFileSync(path.join(SRC, 'styles', f), 'utf8'));
-  for (const f of fs.readdirSync(path.join(SRC, 'scripts'))) write(`assets/js/${f}`, fs.readFileSync(path.join(SRC, 'scripts', f), 'utf8'));
+  // CSS and JS are minified (esbuild, whitespace and syntax only: no renaming of anything a page or
+  // another script refers to) and each file gets its own content hash for the ?v= cache key, so a
+  // deploy that does not touch a file leaves the visitor's cached copy valid.
+  const esbuild = require('esbuild');
+  const crypto = require('crypto');
+  const assetHash = {};
+  const emit = (rel, src, loader) => {
+    const out = rebase(esbuild.transformSync(src, { loader, minifyWhitespace: true, minifySyntax: true, legalComments: 'none', charset: 'utf8', target: 'es2017' }).code);
+    assetHash[`/${rel}`] = crypto.createHash('sha256').update(out).digest('hex').slice(0, 10);
+    write(rel, out);
+  };
+  for (const f of fs.readdirSync(path.join(SRC, 'styles'))) emit(`assets/css/${f}`, fs.readFileSync(path.join(SRC, 'styles', f), 'utf8'), 'css');
+  for (const f of fs.readdirSync(path.join(SRC, 'scripts'))) emit(`assets/js/${f}`, fs.readFileSync(path.join(SRC, 'scripts', f), 'utf8'), 'js');
+  const versioned = (html) => html.replace(/(\/assets\/(?:css|js)\/[\w.-]+\.(?:css|js))\?v=[\w.]+/g, (m, file) => (assetHash[file] ? `${file}?v=${assetHash[file]}` : m));
 
   const contents = {};
   for (const lang of config.languages) { contents[lang] = require(`./src/content/${lang}.js`); contents[lang].blog = loadBlog(lang); }
@@ -166,7 +178,7 @@ function build() {
           .replace('<meta name="viewport"', `<meta http-equiv="refresh" content="0; url=${to}">\n  <meta name="viewport"`);
       }
       const rel = page.file ? `${lang}/${page.path}` : `${lang}/${page.path}index.html`;
-      write(rel, html);
+      write(rel, versioned(html));
       count++;
       if (!page.noindex) urls.push(`${config.siteUrl}/${lang}/${page.path}`);
     }
@@ -174,6 +186,9 @@ function build() {
 
   // Tax calendar 2027 as .ics, per country and language (tools/tax-calendar-2027/).
   for (const lang of config.languages) for (const country of ['egypt', 'saudi']) write(`assets/files/tax-calendar-2027-${country}-${lang}.ics`, tools.ics(lang, country));
+
+  // Blog search text per language (blog index: keywords and section headings, fetched on first search).
+  for (const lang of config.languages) write(`${lang}/blog/search.json`, blog.searchIndex({ lang, c: contents[lang], config }));
 
   // RSS feed per language
   for (const lang of config.languages) {

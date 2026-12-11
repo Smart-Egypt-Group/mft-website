@@ -31,10 +31,10 @@ module.exports = {
       'Employee social insurance (11% of the insurable wage, capped at EGP 16,700 a month in 2026) is deducted before the tax is computed.'
     ],
     body: [
-      { p: 'Payroll tax is the tax Egyptian employers handle most often and audit least. It is calculated every month, it moves with every raise, bonus and new joiner, and errors accumulate quietly until the annual settlement or an inspection. This guide sets out the 2026 salary tax bands, the personal exemption, the rule that removes lower bands for higher earners, the ETA unified payroll system, the filings and their deadlines, and how social insurance interacts with the tax, as of 8 December 2026.' },
-      { p: 'Salary tax, in Egyptian law, is the income tax on wages, salaries and similar payments from employment under Income Tax Law No. 91 of 2005, withheld by the employer at source and paid to the Egyptian Tax Authority on the employee’s behalf. The employer is responsible for calculating and remitting it; tax withheld and not paid over remains the employer’s liability.' },
+      { p: 'Payroll tax is the tax Egyptian employers handle most often and audit least. It is calculated every month and moves with every raise, bonus and new joiner. Errors accumulate quietly until the annual settlement or an inspection.' },
+      { p: 'Salary tax, in Egyptian law, is the income tax on wages, salaries and similar payments from employment under Income Tax Law No. 91 of 2005, withheld by the employer at source and paid to the Egyptian Tax Authority on the employee’s behalf. The employer is responsible for calculating and remitting it. Tax withheld and not paid over remains the employer’s liability.' },
       { h2: 'What are the salary tax brackets in Egypt for 2026?' },
-      { p: 'The 2026 salary tax bands are those introduced by Law No. 7 of 2024, issued on 21 February 2024 and applied to payroll from March 2024, according to Deloitte. We found no amendment to the bands or the exemption since then, including in the 2026 facilitation package, as of 8 December 2026. The bands apply to annual net taxable income after the personal exemption and employee social insurance.' },
+      { p: 'The bands in force are those introduced by Law No. 7 of 2024, issued on 21 February 2024 and applied to payroll from March 2024, according to Deloitte. We found no amendment to the bands or the exemption since then, including in the 2026 facilitation package, as of 8 December 2026. The bands apply to annual net taxable income after the personal exemption and employee social insurance.' },
       { table: {
         caption: 'Egypt salary tax bands for annual taxable income up to EGP 600,000 (Law No. 7 of 2024)',
         head: ['Annual taxable income (EGP)', 'Rate', 'Tax on the full band (our arithmetic)'],
@@ -48,8 +48,8 @@ module.exports = {
           ['Above 1,200,000', '27.5%', 'On the excess']
         ]
       } },
-      { p: 'Deloitte confirms the EGP 20,000 personal exemption and the EGP 40,000 zero-rate band; PwC’s Egypt tax summary lists the 22.5%, 25% and 27.5% bands at EGP 200,000, 400,000 and 1,200,000. Taxpayers with disabilities, or who care for a person with a disability, receive a higher exemption, which Mercans reports as 1.5 times the standard amount.' },
-      { h2: 'How does the falling-bracket rule work for higher salaries?' },
+      { p: 'Deloitte confirms the EGP 20,000 personal exemption and the EGP 40,000 zero-rate band. PwC’s Egypt tax summary lists the 22.5%, 25% and 27.5% bands at EGP 200,000, 400,000 and 1,200,000. Taxpayers with disabilities, or who care for a person with a disability, receive a higher exemption, which Mercans reports as 1.5 times the standard amount.' },
+      { h2: 'The falling-bracket rule for higher salaries' },
       { p: 'Above EGP 600,000 of annual taxable income, the employee loses the lower bands one by one, so the whole income is taxed at higher rates. Practitioner summaries of Law No. 7 of 2024 describe the steps as follows:' },
       { table: {
         caption: 'Withdrawal of lower bands for higher incomes (as described in practitioner summaries of Law No. 7 of 2024)',
@@ -64,19 +64,19 @@ module.exports = {
         ]
       } },
       { p: 'Summaries differ on whether the EGP 600,000 test is applied before or after deducting the personal exemption. Configure your payroll system on the basis your adviser confirms from the law and the ETA calculation templates, and keep that decision documented.' },
-      { h2: 'How does social insurance interact with salary tax?' },
+      { h2: 'Social insurance and the 2026 wage caps' },
       { p: 'Employee social insurance is deducted from the salary before the tax is computed, so the insurance calculation has to be right first. Under the Social Insurance and Pensions Law No. 148 of 2019, PwC reports an employee contribution of 11% and an employer contribution of 18.75% of the insurable wage. As of 1 January 2026, the minimum insurable wage is EGP 2,700 and the maximum is EGP 16,700 a month, according to PwC and the National Organization for Social Insurance.' },
-      { p: 'The caps rise each January under the law, so a payroll set up for 2026 will need new limits for 2027; confirm the 2027 figures when the National Organization for Social Insurance announces them. PwC also notes a separate payroll contribution to the Martyrs Fund under Law No. 4 of 2021, which should be modelled on its own.' },
+      { p: 'The caps rise each January under the law, so a payroll set up for 2026 will need new limits for 2027. Confirm the 2027 figures when the National Organization for Social Insurance announces them. PwC also notes a separate payroll contribution to the Martyrs Fund under Law No. 4 of 2021, which should be modelled on its own.' },
       { h2: 'What is the ETA unified payroll system?' },
-      { p: 'The ETA unified payroll system is the Authority’s online platform for standardising how employers calculate salary tax. Employers were brought in by phases through ministerial decrees; for example, Ministerial Decree No. 386 of 2023 required named large taxpayers to apply it from 15 October 2023, with further sub-phases after. The ETA published the fourth edition of its payroll system FAQ in 2026, together with monthly calculation templates for the private and government sectors.' },
+      { p: 'It is the Authority’s online platform for standardising how employers calculate salary tax. Employers were brought in by phases through ministerial decrees. For example, Ministerial Decree No. 386 of 2023 required named large taxpayers to apply it from 15 October 2023, with further sub-phases after. The ETA published the fourth edition of its payroll system FAQ in 2026, together with monthly calculation templates for the private and government sectors.' },
       { ul: [
         'Monthly calculation form: the employer submits the monthly payroll calculation through the system, which computes the tax per employee.',
         'Quarterly form 4: the ETA guide describes form 4 as a quarterly payroll form submitted only through the unified system, which integrates with the ETA’s core system.',
         'Annual settlement: form 6 for private-sector employers (forms 7 and 8 for government and public-sector bodies), using the ETA’s annual payroll calculation form guide.',
-        'Check whether your registration number appears in a phase decree; if it does, filings outside the system may not be accepted.'
+        'Check whether your registration number appears in a phase decree. If it does, filings outside the system may not be accepted.'
       ] },
       { h2: 'When is payroll tax due in Egypt?' },
-      { p: 'Payroll tax runs on a monthly cycle with an annual true-up. The table summarises the deadlines as published; confirm each date on the ETA portal, because the Authority sometimes extends deadlines by announcement.' },
+      { p: 'The cycle is monthly, with an annual true-up. The table summarises the deadlines as published. Confirm each date on the ETA portal, because the Authority sometimes extends deadlines by announcement.' },
       { table: {
         caption: 'Egypt payroll tax filing and payment calendar (as published; confirm on the ETA portal)',
         head: ['Obligation', 'Form or channel', 'Deadline', 'Source'],
@@ -89,26 +89,27 @@ module.exports = {
       } },
       { p: 'Failing to withhold or remit on time exposes the employer to delay charges. Since Law No. 7 of 2025, delay charges and additional tax are capped at 100% of the original tax, according to KPMG and EY, but the tax itself remains due.' },
       { h2: 'Worked example (hypothetical): monthly salary tax for one employee' },
-      { p: 'The following is a hypothetical illustration with round numbers, not a client case and not a payslip. Assume a private-sector employee with a gross salary of EGP 30,000 a month, no exempt allowances, and an insurable wage at the 2026 maximum of EGP 16,700.' },
+      { p: 'The following is a hypothetical illustration with round numbers. It is neither a client case nor a payslip. Assume a private-sector employee with a gross salary of EGP 30,000 a month, no exempt allowances, and an insurable wage at the 2026 maximum of EGP 16,700.' },
       { ol: [
         'Employee social insurance: 11% of EGP 16,700 is EGP 1,837 a month, or EGP 22,044 a year.',
         'Annual gross salary: EGP 30,000 x 12 = EGP 360,000.',
         'Annual taxable income: EGP 360,000 minus EGP 22,044 minus the EGP 20,000 exemption = EGP 317,956, below EGP 600,000, so all bands apply.',
-        'Tax: EGP 0 on the first 40,000; EGP 1,500 on 40,000 to 55,000; EGP 2,250 on 55,000 to 70,000; EGP 26,000 on 70,000 to 200,000; and 22.5% of EGP 117,956, which is EGP 26,540.10. Total EGP 56,290.10 a year, or about EGP 4,690.84 a month.',
+        'Tax: EGP 0 on the first 40,000, plus EGP 1,500 on 40,000 to 55,000, plus EGP 2,250 on 55,000 to 70,000, plus EGP 26,000 on 70,000 to 200,000, plus 22.5% of EGP 117,956, which is EGP 26,540.10. Total EGP 56,290.10 a year, or about EGP 4,690.84 a month.',
         'Net pay before any other deductions (such as the Martyrs Fund contribution): EGP 30,000 minus 1,837 minus 4,690.84 = about EGP 23,472 a month. The employer also pays 18.75% of EGP 16,700, which is EGP 3,131.25 a month in social insurance.'
       ] },
-      { p: 'A second hypothetical shows the falling-bracket rule: annual taxable income of EGP 1,000,000 falls in the 900,000 to 1,200,000 step, so tax is 22.5% of the first EGP 400,000 (EGP 90,000) plus 25% of the remaining EGP 600,000 (EGP 150,000), a total of EGP 240,000, matching the example published by NPI Egypt.' },
-      { h2: 'What payroll tax errors do inspections usually find?' },
-      { p: 'Payroll inspection points are usually reconciliation failures rather than rate errors. These are the patterns to check before the annual settlement:' },
+      { p: 'A second hypothetical shows the falling-bracket rule. Annual taxable income of EGP 1,000,000 falls in the 900,000 to 1,200,000 step. The tax is 22.5% of the first EGP 400,000 (EGP 90,000) plus 25% of the remaining EGP 600,000 (EGP 150,000), a total of EGP 240,000, which matches the example published by NPI Egypt.' },
+      { h2: 'The errors inspections usually find in payroll' },
+      { p: 'What an inspector raises is usually a reconciliation failure rather than a wrong rate. Check these patterns before the annual settlement:' },
       { ol: [
         'Total salaries in the general ledger do not match total salaries in the payroll system and the annual settlement.',
         'Bonuses, commissions or end-of-service payments paid outside payroll, without tax withheld.',
         'Insurable wages not updated for the January caps, so both the insurance and the tax are wrong from the first month.',
         'Joiners and leavers whose monthly tax was annualised incorrectly, creating differences at the settlement.',
-        'Payments to non-employees (consultants, freelancers) booked as salaries, or salaries booked as consultancy; each has a different withholding treatment.'
+        'Payments to non-employees (consultants, freelancers) booked as salaries, or salaries booked as consultancy. Each has a different withholding treatment.'
       ] },
       { p: 'Payroll reconciliation belongs in the year-end file described in [[blog/egypt-tax-inspection-readiness/|our tax inspection readiness guide]], and payroll costs feed the corporate return covered in [[blog/egypt-corporate-tax-return-2026/|preparing the 2026 corporate tax return]]. The broader close is in [[blog/year-end-close-checklist-egypt-saudi/|the year-end close checklist]].' },
-      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] reconciles payroll, social insurance and the ledger before the January settlement, and our [[services/odoo-erp/|Odoo team]] configures payroll so the general ledger and the ETA forms come from the same data. This guide is general information as of 8 December 2026, not legal or tax advice for a specific case; confirm the bands, forms and deadlines on the ETA portal and with your adviser before filing.' }
+      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] reconciles payroll, social insurance and the ledger before the January settlement, and our [[services/odoo-erp/|Odoo team]] configures payroll so the general ledger and the ETA forms come from the same data.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Confirm the bands, forms and deadlines on the ETA portal and with your adviser before filing.' }
     ],
     faq: [
       { q: 'What is the personal tax exemption in Egypt for 2026?', a: 'EGP 20,000 a year for ordinary taxpayers, as set by Law No. 7 of 2024, according to Deloitte. Persons with disabilities and their carers receive a higher exemption.' },
@@ -161,10 +162,10 @@ module.exports = {
       'حصة العامل في التأمينات ({lat}11%{/lat} من أجر الاشتراك بحد أقصى {lat}16,700{/lat} جنيه شهريًا في {lat}2026{/lat}) تُخصم قبل حساب الضريبة.'
     ],
     body: [
-      { p: 'ضريبة المرتبات هي أكثر ضريبة يتعامل معها أصحاب الأعمال في مصر، وأقلها مراجعةً. فهي تُحسب كل شهر، وتتغير مع كل زيادة ومكافأة وتعيين جديد، وتتراكم أخطاؤها في صمت حتى التسوية السنوية أو الفحص. يعرض هذا الدليل شرائح {lat}2026{/lat}، والإعفاء الشخصي، وقاعدة سقوط الشرائح الدنيا عن الدخول المرتفعة، ومنظومة توحيد ضريبة المرتبات، والنماذج ومواعيدها، وعلاقة التأمينات الاجتماعية بالضريبة، وذلك حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
-      { p: 'ضريبة المرتبات في القانون المصري هي الضريبة على الدخل من الأجور والمرتبات وما في حكمها وفق قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}، ويخصمها صاحب العمل من المنبع ويوردها لمصلحة الضرائب نيابةً عن العامل. وصاحب العمل مسؤول عن حسابها وتوريدها، والضريبة المخصومة غير المورَّدة تظل دينًا عليه.' },
+      { p: 'ضريبة المرتبات أكثر ضريبة يتعامل معها أصحاب الأعمال في مصر، وأقلها مراجعةً. تُحسب كل شهر، وتتغير مع كل زيادة ومكافأة وتعيين جديد، وتتراكم أخطاؤها في صمت حتى التسوية السنوية أو الفحص.' },
+      { p: 'ضريبة المرتبات في القانون المصري هي الضريبة على الدخل من الأجور والمرتبات وما في حكمها وفق قانون الضريبة على الدخل رقم {lat}91{/lat} لسنة {lat}2005{/lat}. يخصمها صاحب العمل من المنبع ويوردها لمصلحة الضرائب نيابةً عن العامل. وصاحب العمل مسؤول عن حسابها وتوريدها، والضريبة المخصومة غير المورَّدة تظل دينًا عليه.' },
       { h2: 'ما شرائح ضريبة المرتبات في مصر لعام {lat}2026{/lat}؟' },
-      { p: 'شرائح {lat}2026{/lat} هي التي أدخلها القانون رقم {lat}7{/lat} لسنة {lat}2024{/lat}، الصادر في {lat}21{/lat} فبراير {lat}2024{/lat} والمطبق على المرتبات من مارس {lat}2024{/lat}، وفق {lat}Deloitte{/lat}. ولم نجد تعديلًا للشرائح أو للإعفاء منذ ذلك الحين، بما في ذلك حزمة تسهيلات {lat}2026{/lat}، حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. وتُطبق الشرائح على صافي الدخل السنوي الخاضع بعد الإعفاء الشخصي وحصة العامل في التأمينات.' },
+      { p: 'أدخل القانون رقم {lat}7{/lat} لسنة {lat}2024{/lat} الشرائح السارية، وقد صدر في {lat}21{/lat} فبراير {lat}2024{/lat} وطُبّق على المرتبات من مارس {lat}2024{/lat}، وفق {lat}Deloitte{/lat}. ولم نجد تعديلًا للشرائح أو للإعفاء منذ ذلك الحين، بما في ذلك حزمة تسهيلات {lat}2026{/lat}، حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}. وتُطبق الشرائح على صافي الدخل السنوي الخاضع بعد الإعفاء الشخصي وحصة العامل في التأمينات.' },
       { table: {
         caption: 'شرائح ضريبة المرتبات للدخل السنوي الخاضع حتى {lat}600{/lat} ألف جنيه (القانون رقم {lat}7{/lat} لسنة {lat}2024{/lat})',
         head: ['الدخل السنوي الخاضع (جنيه)', 'السعر', 'الضريبة على الشريحة كاملة (حسابنا)'],
@@ -179,8 +180,8 @@ module.exports = {
         ]
       } },
       { p: 'تؤكد {lat}Deloitte{/lat} الإعفاء الشخصي البالغ {lat}20{/lat} ألف جنيه وشريحة الإعفاء حتى {lat}40{/lat} ألف جنيه، ويذكر ملخص {lat}PwC{/lat} لمصر شرائح {lat}22.5%{/lat} و{lat}25%{/lat} و{lat}27.5%{/lat} عند {lat}200{/lat} ألف و{lat}400{/lat} ألف و{lat}1.2{/lat} مليون جنيه. ويحصل ذوو الإعاقة ومن يرعونهم على إعفاء أعلى، تذكر {lat}Mercans{/lat} أنه مرة ونصف الإعفاء العادي.' },
-      { h2: 'كيف تعمل قاعدة سقوط الشرائح على المرتبات المرتفعة؟' },
-      { p: 'فوق {lat}600{/lat} ألف جنيه من الدخل السنوي الخاضع، يفقد العامل الشرائح الدنيا واحدة تلو الأخرى، فيخضع الدخل كله لأسعار أعلى. وتصف شروح الممارسين للقانون رقم {lat}7{/lat} لسنة {lat}2024{/lat} الخطوات كالتالي:' },
+      { h2: 'سقوط الشرائح الدنيا عن المرتبات المرتفعة' },
+      { p: 'يفقد العامل الشرائح الدنيا واحدة تلو الأخرى إذا جاوز دخله السنوي الخاضع {lat}600{/lat} ألف جنيه، فيخضع الدخل كله لأسعار أعلى. وتصف شروح الممارسين للقانون رقم {lat}7{/lat} لسنة {lat}2024{/lat} الخطوات كالتالي:' },
       { table: {
         caption: 'سقوط الشرائح الدنيا عن الدخول المرتفعة (كما تصفه شروح الممارسين للقانون رقم {lat}7{/lat} لسنة {lat}2024{/lat})',
         head: ['الدخل السنوي الخاضع (جنيه)', 'الشرائح الساقطة', 'كيف تُحسب الشريحة الأولى'],
@@ -194,19 +195,19 @@ module.exports = {
         ]
       } },
       { p: 'وتختلف الشروح في تطبيق حد {lat}600{/lat} ألف جنيه قبل خصم الإعفاء الشخصي أم بعده. فاضبط نظام المرتبات على الأساس الذي يؤكده مستشارك من نص القانون ونماذج الاحتساب الصادرة عن المصلحة، ووثّق هذا القرار.' },
-      { h2: 'ما علاقة التأمينات الاجتماعية بضريبة المرتبات؟' },
+      { h2: 'التأمينات الاجتماعية وحدود أجر الاشتراك في {lat}2026{/lat}' },
       { p: 'تُخصم حصة العامل في التأمينات من المرتب قبل حساب الضريبة، فيجب أن يكون حساب التأمينات صحيحًا أولًا. ووفق قانون التأمينات الاجتماعية والمعاشات رقم {lat}148{/lat} لسنة {lat}2019{/lat}، تذكر {lat}PwC{/lat} أن حصة العامل {lat}11%{/lat} وحصة صاحب العمل {lat}18.75%{/lat} من أجر الاشتراك. واعتبارًا من {lat}1{/lat} يناير {lat}2026{/lat} أصبح الحد الأدنى لأجر الاشتراك {lat}2,700{/lat} جنيه والحد الأقصى {lat}16,700{/lat} جنيه شهريًا، وفق {lat}PwC{/lat} والهيئة القومية للتأمين الاجتماعي.' },
-      { p: 'وترتفع الحدود كل يناير بحكم القانون، فنظام المرتبات المضبوط على {lat}2026{/lat} سيحتاج حدودًا جديدة في {lat}2027{/lat}؛ تأكد من أرقام {lat}2027{/lat} حين تعلنها الهيئة القومية للتأمين الاجتماعي. وتشير {lat}PwC{/lat} أيضًا إلى مساهمة مستقلة على المرتبات لصندوق الشهداء وفق القانون رقم {lat}4{/lat} لسنة {lat}2021{/lat}، وتُحسب منفصلة.' },
+      { p: 'وترتفع الحدود كل يناير بحكم القانون، فنظام المرتبات المضبوط على {lat}2026{/lat} سيحتاج حدودًا جديدة في {lat}2027{/lat}. فتأكد من أرقام {lat}2027{/lat} حين تعلنها الهيئة القومية للتأمين الاجتماعي. وتشير {lat}PwC{/lat} أيضًا إلى مساهمة مستقلة على المرتبات لصندوق الشهداء وفق القانون رقم {lat}4{/lat} لسنة {lat}2021{/lat}، وتُحسب منفصلة.' },
       { h2: 'ما منظومة توحيد ضريبة المرتبات؟' },
-      { p: 'منظومة توحيد أسس ومعايير احتساب ضريبة الأجور والمرتبات هي البوابة الإلكترونية للمصلحة لتوحيد طريقة حساب أصحاب الأعمال للضريبة. وأُدخل أصحاب الأعمال على مراحل بقرارات وزارية؛ فمثلًا ألزم قرار وزير المالية رقم {lat}386{/lat} لسنة {lat}2023{/lat} جهات محددة من كبار الممولين بالتطبيق اعتبارًا من {lat}15{/lat} أكتوبر {lat}2023{/lat}، مع مراحل فرعية لاحقة. ونشرت المصلحة الإصدار الرابع من الأسئلة الشائعة عن المنظومة في {lat}2026{/lat}، مع نماذج الاحتساب الشهري للقطاعين الخاص والحكومي.' },
+      { p: 'هي بوابة المصلحة الإلكترونية لتوحيد طريقة حساب أصحاب الأعمال للضريبة، واسمها الكامل منظومة توحيد أسس ومعايير احتساب ضريبة الأجور والمرتبات. وأُدخل أصحاب الأعمال على مراحل بقرارات وزارية. فقد ألزم مثلًا قرار وزير المالية رقم {lat}386{/lat} لسنة {lat}2023{/lat} جهات محددة من كبار الممولين بالتطبيق اعتبارًا من {lat}15{/lat} أكتوبر {lat}2023{/lat}، مع مراحل فرعية لاحقة. ونشرت المصلحة الإصدار الرابع من الأسئلة الشائعة عن المنظومة في {lat}2026{/lat}، مع نماذج الاحتساب الشهري للقطاعين الخاص والحكومي.' },
       { ul: [
         'نموذج الاحتساب الشهري: يقدم صاحب العمل حساب المرتبات الشهري عبر المنظومة، فتحسب الضريبة لكل عامل.',
         'النموذج {lat}4{/lat} الربع سنوي: يصفه دليل المصلحة بأنه نموذج مرتبات ربع سنوي يُقدَّم عبر المنظومة فقط ويتكامل مع المنظومة الأساسية للمصلحة.',
         'التسوية السنوية: النموذج {lat}6{/lat} لأصحاب الأعمال في القطاع الخاص (والنموذجان {lat}7{/lat} و{lat}8{/lat} للجهات الحكومية والقطاع العام)، وفق دليل نموذج الاحتساب السنوي الصادر عن المصلحة.',
-        'تحقق من ورود رقم تسجيلك في أحد قرارات المراحل؛ فإن ورد، فقد لا تُقبل النماذج المقدمة خارج المنظومة.'
+        'تحقق من ورود رقم تسجيلك في أحد قرارات المراحل. فإن ورد، فقد لا تُقبل النماذج المقدمة خارج المنظومة.'
       ] },
-      { h2: 'متى تُستحق ضريبة المرتبات في مصر؟' },
-      { p: 'تسير ضريبة المرتبات في دورة شهرية مع تسوية سنوية. ويلخص الجدول المواعيد كما نُشرت؛ تأكد من كل تاريخ على بوابة المصلحة، لأنها تمد المواعيد أحيانًا بإعلان.' },
+      { h2: 'مواعيد التوريد والنماذج' },
+      { p: 'تسير ضريبة المرتبات في دورة شهرية مع تسوية سنوية. ويلخص الجدول المواعيد كما نُشرت. وتأكد من كل تاريخ على بوابة المصلحة، لأنها تمد المواعيد أحيانًا بإعلان.' },
       { table: {
         caption: 'تقويم نماذج ضريبة المرتبات وسدادها في مصر (كما نُشر؛ تأكد على بوابة المصلحة)',
         head: ['الالتزام', 'النموذج أو القناة', 'الميعاد', 'المصدر'],
@@ -219,26 +220,27 @@ module.exports = {
       } },
       { p: 'ويعرّض التأخر في الخصم أو التوريد صاحبَ العمل لمقابل التأخير. ومنذ القانون رقم {lat}7{/lat} لسنة {lat}2025{/lat} أصبح لمقابل التأخير والضريبة الإضافية حد أقصى قدره {lat}100%{/lat} من أصل الضريبة، وفق {lat}KPMG{/lat} و{lat}EY{/lat}، لكن الضريبة نفسها تظل مستحقة.' },
       { h2: 'مثال محسوب (افتراضي): ضريبة المرتب الشهرية لعامل واحد' },
-      { p: 'ما يلي مثال افتراضي بأرقام مقربة، وليس حالة عميل ولا قسيمة مرتب. نفترض عاملًا في القطاع الخاص مرتبه الإجمالي {lat}30{/lat} ألف جنيه شهريًا، بلا بدلات معفاة، وأجر اشتراكه التأميني عند الحد الأقصى لعام {lat}2026{/lat} وهو {lat}16,700{/lat} جنيه.' },
+      { p: 'ما يلي مثال افتراضي بأرقام مقربة، وهو لا يمثل حالة عميل أو قسيمة مرتب. نفترض عاملًا في القطاع الخاص مرتبه الإجمالي {lat}30{/lat} ألف جنيه شهريًا، بلا بدلات معفاة، وأجر اشتراكه التأميني عند الحد الأقصى لعام {lat}2026{/lat} وهو {lat}16,700{/lat} جنيه.' },
       { ol: [
         'حصة العامل في التأمينات: {lat}11%{/lat} من {lat}16,700{/lat} جنيه = {lat}1,837{/lat} جنيهًا شهريًا، أي {lat}22,044{/lat} جنيهًا سنويًا.',
         'المرتب الإجمالي السنوي: {lat}30,000{/lat} × {lat}12{/lat} = {lat}360,000{/lat} جنيه.',
         'الدخل السنوي الخاضع: {lat}360,000{/lat} ناقص {lat}22,044{/lat} ناقص الإعفاء الشخصي {lat}20,000{/lat} = {lat}317,956{/lat} جنيهًا، وهو أقل من {lat}600{/lat} ألف جنيه، فتنطبق كل الشرائح.',
-        'الضريبة: صفر على أول {lat}40,000{/lat}؛ و{lat}1,500{/lat} جنيه على الشريحة من {lat}40,000{/lat} إلى {lat}55,000{/lat}؛ و{lat}2,250{/lat} جنيهًا على الشريحة من {lat}55,000{/lat} إلى {lat}70,000{/lat}؛ و{lat}26,000{/lat} جنيه على الشريحة من {lat}70,000{/lat} إلى {lat}200,000{/lat}؛ و{lat}22.5%{/lat} من {lat}117,956{/lat} جنيهًا أي {lat}26,540.10{/lat} جنيه. الإجمالي {lat}56,290.10{/lat} جنيه سنويًا، أي نحو {lat}4,690.84{/lat} جنيه شهريًا.',
+        'الضريبة: صفر على أول {lat}40,000{/lat}، و{lat}1,500{/lat} جنيه على الشريحة من {lat}40,000{/lat} إلى {lat}55,000{/lat}، و{lat}2,250{/lat} جنيهًا على الشريحة من {lat}55,000{/lat} إلى {lat}70,000{/lat}، و{lat}26,000{/lat} جنيه على الشريحة من {lat}70,000{/lat} إلى {lat}200,000{/lat}، و{lat}22.5%{/lat} من {lat}117,956{/lat} جنيهًا أي {lat}26,540.10{/lat} جنيه. الإجمالي {lat}56,290.10{/lat} جنيه سنويًا، أي نحو {lat}4,690.84{/lat} جنيه شهريًا.',
         'صافي المرتب قبل أي استقطاعات أخرى (كمساهمة صندوق الشهداء): {lat}30,000{/lat} ناقص {lat}1,837{/lat} ناقص {lat}4,690.84{/lat} = نحو {lat}23,472{/lat} جنيهًا شهريًا. ويسدد صاحب العمل كذلك {lat}18.75%{/lat} من {lat}16,700{/lat} جنيه، أي {lat}3,131.25{/lat} جنيه شهريًا للتأمينات.'
       ] },
-      { p: 'ومثال افتراضي ثانٍ يوضح سقوط الشرائح: دخل سنوي خاضع قدره مليون جنيه يقع في خطوة {lat}900{/lat} ألف إلى {lat}1.2{/lat} مليون، فتكون الضريبة {lat}22.5%{/lat} من أول {lat}400{/lat} ألف جنيه ({lat}90{/lat} ألف جنيه) مضافًا إليها {lat}25%{/lat} من الـ{lat}600{/lat} ألف الباقية ({lat}150{/lat} ألف جنيه)، بإجمالي {lat}240{/lat} ألف جنيه، وهو ما يطابق المثال المنشور لدى {lat}NPI Egypt{/lat}.' },
+      { p: 'ومثال افتراضي ثانٍ يوضح سقوط الشرائح. يقع دخل سنوي خاضع قدره مليون جنيه في خطوة {lat}900{/lat} ألف إلى {lat}1.2{/lat} مليون. فتكون الضريبة {lat}22.5%{/lat} من أول {lat}400{/lat} ألف جنيه ({lat}90{/lat} ألف جنيه) مضافًا إليها {lat}25%{/lat} من الـ{lat}600{/lat} ألف الباقية ({lat}150{/lat} ألف جنيه)، بإجمالي {lat}240{/lat} ألف جنيه، وهو ما يطابق المثال المنشور لدى {lat}NPI Egypt{/lat}.' },
       { h2: 'ما أخطاء ضريبة المرتبات التي يكتشفها الفحص عادةً؟' },
-      { p: 'ملاحظات فحص المرتبات تكون في الغالب إخفاقات مطابقة لا أخطاء في الأسعار. وهذه الأنماط التي ينبغي فحصها قبل التسوية السنوية:' },
+      { p: 'يقف الفاحص في الغالب عند إخفاق في المطابقة أكثر مما يقف عند خطأ في السعر. وهذه الأنماط تستحق الفحص قبل التسوية السنوية:' },
       { ol: [
         'إجمالي الأجور في دفتر الأستاذ لا يطابق إجمالي الأجور في نظام المرتبات وفي التسوية السنوية.',
         'مكافآت أو عمولات أو مستحقات نهاية خدمة صُرفت خارج كشف المرتبات دون خصم الضريبة.',
         'أجور اشتراك لم تُحدَّث وفق حدود يناير، فيخطئ حساب التأمينات والضريبة من الشهر الأول.',
         'معينون جدد ومنتهية خدمتهم احتُسبت ضريبتهم الشهرية على أساس سنوي خاطئ، فتظهر فروق في التسوية.',
-        'مدفوعات لغير العاملين (استشاريين ومستقلين) قُيّدت كأجور، أو أجور قُيّدت كاستشارات؛ ولكل منهما معاملة خصم مختلفة.'
+        'مدفوعات لغير العاملين (استشاريين ومستقلين) قُيّدت كأجور، أو أجور قُيّدت كاستشارات. ولكل منهما معاملة خصم مختلفة.'
       ] },
       { p: 'ومطابقة المرتبات جزء من ملف نهاية السنة الوارد في [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]]، وتكاليف الأجور تدخل في إقرار الشركات الذي نتناوله في [[blog/egypt-corporate-tax-return-2026/|إعداد إقرار ضريبة الشركات عن {lat}2026{/lat}]]. أما الإقفال الأشمل ففي [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال نهاية السنة]].' },
-      { p: 'يطابق [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المرتبات والتأمينات ودفتر الأستاذ قبل تسوية يناير، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] المرتبات بحيث يخرج دفتر الأستاذ ونماذج المصلحة من البيانات نفسها. هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية أو ضريبية لحالة بعينها؛ فتأكد من الشرائح والنماذج والمواعيد على بوابة المصلحة ومع مستشارك قبل التقديم.' }
+      { p: 'يطابق [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المرتبات والتأمينات ودفتر الأستاذ قبل تسوية يناير، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] المرتبات بحيث يخرج دفتر الأستاذ ونماذج المصلحة من البيانات نفسها.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. فتأكد من الشرائح والنماذج والمواعيد على بوابة المصلحة ومع مستشارك قبل التقديم.' }
     ],
     faq: [
       { q: 'كم حد الإعفاء الشخصي من ضريبة المرتبات في {lat}2026{/lat}؟', a: '{lat}20{/lat} ألف جنيه سنويًا للممول العادي، كما حدده القانون رقم {lat}7{/lat} لسنة {lat}2024{/lat}، وفق {lat}Deloitte{/lat}. ويحصل ذوو الإعاقة ومن يرعونهم على إعفاء أعلى.' },

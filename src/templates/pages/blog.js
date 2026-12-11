@@ -55,11 +55,29 @@ function postMeta(ctx, post) {
 }
 
 function postCard(ctx, post) {
-  return `<li class="post-card">
+  return `<li class="post-card" data-topic="${esc(post.topic)}" data-slug="${esc(post.slug)}">
     ${postMeta(ctx, post)}
     <h2><a href="${url(ctx, `blog/${post.slug}/`)}">${t(post.title)}</a></h2>
     <p>${t(post.dek)}</p>
   </li>`;
+}
+
+// Search box and topic filter for the index. Rendered hidden: blog.js shows it, so without JavaScript
+// the page is the plain full list. State lives in the query string (?q=, ?topic=) so a view can be shared.
+function blogTools(ctx, posts) {
+  const B = ctx.c.blog, L = B.labels;
+  const topics = Object.keys(B.topics).filter((k) => posts.some((p) => p.topic === k));
+  const chip = (key, label, on) => `<button type="button" class="chip-btn" data-topic="${esc(key)}" aria-pressed="${on ? 'true' : 'false'}">${label}</button>`;
+  return `<form class="blog-tools" id="blog-tools" role="search" hidden data-index="${url(ctx, 'blog/search.json')}" data-count-one="${esc(plain(L.countOne))}" data-count-many="${esc(plain(L.countMany))}">
+      <div class="field blog-search"><label for="blog-q">${t(L.search)}</label><input type="search" id="blog-q" name="q" dir="auto" autocomplete="off" enterkeyhint="search" placeholder="${esc(plain(L.searchPlaceholder))}"></div>
+      <fieldset class="topic-filter"><legend>${t(L.filterBy)}</legend><div class="chip-btns">${chip('', t(L.allTopics), true)}${topics.map((k) => chip(k, t(B.topics[k]), false)).join('')}</div></fieldset>
+      <p class="blog-count" id="blog-count" role="status"></p>
+    </form>`;
+}
+
+// Extra search text per post (keywords, section headings), fetched by blog.js on first use of the search box.
+function searchIndex(ctx) {
+  return JSON.stringify(ctx.c.blog.posts.map((p) => ({ s: p.slug, k: plain(unlink([...(p.keywords || []), ...p.body.filter((b) => b.h2 || b.h3).map((b) => b.h2 || b.h3)].join(' | '))) })));
 }
 
 function index(ctx) {
@@ -68,7 +86,9 @@ function index(ctx) {
   const body = `${pageHeader(ctx, B.page, [{ label: ctx.c.ui.breadcrumbHome, href: '' }, { label: B.page.eyebrow }])}
 <section class="section">
   <div class="container narrow">
-    <ol class="post-list">${posts.map((p) => postCard(ctx, p)).join('')}</ol>
+    ${blogTools(ctx, posts)}
+    <ol class="post-list" id="post-list">${posts.map((p) => postCard(ctx, p)).join('')}</ol>
+    <p class="blog-empty" id="blog-empty" hidden>${t(B.labels.noResults)}</p>
   </div>
 </section>
 ${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }, { label: ctx.c.about.page.eyebrow, href: 'about/' }])}
@@ -82,12 +102,21 @@ ${ctaBand(ctx)}`;
     publisher: { '@id': `${ctx.config.siteUrl}/#organization` },
     blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: plain(p.title), url: `${ctx.config.siteUrl}/${ctx.lang}/blog/${p.slug}/`, datePublished: p.date }))
   }];
-  return { title: B.title, description: B.description, body, bodyClass: 'page-blog', jsonld };
+  return { title: B.title, description: B.description, body, bodyClass: 'page-blog', jsonld, scripts: ['blog.js'], motion: false };
 }
 
+// The dated "general information" paragraph that closes most guides: shown as a labelled note.
+const DISCLAIMER = /^(This (article|guide) is general information|هذا (المقال|الدليل) معلومات عامة)/;
+const sectionId = (blocks, b) => `s${blocks.filter((x) => x.h2).indexOf(b) + 1}`;
+function tocBlock(ctx, blocks) {
+  const heads = blocks.filter((b) => b.h2);
+  if (heads.length < 3) return '';
+  return `<details class="toc" id="toc"><summary>${t(ctx.c.blog.labels.toc)}</summary><nav aria-label="${esc(plain(ctx.c.blog.labels.toc))}"><ol>${heads.map((b) => `<li><a href="#${sectionId(blocks, b)}">${t(unlink(b.h2))}</a></li>`).join('')}</ol></nav></details>`;
+}
 function renderBody(ctx, blocks) {
-  return blocks.map((b) => {
-    if (b.h2) return `<h2>${t(b.h2)}</h2>`;
+  return blocks.map((b, i) => {
+    if (b.h2) return `<h2 id="${sectionId(blocks, b)}">${t(b.h2)}</h2>`;
+    if (b.p && i === blocks.length - 1 && DISCLAIMER.test(b.p)) return `<aside class="article-note" aria-label="${esc(plain(ctx.c.blog.labels.note))}"><p>${rich(ctx, b.p)}</p></aside>`;
     if (b.h3) return `<h3>${t(b.h3)}</h3>`;
     if (b.p) return `<p>${rich(ctx, b.p)}</p>`;
     if (b.ul) return `<ul class="check-list">${b.ul.map((li) => `<li>${rich(ctx, li)}</li>`).join('')}</ul>`;
@@ -125,6 +154,17 @@ function sourcesBlock(ctx, post) {
     .map((s) => `<li><a href="${esc(s.url)}" rel="noopener" target="_blank">${t(s.label)}</a></li>`).join('')}</ol></section>`;
 }
 
+// Previous / next by publication date, so a reader can walk the archive without going back to the index.
+function postNav(ctx, post) {
+  const B = ctx.c.blog;
+  const sorted = [...B.posts].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
+  const i = sorted.findIndex((p) => p.slug === post.slug);
+  const older = sorted[i - 1], newer = sorted[i + 1];
+  const item = (p, label, cls) => (p ? `<a class="post-nav-link ${cls}" href="${url(ctx, `blog/${p.slug}/`)}"><span class="post-nav-label">${t(label)}</span><span class="post-nav-title">${t(p.title)}</span></a>` : '<span></span>');
+  if (!older && !newer) return '';
+  return `<nav class="section post-nav" aria-label="${esc(plain(B.labels.postNav))}"><div class="container narrow post-nav-inner">${item(older, B.labels.older, 'is-older')}${item(newer, B.labels.newer, 'is-newer')}</div></nav>`;
+}
+
 function article(ctx, post) {
   const B = ctx.c.blog;
   const a = B.authors[post.author];
@@ -144,6 +184,7 @@ function article(ctx, post) {
   <section class="section">
     <div class="container narrow prose article-body">
       ${post.answer ? `<aside class="answer-box" aria-labelledby="answer-title"><p class="eyebrow" id="answer-title">${t(B.labels.answer)}</p><p class="answer-text">${t(post.answer)}</p>${post.takeaways && post.takeaways.length ? `<p class="takeaways-title">${t(B.labels.takeaways)}</p><ul class="check-list">${post.takeaways.map((k) => `<li>${t(k)}</li>`).join('')}</ul>` : ''}</aside>` : ''}
+      ${tocBlock(ctx, post.body)}
       ${renderBody(ctx, post.body)}
       ${toolCallout(ctx, post)}
       ${sourcesBlock(ctx, post)}
@@ -164,6 +205,7 @@ function article(ctx, post) {
     </div>
   </section>
 </article>
+${postNav(ctx, post)}
 <section class="section related-posts" aria-labelledby="related-posts-title">
   <div class="container narrow">
     <h2 id="related-posts-title" class="footer-title">${t(B.labels.related)}</h2>
@@ -217,7 +259,7 @@ ${ctaBand(ctx)}`;
   }
   if (post.faq && post.faq.length) jsonld.push(faqSchema(post.faq));
   return { title: `${plain(post.metaTitle || post.title)} | ${ctx.c.meta.shortName}`, description: post.description,
-    ...(post.image ? { ogImage: { url: `${imgBase(post)}-og.jpg`, width: 1200, height: 630, alt: plain(post.image.alt) }, ogType: 'article', published: post.date, modified: post.updated || post.date } : {}), body, bodyClass: 'page-article', jsonld };
+    ...(post.image ? { ogImage: { url: `${imgBase(post)}-og.jpg`, width: 1200, height: 630, alt: plain(post.image.alt) }, ogType: 'article', published: post.date, modified: post.updated || post.date } : {}), body, bodyClass: 'page-article', jsonld, scripts: ['blog.js'], motion: false };
 }
 
 // RSS 2.0 feed per language.
@@ -261,4 +303,4 @@ function latestBlock(ctx, n = 3) {
 </section>`;
 }
 
-module.exports = { index, article, feed, latestBlock, blockText, unlink };
+module.exports = { index, article, feed, latestBlock, blockText, unlink, searchIndex };

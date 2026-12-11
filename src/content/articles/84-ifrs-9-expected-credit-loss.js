@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'IFRS 9 expected credit loss for trade receivables: the simplified approach and a provision matrix that survives the audit',
     metaTitle: 'IFRS 9 Expected Credit Loss for Trade Receivables',
-    dek: 'Most companies in Egypt and Saudi Arabia do not need a bank-style credit model for their receivables. They need a provision matrix built on their own payment history, adjusted for the outlook and documented well. Here is how the IFRS 9 simplified approach works, with an illustrative matrix and the EAS 47 angle.',
+    dek: 'Most companies in Egypt and Saudi Arabia do not need a bank-style credit model for their receivables. They need a provision matrix built on their own payment history, adjusted for the outlook and documented well. The IFRS 9 simplified approach requires exactly that for ordinary trade receivables, and Egypt’s EAS 47 follows the same model.',
     description: 'IFRS 9 expected credit loss for trade receivables: the simplified approach, building a provision matrix, forward-looking adjustments, EAS 47 and tax effects.',
     keywords: [
       'IFRS 9 expected credit loss',
@@ -24,32 +24,32 @@ module.exports = {
     about: ['IFRS 9 Financial Instruments', 'Egyptian Accounting Standard No. 47 Financial Instruments', 'Expected credit losses', 'Saudi Organization for Chartered and Professional Accountants (SOCPA)'],
     answer: 'IFRS 9 expected credit loss for trade receivables is usually measured with the simplified approach: the allowance always equals lifetime expected credit losses, without tracking increases in credit risk. Most companies use a provision matrix, applying loss rates by ageing bucket that come from their own historical collections, adjusted for current conditions and reasonable forecasts. Egypt’s EAS 47 follows the same model.',
     takeaways: [
-      'IFRS 9 replaced the incurred loss model with an expected credit loss model: an allowance is needed from day one, not only after a customer defaults.',
-      'For trade receivables without a significant financing component, the simplified approach is required: the allowance is always lifetime expected credit losses.',
+      'IFRS 9 replaced the incurred loss model with an expected credit loss model, so an allowance is needed from day one, before any customer defaults.',
+      'For trade receivables without a significant financing component, the simplified approach is required, so the allowance is always lifetime expected credit losses.',
       'A provision matrix is a practical way to measure lifetime losses: group receivables with similar risk, derive historical loss rates by ageing bucket, then adjust for current and forecast conditions.',
-      'Egypt’s EAS 47 Financial Instruments is based on IFRS 9; it was postponed with EAS 48 and 49 to periods beginning on 1 January 2021.',
+      'Egypt’s EAS 47 Financial Instruments is based on IFRS 9. It was postponed with EAS 48 and 49 to periods beginning on 1 January 2021.',
       'In Egypt, provisions are not tax deductible when charged, so the ECL allowance usually creates a deferred tax asset to assess.'
     ],
     body: [
-      { p: 'Ask a finance manager in Cairo or Riyadh how the doubtful debts provision is calculated and the answer is often "100% of anything over a year, plus specific customers we are worried about". That approach is easy to explain and hard to defend under IFRS 9 or EAS 47, because it waits for evidence of loss. The expected credit loss model asks a different question: how much of today’s receivables balance do we expect not to collect? This guide explains how to answer it for trade receivables, as of 9 December 2026.' },
+      { p: 'Ask a finance manager in Cairo or Riyadh how the doubtful debts provision is calculated and the answer is often "100% of anything over a year, plus specific customers we are worried about". That approach is easy to explain and hard to defend under IFRS 9 or EAS 47, because it waits for evidence of loss. The expected credit loss model asks a different question: how much of today’s receivables balance do we expect not to collect?' },
       { h2: 'What is IFRS 9 expected credit loss?' },
-      { p: 'IFRS 9 Financial Instruments, issued by the IASB, requires impairment of financial assets measured at amortised cost, such as trade receivables, to be based on expected credit losses (ECL). An expected credit loss is the probability-weighted estimate of the cash shortfalls over the relevant period, discounted where material. The model is forward-looking: an allowance is recognised even when no customer has yet failed to pay, because some loss is always expected on a portfolio.' },
-      { p: 'Saudi companies apply IFRS 9 as part of IFRS as endorsed by SOCPA. Egyptian companies apply EAS 47 Financial Instruments, introduced with the 2019 amendments to the Egyptian Accounting Standards and based on IFRS 9; Al Borsa reported that its application, together with EAS 48 and EAS 49, was postponed to financial years beginning on 1 January 2021.' },
+      { p: 'IFRS 9 Financial Instruments, issued by the IASB, requires impairment of financial assets measured at amortised cost, such as trade receivables, to be based on expected credit losses (ECL). An expected credit loss is the probability-weighted estimate of the cash shortfalls over the relevant period, discounted where material. The model is forward-looking. An allowance is recognised even when no customer has yet failed to pay, because some loss is always expected on a portfolio.' },
+      { p: 'Saudi companies apply IFRS 9 as part of IFRS as endorsed by SOCPA. Egyptian companies apply EAS 47 Financial Instruments, introduced with the 2019 amendments to the Egyptian Accounting Standards and based on IFRS 9. Al Borsa reported that its application, together with EAS 48 and EAS 49, was postponed to financial years beginning on 1 January 2021.' },
       { h2: 'What is the simplified approach for trade receivables?' },
-      { p: 'The general IFRS 9 model has stages: 12-month ECL while credit risk has not increased significantly, lifetime ECL once it has. For trade receivables and contract assets that do not contain a significant financing component, IFRS 9 requires the simplified approach instead: the loss allowance is always measured at lifetime expected credit losses. For trade receivables with a significant financing component, and for lease receivables, the simplified approach is an accounting policy choice.' },
+      { p: 'The general IFRS 9 model has stages: 12-month ECL while credit risk has not increased significantly, lifetime ECL once it has. For trade receivables and contract assets that do not contain a significant financing component, IFRS 9 requires the simplified approach instead, under which the loss allowance is always measured at lifetime expected credit losses. For trade receivables with a significant financing component, and for lease receivables, the simplified approach is an accounting policy choice.' },
       { p: 'Because most trade receivables are due within months, lifetime and 12-month losses are close, and the simplified approach removes the need to track significant increases in credit risk customer by customer. That is why almost every non-financial company uses it.' },
       { h2: 'How do you build a provision matrix?' },
       { p: 'IFRS 9 allows practical expedients when measuring ECL, and a provision matrix is the example most guidance uses, including the PwC and Deloitte practical guides listed below. The steps are the same whatever the size of the company.' },
       { ol: [
         'Segment the receivables into groups with similar credit risk: for example government entities, large corporates, distributors, retail customers, related parties. Do not mix a ministry and a small retailer in one matrix.',
         'Choose ageing buckets that match how the business is managed, usually days past due: current, 1 to 30, 31 to 60, 61 to 90, 91 to 180, over 180.',
-        'Collect history: two to three years of month-end ageing reports and what was finally collected from each bucket. A reliable [[blog/academy-aging-analysis/|ageing analysis]] is the raw material; if the ageing in the ERP is wrong, the ECL will be wrong.',
+        'Collect history: two to three years of month-end ageing reports and what was finally collected from each bucket. A reliable [[blog/academy-aging-analysis/|ageing analysis]] is the raw material. If the ageing in the ERP is wrong, the ECL will be wrong.',
         'Compute historical loss rates by tracking how balances in each bucket rolled into older buckets and, eventually, into write-off.',
         'Adjust the historical rates for current conditions and reasonable and supportable forecasts: the economic outlook, the industry, inflation and interest rates, changes in the customer mix or credit terms.',
         'Apply the adjusted rates to the year-end balances, then add or replace with specific assessments for customers in dispute, in legal proceedings or known to be in financial difficulty.'
       ] },
       { h2: 'Illustrative example: a provision matrix for one customer segment' },
-      { p: 'The balances and loss rates below are illustrative only. They do not represent loss rates of any industry in Egypt or Saudi Arabia; your rates must come from your own data.' },
+      { p: 'The balances and loss rates below are illustrative only. They do not represent loss rates of any industry in Egypt or Saudi Arabia. Your rates must come from your own data.' },
       { table: {
         caption: 'Illustrative provision matrix: domestic distributors segment at year-end (currency units)',
         head: ['Ageing bucket', 'Gross balance', 'Adjusted loss rate (illustrative)', 'Expected credit loss'],
@@ -63,31 +63,31 @@ module.exports = {
           ['Total', '9,000,000', '', '470,000']
         ]
       } },
-      { p: 'If the opening allowance for this segment was 400,000 and 30,000 was written off during the year, the charge for the year is 100,000: Dr Impairment loss on receivables 100,000, Cr Allowance for expected credit losses 100,000. Write-offs are charged against the allowance, not directly to profit or loss, once the company has no reasonable expectation of recovery.' },
-      { h2: 'How do you add forward-looking information?' },
-      { p: 'History alone is not enough. IFRS 9 requires the estimate to reflect reasonable and supportable information about current conditions and forecasts that is available without undue cost or effort. In practice companies adjust the historical loss rates with an overlay linked to a few indicators that have explained past losses, for example GDP growth, inflation, sector indicators or the company’s own collection trend in the last quarter.' },
+      { p: 'If the opening allowance for this segment was 400,000 and 30,000 was written off during the year, the charge for the year is 100,000. The entry is Dr Impairment loss on receivables 100,000, Cr Allowance for expected credit losses 100,000. Write-offs are charged against the allowance once the company has no reasonable expectation of recovery, and do not go directly to profit or loss.' },
+      { h2: 'The forward-looking overlay' },
+      { p: 'History alone is not enough. IFRS 9 requires the estimate to reflect reasonable and supportable information about current conditions and forecasts that is available without undue cost or effort. In practice companies adjust the historical loss rates with an overlay linked to a few indicators that have explained past losses. Examples are GDP growth, inflation, sector indicators or the company’s own collection trend in the last quarter.' },
       { ul: [
-        'Keep the overlay simple and explain the link: "losses rose by roughly this much in the last downturn" is evidence; a round percentage with no support is not.',
+        'Keep the overlay simple and explain the link. "Losses rose by roughly this much in the last downturn" is evidence, whereas a round percentage with no support is not.',
         'Use the same economic assumptions as the budget, going concern assessment and impairment tests, so the file is consistent.',
         'Record the source of each indicator and its date.',
-        'Revisit the overlay each reporting date; leaving last year’s adjustment unchanged in a changed economy is a common finding.'
+        'Revisit the overlay each reporting date. Leaving last year’s adjustment unchanged in a changed economy is a common finding.'
       ] },
-      { h2: 'What changes in Egypt under EAS 47?' },
-      { p: 'The ECL mechanics for trade receivables under EAS 47 follow IFRS 9. Two local points matter. First, the FRA lists a Prime Ministerial Decree No. 4575 of 2023 that added an annex to EAS 47 specifying permissible exceptions for measuring credit risk and expected credit losses; read its text to see whether it applies to your entity before relying on it. Second, tax: under Article 24 of the Income Tax Law, as summarised by NPI Egypt, provisions of every kind are not deductible when charged, and a bad debt becomes deductible only when the conditions of Article 28 are met. The ECL charge is therefore added back in the tax computation, and the allowance usually creates a deductible temporary difference. Whether a deferred tax asset is recognised depends on expected future taxable profit, as explained in our guide to [[blog/deferred-tax-ias-12/|deferred tax under IAS 12 and EAS 24]] and in [[blog/egypt-book-tax-adjustments/|Egypt book-tax adjustments]].' },
-      { p: 'Saudi companies should treat the zakat effect separately: how provisions are treated in the zakat base follows ZATCA’s zakat regulations, not the accounting standard. Our [[blog/saudi-zakat-base-calculation-example/|zakat base example]] shows where provisions appear.' },
-      { h2: 'What do auditors look for in an ECL file?' },
+      { h2: 'Egypt: the EAS 47 annex and the tax add-back' },
+      { p: 'The ECL mechanics for trade receivables under EAS 47 follow IFRS 9. Two local points matter. The first is an annex. The FRA lists Prime Ministerial Decree No. 4575 of 2023, which added an annex to EAS 47 specifying permissible exceptions for measuring credit risk and expected credit losses. Read its text to see whether it applies to your entity before relying on it. The second is tax. Under Article 24 of the Income Tax Law, as summarised by NPI Egypt, provisions of every kind are not deductible when charged, and a bad debt becomes deductible only when the conditions of Article 28 are met. The ECL charge is therefore added back in the tax computation, and the allowance usually creates a deductible temporary difference. Whether a deferred tax asset is recognised depends on expected future taxable profit, as explained in our guide to [[blog/deferred-tax-ias-12/|deferred tax under IAS 12 and EAS 24]] and in [[blog/egypt-book-tax-adjustments/|Egypt book-tax adjustments]].' },
+      { p: 'Saudi companies should treat the zakat effect separately, because how provisions are treated in the zakat base is governed by ZATCA’s zakat regulations. Our [[blog/saudi-zakat-base-calculation-example/|zakat base example]] shows where provisions appear.' },
+      { h2: 'What the auditor will ask for in the ECL file' },
       { ol: [
         'An accurate ageing report that reconciles to the general ledger, with unapplied receipts and credit notes allocated.',
-        'Segmentation that reflects real differences in risk, not convenience.',
+        'Segmentation that follows real differences in risk.',
         'The historical loss rate calculation, reproducible from the data provided.',
         'Support for the forward-looking overlay and its consistency with other management estimates.',
         'Specific assessments for disputed and legal cases, with correspondence.',
         'A back-test: last year’s allowance compared with what was actually lost, explained if the gap is large.'
       ] },
-      { p: 'The ECL allowance is one of the main [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]], and its sensitivity to the overlay is often near [[blog/materiality-isa-320-threshold/|materiality]]. Better collections reduce the number itself; our article on [[blog/ai-accounts-receivable-collections/|AI in accounts receivable and collections]] covers the operational side.' },
+      { p: 'The ECL allowance is one of the main [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries]], and its sensitivity to the overlay is often near [[blog/materiality-isa-320-threshold/|materiality]]. Better collections reduce the number itself, and our article on [[blog/ai-accounts-receivable-collections/|AI in accounts receivable and collections]] covers the operational side.' },
       { quote: 'A provision matrix is only as good as the ageing report underneath it.' },
-      { p: 'MFT prepares ageing reconciliations, provision matrices and ECL documentation for Egyptian companies, and supports Saudi companies with readiness reviews, internal audit support and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions; the final estimate is management’s, reviewed by your licensed external auditor.' },
-      { p: 'This article is general information as of 9 December 2026, not accounting advice for a specific company.' }
+      { p: 'MFT prepares ageing reconciliations, provision matrices and ECL documentation for Egyptian companies. Saudi companies get readiness reviews, internal audit support and Odoo configuration through our [[services/odoo-erp/|Odoo ERP team]]. MFT does not sign audit opinions. The final estimate is management’s, reviewed by your licensed external auditor.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company.' }
     ],
     faq: [
       { q: 'Is the simplified approach optional for trade receivables?', a: 'For trade receivables and contract assets without a significant financing component it is required: the allowance must be lifetime expected credit losses. For trade receivables with a significant financing component and for lease receivables, it is a policy choice.' },
@@ -117,7 +117,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'الخسائر الائتمانية المتوقعة وفق {lat}IFRS 9{/lat} للذمم المدينة التجارية: النهج المبسط ومصفوفة مخصصات تصمد أمام المراجعة',
     metaTitle: 'الخسائر الائتمانية المتوقعة {lat}IFRS 9{/lat} للذمم المدينة',
-    dek: 'معظم الشركات في مصر والمنشآت في السعودية لا تحتاج نموذج ائتمان مصرفيًا لذممها المدينة، بل تحتاج مصفوفة مخصصات مبنية على تاريخ تحصيلها، معدلة بالتوقعات وموثقة جيدًا. نشرح النهج المبسط في {lat}IFRS 9{/lat} بمصفوفة توضيحية، مع زاوية معيار المحاسبة المصري {lat}47{/lat}.',
+    dek: 'لا تحتاج أغلب الشركات في مصر والمنشآت في السعودية نموذج ائتمان مصرفيًا لذممها المدينة، بل مصفوفة مخصصات مبنية على تاريخ تحصيلها، معدلة بالتوقعات وموثقة جيدًا. وهذا ما يطلبه النهج المبسط في {lat}IFRS 9{/lat} للذمم التجارية المعتادة، ويتبعه معيار المحاسبة المصري {lat}47{/lat}.',
     description: 'الخسائر الائتمانية المتوقعة وفق {lat}IFRS 9{/lat} للذمم المدينة: النهج المبسط ومصفوفة المخصصات والمعلومات المستقبلية ومعيار المحاسبة المصري {lat}47{/lat} والأثر الضريبي.',
     keywords: [
       'الخسائر الائتمانية المتوقعة IFRS 9',
@@ -131,18 +131,18 @@ module.exports = {
     about: ['المعيار الدولي للتقرير المالي {lat}9{/lat} الأدوات المالية', 'معيار المحاسبة المصري رقم {lat}47{/lat} الأدوات المالية', 'الخسائر الائتمانية المتوقعة', 'الهيئة السعودية للمراجعين والمحاسبين'],
     answer: 'تُقاس الخسائر الائتمانية المتوقعة وفق {lat}IFRS 9{/lat} للذمم المدينة التجارية عادة بالنهج المبسط: يساوي المخصص دائمًا الخسائر المتوقعة على مدى العمر، دون تتبع الزيادة في مخاطر الائتمان. وتستخدم معظم الشركات مصفوفة مخصصات تطبق معدلات خسارة لكل فئة عمرية مستخرجة من تاريخ تحصيلها، معدلة بالظروف الحالية والتوقعات المعقولة. ويتبع معيار المحاسبة المصري {lat}47{/lat} النموذج نفسه.',
     takeaways: [
-      'استبدل {lat}IFRS 9{/lat} نموذج الخسارة المتكبدة بنموذج الخسارة المتوقعة: المخصص مطلوب من اليوم الأول، لا بعد تعثر العميل فقط.',
+      'استبدل {lat}IFRS 9{/lat} نموذج الخسارة المتكبدة بنموذج الخسارة المتوقعة، فالمخصص مطلوب من اليوم الأول قبل أن يتعثر أي عميل.',
       'للذمم التجارية التي لا تتضمن مكون تمويل جوهري يكون النهج المبسط إلزاميًا، ويقاس المخصص دائمًا بالخسائر على مدى العمر.',
       'مصفوفة المخصصات طريقة عملية: جمّع الذمم ذات المخاطر المتشابهة، واستخرج معدلات الخسارة التاريخية لكل فئة عمرية، ثم عدّلها بالظروف الحالية والمتوقعة.',
       'معيار المحاسبة المصري {lat}47{/lat} الأدوات المالية مبني على {lat}IFRS 9{/lat}، وأُجل مع المعيارين {lat}48{/lat} و{lat}49{/lat} إلى الفترات التي تبدأ في {lat}1{/lat} يناير {lat}2021{/lat}.',
       'في مصر لا تُخصم المخصصات ضريبيًا عند تكوينها، لذا ينشأ عن المخصص عادة أصل ضريبي مؤجل يحتاج إلى تقييم.'
     ],
     body: [
-      { p: 'اسأل مديرًا ماليًا في القاهرة أو الرياض كيف يُحسب مخصص الديون المشكوك في تحصيلها، وستكون الإجابة غالبًا: "{lat}100%{/lat} من كل ما تجاوز سنة، إضافة إلى عملاء محددين نقلق بشأنهم". هذه الطريقة سهلة الشرح وصعبة الدفاع وفق {lat}IFRS 9{/lat} أو معيار المحاسبة المصري {lat}47{/lat}، لأنها تنتظر دليل الخسارة. أما نموذج الخسائر الائتمانية المتوقعة فيطرح سؤالًا مختلفًا: كم نتوقع ألا نحصّل من رصيد الذمم اليوم؟ يشرح هذا الدليل الإجابة للذمم المدينة التجارية، كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'اسأل مديرًا ماليًا في القاهرة أو الرياض كيف يُحسب مخصص الديون المشكوك في تحصيلها، وستكون الإجابة غالبًا: "{lat}100%{/lat} من كل ما تجاوز سنة، إضافة إلى عملاء محددين نقلق بشأنهم". هذه الطريقة سهلة الشرح وصعبة الدفاع وفق {lat}IFRS 9{/lat} أو معيار المحاسبة المصري {lat}47{/lat}، لأنها تنتظر دليل الخسارة. أما نموذج الخسائر الائتمانية المتوقعة فيطرح سؤالًا مختلفًا: كم نتوقع ألا نحصّل من رصيد الذمم اليوم؟' },
       { h2: 'ما الخسائر الائتمانية المتوقعة وفق {lat}IFRS 9{/lat}؟' },
-      { p: 'يشترط المعيار {lat}IFRS 9{/lat} "الأدوات المالية"، الصادر عن مجلس معايير المحاسبة الدولية، أن يقوم انخفاض قيمة الأصول المالية المقيسة بالتكلفة المستهلكة، كالذمم المدينة التجارية، على الخسائر الائتمانية المتوقعة. والخسارة الائتمانية المتوقعة تقدير مرجح بالاحتمالات للعجز في التدفقات النقدية خلال الفترة المعنية، مخصومًا إذا كان الأثر جوهريًا. والنموذج تطلعي: يُثبت المخصص حتى لو لم يتعثر أي عميل بعد، لأن المحفظة تحمل دائمًا قدرًا من الخسارة المتوقعة.' },
-      { p: 'تطبق المنشآت السعودية {lat}IFRS 9{/lat} ضمن المعايير الدولية المعتمدة من الهيئة السعودية للمراجعين والمحاسبين. وتطبق الشركات المصرية معيار المحاسبة المصري {lat}47{/lat} "الأدوات المالية" الصادر ضمن تعديلات {lat}2019{/lat} والمبني على {lat}IFRS 9{/lat}، ونشرت جريدة البورصة أن تطبيقه مع المعيارين {lat}48{/lat} و{lat}49{/lat} أُجل إلى السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2021{/lat}.' },
-      { h2: 'ما النهج المبسط للذمم المدينة التجارية؟' },
+      { p: 'يشترط المعيار {lat}IFRS 9{/lat} "الأدوات المالية"، الصادر عن مجلس معايير المحاسبة الدولية، أن يقوم انخفاض قيمة الأصول المالية المقيسة بالتكلفة المستهلكة، كالذمم المدينة التجارية، على الخسائر الائتمانية المتوقعة. والخسارة الائتمانية المتوقعة تقدير مرجح بالاحتمالات للعجز في التدفقات النقدية خلال الفترة المعنية، مخصومًا إذا كان الأثر جوهريًا. والنموذج تطلعي، فيُثبت المخصص حتى لو لم يتعثر أي عميل بعد، لأن المحفظة تحمل دائمًا قدرًا من الخسارة المتوقعة.' },
+      { p: 'تطبق المنشآت السعودية {lat}IFRS 9{/lat} ضمن المعايير الدولية المعتمدة من الهيئة السعودية للمراجعين والمحاسبين. وتطبق الشركات المصرية معيار المحاسبة المصري {lat}47{/lat} "الأدوات المالية" الصادر ضمن تعديلات {lat}2019{/lat} والمبني على {lat}IFRS 9{/lat}. ونشرت جريدة البورصة أن تطبيقه مع المعيارين {lat}48{/lat} و{lat}49{/lat} أُجل إلى السنوات المالية التي تبدأ في {lat}1{/lat} يناير {lat}2021{/lat}.' },
+      { h2: 'النهج المبسط: خسائر العمر من اليوم الأول' },
       { p: 'للنموذج العام في {lat}IFRS 9{/lat} مراحل: خسائر {lat}12{/lat} شهرًا ما دامت مخاطر الائتمان لم تزد زيادة جوهرية، وخسائر العمر بعد ذلك. أما الذمم التجارية وأصول العقود التي لا تتضمن مكون تمويل جوهري فيشترط لها المعيار النهج المبسط: يُقاس المخصص دائمًا بالخسائر الائتمانية المتوقعة على مدى العمر. وللذمم التجارية التي تتضمن مكون تمويل جوهري ولذمم عقود الإيجار، يكون النهج المبسط اختيارًا في السياسة المحاسبية.' },
       { p: 'ولأن معظم الذمم التجارية تستحق خلال أشهر، تتقارب خسائر العمر وخسائر {lat}12{/lat} شهرًا، ويغني النهج المبسط عن تتبع الزيادة الجوهرية في مخاطر الائتمان لكل عميل. ولهذا تستخدمه تقريبًا كل الشركات غير المالية.' },
       { h2: 'كيف تُبنى مصفوفة المخصصات؟' },
@@ -179,13 +179,13 @@ module.exports = {
         'سجّل مصدر كل مؤشر وتاريخه.',
         'أعد النظر في التعديل في تاريخ كل قوائم، فترك تعديل العام الماضي كما هو في اقتصاد متغير ملاحظة متكررة.'
       ] },
-      { h2: 'ما الذي يختلف في مصر وفق معيار المحاسبة المصري {lat}47{/lat}؟' },
-      { p: 'آليات الخسائر المتوقعة للذمم التجارية في المعيار {lat}47{/lat} تتبع {lat}IFRS 9{/lat}، مع نقطتين محليتين. الأولى أن الهيئة العامة للرقابة المالية تدرج قرار رئيس مجلس الوزراء رقم {lat}4575{/lat} لسنة {lat}2023{/lat} الذي أضاف ملحقًا للمعيار {lat}47{/lat} يحدد استثناءات مسموحًا بها في قياس مخاطر الائتمان والخسائر الائتمانية المتوقعة، فاقرأ نصه لتعرف هل ينطبق على منشأتك قبل الاعتماد عليه. والثانية الضريبة: وفق المادة {lat}24{/lat} من قانون الضريبة على الدخل كما تلخصها {lat}NPI Egypt{/lat}، لا تُخصم المخصصات بأنواعها عند تكوينها، ولا يُخصم الدين المعدوم إلا باستيفاء شروط المادة {lat}28{/lat}. لذا يُضاف عبء المخصص في الحساب الضريبي، وينشأ عن المخصص عادة فرق مؤقت قابل للخصم. والاعتراف بأصل ضريبي مؤجل يتوقف على الأرباح الضريبية المستقبلية المتوقعة، كما نشرح في دليل [[blog/deferred-tax-ias-12/|الضريبة المؤجلة وفق {lat}IAS 12{/lat} والمعيار المصري {lat}24{/lat}]] وفي [[blog/egypt-book-tax-adjustments/|التسويات الضريبية في مصر]].' },
-      { p: 'وعلى المنشآت السعودية معالجة الأثر الزكوي بشكل منفصل، فمعالجة المخصصات في الوعاء الزكوي تتبع لوائح الزكاة الصادرة عن هيئة الزكاة والضريبة والجمارك لا المعيار المحاسبي. ويوضح [[blog/saudi-zakat-base-calculation-example/|مثال حساب الوعاء الزكوي]] موضع المخصصات.' },
-      { h2: 'ماذا يبحث المراجع في ملف الخسائر المتوقعة؟' },
+      { h2: 'في مصر: ملحق المعيار {lat}47{/lat} والمعاملة الضريبية للمخصص' },
+      { p: 'آليات الخسائر المتوقعة للذمم التجارية في المعيار {lat}47{/lat} تتبع {lat}IFRS 9{/lat}، مع نقطتين محليتين. الأولى أن الهيئة العامة للرقابة المالية تدرج قرار رئيس مجلس الوزراء رقم {lat}4575{/lat} لسنة {lat}2023{/lat} الذي أضاف ملحقًا للمعيار {lat}47{/lat} يحدد استثناءات مسموحًا بها في قياس مخاطر الائتمان والخسائر الائتمانية المتوقعة. فاقرأ نصه لتعرف هل ينطبق على منشأتك قبل الاعتماد عليه. والثانية ضريبية، فوفق المادة {lat}24{/lat} من قانون الضريبة على الدخل كما تلخصها {lat}NPI Egypt{/lat}، لا تُخصم المخصصات بأنواعها عند تكوينها، ولا يُخصم الدين المعدوم إلا باستيفاء شروط المادة {lat}28{/lat}. لذا يُضاف عبء المخصص في الحساب الضريبي، وينشأ عن المخصص عادة فرق مؤقت قابل للخصم. والاعتراف بأصل ضريبي مؤجل يتوقف على الأرباح الضريبية المستقبلية المتوقعة، كما نشرح في دليل [[blog/deferred-tax-ias-12/|الضريبة المؤجلة وفق {lat}IAS 12{/lat} والمعيار المصري {lat}24{/lat}]] وفي [[blog/egypt-book-tax-adjustments/|التسويات الضريبية في مصر]].' },
+      { p: 'وعلى المنشآت السعودية معالجة الأثر الزكوي بشكل منفصل، فمعالجة المخصصات في الوعاء الزكوي تحكمها لوائح الزكاة الصادرة عن هيئة الزكاة والضريبة والجمارك. ويوضح [[blog/saudi-zakat-base-calculation-example/|مثال حساب الوعاء الزكوي]] موضع المخصصات.' },
+      { h2: 'ما يطلبه المراجع في ملف الخسائر المتوقعة' },
       { ol: [
         'تقرير أعمار دقيق يطابق الأستاذ العام، مع توزيع المقبوضات غير المخصصة والإشعارات الدائنة.',
-        'تقسيم يعكس فروقًا حقيقية في المخاطر لا مجرد سهولة.',
+        'تقسيم يعكس فروقًا حقيقية في المخاطر.',
         'احتساب معدلات الخسارة التاريخية بشكل يمكن إعادته من البيانات المقدمة.',
         'سند التعديل المستقبلي واتساقه مع تقديرات الإدارة الأخرى.',
         'التقييم الخاص لحالات النزاع والقضايا مع المراسلات.',
@@ -193,8 +193,8 @@ module.exports = {
       ] },
       { p: 'مخصص الخسائر الائتمانية المتوقعة من أهم [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة]]، وحساسيته للتعديل المستقبلي تقترب كثيرًا من [[blog/materiality-isa-320-threshold/|الأهمية النسبية]]. والتحصيل الأفضل يخفض الرقم نفسه، ويتناول مقالنا عن [[blog/ai-accounts-receivable-collections/|الذكاء الاصطناعي في الذمم المدينة والتحصيل]] الجانب التشغيلي.' },
       { quote: 'مصفوفة المخصصات لا تكون أفضل من تقرير الأعمار الذي تقوم عليه.' },
-      { p: 'تُعد {lat}MFT{/lat} مطابقات أعمار الديون ومصفوفات المخصصات وتوثيق الخسائر المتوقعة للشركات المصرية، وتدعم المنشآت السعودية بمراجعات الجاهزية ودعم التدقيق الداخلي وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة، فالتقدير النهائي للإدارة ويراجعه مراجعك الخارجي المرخص.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة محاسبية لشركة بعينها.' }
+      { p: 'تُعد {lat}MFT{/lat} مطابقات أعمار الديون ومصفوفات المخصصات وتوثيق الخسائر المتوقعة للشركات المصرية. أما المنشآت السعودية فندعمها بمراجعات الجاهزية ودعم التدقيق الداخلي وإعداد {lat}Odoo{/lat} عبر [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]]. ولا توقّع {lat}MFT{/lat} آراء مراجعة، فالتقدير النهائي للإدارة ويراجعه مراجعك الخارجي المرخص.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها.' }
     ],
     faq: [
       { q: 'هل النهج المبسط اختياري للذمم التجارية؟', a: 'للذمم التجارية وأصول العقود التي لا تتضمن مكون تمويل جوهري هو إلزامي، ويجب قياس المخصص بخسائر العمر. أما الذمم التي تتضمن مكون تمويل جوهري وذمم عقود الإيجار فهو اختيار في السياسة المحاسبية.' },

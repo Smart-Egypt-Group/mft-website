@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'How to choose an Odoo partner in Egypt: 12 questions to ask before you sign',
     metaTitle: 'How to Choose an Odoo Partner in Egypt: 12 Questions',
-    dek: 'Most failed Odoo projects in Egypt did not fail because of Odoo; they failed because of scope, data and the wrong team. These twelve questions help you compare partners on what actually decides the outcome, from ETA e-invoicing experience to who owns the code.',
+    dek: 'When an Odoo project fails in Egypt, the cause is usually scope, data or the wrong team rather than Odoo. These twelve questions compare partners on what actually decides the outcome, from ETA e-invoicing experience to who owns the code.',
     description: 'How to choose an Odoo implementation partner in Egypt: 12 questions on team, references, ETA e-invoicing, scope, data, controls, testing, support and contract.',
     keywords: [
       'how to choose an Odoo partner in Egypt',
@@ -29,19 +29,19 @@ module.exports = {
     ],
     answer: 'Choose an Odoo partner in Egypt on evidence, not on presentation: who exactly will work on your project, references from similar Egyptian companies, live ETA e-invoicing integrations, a written scope that favours standard features over customisation, clear responsibility for data migration and testing, configured user controls, and a contract that gives you the code, the documentation and a defined support level.',
     takeaways: [
-      'Odoo’s partner levels (Ready, Silver, Gold) are based on Enterprise users sold, certified staff and customer retention under Odoo’s partnership agreement; they measure commercial activity, not your industry fit.',
-      'Ask to meet the people who will actually configure your accounting, inventory and ETA integration, not only the sales team.',
+      'Odoo’s partner levels (Ready, Silver, Gold) are based on Enterprise users sold, certified staff and customer retention under Odoo’s partnership agreement. They measure commercial activity and say nothing about industry fit.',
+      'Ask to meet the people who will actually configure your accounting, inventory and ETA integration, in addition to the sales team.',
       'ETA e-invoicing experience is specific: ask how the partner handles item coding, branches, USB signing tokens and preproduction testing.',
       'Every customisation is a recurring cost at each Odoo upgrade, so a good partner explains why standard features will not do before proposing code.',
       'The contract should define scope, acceptance, change requests, code ownership and support response times.'
     ],
     body: [
-      { p: 'Choosing the Odoo partner is the decision that most affects the outcome of an implementation in Egypt, more than the choice of edition or hosting. Partners differ widely in size, depth in accounting and tax, and experience with the Egyptian Tax Authority’s e-invoicing system. This guide gives you twelve questions to put to every candidate, what a good answer looks like, and the warning signs. It is written from the finance side, because the finance team is usually the one left living with the result.' },
+      { p: 'Odoo partners in Egypt differ widely in size, in depth in accounting and tax, and in experience with the Egyptian Tax Authority’s e-invoicing system. That is why the choice of partner affects the outcome of an implementation more than the choice of edition or hosting. The twelve questions below are written from the finance side, because the finance team is usually the one left living with the result.' },
       { p: 'Pair it with our cost model in [[blog/odoo-implementation-cost-egypt/|how much Odoo costs in Egypt]], so that you compare partners on the same scope.' },
       { h2: 'What do Odoo partner levels tell you?' },
-      { p: 'Odoo’s official partners are listed in the partner directory on odoo.com with a level: Ready, Silver or Gold. Under Odoo’s partnership agreement (version 11, dated 19 May 2023), the level depends on three criteria: the number of new Enterprise users sold per year, the number of Odoo-certified employees, and, for Silver and Gold, a customer retention rate; Odoo reviews the level quarterly. The directory also shows references and certified experts by Odoo version.' },
-      { p: 'A level is a useful signal of commercial activity and certification, but it does not tell you whether the partner understands Egyptian tax, your industry or your size. A high-level partner may assign a junior team to a small project; a smaller partner may have exactly the experience you need. Use the level as one input, then ask the questions below. As of 8 December 2026; check the directory and agreement on odoo.com for current criteria.' },
-      { h2: 'Which 12 questions should you ask an Odoo partner?' },
+      { p: 'Odoo’s official partners are listed in the partner directory on odoo.com with a level: Ready, Silver or Gold. Under Odoo’s partnership agreement (version 11, dated 19 May 2023), the level depends on three criteria: the number of new Enterprise users sold per year, the number of Odoo-certified employees, and, for Silver and Gold, a customer retention rate. Odoo reviews the level quarterly. The directory also shows references and certified experts by Odoo version.' },
+      { p: 'A level is a useful signal of commercial activity and certification, but it does not tell you whether the partner understands Egyptian tax, your industry or your size. A high-level partner may assign a junior team to a small project, while a smaller partner may have exactly the experience you need. Use the level as one input, then ask the questions below. This is the position as of 8 December 2026, so check the directory and agreement on odoo.com for current criteria.' },
+      { h2: 'Twelve questions for every candidate' },
       { h3: '1. Who exactly will work on our project?' },
       { p: 'Ask for the names, roles and Odoo certifications of the project manager, functional consultants and developers, and how much of their time is allocated. A good answer names people and lets you meet them. A warning sign is a strong sales presentation followed by an unnamed "team".' },
       { h3: '2. Which similar Egyptian companies have you implemented, and can we call them?' },
@@ -53,7 +53,7 @@ module.exports = {
       { h3: '5. What is your method, and what do we sign off at each stage?' },
       { p: 'Ask for the phases (analysis, configuration, migration, testing, training, go-live, support), the deliverable at the end of each and who signs it. Compare it with the sequence in [[blog/odoo-accounting-implementation-steps/|Odoo accounting implementation steps]].' },
       { h3: '6. Who is responsible for data migration and opening balances?' },
-      { p: 'The partner can design templates and load data; only your team can decide which records are correct. Agree in writing what will be migrated, who cleans it, and how opening balances will be reconciled to the old system and signed off by finance before go-live.' },
+      { p: 'The partner can design templates and load data, but only your team can decide which records are correct. Agree in writing what will be migrated, who cleans it, and how opening balances will be reconciled to the old system and signed off by finance before go-live.' },
       { h3: '7. Who designs the chart of accounts, taxes and analytic structure?' },
       { p: 'Odoo installs a default Egyptian chart of accounts with the localization, but it rarely fits a company as is. Ask whether an accountant on the partner’s side will design the chart, VAT and withholding taxes, and analytic accounts with your finance team. Our guide to [[blog/odoo-chart-of-accounts-egypt-saudi/|structuring the chart of accounts in Odoo]] shows what to look for.' },
       { h3: '8. How will you configure user rights and controls?' },
@@ -66,8 +66,8 @@ module.exports = {
       { p: 'Ask for a support model (retainer or hours), committed response times for blocking issues such as a rejected e-invoice or a closed period, and how version upgrades are scoped and priced.' },
       { h3: '12. What does the contract say about scope, changes and ownership?' },
       { p: 'Ask for a written scope with assumptions and exclusions, an acceptance process, a change-request rate, ownership of custom code and documentation, who holds the Odoo subscription contract, and how you can move to another partner if needed.' },
-      { h2: 'How do you compare partners side by side?' },
-      { p: 'Score each partner on the same grid after the meetings and reference calls. Weight the criteria to your situation; the table shows a starting point.' },
+      { h2: 'Comparing partners side by side' },
+      { p: 'Score each partner on the same grid after the meetings and reference calls. Weight the criteria to your situation, using the table as a starting point.' },
       {
         table: {
           caption: 'A simple grid for comparing Odoo partners in Egypt',
@@ -113,7 +113,7 @@ module.exports = {
         }
       },
       { h2: 'How should you run the selection process?' },
-      { p: 'A structured process takes a few weeks and saves months of rework. It also makes the decision defensible to the board or the owners, because each step leaves a written record.' },
+      { p: 'Done in order, the five steps below take a few weeks and save months of rework. It also makes the decision defensible to the board or the owners, because each step leaves a written record.' },
       {
         ol: [
           'Write the scope document from the cost guide questions: entities, branches, processes, users by role, ETA obligations, items, migration and reports.',
@@ -123,7 +123,7 @@ module.exports = {
           'Call the references, score the grid, negotiate the contract terms, then decide.'
         ]
       },
-      { h2: 'What are the warning signs?' },
+      { h2: 'Warning signs' },
       {
         ul: [
           'A price given before anyone has asked about your processes, branches or items.',
@@ -134,7 +134,8 @@ module.exports = {
           'Everyone set up as administrator "to save time".'
         ]
       },
-      { p: 'MFT’s [[services/odoo-erp/|Odoo ERP team]] works accountant-led: we define the accounting, tax, ETA and controls requirements before configuration. Whichever partner you choose, put these twelve questions to us as well. This guide is general information as of 8 December 2026.' }
+      { p: 'MFT’s [[services/odoo-erp/|Odoo ERP team]] works accountant-led: we define the accounting, tax, ETA and controls requirements before configuration. Whichever partner you choose, put these twelve questions to us as well.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company.' }
     ],
     faq: [
       { q: 'Is a Gold Odoo partner always better than a Silver or Ready partner?', a: 'Not necessarily. Under Odoo’s partnership agreement the level reflects Enterprise users sold, certified staff and retention. It does not measure fit with your industry, size or Egyptian tax requirements. Check the team, references and ETA experience directly.' },
@@ -161,7 +162,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'كيف تختار شريك أودو {lat}(Odoo){/lat} في مصر: {lat}12{/lat} سؤالًا قبل التوقيع',
     metaTitle: 'كيف تختار شريك أودو {lat}(Odoo){/lat} في مصر: {lat}12{/lat} سؤالًا',
-    dek: 'معظم مشروعات أودو المتعثرة في مصر لم تتعثر بسبب النظام، بل بسبب النطاق والبيانات والفريق غير المناسب. تساعدك هذه الأسئلة الاثنا عشر على مقارنة الشركاء بما يحسم النتيجة فعلًا، من الخبرة في منظومة الفاتورة الإلكترونية إلى ملكية الأكواد.',
+    dek: 'حين يتعثر مشروع أودو في مصر يكون السبب غالبًا في النطاق أو البيانات أو الفريق غير المناسب أكثر مما يكون في النظام. وهذه الأسئلة الاثنا عشر تقارن الشركاء بما يحسم النتيجة فعلًا، من الخبرة في منظومة الفاتورة الإلكترونية إلى ملكية الأكواد.',
     description: 'كيف تختار شريك تطبيق أودو في مصر: {lat}12{/lat} سؤالًا عن الفريق والمراجع والفاتورة الإلكترونية والنطاق والبيانات والرقابة والاختبار والدعم والعقد.',
     keywords: [
       'كيف تختار شريك أودو في مصر',
@@ -180,18 +181,18 @@ module.exports = {
     ],
     answer: 'اختر شريك أودو في مصر بالدليل لا بالعرض التقديمي: من سيعمل على مشروعك تحديدًا، ومراجع من شركات مصرية مماثلة، وتجارب ربط فعلية مع منظومة الفاتورة الإلكترونية، ونطاق مكتوب يفضّل الخصائص القياسية على التخصيص، ومسؤولية واضحة عن ترحيل البيانات والاختبار، وصلاحيات مستخدمين مضبوطة، وعقد يمنحك الأكواد والتوثيق ومستوى دعم محددًا.',
     takeaways: [
-      'مستويات شركاء {lat}Odoo{/lat} ({lat}Ready{/lat} و{lat}Silver{/lat} و{lat}Gold{/lat}) تقوم على عدد مستخدمي {lat}Enterprise{/lat} المبيعين والموظفين المعتمدين ونسبة الاحتفاظ بالعملاء وفق اتفاقية الشراكة؛ فهي تقيس النشاط التجاري لا ملاءمة الشريك لنشاطك.',
-      'اطلب مقابلة من سيعدّ حساباتك ومخزونك وربط المنظومة فعلًا، لا فريق المبيعات وحده.',
+      'مستويات شركاء {lat}Odoo{/lat} ({lat}Ready{/lat} و{lat}Silver{/lat} و{lat}Gold{/lat}) تقوم على عدد مستخدمي {lat}Enterprise{/lat} المبيعين والموظفين المعتمدين ونسبة الاحتفاظ بالعملاء وفق اتفاقية الشراكة. وهي تقيس النشاط التجاري ولا تدل على ملاءمة الشريك لنشاطك.',
+      'اطلب مقابلة من سيعدّ حساباتك ومخزونك وربط المنظومة فعلًا، إلى جانب فريق المبيعات.',
       'الخبرة في الفاتورة الإلكترونية خبرة محددة: اسأل كيف يتعامل الشريك مع تكويد الأصناف والفروع وتوكنات التوقيع والاختبار على بيئة ما قبل الإنتاج.',
       'كل تخصيص تكلفة متكررة عند كل ترقية لـ{lat}Odoo{/lat}، فالشريك الجيد يشرح لماذا لا تكفي الخصائص القياسية قبل أن يقترح كودًا.',
       'يجب أن يحدد العقد النطاق والقبول وطلبات التغيير وملكية الأكواد وأزمنة الاستجابة في الدعم.'
     ],
     body: [
-      { p: 'اختيار شريك أودو هو القرار الأكثر تأثيرًا في نتيجة التطبيق في مصر، أكثر من اختيار الإصدار أو الاستضافة. فالشركاء يختلفون كثيرًا في الحجم، وفي عمق خبرتهم المحاسبية والضريبية، وفي تجربتهم مع منظومة الفاتورة الإلكترونية لمصلحة الضرائب المصرية. يقدم لك هذا الدليل اثني عشر سؤالًا تطرحها على كل مرشح، وشكل الإجابة الجيدة، وعلامات التحذير. وهو مكتوب من الجانب المالي، لأن الإدارة المالية هي عادةً من يعيش مع النتيجة.' },
+      { p: 'اختيار شريك أودو هو القرار الأكثر تأثيرًا في نتيجة التطبيق في مصر، أكثر من اختيار الإصدار أو الاستضافة. فالشركاء يختلفون كثيرًا في الحجم، وفي عمق خبرتهم المحاسبية والضريبية، وفي تجربتهم مع منظومة الفاتورة الإلكترونية لمصلحة الضرائب المصرية. والأسئلة الاثنا عشر التالية مكتوبة من الجانب المالي، لأن الإدارة المالية هي عادةً من يعيش مع النتيجة.' },
       { p: 'واقرنه بنموذج التكلفة في مقال [[blog/odoo-implementation-cost-egypt/|كم تكلفة أودو في مصر]]، حتى تقارن الشركاء على النطاق نفسه.' },
-      { h2: 'ماذا تخبرك مستويات شركاء أودو؟' },
-      { p: 'يُدرج الشركاء الرسميون لـ{lat}Odoo{/lat} في دليل الشركاء على موقع {lat}odoo.com{/lat} مع مستوى: {lat}Ready{/lat} أو {lat}Silver{/lat} أو {lat}Gold{/lat}. ووفق اتفاقية الشراكة لدى {lat}Odoo{/lat} (الإصدار {lat}11{/lat} بتاريخ {lat}19{/lat} مايو {lat}2023{/lat}) يتوقف المستوى على ثلاثة معايير: عدد مستخدمي {lat}Enterprise{/lat} الجدد المبيعين سنويًا، وعدد الموظفين الحاصلين على شهادة {lat}Odoo{/lat}، ونسبة الاحتفاظ بالعملاء في مستويي {lat}Silver{/lat} و{lat}Gold{/lat}؛ وتراجع {lat}Odoo{/lat} المستوى كل ربع سنة. ويعرض الدليل أيضًا المراجع والخبراء المعتمدين حسب إصدار {lat}Odoo{/lat}.' },
-      { p: 'المستوى مؤشر مفيد على النشاط التجاري والاعتماد، لكنه لا يخبرك هل يفهم الشريك الضرائب المصرية أو نشاطك أو حجم شركتك. فقد يخصص شريك من مستوى عالٍ فريقًا مبتدئًا لمشروع صغير، وقد يملك شريك أصغر الخبرة التي تحتاجها تمامًا. استخدم المستوى كمدخل واحد، ثم اطرح الأسئلة التالية. المعلومات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}؛ فراجع الدليل والاتفاقية على {lat}odoo.com{/lat} للمعايير السارية.' },
+      { h2: 'مستويات الشركاء تقيس النشاط التجاري' },
+      { p: 'يُدرج الشركاء الرسميون لـ{lat}Odoo{/lat} في دليل الشركاء على موقع {lat}odoo.com{/lat} مع مستوى: {lat}Ready{/lat} أو {lat}Silver{/lat} أو {lat}Gold{/lat}. ووفق اتفاقية الشراكة لدى {lat}Odoo{/lat} (الإصدار {lat}11{/lat} بتاريخ {lat}19{/lat} مايو {lat}2023{/lat}) يتوقف المستوى على ثلاثة معايير: عدد مستخدمي {lat}Enterprise{/lat} الجدد المبيعين سنويًا، وعدد الموظفين الحاصلين على شهادة {lat}Odoo{/lat}، ونسبة الاحتفاظ بالعملاء في مستويي {lat}Silver{/lat} و{lat}Gold{/lat}. وتراجع {lat}Odoo{/lat} المستوى كل ربع سنة. ويعرض الدليل أيضًا المراجع والخبراء المعتمدين حسب إصدار {lat}Odoo{/lat}.' },
+      { p: 'المستوى مؤشر مفيد على النشاط التجاري والاعتماد، لكنه لا يخبرك هل يفهم الشريك الضرائب المصرية أو نشاطك أو حجم شركتك. فقد يخصص شريك من مستوى عالٍ فريقًا مبتدئًا لمشروع صغير، وقد يملك شريك أصغر الخبرة التي تحتاجها تمامًا. استخدم المستوى كمدخل واحد، ثم اطرح الأسئلة التالية. هذه المعلومات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، فراجع الدليل والاتفاقية على {lat}odoo.com{/lat} للمعايير السارية.' },
       { h2: 'ما الأسئلة الاثنا عشر التي تطرحها على شريك أودو؟' },
       { h3: '{lat}1{/lat}. من سيعمل على مشروعنا تحديدًا؟' },
       { p: 'اطلب أسماء مدير المشروع والاستشاريين الوظيفيين والمطورين وأدوارهم وشهاداتهم في {lat}Odoo{/lat}، ونسبة الوقت المخصص لكل منهم. الإجابة الجيدة تسمي أشخاصًا وتتيح لك مقابلتهم. وعلامة التحذير عرض مبيعات قوي يتبعه «فريق» بلا أسماء.' },
@@ -217,8 +218,8 @@ module.exports = {
       { p: 'اطلب نموذج الدعم (عقد أو رصيد ساعات)، وأزمنة استجابة ملتزمًا بها للمشكلات المعطِّلة مثل فاتورة إلكترونية مرفوضة أو فترة مقفلة، وطريقة تحديد نطاق ترقيات الإصدارات وتسعيرها.' },
       { h3: '{lat}12{/lat}. ماذا يقول العقد عن النطاق والتغيير والملكية؟' },
       { p: 'اطلب نطاقًا مكتوبًا بالافتراضات والاستثناءات، وإجراءً للقبول، وسعرًا لطلبات التغيير، وملكية الأكواد المخصصة والتوثيق، وتحديد من يحمل عقد اشتراك {lat}Odoo{/lat}، وكيف يمكنك الانتقال إلى شريك آخر عند الحاجة.' },
-      { h2: 'كيف تقارن الشركاء جنبًا إلى جنب؟' },
-      { p: 'قيّم كل شريك على الجدول نفسه بعد الاجتماعات ومكالمات المراجع. وعدّل أوزان المعايير حسب وضعك؛ فالجدول نقطة بداية.' },
+      { h2: 'جدول واحد لتقييم كل الشركاء' },
+      { p: 'بعد الاجتماعات ومكالمات المراجع ضع درجات كل شريك في النموذج نفسه. وعدّل أوزان المعايير حسب وضعك، فما يلي نقطة بداية.' },
       {
         table: {
           caption: 'جدول بسيط لمقارنة شركاء أودو في مصر',
@@ -264,7 +265,7 @@ module.exports = {
         }
       },
       { h2: 'كيف تدير عملية الاختيار؟' },
-      { p: 'العملية المنظمة تستغرق بضعة أسابيع وتوفر شهورًا من إعادة العمل. كما تجعل القرار قابلًا للدفاع أمام مجلس الإدارة أو الشركاء، لأن كل خطوة تترك سجلًا مكتوبًا يمكن الرجوع إليه عند أي خلاف لاحق مع الشريك.' },
+      { p: 'تستغرق الخطوات الخمس التالية بضعة أسابيع إذا نُفذت بالترتيب، وتوفر شهورًا من إعادة العمل. كما تجعل القرار قابلًا للدفاع أمام مجلس الإدارة أو الشركاء، لأن كل خطوة تترك سجلًا مكتوبًا يمكن الرجوع إليه عند أي خلاف لاحق مع الشريك.' },
       {
         ol: [
           'اكتب مستند النطاق انطلاقًا من أسئلة دليل التكلفة: الكيانات، والفروع، والعمليات، والمستخدمون حسب الدور، والتزامات الفاتورة والإيصال الإلكتروني، والأصناف، والترحيل، والتقارير.',
@@ -274,7 +275,7 @@ module.exports = {
           'اتصل بالمراجع، واملأ جدول التقييم، وتفاوض على شروط العقد، ثم اتخذ القرار وأبلغ الجميع بأسبابه.'
         ]
       },
-      { h2: 'ما علامات التحذير؟' },
+      { h2: 'علامات تستدعي الحذر' },
       {
         ul: [
           'سعر يُعطى قبل أن يسأل أحد عن عملياتك أو فروعك أو أصنافك.',
@@ -285,7 +286,8 @@ module.exports = {
           'إعداد الجميع بصلاحية المدير «لتوفير الوقت».'
         ]
       },
-      { p: 'يعمل [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat} في {lat}MFT{/lat}]] بقيادة محاسبين: نحدد متطلبات المحاسبة والضرائب والفاتورة الإلكترونية والرقابة قبل الإعداد. وأيًا كان الشريك الذي تختاره، فاطرح علينا هذه الأسئلة الاثني عشر أيضًا. هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' }
+      { p: 'يعمل [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat} في {lat}MFT{/lat}]] بقيادة محاسبين: نحدد متطلبات المحاسبة والضرائب والفاتورة الإلكترونية والرقابة قبل الإعداد. وأيًا كان الشريك الذي تختاره، فاطرح علينا هذه الأسئلة الاثني عشر أيضًا.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها.' }
     ],
     faq: [
       { q: 'هل شريك {lat}Gold{/lat} أفضل دائمًا من شريك {lat}Silver{/lat} أو {lat}Ready{/lat}؟', a: 'ليس بالضرورة. فوفق اتفاقية الشراكة لدى {lat}Odoo{/lat} يعكس المستوى عدد مستخدمي {lat}Enterprise{/lat} المبيعين والموظفين المعتمدين ونسبة الاحتفاظ بالعملاء، ولا يقيس ملاءمة الشريك لنشاطك أو حجمك أو متطلبات الضرائب المصرية. تحقق من الفريق والمراجع وخبرة الفاتورة الإلكترونية مباشرة.' },

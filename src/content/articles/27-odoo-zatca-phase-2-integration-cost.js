@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Odoo ZATCA Phase 2 integration: what you actually pay for and how to choose a partner',
     metaTitle: 'Odoo ZATCA Phase 2 Integration: What You Pay For',
-    dek: 'Offers to connect Odoo to ZATCA range from a cheap module installation to a full project, and they rarely say what is included. This guide breaks the work into its real components, explains which ones drive the cost, and lists the questions that separate a capable partner from a module reseller.',
+    dek: 'Offers to connect Odoo to ZATCA range from a cheap module installation to a full project, and they rarely say what is included. The module is the smallest part of the work. Master data, journals, testing and support decide the price.',
     description: 'What drives the cost of Odoo ZATCA Phase 2 integration: onboarding, master data, branches, PoS, credit notes, testing and support, and how to choose a partner.',
     keywords: [
       'Odoo ZATCA integration cost',
@@ -29,18 +29,18 @@ module.exports = {
     ],
     answer: 'In an Odoo ZATCA Phase 2 integration you pay mainly for work, not software: Odoo’s own Saudi e-invoicing module (l10n_sa_edi) is part of its standard localization. The cost comes from cleaning company and customer master data, onboarding each sales journal, configuring branches, point of sale and credit notes, testing in sandbox and simulation, and supporting the system after go-live. Scope, not the module, decides the price.',
     takeaways: [
-      'Odoo’s Saudi e-invoicing module (l10n_sa_edi) is published in Odoo’s source under the LGPL-3 licence; the cost of integration is the work around it.',
+      'Odoo’s Saudi e-invoicing module (l10n_sa_edi) is published in Odoo’s source under the LGPL-3 licence. The cost of integration is the work around it.',
       'Each sales journal must be onboarded separately with an OTP from the Fatoora portal, so branches and point of sale multiply the onboarding and testing effort.',
       'Master data is the largest hidden line: ZATCA-mandated company, branch and customer fields must be complete before onboarding.',
       'Odoo’s documentation warns that once Production mode is used to submit an invoice, it cannot be switched back to Sandbox or Simulation, so testing must be finished first.',
       'A capable partner can show you how they handle warnings (202), rejections (400) and blocked invoice chains, not only how they install the module.'
     ],
     body: [
-      { p: 'Since ZATCA lowered the Phase 2 threshold wave by wave, many smaller establishments running Odoo now receive offers to "connect Odoo to ZATCA". The offers vary enormously, and very few explain what the price covers. This guide does not quote prices; it explains what the work consists of, which parts drive the cost, and how to compare partners. It complements our technical [[blog/zatca-phase-two-odoo-checklist/|ZATCA Phase 2 go-live checklist in Odoo]], which covers the configuration steps themselves.' },
+      { p: 'Smaller establishments running Odoo now receive offers to "connect Odoo to ZATCA", because ZATCA has lowered the Phase 2 threshold wave by wave. The offers vary enormously, and very few explain what the price covers. No prices are quoted here, because the price follows the scope. The configuration steps themselves are in our technical [[blog/zatca-phase-two-odoo-checklist/|ZATCA Phase 2 go-live checklist in Odoo]].' },
       { h2: 'Who needs Phase 2 integration now?' },
-      { p: 'ZATCA integrates taxpayers into Phase 2 in waves, each defined by a revenue threshold and notified in advance. On 24 July 2026 ZATCA announced Wave 25: according to KPMG Saudi Arabia and EY, it covers taxpayers whose revenue subject to VAT exceeded SAR 187,500 in any of 2022, 2023, 2024 or 2025, with integration due by 1 February 2027. EY notes that this is the first wave in which 2025 revenue counts. ZATCA notifies the targeted taxpayers, so check the notification on your own Fatoora account rather than relying on the threshold alone. These facts are as of 8 December 2026.' },
+      { p: 'ZATCA brings taxpayers in wave by wave, each wave defined by a revenue threshold and notified in advance. On 24 July 2026 ZATCA announced Wave 25. According to KPMG Saudi Arabia and EY, it covers taxpayers whose revenue subject to VAT exceeded SAR 187,500 in any of 2022, 2023, 2024 or 2025, with integration due by 1 February 2027. EY notes that this is the first wave in which 2025 revenue counts. ZATCA notifies the targeted taxpayers, so check the notification on your own Fatoora account rather than relying on the threshold alone. These facts are as of 8 December 2026.' },
       { h2: 'What are you actually paying for in an Odoo ZATCA integration?' },
-      { p: 'You are paying for seven components. The module is the smallest of them. Odoo’s Saudi localization documentation lists l10n_sa_edi as the module that "enables ZATCA Phase 2 API integration", with l10n_sa_edi_pos for e-invoicing through point of sale, and the l10n_sa_edi module is published in Odoo’s source code under LGPL-3. The rest is configuration, data and testing.' },
+      { p: 'There are seven components, and the module is the smallest of them. Odoo’s Saudi localization documentation lists l10n_sa_edi as the module that "enables ZATCA Phase 2 API integration", with l10n_sa_edi_pos for e-invoicing through point of sale. The l10n_sa_edi module is published in Odoo’s source code under LGPL-3. The rest is configuration, data and testing.' },
       {
         table: {
           caption: 'Components of an Odoo ZATCA Phase 2 integration and what drives the effort',
@@ -84,11 +84,11 @@ module.exports = {
           ]
         }
       },
-      { h2: 'Why is master data the biggest hidden cost?' },
-      { p: 'Master data is the biggest hidden cost because onboarding and every invoice depend on it, and nobody measures it before the quote. Odoo’s documentation states that all company fields "must be completed accurately to avoid rejection during ZATCA onboarding", and that the same configuration applies to contact forms. Odoo’s own pre-submission checks, visible in its source code, block an invoice if the seller’s state or city is missing, if the company VAT number does not contain 15 digits starting and ending with 3, or if a buyer flagged with a tax identification number has no VAT number.' },
+      { h2: 'Master data is the biggest hidden cost' },
+      { p: 'Onboarding and every invoice depend on it, and nobody measures it before the quote. Odoo’s documentation states that all company fields "must be completed accurately to avoid rejection during ZATCA onboarding", and that the same configuration applies to contact forms. Odoo’s own pre-submission checks are visible in its source code. They block an invoice if the seller’s state or city is missing, or if the company VAT number does not contain 15 digits starting and ending with 3. They also block it if a buyer flagged with a tax identification number has no VAT number.' },
       { p: 'For a company with a few dozen customers this is an afternoon. For a distributor with thousands of B2B customers it is a data project, and it belongs to the finance team, because only they can confirm which VAT number and address is correct.' },
-      { h2: 'How do branches and point of sale change the scope?' },
-      { p: 'Odoo’s documentation states that each sales journal must be onboarded separately. A branch can use the parent company’s sales journal (centralised billing) or its own journal (parallel processing); the branch contact carries the same VAT number as the parent and its own commercial registration number. Every additional journal means another onboarding, another set of tests and another certificate to renew. For point of sale, the PoS invoice journal is onboarded in the same way, and a customer must be assigned to the order so the receipt is processed and reported as an e-invoice.' },
+      { h2: 'Branches and point of sale multiply the work' },
+      { p: 'Odoo’s documentation states that each sales journal must be onboarded separately. A branch can use the parent company’s sales journal (centralised billing) or its own journal (parallel processing). The branch contact carries the same VAT number as the parent and its own commercial registration number. Every additional journal means another onboarding, another set of tests and another certificate to renew. For point of sale, the PoS invoice journal is onboarded in the same way, and a customer must be assigned to the order so the receipt is processed and reported as an e-invoice.' },
       {
         ul: [
           'List every legal entity, branch and point of sale before you request a quote.',
@@ -96,12 +96,12 @@ module.exports = {
           'Ask who will be present with Fatoora portal access to generate OTPs on onboarding day.'
         ]
       },
-      { h2: 'Why does testing matter so much?' },
-      { p: 'Testing matters because the switch to production cannot be undone. Odoo’s documentation describes three modes: Sandbox (a common pre-configured testing environment), Simulation (pre-production, user-specific, run on a duplicate of your live database) and Production. It warns that once the API mode is switched to Production and an invoice is submitted, it cannot be changed back, and that successfully submitted invoices can only be reset to draft in Sandbox or Simulation. A quote without a simulation phase on a copy of your database is a quote that tests on live invoices.' },
-      { h2: 'What happens after go-live?' },
-      { p: 'After go-live, someone must read ZATCA’s responses. Odoo shows them in the invoice chatter: green for accepted, yellow for accepted with warnings, red for rejected. Odoo’s documentation notes that warnings (code 202) are temporarily accepted but may become rejections in the future, and that frequent warnings may trigger investigation, education or auditing by ZATCA. Rejected invoices (400) are not legally valid until corrected and resubmitted. Price this support explicitly; the common causes and fixes are in [[blog/odoo-zatca-invoice-rejected-errors/|why ZATCA rejects Odoo invoices]].' },
+      { h2: 'Simulation before production' },
+      { p: 'The switch to production cannot be undone. Odoo’s documentation describes three modes: Sandbox (a common pre-configured testing environment), Simulation (pre-production, user-specific, run on a duplicate of your live database) and Production. It warns that once the API mode is switched to Production and an invoice is submitted, it cannot be changed back, and that successfully submitted invoices can only be reset to draft in Sandbox or Simulation. A quote without a simulation phase on a copy of your database is a quote that tests on live invoices.' },
+      { h2: 'After go-live, someone has to read ZATCA’s responses' },
+      { p: 'Odoo shows the responses in the invoice chatter: green for accepted, yellow for accepted with warnings, red for rejected. Odoo’s documentation notes that warnings (code 202) are temporarily accepted but may become rejections in the future, and that frequent warnings may trigger investigation, education or auditing by ZATCA. Rejected invoices (400) are not legally valid until corrected and resubmitted. Price this support explicitly. The common causes and fixes are in [[blog/odoo-zatca-invoice-rejected-errors/|why ZATCA rejects Odoo invoices]].' },
       { h2: 'How do you choose an Odoo partner for ZATCA integration?' },
-      { p: 'Choose a partner on evidence of ZATCA work, not on the price of installing a module. Ask each candidate these questions and compare the answers in writing:' },
+      { p: 'Look for evidence of ZATCA work before you look at the price of installing a module. Ask each candidate these questions and compare the answers in writing:' },
       {
         ol: [
           'Which Odoo version and which module will you use: Odoo’s standard l10n_sa_edi or a third-party module? If third-party, who maintains it at the next Odoo version?',
@@ -115,10 +115,10 @@ module.exports = {
         ]
       },
       { h2: 'How do you read a ZATCA integration quote?' },
-      { p: 'Read the quote for its scope and assumptions. A low price that covers "module installation" only is not comparable with a quote that includes data cleaning, simulation and support.' },
+      { p: 'Start with the scope and the assumptions. A low price that covers "module installation" only is not comparable with a quote that includes data cleaning, simulation and support.' },
       {
         ul: [
-          'Included: number of entities, branches, journals and points of sale; document types tested; simulation phase; go-live support period.',
+          'Included: number of entities, branches, journals and points of sale, document types tested, simulation phase and go-live support period.',
           'Assumptions: the state of your master data, availability of your team, Odoo version and hosting.',
           'Exclusions: upgrades, third-party module licences, customer data cleaning, invoice layout changes, other Odoo apps.',
           'Licences: whether your Odoo subscription plan supports the hosting and features you need (check odoo.com/pricing), and whether any third-party module carries its own fee.',
@@ -126,7 +126,8 @@ module.exports = {
         ]
       },
       { p: 'If your integration coincides with a version change, read [[blog/odoo-20-upgrade-plan-17-18-19/|our Odoo upgrade plan]] before signing, and keep your penalty exposure in view with [[blog/saudi-zatca-penalties-audit-readiness/|ZATCA penalties and audit readiness]].' },
-      { p: 'MFT supports Saudi establishments with Phase 2 readiness reviews of existing Odoo setups, Odoo configuration, internal audit support and SEG Audit platform checks on e-invoice data. We do not provide bookkeeping or accounting services inside Saudi Arabia, and we do not publish package prices before scoping. Contact our [[services/odoo-erp/|Odoo ERP team]] for a written scope. This guide is general information as of 8 December 2026; confirm your wave and obligations on your ZATCA account.' }
+      { p: 'MFT supports Saudi establishments with Phase 2 readiness reviews of existing Odoo setups, Odoo configuration, internal audit support and SEG Audit platform checks on e-invoice data. We do not provide bookkeeping or accounting services inside Saudi Arabia, and we do not publish package prices before scoping. Contact our [[services/odoo-erp/|Odoo ERP team]] for a written scope.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Confirm your wave and obligations on your ZATCA account.' }
     ],
     faq: [
       { q: 'Do I have to buy a ZATCA module for Odoo?', a: 'Not necessarily. Odoo’s Saudi localization includes l10n_sa_edi for Phase 2 integration and l10n_sa_edi_pos for point of sale. Third-party modules also exist; if a partner proposes one, ask why, who maintains it and what it costs at each upgrade.' },
@@ -154,7 +155,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'ربط أودو {lat}(Odoo){/lat} بالمرحلة الثانية من الفوترة الإلكترونية: على ماذا تدفع وكيف تختار الشريك',
     metaTitle: 'ربط أودو {lat}(Odoo){/lat} بالمرحلة الثانية: على ماذا تدفع؟',
-    dek: 'تتراوح عروض ربط أودو بهيئة الزكاة والضريبة والجمارك بين تثبيت وحدة جاهزة ومشروع متكامل، ونادرًا ما توضح ما الذي تشمله. يفصّل هذا الدليل العمل إلى مكوناته الحقيقية، ويبيّن أيها يحرك التكلفة، ويسرد الأسئلة التي تميّز الشريك المؤهل عن بائع الوحدات.',
+    dek: 'تتراوح عروض ربط أودو بهيئة الزكاة والضريبة والجمارك بين تثبيت وحدة جاهزة ومشروع متكامل، ونادرًا ما توضح ما الذي تشمله. والوحدة أصغر مكونات العمل، أما السعر فتحدده البيانات الأساسية والدفاتر والاختبار والدعم.',
     description: 'ما الذي يحدد تكلفة ربط أودو بالمرحلة الثانية من الفوترة الإلكترونية: التهيئة والبيانات والفروع ونقاط البيع والاختبار والدعم، وكيف تختار الشريك.',
     keywords: [
       'تكلفة ربط أودو مع الزكاة',
@@ -173,18 +174,18 @@ module.exports = {
     ],
     answer: 'في ربط أودو بالمرحلة الثانية تدفع أساسًا مقابل العمل لا البرنامج: فوحدة الفوترة الإلكترونية السعودية من {lat}Odoo{/lat} نفسها {lat}(l10n_sa_edi){/lat} جزء من حزمتها المحلية القياسية. وتأتي التكلفة من تنقية البيانات الأساسية للمنشأة والعملاء، وتهيئة كل دفتر يومية مبيعات، وضبط الفروع ونقاط البيع والإشعارات الدائنة والمدينة، والاختبار في بيئتي التجربة والمحاكاة، والدعم بعد التشغيل. فالنطاق، لا الوحدة، هو ما يحدد السعر.',
     takeaways: [
-      'وحدة الفوترة الإلكترونية السعودية من {lat}Odoo{/lat} {lat}(l10n_sa_edi){/lat} منشورة في الكود المصدري لـ{lat}Odoo{/lat} بترخيص {lat}LGPL-3{/lat}؛ وتكلفة الربط هي العمل المحيط بها.',
+      'وحدة الفوترة الإلكترونية السعودية من {lat}Odoo{/lat} {lat}(l10n_sa_edi){/lat} منشورة في الكود المصدري لـ{lat}Odoo{/lat} بترخيص {lat}LGPL-3{/lat}. وتكلفة الربط هي العمل المحيط بها.',
       'يجب تهيئة كل دفتر يومية مبيعات على حدة برمز تحقق لمرة واحدة من منصة فاتورة، فتتضاعف أعمال التهيئة والاختبار مع الفروع ونقاط البيع.',
       'البيانات الأساسية هي أكبر بند خفي: فحقول المنشأة والفروع والعملاء التي تشترطها الهيئة يجب أن تكتمل قبل التهيئة.',
       'يحذّر توثيق {lat}Odoo{/lat} من أن استخدام وضع الإنتاج لإرسال فاتورة يمنع الرجوع إلى وضعي التجربة والمحاكاة، فيجب إنهاء الاختبار أولًا.',
       'الشريك المؤهل يستطيع أن يريك كيف يعالج التحذيرات {lat}(202){/lat} والرفض {lat}(400){/lat} وسلاسل الفواتير المتوقفة، لا كيف يثبّت الوحدة فقط.'
     ],
     body: [
-      { p: 'منذ أن خفّضت هيئة الزكاة والضريبة والجمارك حد الإلزام بالمرحلة الثانية موجة بعد موجة، أصبحت منشآت أصغر تعمل على أودو تتلقى عروضًا لـ«ربط {lat}Odoo{/lat} بالهيئة». وتتفاوت هذه العروض تفاوتًا كبيرًا، وقليل منها يوضح ما الذي يغطيه السعر. لا يذكر هذا الدليل أسعارًا، بل يشرح مكونات العمل، وأيها يحرك التكلفة، وكيف تقارن بين الشركاء. وهو مكمّل لمقالنا الفني [[blog/zatca-phase-two-odoo-checklist/|قائمة التشغيل للمرحلة الثانية في {lat}Odoo{/lat}]] الذي يغطي خطوات الإعداد نفسها.' },
+      { p: 'منذ أن خفّضت هيئة الزكاة والضريبة والجمارك حد الإلزام بالمرحلة الثانية موجة بعد موجة، أصبحت منشآت أصغر تعمل على أودو تتلقى عروضًا لـ«ربط {lat}Odoo{/lat} بالهيئة». وتتفاوت هذه العروض تفاوتًا كبيرًا، وقليل منها يوضح ما الذي يغطيه السعر. ولا نذكر هنا أسعارًا، لأن السعر يتبع النطاق. أما خطوات الإعداد نفسها فتجدها في مقالنا الفني [[blog/zatca-phase-two-odoo-checklist/|قائمة التشغيل للمرحلة الثانية في {lat}Odoo{/lat}]].' },
       { h2: 'من يحتاج إلى الربط بالمرحلة الثانية الآن؟' },
-      { p: 'تُدخل الهيئة المكلفين في المرحلة الثانية على موجات، تُحدَّد كل موجة بحد للإيرادات ويُبلَّغ بها المكلفون مسبقًا. وفي {lat}24{/lat} يوليو {lat}2026{/lat} أعلنت الهيئة الموجة الخامسة والعشرين: ووفق {lat}KPMG{/lat} في السعودية و{lat}EY{/lat}، تشمل المكلفين الذين تجاوزت إيراداتهم الخاضعة لضريبة القيمة المضافة {lat}187,500{/lat} ريال في أي من الأعوام {lat}2022{/lat} أو {lat}2023{/lat} أو {lat}2024{/lat} أو {lat}2025{/lat}، على أن يتم الربط في موعد أقصاه {lat}1{/lat} فبراير {lat}2027{/lat}. وتشير {lat}EY{/lat} إلى أنها أول موجة تُحتسب فيها إيرادات {lat}2025{/lat}. والهيئة هي من تُبلغ المكلفين المستهدفين، فتحقق من الإشعار في حسابك على منصة فاتورة بدلًا من الاعتماد على الحد وحده. هذه المعلومات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'تُدخل الهيئة المكلفين في المرحلة الثانية على موجات، تُحدَّد كل موجة بحد للإيرادات ويُبلَّغ بها المكلفون مسبقًا. وفي {lat}24{/lat} يوليو {lat}2026{/lat} أعلنت الهيئة الموجة الخامسة والعشرين. ووفق {lat}KPMG{/lat} في السعودية و{lat}EY{/lat}، تشمل المكلفين الذين تجاوزت إيراداتهم الخاضعة لضريبة القيمة المضافة {lat}187,500{/lat} ريال في أي من الأعوام {lat}2022{/lat} أو {lat}2023{/lat} أو {lat}2024{/lat} أو {lat}2025{/lat}، على أن يكتمل الربط في موعد أقصاه {lat}1{/lat} فبراير {lat}2027{/lat}. وتشير {lat}EY{/lat} إلى أنها أول موجة تُحتسب فيها إيرادات {lat}2025{/lat}. والهيئة هي من تُبلغ المكلفين المستهدفين، فتحقق من الإشعار في حسابك على منصة فاتورة بدلًا من الاعتماد على الحد وحده. هذه المعلومات حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
       { h2: 'على ماذا تدفع فعلًا في ربط أودو بالهيئة؟' },
-      { p: 'تدفع مقابل سبعة مكونات، أصغرها الوحدة نفسها. فتوثيق {lat}Odoo{/lat} للحزمة المحلية السعودية يذكر أن وحدة {lat}l10n_sa_edi{/lat} هي التي تتيح الربط عبر واجهة برمجة المرحلة الثانية، وأن وحدة {lat}l10n_sa_edi_pos{/lat} تتيح الفوترة الإلكترونية عبر نقاط البيع، ووحدة {lat}l10n_sa_edi{/lat} منشورة في الكود المصدري لـ{lat}Odoo{/lat} بترخيص {lat}LGPL-3{/lat}. وما تبقى إعداد وبيانات واختبار.' },
+      { p: 'المكونات سبعة، وأصغرها الوحدة نفسها. فتوثيق {lat}Odoo{/lat} للحزمة المحلية السعودية يذكر أن وحدة {lat}l10n_sa_edi{/lat} هي التي تتيح الربط عبر واجهة برمجة المرحلة الثانية، وأن وحدة {lat}l10n_sa_edi_pos{/lat} تتيح الفوترة الإلكترونية عبر نقاط البيع. ووحدة {lat}l10n_sa_edi{/lat} منشورة في الكود المصدري لـ{lat}Odoo{/lat} بترخيص {lat}LGPL-3{/lat}. وما تبقى إعداد وبيانات واختبار.' },
       {
         table: {
           caption: 'مكونات ربط أودو بالمرحلة الثانية وما يزيد الجهد في كل منها',
@@ -228,11 +229,11 @@ module.exports = {
           ]
         }
       },
-      { h2: 'لماذا تُعد البيانات الأساسية أكبر تكلفة خفية؟' },
-      { p: 'لأن التهيئة وكل فاتورة تعتمد عليها، ولا يقيسها أحد قبل عرض السعر. فتوثيق {lat}Odoo{/lat} ينص على وجوب استكمال كل حقول المنشأة بدقة لتجنب الرفض أثناء التهيئة لدى الهيئة، وعلى أن الإعداد نفسه ينطبق على بطاقات جهات الاتصال. كما أن الفحوص التي يجريها {lat}Odoo{/lat} قبل الإرسال، الظاهرة في كوده المصدري، توقف الفاتورة إذا غابت المنطقة أو المدينة في بيانات البائع، أو إذا لم يتكون الرقم الضريبي للمنشأة من {lat}15{/lat} رقمًا يبدأ وينتهي بالرقم {lat}3{/lat}، أو إذا كان المشتري مسجلًا بنظام تعريف الرقم الضريبي دون رقم ضريبي.' },
+      { h2: 'البيانات الأساسية: أكبر تكلفة خفية' },
+      { p: 'تعتمد التهيئة وكل فاتورة على هذه البيانات، ولا يقيسها أحد قبل عرض السعر. فتوثيق {lat}Odoo{/lat} ينص على وجوب استكمال كل حقول المنشأة بدقة لتجنب الرفض أثناء التهيئة لدى الهيئة، وعلى أن الإعداد نفسه ينطبق على بطاقات جهات الاتصال. والفحوص التي يجريها {lat}Odoo{/lat} قبل الإرسال ظاهرة في كوده المصدري. فهي توقف الفاتورة إذا غابت المنطقة أو المدينة في بيانات البائع، أو إذا لم يتكون الرقم الضريبي للمنشأة من {lat}15{/lat} رقمًا يبدأ وينتهي بالرقم {lat}3{/lat}. وتوقفها كذلك إذا كان المشتري مسجلًا بنظام تعريف الرقم الضريبي دون رقم ضريبي.' },
       { p: 'في منشأة لديها بضع عشرات من العملاء يستغرق ذلك ساعات. أما في موزع لديه آلاف العملاء من قطاع الأعمال فهو مشروع بيانات قائم بذاته، ومكانه الإدارة المالية، لأنها وحدها تستطيع تأكيد الرقم الضريبي والعنوان الصحيحين.' },
-      { h2: 'كيف تغيّر الفروع ونقاط البيع النطاق؟' },
-      { p: 'ينص توثيق {lat}Odoo{/lat} على أن كل دفتر يومية مبيعات يُهيأ على حدة. ويمكن للفرع استخدام دفتر مبيعات المنشأة الأم (فوترة مركزية) أو دفتر خاص به (معالجة متوازية)؛ وتحمل جهة الفرع الرقم الضريبي نفسه للمنشأة الأم مع رقم سجلها التجاري الخاص. وكل دفتر إضافي يعني تهيئة أخرى، ومجموعة اختبارات أخرى، وشهادة أخرى تُجدَّد. أما نقاط البيع فيُهيأ دفتر فواتير نقطة البيع بالطريقة نفسها، ويجب تحديد العميل في الطلب حتى يُعالج الإيصال ويُبلَّغ كفاتورة إلكترونية.' },
+      { h2: 'أثر الفروع ونقاط البيع في النطاق' },
+      { p: 'ينص توثيق {lat}Odoo{/lat} على أن كل دفتر يومية مبيعات يُهيأ على حدة. ويمكن للفرع استخدام دفتر مبيعات المنشأة الأم (فوترة مركزية) أو دفتر خاص به (معالجة متوازية). وتحمل جهة الفرع الرقم الضريبي نفسه للمنشأة الأم مع رقم سجلها التجاري الخاص. وكل دفتر إضافي يعني تهيئة أخرى، ومجموعة اختبارات أخرى، وشهادة أخرى تُجدَّد. أما نقاط البيع فيُهيأ دفتر فواتير نقطة البيع بالطريقة نفسها، ويجب تحديد العميل في الطلب حتى يُعالج الإيصال ويُبلَّغ كفاتورة إلكترونية.' },
       {
         ul: [
           'اذكر كل كيان قانوني وفرع ونقطة بيع قبل طلب عرض السعر.',
@@ -242,10 +243,10 @@ module.exports = {
       },
       { h2: 'لماذا يهم الاختبار إلى هذا الحد؟' },
       { p: 'لأن الانتقال إلى الإنتاج لا رجعة فيه. فتوثيق {lat}Odoo{/lat} يصف ثلاثة أوضاع: التجربة (بيئة اختبار مشتركة مهيأة مسبقًا)، والمحاكاة (ما قبل الإنتاج، خاصة بالمكلف، وتُجرى على نسخة مكررة من قاعدة البيانات الحية)، والإنتاج. ويحذّر من أنه بعد تحويل الوضع إلى الإنتاج وإرسال فاتورة لا يمكن الرجوع، وأن الفواتير المرسلة بنجاح لا تعود إلى المسودة إلا في وضعي التجربة والمحاكاة. فعرض السعر الذي لا يتضمن مرحلة محاكاة على نسخة من قاعدة بياناتك هو عرض يختبر على فواتير حقيقية.' },
-      { h2: 'ماذا يحدث بعد التشغيل؟' },
-      { p: 'بعد التشغيل يجب أن يقرأ أحدٌ ردود الهيئة. ويعرضها {lat}Odoo{/lat} في سجل المحادثة على الفاتورة: الأخضر للقبول، والأصفر للقبول مع تحذيرات، والأحمر للرفض. ويوضح توثيق {lat}Odoo{/lat} أن التحذيرات (الرمز {lat}202{/lat}) مقبولة مؤقتًا لكنها قد تتحول إلى رفض مستقبلًا، وأن تكرارها قد يستدعي تحقيقًا أو توعية أو تدقيقًا من الهيئة. أما الفواتير المرفوضة {lat}(400){/lat} فليست صحيحة نظامًا حتى تُصحَّح وتُعاد. فسعّر هذا الدعم صراحة؛ والأسباب الشائعة وحلولها في مقال [[blog/odoo-zatca-invoice-rejected-errors/|لماذا ترفض الهيئة فواتير أودو]].' },
+      { h2: 'ردود الهيئة تحتاج من يقرؤها بعد التشغيل' },
+      { p: 'يعرض {lat}Odoo{/lat} هذه الردود في سجل المحادثة على الفاتورة: الأخضر للقبول، والأصفر للقبول مع تحذيرات، والأحمر للرفض. ويوضح توثيق {lat}Odoo{/lat} أن التحذيرات (الرمز {lat}202{/lat}) مقبولة مؤقتًا لكنها قد تتحول إلى رفض مستقبلًا، وأن تكرارها قد يستدعي تحقيقًا أو توعية أو تدقيقًا من الهيئة. أما الفواتير المرفوضة {lat}(400){/lat} فليست صحيحة نظامًا حتى تُصحَّح وتُعاد. فسعّر هذا الدعم صراحة. والأسباب الشائعة وحلولها في مقال [[blog/odoo-zatca-invoice-rejected-errors/|لماذا ترفض الهيئة فواتير أودو]].' },
       { h2: 'كيف تختار شريك أودو للربط مع الهيئة؟' },
-      { p: 'اختر الشريك بناءً على دليل عمله الفعلي مع الهيئة، لا على سعر تثبيت وحدة. اطرح على كل مرشح هذه الأسئلة وقارن الإجابات كتابةً:' },
+      { p: 'ابحث عن دليل عمل فعلي مع الهيئة قبل أن تنظر إلى سعر تثبيت الوحدة. اطرح على كل مرشح هذه الأسئلة وقارن الإجابات كتابةً:' },
       {
         ol: [
           'أي إصدار من {lat}Odoo{/lat} وأي وحدة ستستخدمون: الوحدة القياسية {lat}l10n_sa_edi{/lat} أم وحدة طرف ثالث؟ وإن كانت لطرف ثالث فمن يصونها عند الإصدار التالي؟',
@@ -258,11 +259,11 @@ module.exports = {
           'ما التوثيق والتدريب باللغة العربية الذي تسلّمونه ليتمكن فريقنا من معالجة الأخطاء اليومية؟'
         ]
       },
-      { h2: 'كيف تقرأ عرض سعر الربط مع الهيئة؟' },
-      { p: 'اقرأ العرض بنطاقه وافتراضاته. فالسعر المنخفض الذي يغطي «تثبيت الوحدة» فقط لا يُقارن بعرض يشمل تنقية البيانات والمحاكاة والدعم.' },
+      { h2: 'قراءة عرض السعر: النطاق والافتراضات أولًا' },
+      { p: 'السعر المنخفض الذي يغطي «تثبيت الوحدة» فقط لا يُقارن بعرض يشمل تنقية البيانات والمحاكاة والدعم.' },
       {
         ul: [
-          'المشمول: عدد الكيانات والفروع والدفاتر ونقاط البيع؛ وأنواع المستندات المختبرة؛ ومرحلة المحاكاة؛ وفترة دعم التشغيل.',
+          'المشمول: عدد الكيانات والفروع والدفاتر ونقاط البيع، وأنواع المستندات المختبرة، ومرحلة المحاكاة، وفترة دعم التشغيل.',
           'الافتراضات: حالة بياناتك الأساسية، وتوفر فريقك، وإصدار {lat}Odoo{/lat} والاستضافة.',
           'الاستثناءات: الترقيات، وتراخيص وحدات الطرف الثالث، وتنقية بيانات العملاء، وتعديل تصميم الفاتورة، وتطبيقات {lat}Odoo{/lat} الأخرى.',
           'التراخيص: هل تدعم باقة اشتراكك في {lat}Odoo{/lat} الاستضافة والخصائص التي تحتاجها (راجع {lat}odoo.com/pricing{/lat})، وهل لأي وحدة طرف ثالث رسوم مستقلة.',
@@ -270,7 +271,8 @@ module.exports = {
         ]
       },
       { p: 'وإن تزامن الربط مع تغيير الإصدار فاقرأ [[blog/odoo-20-upgrade-plan-17-18-19/|خطة ترقية أودو]] قبل التوقيع، وأبقِ مخاطر الغرامات في الحسبان مع مقال [[blog/saudi-zatca-penalties-audit-readiness/|غرامات الهيئة والاستعداد للفحص]].' },
-      { p: 'تدعم {lat}MFT{/lat} المنشآت في السعودية بمراجعات جاهزية المرحلة الثانية لأنظمة {lat}Odoo{/lat} القائمة، وإعداد {lat}Odoo{/lat}، ودعم التدقيق الداخلي (المراجعة الداخلية)، وفحوص منصة {lat}SEG Audit{/lat} على بيانات الفواتير الإلكترونية. ولا نقدم خدمات مسك الدفاتر أو المحاسبة داخل المملكة، ولا ننشر أسعار باقات قبل تحديد النطاق. تواصل مع [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]] لإعداد نطاق مكتوب. هذا الدليل معلومات عامة حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}؛ فتأكد من موجتك والتزاماتك في حسابك لدى الهيئة.' }
+      { p: 'تدعم {lat}MFT{/lat} المنشآت في السعودية بمراجعات جاهزية المرحلة الثانية لأنظمة {lat}Odoo{/lat} القائمة، وإعداد {lat}Odoo{/lat}، ودعم التدقيق الداخلي (المراجعة الداخلية)، وفحوص منصة {lat}SEG Audit{/lat} على بيانات الفواتير الإلكترونية. ولا نقدم خدمات مسك الدفاتر أو المحاسبة داخل المملكة، ولا ننشر أسعار باقات قبل تحديد النطاق. تواصل مع [[services/odoo-erp/|فريق {lat}Odoo ERP{/lat}]] لإعداد نطاق مكتوب.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. تأكد من موجتك والتزاماتك في حسابك لدى الهيئة.' }
     ],
     faq: [
       { q: 'هل يجب أن أشتري وحدة ربط مع الهيئة لأودو؟', a: 'ليس بالضرورة. فالحزمة المحلية السعودية في {lat}Odoo{/lat} تتضمن {lat}l10n_sa_edi{/lat} للربط بالمرحلة الثانية و{lat}l10n_sa_edi_pos{/lat} لنقاط البيع. وتوجد وحدات لأطراف ثالثة أيضًا؛ فإن اقترح الشريك إحداها فاسأل عن السبب، ومن يصونها، وكم تكلف عند كل ترقية.' },

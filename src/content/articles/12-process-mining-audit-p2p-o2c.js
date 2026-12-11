@@ -22,21 +22,21 @@ module.exports = {
     about: ['Process mining', 'Procure-to-pay', 'Order-to-cash', 'IEEE 1849 XES event log standard', 'Odoo', 'Segregation of duties'],
     answer: 'Process mining for auditors is the analysis of time-stamped event data from the ERP to reconstruct how transactions actually flowed, such as purchase order, receipt, bill and payment, and to compare those real flows with the designed process. It shows every variant of a process across the full population, including skipped approvals, rework, maverick buying and segregation of duties conflicts.',
     takeaways: [
-      'Process mining needs only three fields per event: a case identifier, an activity name and a timestamp; the user and amount make it audit-grade.',
-      'Discovery shows the real flow; conformance checking compares it with the approval matrix and policy.',
+      'Process mining needs only three fields per event: a case identifier, an activity name and a timestamp. The user and amount make it audit-grade.',
+      'Discovery shows the real flow, and conformance checking compares it with the approval matrix and policy.',
       'In procure-to-pay, the classic findings are bills before orders, orders raised after the invoice, changes after approval and the same user at incompatible steps.',
       'You can start with an ERP export and a spreadsheet before buying any tool.',
       'A deviation is a question for the process owner, not proof of fraud: timestamps, backdating and off-system steps all distort the picture.'
     ],
     body: [
-      { p: 'Every audit file on purchasing contains the same flowchart: request, approve, order, receive, bill, pay. It is drawn in a workshop and signed by the process owner. Then the auditor tests a sample of twenty-five orders against it. What nobody tests is how many of the year’s orders actually followed that flowchart, and what the others did instead.' },
-      { p: 'Process mining answers that question from data the ERP already holds. This guide explains what it is, how to build an event log from an ERP such as Odoo, what to look for in procure-to-pay and order-to-cash, how to start without specialist software, and where the method’s limits are. It belongs with [[blog/full-population-testing-ai-vs-sampling/|full-population testing]] and [[blog/continuous-auditing-ai-vs-traditional-audit/|continuous auditing with AI]] in the modern audit toolkit.' },
+      { p: 'Open the purchasing section of an audit file and you will find the same flowchart: request, approve, order, receive, bill, pay. It is drawn in a workshop and signed by the process owner. Then the auditor tests a sample of twenty-five orders against it. What nobody tests is how many of the year’s orders actually followed that flowchart, and what the others did instead.' },
+      { p: 'Process mining answers that question from data the ERP already holds. It belongs with [[blog/full-population-testing-ai-vs-sampling/|full-population testing]] and [[blog/continuous-auditing-ai-vs-traditional-audit/|continuous auditing with AI]] in the modern audit toolkit.' },
       { h2: 'What is process mining?' },
-      { p: 'Process mining is a data analysis technique that reconstructs the actual flow of a business process from time-stamped events recorded in information systems, then compares that flow with the intended design. Instead of asking people how a process works, it reads what the system recorded for every case, step by step.' },
+      { p: 'It is a data analysis technique that reconstructs the actual flow of a business process from time-stamped events recorded in information systems, then compares that flow with the intended design. Instead of asking people how a process works, it reads what the system recorded for every case, step by step.' },
       { p: 'Three uses matter to auditors. Discovery builds the process map from the data. Conformance checking compares each case with the expected sequence and rules. Enhancement adds time, users and amounts to the map, showing where cases wait, loop or change hands. The event data format is standardised: IEEE 1849, the XES standard for exchanging event logs, was revised in 2023.' },
       { h2: 'What is an event log, and how do you get one from Odoo?' },
-      { p: 'An event log is a table in which each row is one event in one case, with at least three fields: case identifier, activity and timestamp. Add the user and the amount and the log becomes usable for audit tests such as approvals and segregation of duties.' },
-      { p: 'In Odoo, the events sit in the records of the main documents and in the change history kept in each record’s chatter. The table shows typical sources for both cycles; field names vary slightly by version, so confirm them in your database.' },
+      { p: 'It is a table in which each row is one event in one case, with at least three fields: case identifier, activity and timestamp. Add the user and the amount and the log becomes usable for audit tests such as approvals and segregation of duties.' },
+      { p: 'In Odoo, the events sit in the records of the main documents and in the change history kept in each record’s chatter. The table shows typical sources for both cycles. Field names vary slightly by version, so confirm them in your database.' },
       { table: {
         caption: 'Typical Odoo sources for a procure-to-pay and order-to-cash event log',
         head: ['Activity', 'Odoo model', 'Timestamp and user to use'],
@@ -53,8 +53,8 @@ module.exports = {
         ]
       } },
       { p: 'Field-level history matters as much as the documents. Status changes and edits to tracked fields are stored in the chatter (the mail.message and mail.tracking.value tables), with the author and time of each change. That is where you find an order whose price changed after approval. Extract it all through a dedicated read-only user, as described in [[blog/connect-ai-to-odoo-continuous-audit/|connecting AI to Odoo for continuous auditing]].' },
-      { h2: 'How does process mining reveal the real procure-to-pay flow?' },
-      { p: 'Discovery groups cases by their exact sequence of activities, called variants. The designed path should be the most common variant; the interesting part is everything else. Findings that process mining of procure-to-pay commonly brings out:' },
+      { h2: 'Procure-to-pay as it actually ran' },
+      { p: 'Discovery groups cases by their exact sequence of activities, called variants. The designed path should be the most common variant. The interesting part is everything else. Findings that process mining of procure-to-pay commonly brings out:' },
       { ul: [
         'Bill before order: the vendor bill is posted, then a purchase order is raised to match it, the pattern often called an after-the-fact order.',
         'Maverick buying: bills with no purchase order at all, from vendors who are not on the approved list or outside agreed contracts.',
@@ -63,9 +63,9 @@ module.exports = {
         'Payment before receipt, or payment of a bill whose receipt is still open, which defeats the three-way match.',
         'Long waits: where cases sit between approval and order, or between bill and payment, which also explains missed early payment discounts.'
       ] },
-      { p: 'Odoo’s own purchase documentation notes that its 3-way matching only works when the bill control policy is set to received quantities, so check that setting before you interpret billing variants. For the control logic behind the match, see [[blog/three-way-match-purchase-controls/|three-way match purchase controls]].' },
+      { p: 'Odoo’s own purchase documentation notes that its 3-way matching only works when the bill control policy is set to received quantities. Check that setting before you interpret billing variants. For the control logic behind the match, see [[blog/three-way-match-purchase-controls/|three-way match purchase controls]].' },
       { h2: 'How do you check conformance against the approval matrix?' },
-      { p: 'Conformance checking turns the approval matrix into rules and tests every case against them. Write each rule so the log can answer it with yes or no:' },
+      { p: 'Turn the matrix into rules and test every case against them. Write each rule so the log can answer it with yes or no:' },
       { ol: [
         'Every order above the threshold has an approval event before the confirmation event.',
         'The approver is a different user from the creator, and holds the authority for the amount.',
@@ -74,9 +74,9 @@ module.exports = {
         'Payment follows a posted bill and, for goods, a validated receipt.',
         'No bill is posted without a purchase order, except for categories the policy exempts, such as utilities.'
       ] },
-      { p: 'Odoo’s Purchase settings include an order approval option above a minimum amount; how approvals are recorded differs by version and configuration, which [[blog/odoo-20-purchase-approvals-automation/|our guide to Odoo 20 purchase approvals]] covers. Report conformance as a rate per rule and per department, and list the non-conforming cases for follow-up. Thresholds should reflect materiality, as set out in [[blog/materiality-isa-320-threshold/|our note on materiality]].' },
-      { h2: 'How does process mining expose segregation of duties conflicts?' },
-      { p: 'Access reviews show who could perform incompatible steps. Process mining shows who actually did, case by case. That difference matters: a conflict in rights is a risk; a conflict in a completed flow is a fact to explain.' },
+      { p: 'Odoo’s Purchase settings include an order approval option above a minimum amount. How approvals are recorded differs by version and configuration, which [[blog/odoo-20-purchase-approvals-automation/|our guide to Odoo 20 purchase approvals]] covers. Report conformance as a rate per rule and per department, and list the non-conforming cases for follow-up. Thresholds should reflect materiality, as set out in [[blog/materiality-isa-320-threshold/|our note on materiality]].' },
+      { h2: 'Segregation of duties conflicts in completed flows' },
+      { p: 'Access reviews show who could perform incompatible steps. Process mining shows who actually did, case by case. That difference matters. A conflict in rights is a risk, while a conflict in a completed flow is a fact to explain.' },
       { table: {
         caption: 'Segregation of duties conflicts that process mining can detect in completed flows',
         head: ['Same user performed', 'Why it matters'],
@@ -89,7 +89,7 @@ module.exports = {
         ]
       } },
       { p: 'Include AI agents and integration users in this test, because they also appear as users in the log. [[blog/ai-segregation-of-duties-internal-controls/|AI and segregation of duties]] and [[blog/segregation-of-duties-odoo/|segregation of duties in Odoo]] explain how to design the rights so that these conflicts cannot happen in the first place.' },
-      { h2: 'What does process mining show in order-to-cash?' },
+      { h2: 'Five order-to-cash patterns worth testing' },
       { ul: [
         'Delivery before credit check or before order confirmation, which bypasses credit control.',
         'Invoices issued before delivery, a cut-off risk at period end.',
@@ -102,24 +102,24 @@ module.exports = {
       { ol: [
         'Choose one cycle and one period, for example procure-to-pay for the last closed quarter.',
         'Export the documents and the chatter status changes listed above, with record ids, dates and users.',
-        'Build one table with the columns case id (the purchase order), activity, timestamp, user and amount; link bills and payments to their order.',
+        'Build one table with the columns case id (the purchase order), activity, timestamp, user and amount. Link bills and payments to their order.',
         'Sort by case and timestamp, then concatenate the activities of each case into one text string: that string is the variant.',
         'Count cases per variant with a pivot table, and compute the time between steps.',
         'Apply the conformance rules as formulas, and list the cases that fail each rule.',
         'Reconcile the case count and amounts to the ledger for the period, so you know the log is complete.',
         'Review the top exceptions with the process owner before calling anything a finding.'
       ] },
-      { p: 'Open-source process mining libraries can read the same table when you outgrow the spreadsheet, and AI assistants can help write the formulas or the query, provided the data stays within your approved environment; see [[blog/ai-financial-data-privacy-egypt-saudi/|AI and financial data privacy]], because user names in the log are personal data.' },
-      { h2: 'What are the limitations of process mining in audit?' },
+      { p: 'Open-source process mining libraries can read the same table when you outgrow the spreadsheet. AI assistants can help write the formulas or the query, provided the data stays within your approved environment. User names in the log are personal data, so read [[blog/ai-financial-data-privacy-egypt-saudi/|AI and financial data privacy]] first.' },
+      { h2: 'Limits of the method' },
       { ul: [
-        'Timestamps describe the system, not reality: a creation date may differ from the business date, and documents can be backdated.',
+        'Timestamps describe what the system recorded: a creation date may differ from the business date, and documents can be backdated.',
         'Off-system steps are invisible: approvals by email or phone leave no event unless someone records them.',
         'Case linking is hard: one bill can cover several orders and one order several bills, so simple logs either duplicate or lose events.',
         'Configuration changes during the year alter what is recorded, which can look like a change in behaviour.',
         'A deviation is not a misstatement or fraud: it is a question for the process owner, as [[blog/ai-financial-fraud-detection/|our article on fraud detection]] stresses for every red flag.'
       ] },
       { quote: 'The flowchart shows how the process was designed. The event log shows how it was run.' },
-      { p: 'Process mining makes the internal audit risk assessment sharper, because it shows where processes really leak; [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit planning]] shows how to feed those results into the plan. At MFT we build event logs straight from the client’s ERP and test the whole population; our [[services/internal-audit/|internal audit service]] can run a first procure-to-pay or order-to-cash review with your team.' }
+      { p: 'Process mining makes the internal audit risk assessment sharper, because it shows where processes really leak. [[blog/ai-internal-audit-risk-assessment-planning/|AI in internal audit planning]] shows how to feed those results into the plan. At MFT we build event logs straight from the client’s ERP and test the whole population. Our [[services/internal-audit/|internal audit service]] can run a first procure-to-pay or order-to-cash review with your team.' }
     ],
     faq: [
       { q: 'Do I need a process mining tool to start?', a: 'No. A first analysis needs only an event log with a case id, activity, timestamp and user, which you can build from an ERP export in a spreadsheet. Specialist tools add visual maps and scale once the approach has proved its value.' },
@@ -144,7 +144,7 @@ module.exports = {
     title: 'التنقيب في العمليات للمراجعين: كيف ترى دورة الشراء والبيع كما حدثت فعلًا',
     metaTitle: 'التنقيب في العمليات للمراجعين: دورة الشراء والبيع في {lat}Odoo{/lat}',
     dek: 'السياسة تقول: طلب ثم استلام ثم فاتورة ثم سداد. أما نظام {lat}ERP{/lat} فيعرف ما حدث فعلًا وبأي ترتيب وعلى يد من. والتنقيب في العمليات يحوّل هذا السجل إلى خريطة يختبرها المراجع، ويمكنك أن تبدأ من ملف مستخرج.',
-    description: 'التنقيب في العمليات ({lat}Process mining{/lat}) للمراجعين: بناء سجل الأحداث من نظام مثل {lat}Odoo{/lat}، واكتشاف دورتي الشراء حتى السداد والبيع حتى التحصيل كما حدثتا، واختبار المطابقة وتعارض المهام.',
+    description: 'التنقيب في العمليات ({lat}Process mining{/lat}) للمراجعين: بناء سجل الأحداث من {lat}Odoo{/lat}، واكتشاف دورتي الشراء والبيع كما حدثتا، واختبار المطابقة وتعارض المهام.',
     keywords: [
       'التنقيب في العمليات',
       'التنقيب في العمليات في المراجعة الداخلية',
@@ -156,21 +156,21 @@ module.exports = {
     about: ['التنقيب في العمليات', 'دورة الشراء حتى السداد', 'دورة البيع حتى التحصيل', 'معيار سجل الأحداث {lat}IEEE 1849 (XES){/lat}', '{lat}Odoo{/lat}', 'الفصل بين المهام'],
     answer: 'التنقيب في العمليات للمراجعين هو تحليل بيانات الأحداث المؤرَّخة في نظام {lat}ERP{/lat} لإعادة بناء المسار الفعلي للمعاملات، كأمر الشراء ثم الاستلام ثم الفاتورة ثم السداد، ومقارنته بالعملية المصممة. وهو يُظهر كل صور العملية في المجتمع الكامل، ومنها الاعتمادات المتجاوَزة وإعادة العمل والشراء خارج الإجراءات وتعارض الفصل بين المهام.',
     takeaways: [
-      'يحتاج التنقيب في العمليات ثلاثة حقول فقط لكل حدث: معرّف الحالة، واسم النشاط، والتوقيت؛ ويجعله المستخدم والمبلغ صالحًا للمراجعة.',
+      'يحتاج التنقيب في العمليات ثلاثة حقول فقط لكل حدث: معرّف الحالة، واسم النشاط، والتوقيت. ويجعله المستخدم والمبلغ صالحًا للمراجعة.',
       'الاكتشاف يُظهر المسار الفعلي، واختبار المطابقة يقارنه بمصفوفة الصلاحيات والسياسة.',
       'في دورة الشراء، أشهر النتائج: فاتورة قبل أمر الشراء، وأمر يُنشأ بعد الفاتورة، وتعديل بعد الاعتماد، والمستخدم نفسه في خطوتين متعارضتين.',
       'يمكنك البدء بملف مستخرج من النظام وجدول بيانات قبل شراء أي أداة.',
       'الانحراف سؤال لصاحب العملية لا دليل احتيال: فالتوقيتات والتأريخ الرجعي والخطوات خارج النظام كلها تشوّه الصورة.'
     ],
     body: [
-      { p: 'كل ملف مراجعة للمشتريات فيه خريطة التدفق نفسها: طلب، فاعتماد، فأمر شراء، فاستلام، ففاتورة، فسداد. تُرسم في ورشة عمل ويوقّعها صاحب العملية، ثم يختبر المراجع عينة من خمسة وعشرين أمرًا مقابلها. أما ما لا يختبره أحد فهو: كم من أوامر السنة اتبع تلك الخريطة فعلًا، وماذا فعل الباقي؟' },
-      { p: 'التنقيب في العمليات يجيب عن هذا السؤال من بيانات يحتفظ بها نظام {lat}ERP{/lat} أصلًا. يشرح هذا الدليل ما هو، وكيف تبني سجل الأحداث من نظام مثل {lat}Odoo{/lat}، وماذا تبحث عنه في دورة الشراء ودورة البيع، وكيف تبدأ دون برنامج متخصص، وأين حدود المنهج. وهو يقف إلى جانب [[blog/full-population-testing-ai-vs-sampling/|اختبار المجتمع الكامل]] و[[blog/continuous-auditing-ai-vs-traditional-audit/|المراجعة المستمرة بالذكاء الاصطناعي]] في أدوات المراجعة الحديثة.' },
+      { p: 'افتح أي ملف مراجعة للمشتريات تجد خريطة التدفق نفسها: طلب، فاعتماد، فأمر شراء، فاستلام، ففاتورة، فسداد. تُرسم في ورشة عمل ويوقّعها صاحب العملية، ثم يختبر المراجع عينة من خمسة وعشرين أمرًا مقابلها. أما ما لا يختبره أحد فهو: كم من أوامر السنة اتبع تلك الخريطة فعلًا، وماذا فعل الباقي؟' },
+      { p: 'يجيب التنقيب في العمليات عن هذا السؤال من بيانات يحتفظ بها نظام {lat}ERP{/lat} أصلًا. وهو يقف إلى جانب [[blog/full-population-testing-ai-vs-sampling/|اختبار المجتمع الكامل]] و[[blog/continuous-auditing-ai-vs-traditional-audit/|المراجعة المستمرة بالذكاء الاصطناعي]] في أدوات المراجعة الحديثة.' },
       { h2: 'ما التنقيب في العمليات؟' },
-      { p: 'التنقيب في العمليات ({lat}Process mining{/lat}) أسلوب لتحليل البيانات يعيد بناء المسار الفعلي لعملية من الأحداث المؤرَّخة المسجّلة في أنظمة المعلومات، ثم يقارنه بالتصميم المقصود. فبدل أن تسأل الناس كيف تعمل العملية، تقرأ ما سجّله النظام لكل حالة خطوة بخطوة.' },
+      { p: 'هو أسلوب لتحليل البيانات ({lat}Process mining{/lat}) يعيد بناء المسار الفعلي لعملية من الأحداث المؤرَّخة المسجّلة في أنظمة المعلومات، ثم يقارنه بالتصميم المقصود. فبدل أن تسأل الناس كيف تعمل العملية، تقرأ ما سجّله النظام لكل حالة خطوة بخطوة.' },
       { p: 'وتهم المراجعَ ثلاثةُ استخدامات. الاكتشاف يبني خريطة العملية من البيانات. واختبار المطابقة يقارن كل حالة بالتسلسل والقواعد المتوقعة. والإثراء يضيف الزمن والمستخدمين والمبالغ إلى الخريطة، فيُظهر أين تنتظر الحالات أو تدور أو تنتقل بين الأيدي. وصيغة بيانات الأحداث موحّدة: فمعيار {lat}IEEE 1849{/lat}، المعروف بمعيار {lat}XES{/lat} لتبادل سجلات الأحداث، رُوجع في {lat}2023{/lat}.' },
       { h2: 'ما سجل الأحداث، وكيف تستخرجه من {lat}Odoo{/lat}؟' },
-      { p: 'سجل الأحداث ({lat}Event log{/lat}) جدول كل صف فيه حدث واحد في حالة واحدة، بثلاثة حقول على الأقل: معرّف الحالة، والنشاط، والتوقيت. أضف المستخدم والمبلغ يصبح السجل صالحًا لاختبارات المراجعة كالاعتمادات والفصل بين المهام.' },
-      { p: 'في {lat}Odoo{/lat} توجد الأحداث في سجلات المستندات الرئيسية وفي سجل التغييرات المحفوظ في سجل المحادثة ({lat}Chatter{/lat}) لكل مستند. ويعرض الجدول المصادر المعتادة للدورتين؛ وتختلف أسماء الحقول قليلًا بين الإصدارات، فتحقّق منها في قاعدة بياناتك.' },
+      { p: 'هو جدول ({lat}Event log{/lat}) كل صف فيه حدث واحد في حالة واحدة، بثلاثة حقول على الأقل: معرّف الحالة، والنشاط، والتوقيت. وإذا أضفت المستخدم والمبلغ صار السجل صالحًا لاختبارات المراجعة كالاعتمادات والفصل بين المهام.' },
+      { p: 'في {lat}Odoo{/lat} توجد الأحداث في سجلات المستندات الرئيسية وفي سجل التغييرات المحفوظ في سجل المحادثة ({lat}Chatter{/lat}) لكل مستند. ويعرض الجدول المصادر المعتادة للدورتين. وتختلف أسماء الحقول قليلًا بين الإصدارات، فتحقّق منها في قاعدة بياناتك.' },
       { table: {
         caption: 'المصادر المعتادة في {lat}Odoo{/lat} لسجل أحداث دورتي الشراء حتى السداد والبيع حتى التحصيل',
         head: ['النشاط', 'النموذج في {lat}Odoo{/lat}', 'التوقيت والمستخدم المستخدَمان'],
@@ -187,7 +187,7 @@ module.exports = {
         ]
       } },
       { p: 'تاريخ تغييرات الحقول لا يقل أهمية عن المستندات. فتغييرات الحالة والتعديلات على الحقول المتتبَّعة تُحفظ في سجل المحادثة (جدولا {lat}mail.message{/lat} و{lat}mail.tracking.value{/lat})، مع صاحب كل تغيير ووقته. وهناك تجد أمر الشراء الذي تغيّر سعره بعد الاعتماد. واستخرج كل ذلك عبر مستخدم مخصص للقراءة فقط، كما في [[blog/connect-ai-to-odoo-continuous-audit/|ربط الذكاء الاصطناعي بـ{lat}Odoo{/lat} للمراجعة المستمرة]].' },
-      { h2: 'كيف يكشف التنقيب في العمليات المسار الفعلي لدورة الشراء؟' },
+      { h2: 'دورة الشراء كما جرت في النظام' },
       { p: 'يجمّع الاكتشاف الحالات حسب تسلسل أنشطتها بالضبط، ويسمّى كل تسلسل «صورة» ({lat}Variant{/lat}). يُفترض أن يكون المسار المصمم هو الأكثر تكرارًا، والمثير هو كل ما عداه. ومن النتائج التي يُظهرها التنقيب في دورة الشراء عادة:' },
       { ul: [
         'فاتورة قبل الأمر: تُرحَّل فاتورة المورد ثم يُنشأ أمر شراء ليطابقها، وهو النمط المعروف بالأمر اللاحق للواقعة.',
@@ -199,7 +199,7 @@ module.exports = {
       ] },
       { p: 'وتنص وثائق {lat}Odoo{/lat} للمشتريات على أن المطابقة الثلاثية لا تعمل إلا إذا كانت سياسة التحكم في الفواتير على الكميات المستلَمة، فتحقق من هذا الإعداد قبل تفسير صور الفوترة. ولمنطق الضابط خلف المطابقة، انظر [[blog/three-way-match-purchase-controls/|ضوابط المطابقة الثلاثية في المشتريات]].' },
       { h2: 'كيف تختبر المطابقة مع مصفوفة الصلاحيات؟' },
-      { p: 'يحوّل اختبار المطابقة ({lat}Conformance checking{/lat}) مصفوفة الصلاحيات إلى قواعد ويختبر كل حالة مقابلها. اكتب كل قاعدة بحيث يجيب السجل عنها بنعم أو لا:' },
+      { p: 'حوّل المصفوفة إلى قواعد واختبر كل حالة مقابلها، وهذا ما يسمّى {lat}Conformance checking{/lat}. واكتب كل قاعدة بحيث يجيب السجل عنها بنعم أو لا:' },
       { ol: [
         'كل أمر فوق الحد له حدث اعتماد قبل حدث التأكيد.',
         'المعتمِد مستخدم مختلف عن المنشئ، ويملك صلاحية المبلغ.',
@@ -209,8 +209,8 @@ module.exports = {
         'لا فاتورة تُرحَّل دون أمر شراء، إلا في الفئات التي تستثنيها السياسة كالمرافق.'
       ] },
       { p: 'تتضمن إعدادات المشتريات في {lat}Odoo{/lat} خيار اعتماد الأوامر فوق مبلغ أدنى، وتختلف طريقة تسجيل الاعتمادات حسب الإصدار والإعداد، وهو ما يغطيه [[blog/odoo-20-purchase-approvals-automation/|دليلنا لاعتمادات المشتريات في {lat}Odoo 20{/lat}]]. وقدّم نتيجة المطابقة كنسبة لكل قاعدة ولكل إدارة، مع قائمة الحالات غير المطابقة للمتابعة. ويجب أن تعكس الحدود الأهمية النسبية كما في [[blog/materiality-isa-320-threshold/|مقالنا عن الأهمية النسبية]].' },
-      { h2: 'كيف يكشف التنقيب في العمليات تعارض الفصل بين المهام؟' },
-      { p: 'مراجعة الصلاحيات تُظهر من كان يستطيع أداء خطوات متعارضة. أما التنقيب في العمليات فيُظهر من أداها فعلًا، حالة بحالة. والفرق مهم: تعارض الصلاحيات خطر، أما التعارض في مسار مكتمل فواقعة تحتاج تفسيرًا.' },
+      { h2: 'تعارض المهام في المسارات المكتملة' },
+      { p: 'تُظهر مراجعة الصلاحيات من كان يستطيع أداء خطوات متعارضة. أما التنقيب في العمليات فيُظهر من أداها فعلًا، حالة بحالة. والفرق مهم: تعارض الصلاحيات خطر، أما التعارض في مسار مكتمل فواقعة تحتاج تفسيرًا.' },
       { table: {
         caption: 'تعارضات الفصل بين المهام التي يكشفها التنقيب في المسارات المكتملة',
         head: ['المستخدم نفسه قام بـ', 'لماذا يهم'],
@@ -223,7 +223,7 @@ module.exports = {
         ]
       } },
       { p: 'أدخل وكلاء الذكاء الاصطناعي ومستخدمي التكامل في هذا الاختبار، لأنهم يظهرون أيضًا كمستخدمين في السجل. ويشرح مقالا [[blog/ai-segregation-of-duties-internal-controls/|الذكاء الاصطناعي والفصل بين المهام]] و[[blog/segregation-of-duties-odoo/|الفصل بين المهام في {lat}Odoo{/lat}]] كيف تصمم الصلاحيات بحيث لا تقع هذه التعارضات من الأساس.' },
-      { h2: 'ماذا يُظهر التنقيب في دورة البيع حتى التحصيل؟' },
+      { h2: 'أنماط تستحق الاختبار في دورة البيع حتى التحصيل' },
       { ul: [
         'التسليم قبل فحص الائتمان أو قبل تأكيد الأمر، وهو تجاوز لضابط الائتمان.',
         'فواتير تصدر قبل التسليم، وهو خطر فصل زمني في نهاية الفترة.',
@@ -236,24 +236,24 @@ module.exports = {
       { ol: [
         'اختر دورة واحدة وفترة واحدة، كدورة الشراء حتى السداد لآخر ربع مقفل.',
         'استخرج المستندات وتغييرات الحالة في سجل المحادثة المذكورة أعلاه، بأرقام السجلات والتواريخ والمستخدمين.',
-        'ابنِ جدولًا واحدًا بالأعمدة: معرّف الحالة (أمر الشراء)، والنشاط، والتوقيت، والمستخدم، والمبلغ؛ واربط الفواتير والمدفوعات بأمرها.',
+        'ابنِ جدولًا واحدًا بالأعمدة: معرّف الحالة (أمر الشراء)، والنشاط، والتوقيت، والمستخدم، والمبلغ، ثم اربط الفواتير والمدفوعات بأمرها.',
         'رتّب حسب الحالة ثم التوقيت، واجمع أنشطة كل حالة في نص واحد: هذا النص هو «الصورة».',
         'احسب عدد الحالات لكل صورة بجدول محوري، واحسب الزمن بين الخطوات.',
         'طبّق قواعد المطابقة كمعادلات، واسرد الحالات التي تخالف كل قاعدة.',
         'طابق عدد الحالات والمبالغ مع الدفاتر للفترة، لتعرف أن السجل كامل.',
         'راجع أبرز الاستثناءات مع صاحب العملية قبل تسمية أي شيء ملاحظة.'
       ] },
-      { p: 'وحين يضيق جدول البيانات تستطيع مكتبات التنقيب مفتوحة المصدر قراءة الجدول نفسه، ويمكن لمساعدات الذكاء الاصطناعي المساعدة في كتابة المعادلات أو الاستعلام، بشرط بقاء البيانات داخل بيئتك المعتمدة؛ وانظر [[blog/ai-financial-data-privacy-egypt-saudi/|الذكاء الاصطناعي وخصوصية البيانات المالية]]، لأن أسماء المستخدمين في السجل بيانات شخصية.' },
-      { h2: 'ما حدود التنقيب في العمليات في المراجعة؟' },
+      { p: 'وحين يضيق جدول البيانات تستطيع مكتبات التنقيب مفتوحة المصدر قراءة الجدول نفسه، ويمكن لمساعدات الذكاء الاصطناعي المساعدة في كتابة المعادلات أو الاستعلام، بشرط بقاء البيانات داخل بيئتك المعتمدة. وانظر [[blog/ai-financial-data-privacy-egypt-saudi/|الذكاء الاصطناعي وخصوصية البيانات المالية]]، لأن أسماء المستخدمين في السجل بيانات شخصية.' },
+      { h2: 'حدود المنهج' },
       { ul: [
-        'التوقيتات تصف النظام لا الواقع: فتاريخ الإنشاء قد يختلف عن تاريخ العمل، وقد تُؤرَّخ المستندات بأثر رجعي.',
+        'التوقيتات تصف ما سجّله النظام: فتاريخ الإنشاء قد يختلف عن تاريخ العمل، وقد تُؤرَّخ المستندات بأثر رجعي.',
         'الخطوات خارج النظام غير مرئية: الاعتماد بالبريد أو الهاتف لا يترك حدثًا ما لم يسجّله أحد.',
         'ربط الحالات صعب: قد تغطي فاتورة واحدة عدة أوامر، ويقابل الأمر الواحد عدة فواتير، فتكرر السجلات البسيطة الأحداث أو تفقدها.',
         'تغييرات الإعدادات خلال السنة تغيّر ما يُسجَّل، وقد تبدو كتغيّر في السلوك.',
         'الانحراف ليس تحريفًا ولا احتيالًا: إنه سؤال لصاحب العملية، كما يؤكد [[blog/ai-financial-fraud-detection/|مقالنا عن كشف الاحتيال]] لكل مؤشر خطر.'
       ] },
       { quote: 'خريطة التدفق تُظهر كيف صُممت العملية، وسجل الأحداث يُظهر كيف أُديرت.' },
-      { p: 'التنقيب في العمليات يجعل تقييم مخاطر المراجعة الداخلية أدق، لأنه يُظهر أين تتسرب العمليات فعلًا؛ ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تخطيط المراجعة الداخلية]] كيف تُدخل نتائجه في الخطة. وفي {lat}MFT{/lat} نبني سجلات الأحداث مباشرة من نظام {lat}ERP{/lat} لدى العميل ونختبر المجتمع كله؛ ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا تنفيذ أول مراجعة لدورة الشراء أو البيع مع فريقك.' }
+      { p: 'يجعل التنقيب في العمليات تقييم مخاطر المراجعة الداخلية أدق، لأنه يُظهر أين تتسرب العمليات فعلًا، ويشرح مقال [[blog/ai-internal-audit-risk-assessment-planning/|الذكاء الاصطناعي في تخطيط المراجعة الداخلية]] كيف تُدخل نتائجه في الخطة. وفي {lat}MFT{/lat} نبني سجلات الأحداث مباشرة من نظام {lat}ERP{/lat} لدى العميل ونختبر المجتمع كله. ويمكن لـ[[services/internal-audit/|خدمة المراجعة الداخلية]] لدينا تنفيذ أول مراجعة لدورة الشراء أو البيع مع فريقك.' }
     ],
     faq: [
       { q: 'هل أحتاج إلى أداة تنقيب في العمليات لأبدأ؟', a: 'لا. التحليل الأول يحتاج فقط سجل أحداث فيه معرّف الحالة والنشاط والتوقيت والمستخدم، ويمكنك بناؤه من ملف مستخرج في جدول بيانات. وتضيف الأدوات المتخصصة الخرائط المرئية والقدرة على الحجم بعد أن يثبت المنهج قيمته.' },

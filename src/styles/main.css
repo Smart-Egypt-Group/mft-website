@@ -366,7 +366,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .risk-findings .sev-high .finding-tag { color: var(--sev-high-text); }
 .risk-findings .sev-medium { border-inline-start-color: var(--sev-medium); }
 .risk-findings .sev-medium .finding-tag { color: var(--sev-medium-text); }
-.js-motion .live-dot { animation: live 1.8s ease-out infinite; }
+/* Three pulses, then still: a status dot should not blink for as long as the page is open (WCAG 2.2.2). */
+.js-motion .live-dot { animation: live 1.6s ease-out 3; }
 @keyframes live { 0% { box-shadow: 0 0 0 0 rgba(27, 183, 205, 0.6); } 100% { box-shadow: 0 0 0 10px rgba(27, 183, 205, 0); } }
 .js-motion:not(.hero-seen) .scan-fill { transform-origin: left; animation: scanfill 2.4s cubic-bezier(.3,.6,.3,1) .5s both; }
 [dir="rtl"] .js-motion:not(.hero-seen) .scan-fill { transform-origin: right; }
@@ -997,3 +998,88 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .result-table { width: 100%; border-collapse: collapse; margin: 4px 0 10px; }
 .result-table th, .result-table td { padding: 8px 0; border-bottom: 1px solid var(--line); text-align: start; }
 .result-table td { text-align: end; font-weight: 800; color: var(--navy); font-variant-numeric: tabular-nums; }
+
+/* ---------- Blog index: search and topic filter (shown by blog.js) ---------- */
+.blog-tools[hidden], .blog-empty[hidden], .post-list[hidden], .post-card[hidden] { display: none !important; }
+.blog-tools { margin: 0 0 28px; }
+.blog-tools .blog-search { margin-bottom: 16px; }
+.topic-filter { border: 0; padding: 0; margin: 0 0 14px; min-width: 0; }
+.topic-filter legend { padding: 0; margin-bottom: 8px; font-size: var(--fs-small); font-weight: 700; color: var(--navy); }
+.chip-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-btn {
+  min-height: 44px; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--white); color: var(--navy); font: inherit; font-size: var(--fs-small); font-weight: 700; cursor: pointer;
+}
+.chip-btn:hover { border-color: var(--navy); }
+.chip-btn[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.chip-btn:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.blog-count { margin: 0; font-size: var(--fs-small); font-weight: 600; color: var(--ink-3); min-height: 1.4em; }
+.blog-empty { padding: 26px 0; color: var(--ink-2); border-top: 1px solid var(--line); }
+/* Long list: let the browser skip layout and paint for cards far off screen. */
+.page-blog .post-card { content-visibility: auto; contain-intrinsic-size: auto 190px; }
+
+/* ---------- Article: table of contents, closing note, previous / next ---------- */
+.toc { margin: 0 0 32px; border: 1px solid var(--line); border-radius: 6px; }
+.toc summary { padding: 14px 18px; font-weight: 700; color: var(--navy); cursor: pointer; }
+.toc summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.toc ol { margin: 0; padding: 0 18px 14px; padding-inline-start: 38px; }
+.toc li { margin-bottom: 8px; font-size: 1rem; line-height: 1.5; color: var(--ink-3); }
+.article-body .toc li a { color: var(--ink-2); font-weight: 500; text-decoration: none; }
+.article-body .toc li a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.article-body .toc li a[aria-current="true"] { color: var(--navy); font-weight: 700; }
+/* Wide screens: the list sits beside the text and follows the reader. It is a zero-height sticky box
+   pushed into the side margin, so the article column keeps its width and nothing shifts. */
+@media (min-width: 1400px) {
+  .toc { position: sticky; top: calc(var(--header-h) + 24px); z-index: 1; height: 0; width: 250px; margin: 0; margin-inline-start: calc(100% + 40px); border: 0; }
+  .toc summary { padding: 0 0 10px; list-style: none; cursor: default; pointer-events: none; font-size: var(--fs-small); }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc nav { max-height: calc(100vh - var(--header-h) - 96px); overflow-y: auto; }
+  .toc ol { padding: 0; padding-inline-start: 20px; }
+  .toc li { font-size: var(--fs-small); }
+}
+.article-note { margin: 36px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--mist); }
+.article-body .article-note p { margin: 0; font-size: 0.9375rem; line-height: 1.65; color: var(--ink-2); max-width: none; }
+.post-nav { padding-block: 0 8px; }
+.post-nav-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.post-nav-link { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); }
+.post-nav-link:hover { border-color: var(--navy); }
+.post-nav-link.is-newer { text-align: end; }
+.post-nav-label { font-size: var(--fs-small); font-weight: 700; color: var(--cyan-text); }
+.post-nav-title { font-weight: 600; line-height: 1.4; }
+@media (max-width: 699px) { .post-nav-inner { grid-template-columns: 1fr; } .post-nav-link.is-newer { text-align: start; } .post-nav-inner > span { display: none; } }
+@media print { .blog-tools, .toc, .post-nav { display: none !important; } }
+
+/* ---------- Page-to-page cross-fade (CSS only; browsers without it navigate as before) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+}
+
+/* ---------- Mobile menu: page behind does not scroll; a long menu scrolls inside itself ---------- */
+@media (max-width: 1079px) {
+  html.nav-locked, html.nav-locked body { overflow: hidden; }
+  .site-nav { max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain; }
+}
+
+/* ---------- Tools: result actions (copy link, print) ---------- */
+.tool-actions { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 12px 0 0; }
+.tool-actions .btn-link { min-height: 44px; padding: 0; background: none; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+@media print {
+  .tool-actions, .tool-form .cta-row, .wa-float, .see-also, .tool-related { display: none !important; }
+  .tool-result[hidden] { display: none !important; }
+}
+
+/* ---------- Back to top (main.js adds it on long pages) ---------- */
+.top-sentinel { position: absolute; top: 0; inset-inline-start: 0; width: 1px; height: 200vh; pointer-events: none; visibility: hidden; }
+.to-top {
+  position: fixed; bottom: 20px; inset-inline-start: 16px; z-index: 40; width: 48px; height: 48px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line-strong); border-radius: 50%; background: var(--white); color: var(--navy); cursor: pointer;
+  box-shadow: 0 6px 18px rgba(16, 27, 58, 0.16);
+}
+.to-top[hidden] { display: none; }
+.to-top:hover { border-color: var(--navy); }
+.to-top:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.glossary-item[hidden] { display: none; }
+.glossary-search { margin-bottom: 8px; }
+@media print { .to-top, .glossary-search { display: none !important; } }

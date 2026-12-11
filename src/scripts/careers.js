@@ -112,7 +112,7 @@
         form.job.value = j.id;
         form.hidden = false; done.hidden = true; say('');
         detail.hidden = false;
-        detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        detail.scrollIntoView({ behavior: window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
         document.getElementById('cr-title').focus({ preventScroll: true });
         try { document.title = name(j) + (EN ? ' | Careers | MFT' : ' | الوظائف | MFT'); } catch (e) {}
       })

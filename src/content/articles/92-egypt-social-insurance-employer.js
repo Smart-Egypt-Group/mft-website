@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'Social insurance for employers in Egypt: rates, 2026 wage limits, payments and penalties',
     metaTitle: 'Social Insurance in Egypt for Employers (2026 Rates)',
-    dek: 'Under Law 148 of 2019 the employer pays 18.75% and the employee 11% of the insurable wage, within limits that rise every January. This guide sets out the 2026 limits, the announced 2027 figures, registration, monthly payment, delay charges and the reconciliation an inspector expects.',
+    dek: 'Under Law 148 of 2019 the employer pays 18.75% and the employee 11% of the insurable wage, within limits that rise every January. The 2026 range is EGP 2,700 to 16,700 a month, and EGP 3,200 to 19,300 is announced for 2027.',
     description: 'Social insurance in Egypt for employers: employer 18.75% and employee 11%, 2026 insurable wage EGP 2,700 to 16,700, 2027 limits, payment and penalties.',
     keywords: [
       'social insurance in Egypt for employers',
@@ -32,8 +32,8 @@ module.exports = {
       'Late contributions carry an additional amount linked to Treasury bill and bond yields plus 2%, waived if payment is made within 15 days of the due date, according to reports of Article 121 of the law.'
     ],
     body: [
-      { p: 'Social insurance is the payroll cost that Egyptian employers pay every month and review least. It is calculated on a different base from salary tax, it has its own limits that change every January, and its errors show up years later, when an employee claims a pension or when the tax inspector compares the payroll register with the wages reported to the insurance authority. This guide explains social insurance in Egypt for employers as of 9 December 2026: the rates, the 2026 limits and the announced 2027 figures, registration, payment, delay charges and the reconciliation to keep.' },
-      { p: 'Salary tax is covered in our guide to [[blog/egypt-payroll-tax-2026/|payroll tax in Egypt for 2026]], and our free [[tools/egypt-payroll-tax-calculator/|Egypt payroll tax calculator]] applies the employee contribution and the 2026 limits before computing the tax. This article focuses on the employer’s side.' },
+      { p: 'Social insurance is the payroll cost that Egyptian employers pay every month and review least. It is calculated on a different base from salary tax, and it has its own limits that change every January. Its errors show up years later, when an employee claims a pension or when the tax inspector compares the payroll register with the wages reported to the insurance authority.' },
+      { p: 'Salary tax is covered in our guide to [[blog/egypt-payroll-tax-2026/|payroll tax in Egypt for 2026]], and our free [[tools/egypt-payroll-tax-calculator/|Egypt payroll tax calculator]] applies the employee contribution and the 2026 limits before computing the tax.' },
       { h2: 'What are the social insurance rates in Egypt for employers and employees?' },
       { p: 'Under the Social Insurance and Pensions Law No. 148 of 2019, the employer contributes 18.75% and the employee 11% of the insurable wage, according to PwC’s summary of Egyptian taxes and Deloitte’s Middle East tax notes. The employer deducts the employee’s 11% from the salary and pays both shares to the National Organization for Social Insurance. The law took effect on 1 January 2020, except for some provisions, and has since been amended, including by Law No. 8 of 2024 according to the ILO NATLEX database.' },
       { p: 'Deloitte also lists a rate of 21% for managers and board members who are listed in the commercial register, separately from the standard 18.75%. If your executives or owner-managers are on the payroll, confirm which category the authority applies to each of them before you budget.' },
@@ -49,31 +49,31 @@ module.exports = {
         ]
       } },
       { p: 'The figures are our arithmetic on the published rates and limits. They do not include other payroll-related contributions, such as the Martyrs Fund contribution under Law No. 4 of 2021 that PwC mentions, or the comprehensive health insurance contributions, which should be modelled separately.' },
-      { h2: 'What are the insurable wage limits for 2027?' },
-      { p: 'Egyptian press reports of the National Organization for Social Insurance announcement give a minimum insurable wage of EGP 3,200 and a maximum of EGP 19,300 a month from January 2027, up from EGP 2,700 and EGP 16,700. At those limits, the employer’s monthly share would range from EGP 600 to EGP 3,618.75, by our arithmetic on the 18.75% rate. We have not seen the authority’s decision itself; confirm the figures on nosi.gov.eg before the January 2027 payroll.' },
+      { h2: 'The announced 2027 limits and the January payroll' },
+      { p: 'Egyptian press reports of the National Organization for Social Insurance announcement give a minimum insurable wage of EGP 3,200 and a maximum of EGP 19,300 a month from January 2027, up from EGP 2,700 and EGP 16,700. At those limits, the employer’s monthly share would range from EGP 600 to EGP 3,618.75, by our arithmetic on the 18.75% rate. We have not seen the authority’s decision itself, so confirm the figures on nosi.gov.eg before the January 2027 payroll.' },
       { p: 'Updating the limits is a recurring January control. A payroll that still uses the 2026 maximum in January 2027 under-deducts the employee share, under-pays the employer share and understates the deduction used in the salary tax computation, so three figures are wrong from the first month.' },
       { h2: 'How does an employer register and report employees?' },
-      { p: 'The employer opens a file with the social insurance office that covers its activity, and registers each new employee. The National Organization for Social Insurance states that the employer, or a person it authorises, submits Form 1 for each employee joining the service, on paper or electronically, and press reports of the authority’s guidance state that private-sector employers must register a new employee within two weeks of the joining date.' },
+      { p: 'The employer opens a file with the social insurance office that covers its activity, and registers each new employee. The National Organization for Social Insurance states that the employer, or a person it authorises, submits Form 1 for each employee joining the service, on paper or electronically. Press reports of the authority’s guidance state that private-sector employers must register a new employee within two weeks of the joining date.' },
       { ol: [
         'Register the employer and keep the employer file number on every payroll and payment record.',
         'Register each new joiner on Form 1 within two weeks, with the documents the office requires.',
         'Report wage changes so that the insurable wage on file matches the payroll.',
-        'Notify the end of service promptly when an employee leaves; press reports describe a financial penalty for private-sector employers who notify late.',
+        'Notify the end of service promptly when an employee leaves. Press reports describe a financial penalty for private-sector employers who notify late.',
         'Keep the office’s confirmations with the employee file.'
       ] },
-      { h2: 'When are contributions due and what are the penalties for late payment?' },
-      { p: 'Monthly contributions fall due from the first day of the month following the month they relate to, according to reports of the law’s provisions. If they are paid late, Article 121 imposes an additional amount for each month of delay, calculated at the average yield of Treasury bills and bonds issued in the month before the payment was due plus 2%, and the additional amount is waived if the employer pays within 15 days of the due date, according to Egyptian press and legal commentary on the law. The rate therefore moves with Treasury yields; it is not a fixed fine.' },
+      { h2: 'Due dates and the cost of paying late' },
+      { p: 'Monthly contributions fall due from the first day of the month following the month they relate to, according to reports of the law’s provisions. According to Egyptian press and legal commentary on the law, Article 121 imposes an additional amount for each month of delay when they are paid late. It is calculated at the average yield of Treasury bills and bonds issued in the month before the payment was due, plus 2%, and it is waived if the employer pays within 15 days of the due date. The charge therefore moves with Treasury yields and differs from a fixed fine.' },
       { p: 'Because these details come from secondary sources, check the current text of Articles 121 and 122 and the executive regulations, or the authority’s own guidance, before you rely on a specific rate or grace period. The practical rule does not change: pay on time every month, and treat the 15-day window as a safety margin, not as the deadline.' },
-      { h2: 'How should the employer record social insurance in the books?' },
-      { p: 'Record the two shares separately, because they behave differently. The employee’s 11% is a deduction from gross pay held for the authority; the employer’s 18.75% is a cost of employment. A simple structure keeps both visible:' },
+      { h2: 'In the ledger: a held deduction and an employment cost' },
+      { p: 'Record the two shares separately, because they behave differently. The employee’s 11% comes out of gross pay and is held for the authority, while the employer’s 18.75% is a cost of employment. A simple structure keeps both visible:' },
       { ul: [
         'Gross salaries expense, with the employee contribution credited to a social insurance payable account at each payroll run.',
         'A separate employer social insurance expense account, credited to the same payable account.',
         'Payments to the authority debited to the payable account, so its balance at month end equals contributions due but not yet paid.',
         'A monthly check that the payable balance agrees with the authority’s statement of account.'
       ] },
-      { h2: 'How should social insurance reconcile with payroll and tax?' },
-      { p: 'The tax inspector compares the payroll register with the payroll tax filings and with the wages reported for social insurance. Our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]] calls this the three-way tie-out, and it is where most payroll findings start. Prepare it monthly and close it annually:' },
+      { h2: 'The three-way tie-out with payroll and salary tax' },
+      { p: 'The tax inspector compares the payroll register with the payroll tax filings and with the wages reported for social insurance. Our [[blog/egypt-tax-inspection-readiness/|tax inspection readiness guide]] treats this comparison as a core check, and it is where most payroll findings start. Prepare it monthly and close it annually:' },
       { ol: [
         'Headcount: employees on the payroll versus employees registered with the insurance office, with joiners and leavers explained.',
         'Wages: insurable wage per employee on file versus the payroll, after applying the minimum and maximum.',
@@ -82,7 +82,8 @@ module.exports = {
         'Tax: the employee contribution deducted in the salary tax computation versus the contribution actually withheld.'
       ] },
       { p: 'Common gaps are staff working before they are registered, allowances paid outside the payroll, insurable wages not updated in January and contributions posted to a single expense account without an employee breakdown. Each one is a control failure that a monthly reconciliation catches early. The wider list is in our hub on [[blog/egypt-tax-problems-legal-solutions/|tax problems and legal solutions in Egypt]].' },
-      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] reconciles payroll, social insurance and the ledger, and our [[services/odoo-erp/|Odoo team]] configures payroll so that contributions, limits and the general ledger come from the same data. This guide is general information as of 9 December 2026, not legal advice; confirm rates, limits and procedures with the National Organization for Social Insurance and your adviser.' }
+      { p: 'MFT’s [[services/tax-solutions/|tax solutions team]] reconciles payroll, social insurance and the ledger, and our [[services/odoo-erp/|Odoo team]] configures payroll so that contributions, limits and the general ledger come from the same data.' },
+      { p: 'This article is general information as of 9 December 2026, not advice for a specific company. It is not legal advice. Confirm rates, limits and procedures with the National Organization for Social Insurance and your adviser.' }
     ],
     faq: [
       { q: 'What percentage does the employer pay for social insurance in Egypt?', a: 'The employer pays 18.75% of the employee’s insurable wage and deducts 11% from the employee, according to PwC and Deloitte. Deloitte lists 21% for managers and board members listed in the commercial register.' },
@@ -115,7 +116,7 @@ module.exports = {
     updated: '2026-12-09',
     title: 'التأمينات الاجتماعية على صاحب العمل في مصر: النسب وحدود أجر الاشتراك {lat}2026{/lat} والسداد والغرامات',
     metaTitle: 'نسبة التأمينات على صاحب العمل في مصر {lat}2026{/lat}',
-    dek: 'وفق القانون رقم {lat}148{/lat} لسنة {lat}2019{/lat} يؤدي صاحب العمل {lat}18.75%{/lat} والعامل {lat}11%{/lat} من أجر الاشتراك، في حدود ترتفع كل يناير. يعرض هذا الدليل حدود {lat}2026{/lat}، وأرقام {lat}2027{/lat} المعلنة، والتسجيل، والسداد الشهري، والمبالغ الإضافية للتأخير، والمطابقة التي ينتظرها الفاحص.',
+    dek: 'وفق القانون رقم {lat}148{/lat} لسنة {lat}2019{/lat} يؤدي صاحب العمل {lat}18.75%{/lat} والعامل {lat}11%{/lat} من أجر الاشتراك، في حدود ترتفع كل يناير. وحدّا {lat}2026{/lat} هما {lat}2,700{/lat} و{lat}16,700{/lat} جنيه شهريًا، والمعلن لعام {lat}2027{/lat} هو {lat}3,200{/lat} و{lat}19,300{/lat} جنيه.',
     description: 'نسبة التأمينات على صاحب العمل في مصر: {lat}18.75%{/lat} والعامل {lat}11%{/lat}، وأجر الاشتراك {lat}2026{/lat} من {lat}2,700{/lat} إلى {lat}16,700{/lat} جنيه، وحدود {lat}2027{/lat}، والسداد والجزاءات.',
     keywords: [
       'نسبة التأمينات على صاحب العمل',
@@ -137,8 +138,8 @@ module.exports = {
       'يترتب على تأخير الاشتراكات مبلغ إضافي مرتبط بعائد أذون وسندات الخزانة مضافًا إليه {lat}2%{/lat}، ويُعفى منه من يسدد خلال {lat}15{/lat} يومًا من تاريخ الاستحقاق، وفق ما نُشر عن المادة {lat}121{/lat} من القانون.'
     ],
     body: [
-      { p: 'التأمينات الاجتماعية هي تكلفة المرتبات التي يدفعها صاحب العمل في مصر كل شهر ويراجعها أقل من غيرها. فهي تُحسب على وعاء مختلف عن ضريبة المرتبات، ولها حدود خاصة تتغير كل يناير، وتظهر أخطاؤها بعد سنوات، حين يطالب العامل بمعاشه أو حين يقارن الفاحص الضريبي سجل المرتبات بالأجور المبلغة للتأمينات. يشرح هذا الدليل نسبة التأمينات على صاحب العمل في مصر حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}: النسب، وحدود {lat}2026{/lat}، وأرقام {lat}2027{/lat} المعلنة، والتسجيل، والسداد، والمبالغ الإضافية للتأخير، والمطابقة الواجب الاحتفاظ بها.' },
-      { p: 'ويشرح دليلنا عن [[blog/egypt-payroll-tax-2026/|ضريبة المرتبات في مصر {lat}2026{/lat}]] جانب الضريبة، وتطبّق [[tools/egypt-payroll-tax-calculator/|حاسبة ضريبة المرتبات المجانية]] حصة العامل وحدود {lat}2026{/lat} قبل حساب الضريبة. ويركز هذا المقال على جانب صاحب العمل.' },
+      { p: 'التأمينات الاجتماعية هي تكلفة المرتبات التي يدفعها صاحب العمل في مصر كل شهر ويراجعها أقل من غيرها. فهي تُحسب على وعاء مختلف عن ضريبة المرتبات، ولها حدود خاصة تتغير كل يناير. وتتأخر أخطاؤها في الظهور سنوات، إلى أن يطالب العامل بمعاشه أو يقارن الفاحص الضريبي سجل المرتبات بالأجور المبلغة للتأمينات.' },
+      { p: 'ويشرح دليلنا عن [[blog/egypt-payroll-tax-2026/|ضريبة المرتبات في مصر {lat}2026{/lat}]] جانب الضريبة، وتطبّق [[tools/egypt-payroll-tax-calculator/|حاسبة ضريبة المرتبات المجانية]] حصة العامل وحدود {lat}2026{/lat} قبل حساب الضريبة.' },
       { h2: 'ما نسبة التأمينات على صاحب العمل والعامل في مصر؟' },
       { p: 'وفق قانون التأمينات الاجتماعية والمعاشات رقم {lat}148{/lat} لسنة {lat}2019{/lat}، يؤدي صاحب العمل {lat}18.75%{/lat} والعامل {lat}11%{/lat} من أجر الاشتراك، وفق ملخص {lat}PwC{/lat} للضرائب المصرية ومذكرات {lat}Deloitte{/lat} الضريبية للشرق الأوسط. ويخصم صاحب العمل حصة العامل من المرتب ويؤدي الحصتين إلى الهيئة القومية للتأمين الاجتماعي. وقد بدأ العمل بالقانون في {lat}1{/lat} يناير {lat}2020{/lat} باستثناء بعض المواد، وعُدّل لاحقًا، ومن ذلك القانون رقم {lat}8{/lat} لسنة {lat}2024{/lat} وفق قاعدة بيانات {lat}NATLEX{/lat} التابعة لمنظمة العمل الدولية.' },
       { p: 'وتذكر {lat}Deloitte{/lat} كذلك نسبة {lat}21%{/lat} للمديرين وأعضاء مجالس الإدارة المقيدين في السجل التجاري، منفصلة عن النسبة المعتادة {lat}18.75%{/lat}. فإن كان المسؤولون التنفيذيون أو الشركاء المديرون على كشف المرتبات، فتأكد من الفئة التي تطبقها الهيئة على كل منهم قبل وضع الموازنة.' },
@@ -157,28 +158,28 @@ module.exports = {
       { h2: 'ما الحد الأقصى للتأمينات في {lat}2027{/lat}؟' },
       { p: 'تنقل الصحافة المصرية عن إعلان الهيئة القومية للتأمين الاجتماعي أن الحد الأدنى لأجر الاشتراك {lat}3,200{/lat} جنيه والحد الأقصى {lat}19,300{/lat} جنيه شهريًا اعتبارًا من يناير {lat}2027{/lat}، بدلًا من {lat}2,700{/lat} و{lat}16,700{/lat} جنيه. وعند هذين الحدين تتراوح حصة صاحب العمل الشهرية بين {lat}600{/lat} جنيه و{lat}3,618.75{/lat} جنيه، بحسابنا على نسبة {lat}18.75%{/lat}. ولم نطلع على قرار الهيئة نفسه، فتأكد من الأرقام على موقع {lat}nosi.gov.eg{/lat} قبل مسير مرتبات يناير {lat}2027{/lat}.' },
       { p: 'وتحديث الحدود ضابط متكرر كل يناير. فالمرتبات التي تظل على الحد الأقصى لعام {lat}2026{/lat} في يناير {lat}2027{/lat} تخصم من العامل أقل من المستحق، وتؤدي حصة صاحب العمل ناقصة، وتُظهر خصم التأمينات في حساب ضريبة المرتبات أقل من حقيقته، فتخطئ ثلاثة أرقام من الشهر الأول.' },
-      { h2: 'كيف يسجل صاحب العمل العاملين ويبلّغ عنهم؟' },
-      { p: 'يفتح صاحب العمل ملفًا لدى مكتب التأمينات المختص بنشاطه، ويسجل كل عامل جديد. وتقول الهيئة القومية للتأمين الاجتماعي إن صاحب العمل أو من يفوضه يحرر النموذج رقم {lat}1{/lat} لكل عامل يلتحق بالخدمة، ورقيًا أو إلكترونيًا، وتنقل الصحافة عن إرشادات الهيئة أن صاحب العمل في القطاع الخاص ملزم بتسجيل العامل الجديد خلال أسبوعين من تاريخ التحاقه.' },
+      { h2: 'فتح الملف وتسجيل كل عامل خلال أسبوعين' },
+      { p: 'يبدأ صاحب العمل من مكتب التأمينات المختص بنشاطه، ثم يقيد لديه كل ملتحق جديد. وتقول الهيئة القومية للتأمين الاجتماعي إن صاحب العمل أو من يفوضه يحرر النموذج رقم {lat}1{/lat} لكل عامل يلتحق بالخدمة، ورقيًا أو إلكترونيًا. وتنقل الصحافة عن إرشادات الهيئة أن صاحب العمل في القطاع الخاص ملزم بتسجيل العامل الجديد خلال أسبوعين من تاريخ التحاقه.' },
       { ol: [
         'سجّل المنشأة، واحتفظ برقم ملف صاحب العمل على كل مسير وكل مستند سداد.',
         'سجّل كل ملتحق جديد على الاستمارة رقم {lat}1{/lat} خلال أسبوعين، مع المستندات التي يطلبها المكتب.',
         'بلّغ عن تغيرات الأجر حتى يطابق أجر الاشتراك المسجل كشف المرتبات.',
-        'أخطر الهيئة بانتهاء الخدمة فور ترك العامل؛ وتصف الصحافة جزاءً ماليًا على صاحب العمل في القطاع الخاص إذا تأخر الإخطار.',
+        'أخطر الهيئة بانتهاء الخدمة فور ترك العامل. وتصف الصحافة جزاءً ماليًا على صاحب العمل في القطاع الخاص إذا تأخر الإخطار.',
         'احتفظ بإفادات المكتب في ملف العامل.'
       ] },
       { h2: 'متى تُستحق الاشتراكات وما غرامة التأخير في سداد التأمينات؟' },
-      { p: 'تُستحق الاشتراكات الشهرية من أول الشهر التالي للشهر الذي تخصه، وفق ما نُشر من أحكام القانون. وإذا تأخر السداد، تفرض المادة {lat}121{/lat} مبلغًا إضافيًا عن كل شهر تأخير، يُحسب بنسبة متوسط عائد إصدارات الخزانة من الأذون والسندات في الشهر السابق لشهر وجوب الأداء مضافًا إليه {lat}2%{/lat}، ويُعفى منه صاحب العمل إذا سدد خلال {lat}15{/lat} يومًا من تاريخ وجوب الأداء، وفق الصحافة المصرية والشروح القانونية للقانون. فالنسبة تتحرك مع عائد الخزانة، وليست غرامة ثابتة.' },
+      { p: 'تُستحق الاشتراكات الشهرية من أول الشهر التالي للشهر الذي تخصه، وفق ما نُشر من أحكام القانون. وتذكر الصحافة المصرية والشروح القانونية للقانون أن المادة {lat}121{/lat} تفرض عند تأخر السداد مبلغًا إضافيًا عن كل شهر تأخير. ويُحسب هذا المبلغ بنسبة متوسط عائد إصدارات الخزانة من الأذون والسندات في الشهر السابق لشهر وجوب الأداء مضافًا إليه {lat}2%{/lat}، ويُعفى منه صاحب العمل إذا سدد خلال {lat}15{/lat} يومًا من تاريخ وجوب الأداء. فهي نسبة تتحرك مع عائد الخزانة، وتختلف بذلك عن الغرامة الثابتة.' },
       { p: 'ولأن هذه التفاصيل مأخوذة من مصادر ثانوية، راجع النص الساري للمادتين {lat}121{/lat} و{lat}122{/lat} واللائحة التنفيذية، أو إرشادات الهيئة نفسها، قبل الاعتماد على نسبة أو مهلة محددة. والقاعدة العملية لا تتغير: سدّد في الموعد كل شهر، وتعامل مع مهلة الخمسة عشر يومًا باعتبارها هامش أمان لا موعدًا نهائيًا.' },
-      { h2: 'كيف يقيد صاحب العمل التأمينات في الدفاتر؟' },
+      { h2: 'في الدفاتر: استقطاع محتجز وتكلفة توظيف' },
       { p: 'قيّد الحصتين منفصلتين، لأن طبيعتهما مختلفة. فحصة العامل {lat}11%{/lat} استقطاع من إجمالي الأجر محتجز لحساب الهيئة، أما حصة صاحب العمل {lat}18.75%{/lat} فتكلفة من تكاليف التوظيف. وهيكل بسيط يُبقي الاثنتين ظاهرتين:' },
       { ul: [
         'مصروف الأجور الإجمالية، مع إضافة حصة العامل إلى حساب دائني التأمينات الاجتماعية عند كل مسير مرتبات.',
         'حساب مصروف مستقل لحصة صاحب العمل في التأمينات، يقابله الحساب الدائن نفسه.',
         'المدفوعات للهيئة تُقيد في الجانب المدين من حساب الدائنين، فيساوي رصيده في نهاية الشهر الاشتراكات المستحقة غير المسددة.',
         'مراجعة شهرية لمطابقة رصيد الدائنين بكشف حساب الهيئة، وتفسير أي فرق قبل إقفال الشهر.',
-        'تحليل للمصروف حسب الإدارة أو مركز التكلفة، حتى تظهر تكلفة التوظيف الكاملة في تقارير الربحية لا في بند عام واحد.'
+        'تحليل للمصروف حسب الإدارة أو مركز التكلفة، حتى تظهر تكلفة التوظيف الكاملة في تقارير الربحية.'
       ] },
-      { h2: 'كيف تُطابق التأمينات بالمرتبات والضريبة؟' },
+      { h2: 'مطابقة شهرية بين التأمينات والمرتبات والضريبة' },
       { p: 'يقارن الفاحص الضريبي سجل المرتبات بإقرارات ضريبة المرتبات وبالأجور المبلغة للتأمينات. ويسمي [[blog/egypt-tax-inspection-readiness/|دليل الاستعداد للفحص الضريبي]] ذلك المطابقة الثلاثية، ومنها تبدأ معظم ملاحظات المرتبات. جهّزها شهريًا وأقفلها سنويًا:' },
       { ol: [
         'العدد: العاملون على كشف المرتبات مقابل العاملين المسجلين في مكتب التأمينات، مع تفسير الملتحقين والتاركين.',
@@ -188,7 +189,8 @@ module.exports = {
         'الضريبة: حصة العامل المخصومة في حساب ضريبة المرتبات مقابل الحصة المستقطعة فعلًا.'
       ] },
       { p: 'والثغرات المعتادة: عاملون يبدؤون العمل قبل تسجيلهم، وبدلات تُصرف خارج كشف المرتبات، وأجور اشتراك لم تُحدَّث في يناير، واشتراكات تُقيد في حساب مصروف واحد دون تفصيل لكل عامل. وكل منها إخفاق في ضابط تكشفه المطابقة الشهرية مبكرًا. وتجد القائمة الأشمل في مقال [[blog/egypt-tax-problems-legal-solutions/|المشاكل الضريبية للشركات في مصر وحلولها القانونية]].' },
-      { p: 'يطابق [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المرتبات والتأمينات ودفتر الأستاذ، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] المرتبات بحيث تخرج الاشتراكات والحدود ودفتر الأستاذ من البيانات نفسها. هذا الدليل معلومات عامة حتى {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس استشارة قانونية؛ تأكد من النسب والحدود والإجراءات لدى الهيئة القومية للتأمين الاجتماعي ومع مستشارك.' }
+      { p: 'يطابق [[services/tax-solutions/|فريق الحلول الضريبية في {lat}MFT{/lat}]] المرتبات والتأمينات ودفتر الأستاذ، ويضبط [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] المرتبات بحيث تخرج الاشتراكات والحدود ودفتر الأستاذ من البيانات نفسها.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ولا يُعد استشارة قانونية. تأكد من النسب والحدود والإجراءات لدى الهيئة القومية للتأمين الاجتماعي ومع مستشارك.' }
     ],
     faq: [
       { q: 'كم نسبة التأمينات على صاحب العمل في مصر؟', a: 'يؤدي صاحب العمل {lat}18.75%{/lat} من أجر اشتراك العامل، ويخصم {lat}11%{/lat} من العامل، وفق {lat}PwC{/lat} و{lat}Deloitte{/lat}. وتذكر {lat}Deloitte{/lat} نسبة {lat}21%{/lat} للمديرين وأعضاء مجالس الإدارة المقيدين في السجل التجاري.' },

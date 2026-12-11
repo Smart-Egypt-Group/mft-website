@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Egypt’s new auditing standards from January 2027: what your external auditor will ask for',
     metaTitle: 'Egypt’s New Auditing Standards 2027: What Changes',
-    dek: 'Egypt replaced its 2008 auditing standards with a new set of 46 standards, applicable from 1 January 2027. The standards bind auditors, but companies will feel them in the requests they receive. Here is what is known, what to confirm, and how to prepare.',
+    dek: 'Egypt replaced its 2008 auditing standards with a new set of 46 standards, applicable from 1 January 2027. The standards bind auditors, but companies will feel them in the requests they receive.',
     description: 'Egypt’s new auditing standards under Decree 3725 of 2025: 46 standards from 1 January 2027, what is confirmed, and what your external auditor will ask for.',
     keywords: [
       'new Egyptian auditing standards 2027',
@@ -30,11 +30,11 @@ module.exports = {
       'For companies, the practical effect is in the evidence requested: documented controls, IT access, estimates, related parties, going concern and representations.'
     ],
     body: [
-      { p: 'Egyptian finance teams will meet the new auditing standards in the first audit planned under them: a longer request list, earlier questions about controls and systems, and more formal written representations at the end. This article sets out what has been confirmed about Egypt’s new auditing standards, what is still to be checked, and what external auditors are likely to ask companies for, as of 8 December 2026.' },
-      { p: 'One point frames everything that follows. Auditing standards govern how the auditor works, not how the company keeps its books. The company’s obligations come from the Egyptian Accounting Standards, company law and tax law. But an auditor applying stricter standards needs stronger evidence, and that evidence comes from the company. For the difference between the auditor’s role and an internal audit function, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
+      { p: 'Forty-six new Egyptian auditing standards replace the 2008 set from 1 January 2027, according to the FRA and press reports. Finance teams will meet them in the first audit planned under them, as a longer request list, earlier questions about controls and systems, and more formal written representations at the end.' },
+      { p: 'Auditing standards govern how the auditor works. The company’s own obligations come from the Egyptian Accounting Standards, company law and tax law. But an auditor applying stricter standards needs stronger evidence, and that evidence comes from the company. For the difference between the auditor’s role and an internal audit function, see [[blog/internal-audit-vs-external-audit/|internal audit vs external audit]].' },
       { h2: 'What did Decree 3725 of 2025 change?' },
-      { p: 'According to the Financial Regulatory Authority (FRA), Prime Minister Dr. Mostafa Madbouly issued Decree No. 3725 of 2025 approving new Egyptian Standards on Auditing, Review and Other Assurance Engagements prepared by the FRA. The FRA presented it in November 2025 as the first comprehensive update after 17 years: the previous standards had applied under Minister of Investment Decree No. 166 of 2008.' },
-      { p: 'Press reports of the decree, including Arab Finance and Hapi Journal, state that the new set contains 46 standards in three main sections, covering audits of financial statements, limited reviews and other assurance engagements, and that the decree ends the application of the previous standards from 1 January 2027. One report breaks the first section into a quality control standard and 37 auditing standards; we have not seen the full list in the official text.' },
+      { p: 'According to the Financial Regulatory Authority (FRA), Prime Minister Dr. Mostafa Madbouly issued Decree No. 3725 of 2025 approving new Egyptian Standards on Auditing, Review and Other Assurance Engagements prepared by the FRA. The FRA presented it in November 2025 as the first comprehensive update after 17 years. The previous standards had applied under Minister of Investment Decree No. 166 of 2008.' },
+      { p: 'Press reports of the decree, including Arab Finance and Hapi Journal, state that the new set contains 46 standards in three main sections, covering audits of financial statements, limited reviews and other assurance engagements. They also state that the decree ends the application of the previous standards from 1 January 2027. One report breaks the first section into a quality control standard and 37 auditing standards. We have not seen the full list in the official text.' },
       { table: {
         caption: 'Egypt’s new auditing standards: what is confirmed and what to check, as of 8 December 2026',
         head: ['Item', 'Status', 'Source'],
@@ -47,10 +47,10 @@ module.exports = {
           ['Transition wording', 'Whether it refers to periods beginning, or to reports issued, on or after 1 January 2027', 'To confirm in the Official Gazette']
         ]
       } },
-      { h2: 'Which audits will the new standards apply to?' },
-      { p: 'This is the question to settle with your auditor, because the press summaries do not resolve it. If the decree applies the new standards to audits of financial periods beginning on or after 1 January 2027, the first full audit for a calendar-year company is the audit of the 2027 statements. If it applies to engagements or reports from 1 January 2027, the audit of the 2026 statements, carried out in early 2027, could already be affected. The reported amendment of 2026 may also have touched the transition. Until you have seen the official text, plan as if the requests will start in the 2026 year-end audit; it costs little and avoids surprises.' },
-      { h2: 'Why does this matter if the standards bind auditors, not companies?' },
-      { p: 'Because the auditor cannot meet a stricter standard without stronger evidence from you. The FRA has said the update is meant to close the gap between the previous Egyptian standards and their international counterparts. IFAC’s profile of Egypt noted that the 2008 standards had not been updated to reflect the latest international standards. Current international standards ask auditors to understand the entity’s system of internal control and IT environment in more depth, to challenge accounting estimates more rigorously, and to document their fraud and going concern work more fully. The exact mapping of each new Egyptian standard to an international one should be checked against the official text, but the direction is clear.' },
+      { h2: 'The transition wording is the open question' },
+      { p: 'Settle with your auditor which audits the new standards cover, because the press summaries do not resolve it. If the decree applies the new standards to audits of financial periods beginning on or after 1 January 2027, the first full audit for a calendar-year company is the audit of the 2027 statements. If it applies to engagements or reports from 1 January 2027, the audit of the 2026 statements, carried out in early 2027, could already be affected. The reported amendment of 2026 may also have touched the transition. Until you have seen the official text, plan as if the requests will start in the 2026 year-end audit. It costs little and avoids surprises.' },
+      { h2: 'Why companies feel standards that bind auditors' },
+      { p: 'The auditor cannot meet a stricter standard without stronger evidence from you. The FRA has said the update is meant to close the gap between the previous Egyptian standards and their international counterparts. IFAC’s profile of Egypt noted that the 2008 standards had not been updated to reflect the latest international standards. Current international standards ask auditors to understand the entity’s system of internal control and IT environment in more depth and to challenge accounting estimates more rigorously. They also ask for fuller documentation of fraud and going concern work. The exact mapping of each new Egyptian standard to an international one should be checked against the official text, but the direction is clear.' },
       { quote: 'Stricter auditing standards do not change your accounting. They change how much of your accounting you must be able to prove.' },
       { h2: 'What will your external auditor ask for?' },
       { p: 'Based on the direction of the new standards and current international practice, these are the areas where we expect requests to become more structured. Each line describes evidence a well-run finance function should already hold.' },
@@ -68,8 +68,8 @@ module.exports = {
           ['Subsequent events', 'Events between year end and report date', 'Post-year-end board minutes, significant contracts, disputes']
         ]
       } },
-      { p: 'Two areas tend to take the most time in practice. The first is journal entries, where the auditor’s first step is to reconcile your extract to the trial balance; our [[blog/journal-entry-testing-checklist/|journal entry testing checklist]] covers how to prepare it from Odoo. The second is estimates, where a provision calculated once a year in a spreadsheet with no data trail is hard to defend. Fraud risk work also deepens internationally under the revised ISA 240; see [[blog/isa-240-revised-fraud-standard/|what the revised ISA 240 changes]].' },
-      { h2: 'What should a company do before its next audit?' },
+      { p: 'Two areas tend to take the most time in practice. The first is journal entries, where the auditor’s first step is to reconcile your extract to the trial balance. Our [[blog/journal-entry-testing-checklist/|journal entry testing checklist]] covers how to prepare it from Odoo. The second is estimates, where a provision calculated once a year in a spreadsheet with no data trail is hard to defend. Fraud risk work also deepens internationally under the revised ISA 240. See [[blog/isa-240-revised-fraud-standard/|what the revised ISA 240 changes]].' },
+      { h2: 'Seven steps before the next audit' },
       { ol: [
         'Ask your auditor in writing which standards will apply to your next audit and from which period, and what new requests they expect.',
         'Document the key processes and controls in short narratives, with a named owner for each control.',
@@ -77,14 +77,14 @@ module.exports = {
         'Prepare a complete journal entry extract for a recent month and reconcile it to the trial balance, so the year-end extract holds no surprises.',
         'Move estimates into documented calculations with data sources, and compare last year’s estimates with what actually happened.',
         'Build the related-party register and reconcile it to the ledger.',
-        'Close the year with a disciplined timetable, with adjusting entries supported and approved; see [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].'
+        'Close the year with a disciplined timetable, with adjusting entries supported and approved. See [[blog/year-end-adjusting-entries-audit-ready/|year-end adjusting entries that survive the audit]].'
       ] },
-      { p: 'Materiality is the other concept to understand before audit fieldwork, because it shapes what the auditor tests and what adjustments they propose; [[blog/materiality-isa-320-threshold/|materiality under ISA 320]] explains it in plain terms.' },
+      { p: 'Materiality is the other concept to understand before audit fieldwork, because it shapes what the auditor tests and what adjustments they propose. Our article on [[blog/materiality-isa-320-threshold/|materiality under ISA 320]] explains it in plain terms.' },
       { h2: 'Does this affect small companies?' },
-      { p: 'Any company whose statements are audited under Egyptian standards will be audited under the new set once it applies, whatever its size. Press reports in November 2025 also quoted the FRA as preparing separate accounting and auditing standards for small and medium-sized enterprises; as of 8 December 2026 we have not seen these issued, so check with the FRA before relying on any simplified framework.' },
-      { h2: 'Where does internal audit fit?' },
+      { p: 'Any company whose statements are audited under Egyptian standards will be audited under the new set once it applies, whatever its size. Press reports in November 2025 also quoted the FRA as preparing separate accounting and auditing standards for small and medium-sized enterprises. As of 8 December 2026 we have not seen these issued, so check with the FRA before relying on any simplified framework.' },
+      { h2: 'The case for internal audit' },
       { p: 'An internal audit function, in-house or outsourced, is the most direct way to hold the evidence the external auditor will ask for. It tests controls during the year, follows up the external auditor’s management letter points, and reports to the board or audit committee independently of management. For the value case, see [[blog/why-internal-audit-matters/|why internal audit matters]].' },
-      { h2: 'Where does MFT fit?' },
+      { h2: 'MFT’s role before the audit' },
       { p: 'MFT does not sign statutory audit opinions and is not your external auditor. We help Egyptian companies prepare for the audit: documenting processes and controls, cleaning up access rights in Odoo, preparing reconciled journal entry extracts and estimate files, and running internal audit reviews before fieldwork. The SEG platform reads Odoo books read-only and checks the full population of entries, so exceptions are explained before the auditor finds them. A readiness review before your year-end audit is the practical first step.' }
     ],
     faq: [
@@ -113,7 +113,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'معايير المراجعة المصرية الجديدة من يناير {lat}2027{/lat}: ماذا سيطلب منك مراقب الحسابات',
     metaTitle: 'معايير المراجعة المصرية الجديدة {lat}2027{/lat}: ما الذي يتغير',
-    dek: 'استبدلت مصر معايير المراجعة الصادرة في {lat}2008{/lat} بمجموعة جديدة من {lat}46{/lat} معيارًا تُطبق اعتبارًا من أول يناير {lat}2027{/lat}. المعايير تُلزم المراجعين، لكن الشركات ستشعر بها في الطلبات التي تتلقاها. هذا ما هو مؤكد، وما يجب التحقق منه، وكيف تستعد.',
+    dek: 'استبدلت مصر معايير المراجعة الصادرة في {lat}2008{/lat} بمجموعة جديدة من {lat}46{/lat} معيارًا تُطبق اعتبارًا من أول يناير {lat}2027{/lat}. المعايير تُلزم المراجعين، لكن الشركات ستشعر بها في الطلبات التي تتلقاها.',
     description: 'معايير المراجعة المصرية الجديدة بالقرار {lat}3725{/lat} لسنة {lat}2025{/lat}: {lat}46{/lat} معيارًا من أول يناير {lat}2027{/lat}، وما المؤكد، وما الذي سيطلبه مراقب الحسابات من الشركات.',
     keywords: [
       'معايير المراجعة المصرية الجديدة 2027',
@@ -133,11 +133,11 @@ module.exports = {
       'الأثر العملي على الشركات في الأدلة المطلوبة: ضوابط موثقة، وصلاحيات النظام، والتقديرات، والأطراف ذات العلاقة، والاستمرارية، والإقرارات.'
     ],
     body: [
-      { p: 'ستلتقي الإدارات المالية المصرية بمعايير المراجعة الجديدة في أول مراجعة تُخطط وفقها: قائمة طلبات أطول، وأسئلة أبكر عن الضوابط والأنظمة، وإقرارات مكتوبة أكثر رسمية في النهاية. يعرض هذا المقال ما تأكد بشأن معايير المراجعة المصرية الجديدة، وما يحتاج إلى تحقق، وما يُرجح أن يطلبه مراقبو الحسابات من الشركات، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
-      { p: 'هناك نقطة تحكم كل ما يلي: معايير المراجعة تنظم طريقة عمل المراجع، لا طريقة مسك الشركة لدفاترها. فالتزامات الشركة مصدرها معايير المحاسبة المصرية وقانون الشركات والقوانين الضريبية. لكن المراجع الذي يطبق معايير أشد يحتاج إلى أدلة أقوى، وهذه الأدلة تأتي من الشركة. وللفرق بين دور مراقب الحسابات ووظيفة المراجعة الداخلية اقرأ [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
+      { p: 'يتوقف العمل بمعايير المراجعة المصرية الصادرة في {lat}2008{/lat} اعتبارًا من أول يناير {lat}2027{/lat}، وفق الهيئة العامة للرقابة المالية والتقارير الصحفية. وستلتقي الإدارات المالية بالمعايير الجديدة في أول مراجعة تُخطط وفقها، في صورة قائمة طلبات أطول، وأسئلة أبكر عن الضوابط والأنظمة، وإقرارات مكتوبة أكثر رسمية في النهاية.' },
+      { p: 'تنظم معايير المراجعة طريقة عمل المراجع. أما التزامات الشركة فمصدرها معايير المحاسبة المصرية وقانون الشركات والقوانين الضريبية. لكن المراجع الذي يطبق معايير أشد يحتاج إلى أدلة أقوى، وهذه الأدلة تأتي من الشركة. وللفرق بين دور مراقب الحسابات ووظيفة المراجعة الداخلية اقرأ [[blog/internal-audit-vs-external-audit/|المراجعة الداخلية والمراجعة الخارجية]].' },
       { h2: 'ما الذي غيّره القرار {lat}3725{/lat} لسنة {lat}2025{/lat}؟' },
       { p: 'وفق الهيئة العامة للرقابة المالية، أصدر رئيس مجلس الوزراء الدكتور مصطفى مدبولي القرار رقم {lat}3725{/lat} لسنة {lat}2025{/lat} باعتماد معايير المراجعة والفحص المحدود ومهام التأكد الأخرى المصرية التي أعدتها الهيئة. وقدمته الهيئة في نوفمبر {lat}2025{/lat} بوصفه أول تحديث شامل بعد {lat}17{/lat} عامًا، إذ كانت المعايير السابقة تُطبق بقرار وزير الاستثمار رقم {lat}166{/lat} لسنة {lat}2008{/lat}.' },
-      { p: 'وتذكر التقارير الصحفية عن القرار، ومنها عرب فاينانس وجورنال حابي، أن المجموعة الجديدة تضم {lat}46{/lat} معيارًا في ثلاثة أقسام رئيسية تغطي مراجعة القوائم المالية والفحص المحدود ومهام التأكد الأخرى، وأن القرار ينهي العمل بالمعايير السابقة اعتبارًا من أول يناير {lat}2027{/lat}. ويقسم أحد التقارير القسم الأول إلى معيار لرقابة الجودة و{lat}37{/lat} معيارًا للمراجعة، ولم نطلع على القائمة الكاملة في النص الرسمي.' },
+      { p: 'وتذكر التقارير الصحفية عن القرار، ومنها عرب فاينانس وجورنال حابي، أن المجموعة الجديدة تضم {lat}46{/lat} معيارًا في ثلاثة أقسام رئيسية تغطي مراجعة القوائم المالية والفحص المحدود ومهام التأكد الأخرى. وتذكر أيضًا أن القرار ينهي العمل بالمعايير السابقة اعتبارًا من أول يناير {lat}2027{/lat}. ويقسم أحد التقارير القسم الأول إلى معيار لرقابة الجودة و{lat}37{/lat} معيارًا للمراجعة، ولم نطلع على القائمة الكاملة في النص الرسمي.' },
       { table: {
         caption: 'معايير المراجعة المصرية الجديدة: المؤكد وما يحتاج إلى تحقق، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}',
         head: ['البند', 'الحالة', 'المصدر'],
@@ -151,9 +151,9 @@ module.exports = {
         ]
       } },
       { h2: 'على أي عمليات مراجعة ستُطبق المعايير الجديدة؟' },
-      { p: 'هذا هو السؤال الذي يجب حسمه مع مراقب حساباتك، لأن الملخصات الصحفية لا تحسمه. فإن طبق القرار المعايير الجديدة على مراجعة الفترات المالية التي تبدأ في أول يناير {lat}2027{/lat} أو بعده، فأول مراجعة كاملة لشركة سنتها ميلادية هي مراجعة قوائم {lat}2027{/lat}. وإن طبقها على التكليفات أو التقارير اعتبارًا من أول يناير {lat}2027{/lat}، فقد تتأثر مراجعة قوائم {lat}2026{/lat} التي تُنفذ في أوائل {lat}2027{/lat}. وقد يكون التعديل المعلن في {lat}2026{/lat} قد مس الانتقال أيضًا. وإلى أن تطلع على النص الرسمي، خطط على افتراض أن الطلبات ستبدأ في مراجعة نهاية {lat}2026{/lat}؛ فالتكلفة قليلة وتجنبك المفاجآت.' },
-      { h2: 'لماذا يهمك ذلك إن كانت المعايير تُلزم المراجعين لا الشركات؟' },
-      { p: 'لأن المراجع لا يستطيع الوفاء بمعيار أشد دون أدلة أقوى منك. قالت الهيئة إن التحديث يستهدف سد الفجوة المهنية والتنظيمية بين المعايير المصرية السابقة ونظيرتها الدولية، وأشار الملف التعريفي للاتحاد الدولي للمحاسبين عن مصر إلى أن معايير {lat}2008{/lat} لم تُحدث لتعكس أحدث المعايير الدولية. والمعايير الدولية الحالية تطلب من المراجع فهمًا أعمق لنظام الرقابة الداخلية وبيئة تقنية المعلومات، وتحديًا أدق للتقديرات المحاسبية، وتوثيقًا أوفى لعمله في الغش والاستمرارية. ويجب التحقق من مقابلة كل معيار مصري جديد بنظيره الدولي من النص الرسمي، لكن الاتجاه واضح.' },
+      { p: 'هذا هو السؤال الذي يجب حسمه مع مراقب حساباتك، لأن الملخصات الصحفية لا تحسمه. فإن طبق القرار المعايير الجديدة على مراجعة الفترات المالية التي تبدأ في أول يناير {lat}2027{/lat} أو بعده، فأول مراجعة كاملة لشركة سنتها ميلادية هي مراجعة قوائم {lat}2027{/lat}. وإن طبقها على التكليفات أو التقارير اعتبارًا من أول يناير {lat}2027{/lat}، فقد تتأثر مراجعة قوائم {lat}2026{/lat} التي تُنفذ في أوائل {lat}2027{/lat}. وقد يكون التعديل المعلن في {lat}2026{/lat} قد مس الانتقال أيضًا. وإلى أن تطلع على النص الرسمي، خطط على افتراض أن الطلبات ستبدأ في مراجعة نهاية {lat}2026{/lat}. فالتكلفة قليلة، وهذا يجنبك المفاجآت.' },
+      { h2: 'لماذا تشعر الشركات بمعايير تُلزم المراجعين' },
+      { p: 'لا يستطيع المراجع الوفاء بمعيار أشد دون أدلة أقوى منك. قالت الهيئة إن التحديث يستهدف سد الفجوة المهنية والتنظيمية بين المعايير المصرية السابقة ونظيرتها الدولية. وأشار الملف التعريفي للاتحاد الدولي للمحاسبين عن مصر إلى أن معايير {lat}2008{/lat} لم تُحدث لتعكس أحدث المعايير الدولية. والمعايير الدولية الحالية تطلب من المراجع فهمًا أعمق لنظام الرقابة الداخلية وبيئة تقنية المعلومات، وتحديًا أدق للتقديرات المحاسبية، وتوثيقًا أوفى لعمله في الغش والاستمرارية. ويجب التحقق من مقابلة كل معيار مصري جديد بنظيره الدولي من النص الرسمي، لكن الاتجاه واضح.' },
       { quote: 'معايير المراجعة الأشد لا تغير محاسبتك، بل تغير مقدار ما يجب أن تستطيع إثباته منها.' },
       { h2: 'ماذا سيطلب منك مراقب الحسابات؟' },
       { p: 'بناء على اتجاه المعايير الجديدة والممارسة الدولية الحالية، هذه هي المجالات التي نتوقع أن تصبح الطلبات فيها أكثر انتظامًا. وكل سطر يصف أدلة يُفترض أن تملكها إدارة مالية جيدة التنظيم أصلًا.' },
@@ -171,8 +171,8 @@ module.exports = {
           ['الأحداث اللاحقة', 'الأحداث بين نهاية السنة وتاريخ التقرير', 'محاضر المجلس بعد نهاية السنة، والعقود المهمة، والنزاعات']
         ]
       } },
-      { p: 'وهناك مجالان يستغرقان أكبر وقت عمليًا. الأول القيود اليومية، إذ أول خطوة للمراجع مطابقة ملفك مع ميزان المراجعة؛ وتشرح [[blog/journal-entry-testing-checklist/|قائمة فحص اختبار القيود اليومية]] كيف تجهزه من {lat}Odoo{/lat}. والثاني التقديرات، إذ يصعب الدفاع عن مخصص يُحسب مرة في السنة في جدول بيانات بلا أثر للبيانات. كما يتعمق عمل الغش دوليًا في ظل المعيار {lat}ISA 240{/lat} المعدل؛ اقرأ [[blog/isa-240-revised-fraud-standard/|ما الذي يغيره المعيار {lat}ISA 240{/lat} المعدل]].' },
-      { h2: 'ماذا تفعل الشركة قبل مراجعتها القادمة؟' },
+      { p: 'وهناك مجالان يستغرقان أكبر وقت عمليًا. الأول القيود اليومية، إذ أول خطوة للمراجع مطابقة ملفك مع ميزان المراجعة. وتشرح [[blog/journal-entry-testing-checklist/|قائمة فحص اختبار القيود اليومية]] كيف تجهزه من {lat}Odoo{/lat}. والثاني التقديرات، إذ يصعب الدفاع عن مخصص يُحسب مرة في السنة في جدول بيانات بلا أثر للبيانات. كما يتعمق عمل الغش دوليًا في ظل المعيار {lat}ISA 240{/lat} المعدل. اقرأ [[blog/isa-240-revised-fraud-standard/|ما الذي يغيره المعيار {lat}ISA 240{/lat} المعدل]].' },
+      { h2: 'سبع خطوات قبل المراجعة القادمة' },
       { ol: [
         'اسأل مراقب حساباتك كتابة عن المعايير التي ستُطبق على مراجعتك القادمة ومن أي فترة، وعن الطلبات الجديدة التي يتوقعها.',
         'وثق الدورات والضوابط الرئيسية في سرد مختصر، مع مسؤول محدد لكل ضابط.',
@@ -180,14 +180,14 @@ module.exports = {
         'جهز ملفًا كاملًا بقيود شهر حديث وطابقه مع ميزان المراجعة، حتى لا يحمل ملف نهاية السنة مفاجآت.',
         'انقل التقديرات إلى احتسابات موثقة بمصادر بياناتها، وقارن تقديرات العام الماضي بما حدث فعلًا.',
         'ابنِ سجل الأطراف ذات العلاقة وطابقه مع الدفاتر.',
-        'أقفل السنة بجدول زمني منضبط، مع قيود تسوية مؤيدة ومعتمدة؛ اقرأ [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].'
+        'أقفل السنة بجدول زمني منضبط، مع قيود تسوية مؤيدة ومعتمدة. اقرأ [[blog/year-end-adjusting-entries-audit-ready/|قيود التسوية في نهاية السنة الجاهزة للمراجعة]].'
       ] },
-      { p: 'والأهمية النسبية هي المفهوم الآخر الذي يجب فهمه قبل العمل الميداني، لأنها تحدد ما يختبره المراجع وما يقترحه من تسويات؛ ويشرحها مقال [[blog/materiality-isa-320-threshold/|الأهمية النسبية وفق {lat}ISA 320{/lat}]] بلغة بسيطة.' },
-      { h2: 'هل يتأثر بذلك صغار الشركات؟' },
+      { p: 'والأهمية النسبية هي المفهوم الآخر الذي يجب فهمه قبل العمل الميداني، لأنها تحدد ما يختبره المراجع وما يقترحه من تسويات. ويشرحها مقال [[blog/materiality-isa-320-threshold/|الأهمية النسبية وفق {lat}ISA 320{/lat}]] بلغة بسيطة.' },
+      { h2: 'الشركات الصغيرة داخل النطاق أيضًا' },
       { p: 'كل شركة تُراجع قوائمها وفق المعايير المصرية ستُراجع وفق المجموعة الجديدة متى سرت، أيًا كان حجمها. ونقلت تقارير صحفية في نوفمبر {lat}2025{/lat} عن الهيئة أنها تعد معايير محاسبة ومراجعة مستقلة للمشروعات الصغيرة والمتوسطة، ولم نرَ إصدارها حتى {lat}8{/lat} ديسمبر {lat}2026{/lat}، فتحقق من الهيئة قبل الاعتماد على أي إطار مبسط.' },
-      { h2: 'أين تقع المراجعة الداخلية من ذلك؟' },
+      { h2: 'من يحتفظ بالأدلة خلال السنة' },
       { p: 'وظيفة المراجعة الداخلية، داخلية كانت أو مُسندة إلى جهة خارجية، هي أقصر طريق لامتلاك الأدلة التي سيطلبها مراقب الحسابات. فهي تختبر الضوابط خلال السنة، وتتابع ملاحظات خطاب الإدارة الصادر عن المراجع الخارجي، وترفع تقاريرها إلى المجلس أو لجنة المراجعة باستقلال عن الإدارة. وللحجة الكاملة اقرأ [[blog/why-internal-audit-matters/|لماذا تهم المراجعة الداخلية]].' },
-      { h2: 'أين تقف {lat}MFT{/lat}؟' },
+      { h2: 'ما تقدمه {lat}MFT{/lat} قبل المراجعة' },
       { p: 'لا توقع {lat}MFT{/lat} تقارير المراجعة القانونية وليست مراقب حساباتك. نساعد الشركات المصرية على الاستعداد للمراجعة: توثيق الدورات والضوابط، وتنظيف الصلاحيات في {lat}Odoo{/lat}، وتجهيز ملفات قيود مطابقة وملفات التقديرات، وتنفيذ مراجعات داخلية قبل العمل الميداني. وتقرأ منصة {lat}SEG{/lat} دفاتر {lat}Odoo{/lat} للقراءة فقط وتفحص مجتمع القيود كاملًا، فتُفسَّر الاستثناءات قبل أن يجدها المراجع. ومراجعة الجاهزية قبل مراجعة نهاية السنة هي الخطوة الأولى العملية.' }
     ],
     faq: [
