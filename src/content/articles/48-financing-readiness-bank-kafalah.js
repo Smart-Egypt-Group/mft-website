@@ -10,7 +10,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'Before you apply for bank financing or Kafalah: what lenders read in your financial statements',
     metaTitle: 'Bank Financing and Kafalah: What Lenders Read',
-    dek: 'A credit officer in Cairo and a bank analyst in Riyadh ask the same question: can this company repay from its own cash? This guide explains what lenders read in your statements, how Kafalah works in Saudi Arabia, and how to prepare your financial file before you apply.',
+    dek: 'A credit officer in Cairo and a bank analyst in Riyadh ask the same question: can this company repay from its own cash? The answer sits in your statements, and in whether the lender can verify them against tax and bank records.',
     description: 'Preparing for bank financing in Egypt or Kafalah in Saudi Arabia: what lenders read in your statements, how Kafalah works, and a financing readiness checklist.',
     keywords: [
       'bank financing requirements Egypt',
@@ -24,15 +24,15 @@ module.exports = {
     answer: 'Lenders read your statements to answer one question: can the company repay from its own cash flow? They test whether revenue matches tax and bank records, whether margins and working capital are stable, how much debt exists, and whether the books are audited and reconciled. In Saudi Arabia, Kafalah guarantees part of a bank’s risk, but the bank still applies its own credit assessment, so the same preparation applies.',
     takeaways: [
       'Kafalah does not lend: according to kafalah.gov.sa, it guarantees financing granted by participating financiers, and the bank submits the guarantee request.',
-      'A guarantee reduces the bank’s risk; it does not replace the bank’s own credit standards, so your statements still have to pass a normal credit review.',
-      'Lenders cross-check: revenue in the statements against VAT returns, e-invoicing data and bank statements; inconsistencies cost more credibility than weak numbers.',
-      'Credit bureau reports (I-Score in Egypt, SIMAH in Saudi Arabia) show your existing facilities and any delinquencies; check yours before the bank does.',
+      'A guarantee reduces the bank’s risk but leaves the bank’s own credit standards in place, so your statements still have to pass a normal credit review.',
+      'Lenders cross-check: revenue in the statements against VAT returns, e-invoicing data and bank statements. Inconsistencies cost more credibility than weak numbers.',
+      'Credit bureau reports (I-Score in Egypt, SIMAH in Saudi Arabia) show your existing facilities and any delinquencies. Check yours before the bank does.',
       'Prepare three things before applying: reconciled and preferably audited statements, current management accounts, and a cash flow forecast that shows how the facility is repaid.'
     ],
     body: [
-      { p: 'Many owners approach a bank with a good business and a weak file: statements that arrive late, management figures that do not match the audited ones, revenue that is higher in the presentation than in the VAT returns. The application then stalls, not because the business cannot carry debt, but because the lender cannot verify that it can. This guide covers bank financing in Egypt and Kafalah-guaranteed financing in Saudi Arabia, as of 8 December 2026.' },
+      { p: 'A good business with a weak file is a familiar sight at the bank. The statements arrive late, management figures do not match the audited ones, and revenue is higher in the presentation than in the VAT returns. The application then stalls. The business may well be able to carry the debt, but the lender cannot verify that it can.' },
       { h2: 'How does Kafalah work in Saudi Arabia?' },
-      { p: 'The Kafalah Program is the Saudi loan guarantee program for small and medium enterprises. According to its official site, kafalah.gov.sa, the program does not grant loans itself; it works through cooperating financiers. When a bank needs cover for its risk on an SME facility, the bank sends the guarantee request to the program, which reviews it and, if approved, issues the guarantee in the financier’s favour. The program states that it guarantees credit facilities granted to SMEs under Sharia-compliant financing forms approved by financiers, and that it charges the SME nothing for the guarantee; financiers pay an annual administrative fee.' },
+      { p: 'The Kafalah Program is the Saudi loan guarantee program for small and medium enterprises. According to its official site, kafalah.gov.sa, the program does not grant loans itself. It works through cooperating financiers. When a bank needs cover for its risk on an SME facility, the bank sends the guarantee request to the program. The program reviews it and, if approved, issues the guarantee in the financier’s favour. The program states that it guarantees credit facilities granted to SMEs under Sharia-compliant financing forms approved by financiers. It also states that it charges the SME nothing for the guarantee, and that financiers pay an annual administrative fee.' },
       { p: 'Two practical consequences follow. First, you apply to a participating bank, not to Kafalah. Second, the bank still runs its own credit assessment: Bank Albilad, for example, notes that eligibility remains subject to its own credit standards and target sectors. The program’s eligible activities, guarantee percentages and limits are published on kafalah.gov.sa and can change, so confirm them on the site or with the bank before you plan around them. The program also notes that activities under establishment are accepted only under certain conditions.' },
       { h2: 'What do lenders read in your financial statements?' },
       { p: 'Whatever the country, a credit analyst reads your statements to judge repayment capacity, and then looks for evidence that the statements can be trusted. The table summarises what they typically look at and what weakens a file.' },
@@ -51,13 +51,13 @@ module.exports = {
           ['Reliability of the books', 'Audit opinion, management letter, consistency between management and audited figures', 'Qualified opinion, repeated audit adjustments, management accounts that change']
         ]
       } },
-      { p: 'Notice that half of the table is about reliability rather than performance. An analyst will usually accept modest margins that are well evidenced over strong margins that cannot be traced. If you are unsure whether your own books would pass that test, start with [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
-      { h2: 'Which cross-checks will the bank run?' },
+      { p: 'Notice that half of the table concerns reliability. An analyst will usually accept modest margins that are well evidenced over strong margins that cannot be traced. If you are unsure whether your own books would pass that test, start with [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
+      { h2: 'Five cross-checks to expect' },
       { ul: [
         'Statements against bank statements: total inflows across your accounts compared with reported revenue and collections.',
         'Statements against tax records: revenue compared with VAT returns and, where the lender has access or asks for them, e-invoicing records. In Egypt and Saudi Arabia both, e-invoicing means the tax authority already holds your sales data.',
         'Management accounts against audited statements: the year-end management figures should be close to the audited ones, and any difference explained.',
-        'Credit bureau report: in Egypt, I-Score is the licensed credit bureau supervised by the Central Bank of Egypt, and its reports cover facilities, overdrafts and bounced cheques registered against companies. In Saudi Arabia, SIMAH’s commercial credit report shows a company’s existing facilities and delinquencies; SIMAH states that the report presents information without recommending a credit decision.',
+        'Credit bureau report: in Egypt, I-Score is the licensed credit bureau supervised by the Central Bank of Egypt, and its reports cover facilities, overdrafts and bounced cheques registered against companies. In Saudi Arabia, SIMAH’s commercial credit report shows a company’s existing facilities and delinquencies. SIMAH states that the report presents information without recommending a credit decision.',
         'Collateral and guarantees: personal guarantees, assets offered and, in Saudi Arabia, whether a Kafalah guarantee is requested.'
       ] },
       { h2: 'How should an Egyptian company prepare for bank financing?' },
@@ -68,18 +68,18 @@ module.exports = {
         'A reconciliation of revenue to VAT returns and to documents accepted on the ETA e-invoicing and e-receipt systems.',
         'Ageing reports for receivables and payables, a stock report reconciled to the last count, and a schedule of all existing facilities.',
         'Evidence of tax status: filed returns and any open assessments or disputes, with their stage.',
-        'A cash flow forecast that shows how the new facility is drawn and repaid; a [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]] is a good base for the short term.'
+        'A cash flow forecast that shows how the new facility is drawn and repaid. A [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]] is a good base for the short term.'
       ] },
-      { h2: 'How should a Saudi company prepare for Kafalah-guaranteed financing?' },
-      { p: 'The file is similar, with Saudi records in place of Egyptian ones. Expect the bank to check your commercial registration and licences, VAT registration, and the consistency of your statements with your filings to ZATCA. SAIB, for example, lists a valid Saudization certificate, commercial licence, national address and VAT registration certificate among the documents it requests for Kafalah applications; these are that bank’s requirements, so ask your own bank for its list.' },
+      { h2: 'The Saudi file for a Kafalah-backed facility' },
+      { p: 'The file is similar, with Saudi records in place of Egyptian ones. Expect the bank to check your commercial registration and licences, VAT registration, and the consistency of your statements with your filings to ZATCA. SAIB, for example, lists a valid Saudization certificate, commercial licence, national address and VAT registration certificate among the documents it requests for Kafalah applications. These are that bank’s requirements, so ask your own bank for its list.' },
       { ul: [
         'Financial statements filed on Qawaem where required, and audited where the Companies Law requires an auditor.',
-        'VAT returns reconciled to FATOORA e-invoicing records and the ledger; the method is in [[blog/saudi-zatca-penalties-audit-readiness/|ZATCA audit readiness]].',
+        'VAT returns reconciled to FATOORA e-invoicing records and the ledger (the method is in [[blog/saudi-zatca-penalties-audit-readiness/|ZATCA audit readiness]]).',
         'Zakat and tax filings up to date, with any ZATCA assessment and its status documented.',
         'Management accounts and a cash flow forecast that show repayment capacity for the requested facility.',
         'Your SIMAH commercial report reviewed in advance, with any errors raised with the reporting member.'
       ] },
-      { h2: 'What is a financing readiness checklist?' },
+      { h2: 'Readiness, item by item' },
       { p: 'A financing readiness checklist is the short list of evidence that lets a lender verify repayment capacity quickly. Use it three to six months before you apply, because fixing reconciliations takes time.' },
       { table: {
         caption: 'Financing readiness checklist (Egypt and Saudi Arabia)',
@@ -97,14 +97,14 @@ module.exports = {
       } },
       { p: 'Year-end readiness is covered in our [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]], and how audit readiness affects the audit itself is in [[blog/external-audit-fees-readiness/|what drives external audit fees]].' },
       { quote: 'Banks lend against cash flow they can verify. Your job before applying is to make verification easy.' },
-      { p: 'MFT prepares financing files for companies in Egypt and runs financing readiness reviews for companies in Saudi Arabia: we reconcile and test the figures, build the cash flow forecast and the lender pack through our [[services/virtual-cfo/|Virtual CFO]] and [[services/financial-consulting/|financial consulting]] teams. We do not sign audit opinions, act as a lender or apply to Kafalah on your behalf; the application goes through your bank.' },
-      { p: 'This article is general information as of 8 December 2026. Kafalah’s products, eligibility rules and fees, and each bank’s requirements, are set by the program and the banks and can change; confirm them on kafalah.gov.sa and with your bank.' }
+      { p: 'MFT prepares financing files for companies in Egypt and runs financing readiness reviews for companies in Saudi Arabia. Through our [[services/virtual-cfo/|Virtual CFO]] and [[services/financial-consulting/|financial consulting]] teams we reconcile and test the figures, then build the cash flow forecast and the lender pack. We do not sign audit opinions, act as a lender or apply to Kafalah on your behalf. The application goes through your bank.' },
+      { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Kafalah’s products, eligibility rules and fees, and each bank’s requirements, are set by the program and the banks and can change. Confirm them on kafalah.gov.sa and with your bank.' }
     ],
     faq: [
-      { q: 'Can I apply to Kafalah directly?', a: 'According to kafalah.gov.sa, the program does not grant financing itself; it guarantees financing granted by participating financiers. You apply for financing to a participating bank, and the bank submits the guarantee request to Kafalah.' },
+      { q: 'Can I apply to Kafalah directly?', a: 'According to kafalah.gov.sa, the program does not grant financing itself. It guarantees financing granted by participating financiers. You apply for financing to a participating bank, and the bank submits the guarantee request to Kafalah.' },
       { q: 'Does Kafalah charge the business for the guarantee?', a: 'The program states that it charges SMEs nothing for the guarantee, and that financiers pay an annual administrative fee. The bank’s own financing costs are separate; ask the bank for the full cost of the facility.' },
       { q: 'Do banks require audited financial statements?', a: 'Requirements vary by bank, product and company size, so ask your bank for its list. In practice audited statements, or at least reconciled statements prepared to recognised standards, make a credit file much easier to verify.' },
-      { q: 'What makes a bank reject a financing application?', a: 'Banks do not always give reasons, but common weaknesses include revenue that does not match tax or bank records, insufficient cash flow to service debt, undisclosed existing facilities, delinquencies on the credit bureau report, and books the lender cannot rely on.' },
+      { q: 'What makes a bank reject a financing application?', a: 'Banks do not always give reasons. Common weaknesses include revenue that does not match tax or bank records, insufficient cash flow to service debt and undisclosed existing facilities. Delinquencies on the credit bureau report and books the lender cannot rely on also weigh against an application.' },
       { q: 'How early should we prepare?', a: 'Three to six months before applying is a sensible target. Reconciling revenue to tax records, cleaning working capital balances and closing the books on time takes several monthly cycles.' }
     ],
     sources: [
@@ -128,7 +128,7 @@ module.exports = {
     updated: '2026-12-08',
     title: 'قبل أن تطلب تمويلًا بنكيًا أو ضمان كفالة: ما الذي يقرؤه المموّل في قوائمك المالية',
     metaTitle: 'التمويل البنكي وكفالة: ما الذي يقرؤه المموّل',
-    dek: 'مسؤول الائتمان في القاهرة ومحلل البنك في الرياض يسألان السؤال ذاته: هل تستطيع هذه المنشأة السداد من نقديتها؟ يشرح هذا الدليل ما يقرؤه المموّل في قوائمك، وكيف يعمل برنامج كفالة في السعودية، وكيف تجهز ملفك المالي قبل التقديم.',
+    dek: 'مسؤول الائتمان في القاهرة ومحلل البنك في الرياض يسألان السؤال ذاته: هل تستطيع هذه المنشأة السداد من نقديتها؟ والجواب في قوائمك، وفي قدرة المموّل على مطابقتها مع السجلات الضريبية والبنكية.',
     description: 'الاستعداد للتمويل البنكي في مصر أو تمويل كفالة في السعودية: ما يقرؤه المموّل في قوائمك، وكيف يعمل برنامج كفالة، وقائمة جاهزية للتمويل.',
     keywords: [
       'شروط التمويل البنكي للشركات في مصر',
@@ -139,19 +139,19 @@ module.exports = {
       'تقرير سمة والاستعلام الائتماني'
     ],
     about: ['برنامج كفالة تمويل المنشآت الصغيرة والمتوسطة', 'التحليل الائتماني البنكي', 'الشركة المصرية للاستعلام الائتماني {lat}(I-Score){/lat}', 'الشركة السعودية للمعلومات الائتمانية (سمة)', 'القوائم المالية'],
-    answer: 'يقرأ المموّل قوائمك ليجيب عن سؤال واحد: هل تستطيع المنشأة السداد من تدفقها النقدي؟ فيختبر هل الإيرادات حقيقية ومطابقة للسجلات الضريبية والبنكية، وهل الهوامش ورأس المال العامل مستقرة، وحجم الديون القائمة، وهل الدفاتر مراجعة ومطابقة. وفي السعودية يضمن برنامج كفالة جزءًا من مخاطر البنك، لكن البنك يطبق تقييمه الائتماني الخاص، فالاستعداد ذاته مطلوب.',
+    answer: 'يقرأ المموّل قوائمك ليجيب عن سؤال واحد: هل تستطيع المنشأة السداد من تدفقها النقدي؟ فيختبر هل الإيرادات مطابقة للسجلات الضريبية والبنكية، وهل الهوامش ورأس المال العامل مستقرة، وحجم الديون القائمة، وهل الدفاتر مراجعة ومطابقة. وفي السعودية يضمن برنامج كفالة جزءًا من مخاطر البنك، لكن البنك يطبق تقييمه الائتماني الخاص، فالاستعداد ذاته مطلوب.',
     takeaways: [
       'كفالة لا تُقرض: وفق موقعها الرسمي {lat}kafalah.gov.sa{/lat}، تضمن التمويل الذي تمنحه الجهات الممولة المتعاونة، والبنك هو من يرفع طلب الضمان.',
       'الضمان يخفض مخاطر البنك ولا يحل محل معاييره الائتمانية، فيجب أن تجتاز قوائمك مراجعة ائتمانية عادية.',
-      'المموّل يطابق: الإيرادات في القوائم مقابل إقرارات القيمة المضافة وبيانات الفوترة الإلكترونية وكشوف البنوك؛ والتعارض يُفقد المصداقية أكثر من ضعف الأرقام.',
-      'تقارير الاستعلام الائتماني ({lat}I-Score{/lat} في مصر وسمة في السعودية) تُظهر تسهيلاتك القائمة وأي تعثر؛ راجع تقريرك قبل أن يراجعه البنك.',
+      'المموّل يطابق: الإيرادات في القوائم مقابل إقرارات القيمة المضافة وبيانات الفوترة الإلكترونية وكشوف البنوك. والتعارض يُفقد المصداقية أكثر من ضعف الأرقام.',
+      'تقارير الاستعلام الائتماني ({lat}I-Score{/lat} في مصر وسمة في السعودية) تُظهر تسهيلاتك القائمة وأي تعثر. فراجع تقريرك قبل أن يراجعه البنك.',
       'جهّز ثلاثة أمور قبل التقديم: قوائم مطابقة ومراجعة إن أمكن، وحسابات إدارية حديثة، وتوقعات تدفق نقدي تبين كيف يُسدد التمويل.'
     ],
     body: [
-      { p: 'يتقدم كثير من أصحاب المنشآت إلى البنك بنشاط جيد وملف ضعيف: قوائم تصل متأخرة، وأرقام إدارية لا تطابق المراجعة، وإيرادات أعلى في العرض التقديمي منها في إقرارات القيمة المضافة. فيتعثر الطلب، لا لأن النشاط لا يحتمل الدين، بل لأن المموّل لا يستطيع التحقق من قدرته. يتناول هذا الدليل التمويل البنكي في مصر والتمويل المضمون من برنامج كفالة في السعودية، كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}.' },
+      { p: 'نشاط جيد وملف ضعيف: هذا ما يحمله صاحب المنشأة إلى البنك في حالات كثيرة. قوائم تصل متأخرة، وأرقام إدارية لا تطابق المراجعة، وإيرادات أعلى في العرض التقديمي منها في إقرارات القيمة المضافة. فيتعثر الطلب، لا لأن النشاط لا يحتمل الدين، بل لأن المموّل لا يستطيع التحقق من قدرته.' },
       { h2: 'كيف يعمل برنامج كفالة في السعودية؟' },
-      { p: 'برنامج كفالة هو برنامج ضمان التمويل للمنشآت الصغيرة والمتوسطة في المملكة. ووفق موقعه الرسمي، لا يمنح البرنامج التمويل أو القروض بنفسه، بل يعمل عبر الجهات الممولة المتعاونة. فحين يحتاج البنك تغطية لمخاطره على تسهيل لمنشأة صغيرة أو متوسطة، يرفع طلب الضمان إلى البرنامج، فيدرسه ويصدر الضمان لصالح الجهة الممولة عند الموافقة. ويذكر البرنامج أنه يضمن التسهيلات الائتمانية الممنوحة للمنشآت وفق صيغ التمويل المتوافقة مع الشريعة المعتمدة لدى الجهات الممولة، وأنه لا يتقاضى من المنشأة أي مقابل عن الضمان، بينما تدفع الجهات الممولة رسومًا إدارية سنوية.' },
-      { p: 'ويترتب على ذلك أمران عمليان. الأول: أنك تتقدم إلى بنك مشارك لا إلى كفالة. والثاني: أن البنك يجري تقييمه الائتماني الخاص؛ فبنك البلاد مثلًا يشير إلى أن الأهلية تخضع لمعاييره الائتمانية وقطاعاته المستهدفة. والأنشطة المؤهلة ونسب الضمان وحدوده منشورة على موقع البرنامج وقابلة للتغيير، فتأكد منها على الموقع أو مع البنك قبل أن تبني خطتك عليها. ويشير البرنامج أيضًا إلى أن الأنشطة تحت التأسيس لا تُقبل إلا بشروط معينة.' },
+      { p: 'برنامج كفالة هو برنامج ضمان التمويل للمنشآت الصغيرة والمتوسطة في المملكة. ووفق موقعه الرسمي، لا يمنح البرنامج التمويل أو القروض بنفسه، بل يعمل عبر الجهات الممولة المتعاونة. فحين يحتاج البنك تغطية لمخاطره على تسهيل لمنشأة صغيرة أو متوسطة، يرفع طلب الضمان إلى البرنامج، فيدرسه ويصدر الضمان لصالح الجهة الممولة عند الموافقة. ويذكر البرنامج أنه يضمن التسهيلات الائتمانية الممنوحة للمنشآت وفق صيغ التمويل المتوافقة مع الشريعة المعتمدة لدى الجهات الممولة. ويذكر كذلك أنه لا يتقاضى من المنشأة أي مقابل عن الضمان، بينما تدفع الجهات الممولة رسومًا إدارية سنوية.' },
+      { p: 'ويترتب على ذلك أمران عمليان. الأول: أنك تتقدم إلى بنك مشارك لا إلى كفالة. والثاني: أن البنك يجري تقييمه الائتماني الخاص. فبنك البلاد مثلًا يشير إلى أن الأهلية تخضع لمعاييره الائتمانية وقطاعاته المستهدفة. والأنشطة المؤهلة ونسب الضمان وحدوده منشورة على موقع البرنامج وقابلة للتغيير، فتأكد منها على الموقع أو مع البنك قبل أن تبني خطتك عليها. ويشير البرنامج أيضًا إلى أن الأنشطة تحت التأسيس لا تُقبل إلا بشروط معينة.' },
       { h2: 'ما الذي يقرؤه المموّل في قوائمك المالية؟' },
       { p: 'أيًا كان البلد، يقرأ محلل الائتمان قوائمك ليحكم على القدرة على السداد، ثم يبحث عن أدلة على أن هذه القوائم يُعتمد عليها. يلخص الجدول ما ينظر إليه عادة وما يُضعف الملف.' },
       { table: {
@@ -169,8 +169,8 @@ module.exports = {
           ['موثوقية الدفاتر', 'رأي المراجع وخطاب الإدارة واتساق الأرقام الإدارية مع المراجعة', 'رأي متحفظ، وتسويات مراجعة متكررة، وحسابات إدارية تتغير']
         ]
       } },
-      { p: 'لاحظ أن نصف الجدول يتعلق بالموثوقية لا بالأداء. فالمحلل يقبل عادة هوامش متواضعة موثقة جيدًا أكثر من هوامش قوية لا يمكن تتبعها. وإن لم تكن متأكدًا من اجتياز دفاترك هذا الاختبار، فابدأ بمقال [[blog/signs-company-accounts-unreliable/|علامات أن حسابات شركتك غير موثوقة]].' },
-      { h2: 'ما المطابقات التي يجريها البنك؟' },
+      { p: 'لاحظ أن نصف الجدول يتعلق بالموثوقية. فالمحلل يقبل عادة هوامش متواضعة موثقة جيدًا أكثر من هوامش قوية لا يمكن تتبعها. وإن لم تكن متأكدًا من اجتياز دفاترك هذا الاختبار، فابدأ بمقال [[blog/signs-company-accounts-unreliable/|علامات أن حسابات شركتك غير موثوقة]].' },
+      { h2: 'مطابقات يجريها البنك قبل القرار' },
       { ul: [
         'القوائم مقابل كشوف البنوك: إجمالي المقبوضات عبر حساباتك مقارنة بالإيرادات والتحصيلات المعلنة.',
         'القوائم مقابل السجلات الضريبية: الإيرادات مقارنة بإقرارات القيمة المضافة، وبسجلات الفوترة الإلكترونية حين يطلبها المموّل. وفي مصر والسعودية معًا تعني الفوترة الإلكترونية أن الجهة الضريبية تملك بيانات مبيعاتك بالفعل.',
@@ -178,7 +178,7 @@ module.exports = {
         'تقرير الاستعلام الائتماني: في مصر، {lat}I-Score{/lat} هي جهة الاستعلام الائتماني المرخصة الخاضعة لإشراف البنك المركزي المصري، وتغطي تقاريرها التسهيلات والسحب على المكشوف والشيكات المرتدة المسجلة على الشركات. وفي السعودية، يُظهر التقرير الائتماني التجاري من سمة التسهيلات القائمة وحالات التعثر، وتذكر سمة أن التقرير يعرض المعلومات دون توصية بقرار ائتماني.',
         'الضمانات: الكفالات الشخصية والأصول المقدمة، وفي السعودية طلب ضمان كفالة من عدمه.'
       ] },
-      { h2: 'كيف تستعد الشركة المصرية للتمويل البنكي؟' },
+      { h2: 'ملف التمويل في مصر' },
       { p: 'تختلف المستندات التي تطلبها البنوك في مصر بحسب البنك والمنتج، فاطلب قائمة البنك مبكرًا. وتجربتنا أن الملف يكون أقوى حين يشمل ما يلي.' },
       { ol: [
         'قوائم مالية مراجعة للسنوات الأخيرة، مع تقرير مراقب الحسابات، وخطاب الإدارة إن وجد مع ما يثبت معالجة ملاحظاته.',
@@ -186,19 +186,19 @@ module.exports = {
         'مطابقة الإيرادات مع إقرارات القيمة المضافة والمستندات المقبولة على منظومتي الفاتورة والإيصال الإلكتروني.',
         'تقارير أعمار العملاء والموردين، وتقرير مخزون مطابق لآخر جرد، وجدول بكل التسهيلات القائمة.',
         'ما يثبت الموقف الضريبي: الإقرارات المقدمة وأي ربوط أو نزاعات مفتوحة ومرحلتها.',
-        'توقعات تدفق نقدي تبين كيف يُسحب التمويل الجديد ويُسدد؛ و[[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]] أساس جيد للمدى القصير.'
+        'توقعات تدفق نقدي تبين كيف يُسحب التمويل الجديد ويُسدد. و[[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]] أساس جيد للمدى القصير.'
       ] },
       { h2: 'كيف تستعد المنشأة السعودية لتمويل مضمون من كفالة؟' },
-      { p: 'الملف مشابه، مع السجلات السعودية بدل المصرية. توقّع أن يتحقق البنك من السجل التجاري والتراخيص وتسجيل القيمة المضافة واتساق قوائمك مع إقراراتك لدى هيئة الزكاة والضريبة والجمارك. فالبنك السعودي للاستثمار مثلًا يذكر ضمن المستندات المطلوبة لطلبات كفالة شهادة السعودة السارية والترخيص التجاري والعنوان الوطني وشهادة تسجيل القيمة المضافة؛ وهذه متطلبات ذلك البنك، فاطلب قائمة بنكك.' },
+      { p: 'الملف مشابه، مع السجلات السعودية بدل المصرية. توقّع أن يتحقق البنك من السجل التجاري والتراخيص وتسجيل القيمة المضافة واتساق قوائمك مع إقراراتك لدى هيئة الزكاة والضريبة والجمارك. فالبنك السعودي للاستثمار مثلًا يذكر ضمن المستندات المطلوبة لطلبات كفالة شهادة السعودة السارية والترخيص التجاري والعنوان الوطني وشهادة تسجيل القيمة المضافة. وهذه متطلبات ذلك البنك، فاطلب قائمة بنكك.' },
       { ul: [
         'القوائم المالية المودعة على منصة قوائم حيث يلزم، ومراجعة حيث يشترط نظام الشركات تعيين مراجع.',
-        'إقرارات القيمة المضافة مطابقة لسجلات الفوترة الإلكترونية (فاتورة) والدفتر؛ والطريقة في مقال [[blog/saudi-zatca-penalties-audit-readiness/|الاستعداد لفحص هيئة الزكاة والضريبة والجمارك]].',
+        'إقرارات القيمة المضافة مطابقة لسجلات الفوترة الإلكترونية (فاتورة) والدفتر (والطريقة في مقال [[blog/saudi-zatca-penalties-audit-readiness/|الاستعداد لفحص هيئة الزكاة والضريبة والجمارك]]).',
         'الإقرارات الزكوية والضريبية محدثة، مع توثيق أي ربط من الهيئة وحالته.',
         'حسابات إدارية وتوقعات تدفق نقدي تبين القدرة على سداد التسهيل المطلوب.',
         'مراجعة التقرير التجاري من سمة مسبقًا، ورفع أي خطأ إلى الجهة العضو المبلّغة.'
       ] },
-      { h2: 'ما قائمة الجاهزية للتمويل؟' },
-      { p: 'قائمة الجاهزية للتمويل قائمة قصيرة بالأدلة التي تتيح للمموّل التحقق من القدرة على السداد بسرعة. استخدمها قبل التقديم بثلاثة إلى ستة أشهر، لأن إصلاح المطابقات يستغرق وقتًا.' },
+      { h2: 'قائمة الجاهزية بندًا بندًا' },
+      { p: 'الغرض منها أن يتحقق المموّل من القدرة على السداد بسرعة، بأدلة قليلة ومحددة. استخدمها قبل التقديم بثلاثة إلى ستة أشهر، لأن إصلاح المطابقات يستغرق وقتًا.' },
       { table: {
         caption: 'قائمة الجاهزية للتمويل (مصر والسعودية)',
         head: ['البند', 'يكون جاهزًا حين', 'المسؤول'],
@@ -215,15 +215,15 @@ module.exports = {
       } },
       { p: 'وجاهزية نهاية السنة مشروحة في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال نهاية السنة لمصر والسعودية]]، وأثر الجاهزية على المراجعة ذاتها في مقال [[blog/external-audit-fees-readiness/|ما الذي يحدد أتعاب المراجعة الخارجية]].' },
       { quote: 'البنوك تموّل التدفق النقدي الذي تستطيع التحقق منه، ومهمتك قبل التقديم أن تجعل التحقق سهلًا.' },
-      { p: 'تُعد {lat}MFT{/lat} ملفات التمويل للشركات في مصر، وتنفذ مراجعات جاهزية التمويل للمنشآت في السعودية: نطابق الأرقام ونختبرها، ونبني توقعات التدفق النقدي وملف المموّل عبر فريقي [[services/virtual-cfo/|المدير المالي الافتراضي]] و[[services/financial-consulting/|الاستشارات المالية]]. ولا نوقّع آراء مراجعة، ولا نعمل جهة تمويل، ولا نتقدم إلى كفالة نيابة عنك؛ فالطلب يمر عبر بنكك.' },
-      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}. منتجات كفالة وشروط أهليتها ورسومها، ومتطلبات كل بنك، يحددها البرنامج والبنوك وقابلة للتغيير؛ فتأكد منها على موقع البرنامج ومع بنكك.' }
+      { p: 'تُعد {lat}MFT{/lat} ملفات التمويل للشركات في مصر، وتنفذ مراجعات جاهزية التمويل للمنشآت في السعودية: نطابق الأرقام ونختبرها، ونبني توقعات التدفق النقدي وملف المموّل عبر فريقي [[services/virtual-cfo/|المدير المالي الافتراضي]] و[[services/financial-consulting/|الاستشارات المالية]]. ولا نوقّع آراء مراجعة، ولا نعمل جهة تمويل، ولا نتقدم إلى كفالة نيابة عنك. فالطلب يمر عبر بنكك.' },
+      { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ومنتجات كفالة وشروط أهليتها ورسومها، ومتطلبات كل بنك، يحددها البرنامج والبنوك وقابلة للتغيير، فتأكد منها على موقع البرنامج ومع بنكك.' }
     ],
     faq: [
       { q: 'هل أتقدم إلى كفالة مباشرة؟', a: 'وفق موقع البرنامج، لا تمنح كفالة التمويل بنفسها، بل تضمن التمويل الذي تمنحه الجهات الممولة المشاركة. فتتقدم بطلب التمويل إلى بنك مشارك، ويرفع البنك طلب الضمان إلى كفالة.' },
       { q: 'هل تتقاضى كفالة من المنشأة مقابل الضمان؟', a: 'يذكر البرنامج أنه لا يتقاضى من المنشآت أي مقابل عن الضمان، وأن الجهات الممولة تدفع رسومًا إدارية سنوية. أما تكاليف التمويل لدى البنك فمنفصلة؛ فاطلب من البنك التكلفة الكاملة للتسهيل.' },
       { q: 'هل تشترط البنوك قوائم مالية مراجعة؟', a: 'تختلف المتطلبات بحسب البنك والمنتج وحجم المنشأة، فاطلب قائمة بنكك. وعمليًا تجعل القوائم المراجعة، أو على الأقل القوائم المطابقة المعدة وفق معايير معترف بها، التحقق من الملف الائتماني أسهل كثيرًا.' },
-      { q: 'ما الذي يجعل البنك يرفض طلب التمويل؟', a: 'لا تذكر البنوك الأسباب دائمًا، لكن من نقاط الضعف الشائعة: إيرادات لا تطابق السجلات الضريبية أو البنكية، وتدفق نقدي لا يكفي لخدمة الدين، وتسهيلات قائمة غير مفصح عنها، وتعثر في تقرير الاستعلام الائتماني، ودفاتر لا يستطيع المموّل الاعتماد عليها.' },
-      { q: 'متى نبدأ الاستعداد؟', a: 'قبل التقديم بثلاثة إلى ستة أشهر هدف معقول؛ فمطابقة الإيرادات مع السجلات الضريبية وتنظيف أرصدة رأس المال العامل وإقفال الدفاتر في موعدها تحتاج عدة دورات شهرية.' }
+      { q: 'ما الذي يجعل البنك يرفض طلب التمويل؟', a: 'لا تذكر البنوك الأسباب دائمًا. ومن نقاط الضعف الشائعة إيرادات لا تطابق السجلات الضريبية أو البنكية، وتدفق نقدي لا يكفي لخدمة الدين، وتسهيلات قائمة غير مفصح عنها. ويُضاف إليها التعثر في تقرير الاستعلام الائتماني، ودفاتر لا يستطيع المموّل الاعتماد عليها.' },
+      { q: 'متى نبدأ الاستعداد؟', a: 'قبل التقديم بثلاثة إلى ستة أشهر هدف معقول. فمطابقة الإيرادات مع السجلات الضريبية وتنظيف أرصدة رأس المال العامل وإقفال الدفاتر في موعدها تحتاج عدة دورات شهرية.' }
     ],
     sources: [
       { label: 'برنامج كفالة، عن كفالة', url: 'https://www.kafalah.gov.sa/en/About' },

@@ -57,9 +57,9 @@ module.exports = {
         'Bag the cash for deposit with a slip, seal it and record the bag number.'
       ] },
       { h2: 'Cash over and short: record every difference' },
-      { p: 'Small differences happen. What matters is that each one is recorded openly in a cash over and short account, by cashier and session. A cashier who is always exactly right every day can be as interesting as one who is often short, because constant exact balances can indicate that differences are being absorbed or adjusted outside the system. Set a threshold above which a difference is escalated the same day, and review the pattern by cashier monthly. A repeated pattern is a red flag that needs explanation, and it proves nothing until it is investigated.' },
+      { p: 'Small differences happen. What matters is that each one is recorded openly in a cash over and short account, by cashier and session. A cashier who balances exactly every single day deserves as much attention as one who is often short. Constant exact balances can indicate that differences are being absorbed or adjusted outside the system. Set a threshold above which a difference is escalated the same day, and review the pattern by cashier monthly. A repeated pattern is a red flag that needs explanation, and it proves nothing until it is investigated.' },
       { h2: 'How do you monitor voids, refunds and discounts at the POS?' },
-      { p: 'Most cash losses at the till do not show as a cash shortage, because the transaction itself is changed: a sale is voided after the customer pays, a refund is issued without a returned item, a discount or price override is applied without reason, or the drawer is opened without a sale. The cash then balances to a smaller expected amount. That is why exception reports on POS transactions are as important as the cash count.' },
+      { p: 'Most cash losses at the till do not show as a cash shortage, because the transaction itself is changed. A sale is voided after the customer pays, a refund is issued without a returned item, a discount or price override is applied without reason, or the drawer is opened without a sale. The cash then balances to a smaller expected amount. That is why exception reports on POS transactions are as important as the cash count.' },
       { ul: [
         'Voids after payment and post-close voids: require supervisor approval with a reason, and report by cashier.',
         'Refunds: require the original receipt and the returned goods, approval by someone other than the cashier, and restocking or scrap of the item.',
@@ -148,7 +148,7 @@ module.exports = {
     body: [
       { p: 'ما زالت محلات ومطاعم وصيدليات كثيرة في مصر والسعودية تتحصل نقدًا إلى جانب البطاقات والمحافظ الرقمية. وفي السلاسل تمر النقدية بالكاشير والمشرف ومدير الفرع وشركة نقل الأموال والبنك قبل أن تُطابق، وكثيرًا ما يحدث ذلك بعد أيام في المركز الرئيسي. وكل عملية تسليم نقطة قد يقع فيها خطأ أو فقد دون أن يلاحظه أحد.' },
       { h2: 'ما الإجراءات الأساسية للرقابة على النقدية في الفروع ومحلات التجزئة؟' },
-      { p: 'تقوم الرقابة الجيدة على النقدية على أربعة مبادئ تنطبق على أي نوع من التجزئة: لكل مبلغ نقدي شخص واحد مسؤول عنه في كل لحظة، وكل تسليم يُعد ويوقعه الطرفان، ومن يتعامل مع النقدية لا يسجلها ولا يطابقها، والفروق يُبلغ عنها ولا تُستوعب. والإجراءات التالية تحوّل هذه المبادئ إلى روتين يومي.' },
+      { p: 'تقوم الرقابة الجيدة على النقدية على أربعة مبادئ تنطبق على أي نوع من التجزئة. أولها أن لكل مبلغ نقدي شخصًا واحدًا مسؤولًا عنه في كل لحظة، وثانيها أن كل تسليم يُعد ويوقعه الطرفان. وثالثها أن من يتعامل مع النقدية لا يسجلها ولا يطابقها، ورابعها أن الفروق يُبلغ عنها ولا تُستوعب. والإجراءات التالية تحوّل هذه المبادئ إلى روتين يومي.' },
       { table: {
         caption: 'دورة النقدية اليومية في الفرع والضابط في كل خطوة',
         head: ['الخطوة', 'الضابط', 'الدليل'],
@@ -174,7 +174,7 @@ module.exports = {
       { h2: 'عجز الكاشير وزيادته: سجّل كل فرق' },
       { p: 'الفروق الصغيرة تحدث، والمهم أن يظهر كل منها علنًا في حساب عجز وزيادة النقدية حسب الكاشير والجلسة. والكاشير الذي يطابق تمامًا كل يوم قد يستحق الانتباه مثل الذي يعجز كثيرًا، لأن المطابقة الدائمة قد تعني أن الفروق تُستوعب أو تُعدّل خارج النظام. حدد حدًا يُصعّد فوقه الفرق في اليوم نفسه، وراجع النمط لكل كاشير شهريًا. والنمط المتكرر مؤشر يحتاج إلى تفسير، ولا يثبت شيئًا قبل التحقيق فيه.' },
       { h2: 'كيف تراقب الإلغاءات والمرتجعات والخصومات في نقاط البيع؟' },
-      { p: 'معظم خسائر النقدية عند الكاشير لا تظهر عجزًا في النقدية، لأن العملية نفسها تتغير: يُلغى بيع بعد أن يدفع العميل، أو يُصرف مرتجع دون إرجاع صنف، أو يُطبق خصم أو تعديل سعر دون سبب، أو يُفتح الدرج دون بيع. فتتطابق النقدية مع مبلغ متوقع أصغر. ولهذا تساوي تقارير الاستثناءات على عمليات نقاط البيع جرد النقدية أهمية.' },
+      { p: 'معظم خسائر النقدية عند الكاشير لا تظهر عجزًا في النقدية، لأن العملية نفسها تتغير. فقد يُلغى بيع بعد أن يدفع العميل، أو يُصرف مرتجع دون إرجاع صنف، أو يُطبق خصم أو تعديل سعر دون سبب، أو يُفتح الدرج دون بيع. فتتطابق النقدية مع مبلغ متوقع أصغر. ولهذا تساوي تقارير الاستثناءات على عمليات نقاط البيع جرد النقدية أهمية.' },
       { ul: [
         'الإلغاء بعد الدفع والإلغاء بعد الإقفال: يحتاج اعتماد المشرف مع سبب، ويُعرض حسب الكاشير.',
         'المرتجعات: تحتاج الإيصال الأصلي والبضاعة المرتجعة، واعتماد شخص غير الكاشير، وإعادة الصنف للرف أو إتلافه.',
