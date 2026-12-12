@@ -242,7 +242,7 @@ ${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${con
     `Last updated: ${new Date().toISOString().slice(0, 10)}`,
     '',
     '## Platform: Standard Enterprise Governance (SEG) and SEG Audit',
-    `- SEG Audit reads an Odoo ledger read-only (Odoo 17, 18, 19) and runs ${facts.checks} checks across ${facts.reports} reports; every finding cites the records it is based on, and an MFT reviewer signs off each report. Reports are decision support, not an audit opinion.`,
+    `- SEG Audit reads an Odoo ledger read-only (Odoo 17, 18, 19) and runs automated checks; every finding cites the records it is based on, and an MFT reviewer signs off each report. Reports are decision support, not an audit opinion.`,
     '- Free trial-balance check: create a free account at https://app.seg-audit.com and upload a trial balance (CSV or XLSX) to get imbalance, wrong-side balances, equity erosion and concentration; connecting Odoo read-only adds suspense balances, backdated and manual entries.',
     `- SEG Academy: one explainer per report, in Arabic and English: ${config.siteUrl}/en/blog/ (posts starting "academy-").`,
     '',
