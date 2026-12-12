@@ -190,7 +190,12 @@ module.exports = {
       },
       // Real results strip: fill with audited figures (happy clients, value reviewed, exposures found).
       // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
-      stats: []
+      // Figures supplied by Ahmed Ashraf (founder), 12 Dec 2026. Both amounts in US dollars (assumed).
+      stats: [
+        { value: 1000, suffix: '+', label: 'happy clients' },
+        { value: 1, prefix: '$', suffix: 'B+', label: 'business volume we have reviewed' },
+        { value: 100, prefix: '$', suffix: 'M+', label: 'exposures uncovered for our clients' }
+      ]
     },
 
     // Trust: five guarantees that are built and tested in seg-audit today (audit ledger, tenant

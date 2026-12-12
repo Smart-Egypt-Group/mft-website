@@ -190,7 +190,12 @@ module.exports = {
       },
       // Real results strip: fill with audited figures from Ahmed (happy clients, value reviewed, exposures found).
       // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
-      stats: []
+      // Figures supplied by Ahmed Ashraf (founder), 12 Dec 2026. Both amounts in US dollars (assumed).
+      stats: [
+        { value: 1000, suffix: '+', label: 'عميل سعيد' },
+        { value: 1, suffix: '+', unit: 'مليار دولار', label: 'حجم أعمال راجعناها' },
+        { value: 100, suffix: '+', unit: 'مليون دولار', label: 'تعرضات كشفناها لعملائنا' }
+      ]
     },
 
     // الثقة: خمس ضمانات مبنية ومختبَرة فعلًا في seg-audit اليوم (سجل المراجعة، عزل المؤسسات،
