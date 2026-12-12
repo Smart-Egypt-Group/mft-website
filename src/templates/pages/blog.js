@@ -100,7 +100,7 @@ function index(ctx) {
     <p class="blog-empty" id="blog-empty" hidden>${t(B.labels.noResults)}</p>
   </div>
 </section>
-${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }, { label: ctx.c.about.page.eyebrow, href: 'about/' }])}
+${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, { label: ctx.c.about.page.eyebrow, href: 'about/' }])}
 ${ctaBand(ctx)}`;
   const jsonld = [{
     '@context': 'https://schema.org',
@@ -223,8 +223,7 @@ ${postNav(ctx, post)}
   </div>
 </section>
 ${seeAlso(ctx, [
-    { label: ctx.c.services.page.eyebrow, href: postService(post) ? `services/${postService(post)}/` : 'intelligence/' },
-    { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' },
+    { label: ctx.c.services.page.eyebrow, href: postService(post) ? `services/${postService(post)}/` : 'services/' },
     ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))
   ])}
 ${ctaBand(ctx)}`;

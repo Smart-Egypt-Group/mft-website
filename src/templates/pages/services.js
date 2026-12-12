@@ -99,7 +99,7 @@ function index(ctx) {
 <section class="section">
   <div class="container"><ul class="grid grid-3 service-grid">${cards}</ul></div>
 </section>
-${seeAlso(ctx, [{ label: ctx.c.industries.page.eyebrow, href: 'industries/' }, { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
+${seeAlso(ctx, [{ label: ctx.c.industries.page.eyebrow, href: 'industries/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
 ${ctaBand(ctx)}`;
   return { title: S.title, description: S.description, body, bodyClass: 'page-services' };
 }

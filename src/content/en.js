@@ -51,7 +51,6 @@ module.exports = {
     items: [
       { label: 'Services', href: 'services/' },
       { label: 'Industries', href: 'industries/' },
-      { label: 'MFT Intelligence', href: 'intelligence/' },
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
       { label: 'Tools', href: 'tools/' },
@@ -96,10 +95,8 @@ module.exports = {
         title: 'Company',
         links: [
           { label: 'About MFT', href: 'about/' },
-          { label: 'MFT Intelligence AI Agents', href: 'intelligence/' },
           { label: 'Careers', href: 'careers/' },
           { label: 'Graduate Program', href: 'training/' },
-          { label: 'Request a quote', href: 'request-quote/' },
           { label: 'Free tools and templates', href: 'tools/' },
           { label: 'Insights (blog)', href: 'blog/' },
           { label: 'Contact', href: 'contact/' },
@@ -1527,7 +1524,6 @@ module.exports = {
   milestones: {
     title: 'Recent milestones',
     items: [
-      { when: 'September 2026', title: 'MFT Intelligence v1.0', body: 'Twelve agent roles built. Auditor and Virtual CFO promoted to sellable; ten in internal validation.' },
       { when: 'September 2026', title: 'AI governance policy, enforced in code', body: 'Provider authorisation table, evidence gate, model policy and a seven-year run log, and changes require a written CEO decision in the same commit.' },
       { when: 'September 2026', title: 'Execute after approval', body: 'Approved drafts carried into Odoo by a restricted user; one or two named approvals by materiality; reversal-only corrections.' },
       { when: 'September 2026', title: 'SEG integration, phase 1', body: 'Auditor and CFO drafts enter the platform’s existing two-stage approval chain. In final review; enabled after the AI disclosure is published.' },
@@ -1536,7 +1532,7 @@ module.exports = {
   },
 
   homeFaq: [
-    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and acts as Virtual CFO for growing companies, with the SEG (Standard Enterprise Governance) platform, its continuous audit product SEG Audit and the MFT Intelligence agents doing the coverage and licensed accountants signing the results.' },
+    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and acts as Virtual CFO for growing companies, with the SEG (Standard Enterprise Governance) platform and its continuous audit product SEG Audit doing the coverage and licensed accountants signing the results.' },
     { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
     { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Virtual CFO and Odoo work for US companies, in Arabic or English.' }
   ],
@@ -1580,8 +1576,7 @@ module.exports = {
           { title: 'Odoo ERP with ETA built in', body: 'Chart of accounts, e-invoicing submission, withholding and VAT configured by accountants, not just developers.', href: 'services/odoo-erp/' },
           { title: 'Innovative Tax Solutions', body: 'VAT return reconciled to the books, withholding tax review, ETA invoice follow-up, and the returns filed for you under your authorisation.', href: 'services/tax-solutions/' },
           { title: 'Internal audit, monthly or continuous', body: 'Risk-based programmes run inside your ERP, with findings ranked by impact and an owner for each.', href: 'services/internal-audit/' },
-          { title: 'Virtual CFO', body: 'A monthly management pack and a review call with an MFT accountant, from your first closed month.', href: 'services/virtual-cfo/' },
-          { title: 'MFT Intelligence agents', body: 'The Auditor and Virtual CFO agents, delivered as a managed service with human sign-off.', href: 'intelligence/' }
+          { title: 'Virtual CFO', body: 'A monthly management pack and a review call with an MFT accountant, from your first closed month.', href: 'services/virtual-cfo/' }
         ],
         how: ['Discovery call at our Cairo office or remotely', 'A free check of your company’s trial balance that flags its risk points in minutes', 'On-site fieldwork across Egypt when the engagement needs it', 'Reports in Arabic or English, written for owners and boards'],
         faq: [
@@ -1617,7 +1612,7 @@ module.exports = {
         how: ['Discovery call in Arabic or English; on-site visits arranged for fieldwork', 'A free check of your company’s trial balance that flags its risk points in minutes', 'Read-only access to your books; we change nothing in your system', 'Reports written for owners, boards and Saudi auditors'],
         faq: [
           { q: 'Is your Odoo implementation ZATCA phase-two compliant?', a: 'Yes. Integration, clearance and reporting are part of the standard implementation, and the configuration is tested against the ZATCA sandbox before go-live.' },
-          { q: 'Where does my data live?', a: 'Your ledger stays on your own Odoo or ERP, and we read it read-only. Files you upload to SEG are processed on the SEG platform server, and during the current phase MFT Intelligence agent runs are processed by a cloud AI model provider. Ask us for the processing details and have your legal adviser review them against the Personal Data Protection Law before you connect live data.' },
+          { q: 'Where does my data live?', a: 'Your ledger stays on your own Odoo or ERP, and we read it read-only. Files you upload to SEG are processed on the SEG platform server, and during the current phase agent runs are processed by a cloud AI model provider. Ask us for the processing details and have your legal adviser review them against the Personal Data Protection Law before you connect live data.' },
           { q: 'Do you have a Saudi office?', a: 'Engagements are delivered on site in Saudi Arabia and remotely from Cairo. Fieldwork visits are scheduled as part of the engagement.' }
         ]
       }

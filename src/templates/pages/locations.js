@@ -52,7 +52,6 @@ ${guidesBlock(ctx, item.slug)}
 ${seeAlso(ctx, [
     { label: ctx.c.services.page.eyebrow, href: 'services/' },
     { label: ctx.c.industries.page.eyebrow, href: 'industries/' },
-    { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' },
     ...ctx.c.locations.items.filter((x) => x.slug !== item.slug).map((x) => ({ label: x.name, href: `${x.slug}/` }))
   ])}
 ${ctaBand(ctx)}`;

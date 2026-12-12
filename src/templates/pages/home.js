@@ -141,19 +141,6 @@ ${trust}
   </div>
 </section>
 
-<section class="section latest" aria-labelledby="latest-title">
-  <div class="container latest-inner">
-    <div>
-      <p class="eyebrow">${t(c.latest.eyebrow)}</p>
-      <h2 id="latest-title">${t(c.latest.title)}</h2>
-      <p class="lead">${t(c.latest.body)}</p>
-      <div class="cta-row">${btn(ctx, c.latest.cta, 'btn btn-navy')}${btn(ctx, c.latest.quote, 'btn btn-link')}</div>
-    </div>
-    <ul class="latest-facts">
-      ${c.latest.facts.map((f, i) => `<li class="reveal" style="--i:${i}"><span class="fact-value lat"><span class="count" data-count="${esc(f.value)}">${esc(f.value)}</span></span><span class="fact-label">${t(f.label)}</span></li>`).join('')}
-    </ul>
-  </div>
-</section>
 
 <section class="section" aria-labelledby="ind-title">
   <div class="container">
@@ -175,7 +162,7 @@ ${pricing}
 
 ${latestBlock(ctx, 3)}
 ${faqBlock(ctx, c.ui.faqTitle, c.homeFaq)}
-${seeAlso(ctx, [{ label: c.services.page.eyebrow, href: 'services/' }, { label: c.intelligence.page.eyebrow, href: 'intelligence/' }, ...c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` })), { label: c.about.page.eyebrow, href: 'about/' }])}
+${seeAlso(ctx, [{ label: c.services.page.eyebrow, href: 'services/' }, ...c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` })), { label: c.about.page.eyebrow, href: 'about/' }])}
 
 <section class="section section-navy final-cta" aria-labelledby="final-title">
   <div class="container narrow">
