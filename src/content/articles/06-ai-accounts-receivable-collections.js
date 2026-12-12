@@ -90,7 +90,7 @@ module.exports = {
       ] },
       { p: 'Then add the controls: a named owner for the model, monthly comparison of predicted and actual payment dates, a review of overridden recommendations, and an audit trail of every message sent. Internal audit can test these like any other control. See [[blog/continuous-auditing-ai-vs-traditional-audit/|continuous auditing with AI]].' },
       { h2: 'Where should a finance team start?' },
-      { p: 'Start with cash application and a ranked call list, because both use data you already have and both are easy to check. Measure days sales outstanding, the share of receipts applied on the day they arrive and the share of overdue balance under dispute before and after. When those are stable, add payment prediction to the cash forecast. If you want help setting up the policy and the measures, our [[services/virtual-cfo/|Virtual CFO service]] runs receivables reviews with finance teams in Egypt and Saudi Arabia.' }
+      { p: 'Start with cash application and a ranked call list, because both use data you already have and both are easy to check. Measure days sales outstanding, the share of receipts applied on the day they arrive and the share of overdue balance under dispute before and after. When those are stable, add payment prediction to the cash forecast. If you want help setting up the policy and the measures, our [[services/financial-consulting/|financial consulting team]] runs receivables reviews with finance teams in Egypt and Saudi Arabia.' }
     ],
     faq: [
       { q: 'Can AI decide a customer’s credit limit?', a: 'It can recommend one and explain why, but the decision belongs to the person or committee named in the delegation of authority. Credit limits are commercial and risk decisions that affect sales. Keep the recommendation, the decision and the reason on file.' },
@@ -197,7 +197,7 @@ module.exports = {
       ] },
       { p: 'ثم أضف الضوابط: مالك مسمّى للنموذج، ومقارنة شهرية بين مواعيد السداد المتوقعة والفعلية، ومراجعة التوصيات التي تجاوزها الفريق، ومسار تدقيق لكل رسالة أُرسلت. وتستطيع المراجعة الداخلية اختبار هذه الضوابط كأي ضابط آخر. راجع [[blog/continuous-auditing-ai-vs-traditional-audit/|المراجعة المستمرة بالذكاء الاصطناعي]].' },
       { h2: 'من أين يبدأ الفريق المالي؟' },
-      { p: 'ابدأ بمطابقة التحصيلات وقائمة اتصال مرتبة، لأن كليهما يستخدم بيانات لديك بالفعل وكليهما سهل التحقق. قِس متوسط فترة التحصيل، ونسبة التحصيلات المطابقة في يوم ورودها، ونسبة الرصيد المتأخر محل النزاع قبل التطبيق وبعده. وحين تستقر هذه المقاييس أضف توقع السداد إلى تنبؤ النقدية. وإن أردت مساعدة في وضع السياسة والمقاييس، فخدمة [[services/virtual-cfo/|المدير المالي الافتراضي]] لدينا تجري مراجعات للمدينين مع الفرق المالية في مصر والسعودية.' }
+      { p: 'ابدأ بمطابقة التحصيلات وقائمة اتصال مرتبة، لأن كليهما يستخدم بيانات لديك بالفعل وكليهما سهل التحقق. قِس متوسط فترة التحصيل، ونسبة التحصيلات المطابقة في يوم ورودها، ونسبة الرصيد المتأخر محل النزاع قبل التطبيق وبعده. وحين تستقر هذه المقاييس أضف توقع السداد إلى تنبؤ النقدية. وإن أردت مساعدة في وضع السياسة والمقاييس، ففريق [[services/financial-consulting/|الاستشارات المالية]] لدينا يجري مراجعات للمدينين مع الفرق المالية في مصر والسعودية.' }
     ],
     faq: [
       { q: 'هل يحدد الذكاء الاصطناعي حد الائتمان للعميل؟', a: 'يستطيع أن يوصي بحد ويشرح السبب، لكن القرار لمن تسمّيه مصفوفة الصلاحيات من شخص أو لجنة. فحدود الائتمان قرارات تجارية وقرارات خطر تؤثر في المبيعات. احتفظ بالتوصية والقرار وسببه في الملف.' },

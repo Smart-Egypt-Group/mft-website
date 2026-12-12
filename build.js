@@ -45,9 +45,6 @@ const trust = require('./src/templates/pages/trust');
 const partners = require('./src/templates/pages/partners');
 const founding = require('./src/templates/pages/founding');
 const foundingApply = require('./src/templates/pages/founding-apply');
-const intelligence = require('./src/templates/pages/intelligence');
-const agentPage = require('./src/templates/pages/agent');
-const quote = require('./src/templates/pages/quote');
 const locationPage = require('./src/templates/pages/locations');
 const blog = require('./src/templates/pages/blog');
 const tools = require('./src/templates/pages/tools');
@@ -94,9 +91,8 @@ function pageList(c) {
     // Merged services: old URLs redirect to the new anchor (noindex, out of the sitemap).
     ...(c.services.legacy || []).map((old) => ({ path: `services/${old.slug}/`, render: (ctx) => services.moved(ctx, ctx.c.services.legacy.find((x) => x.slug === old.slug)), noindex: true, redirect: old.to })),
     { path: 'industries/', render: (ctx) => industries(ctx) },
-    { path: 'intelligence/', render: (ctx) => intelligence(ctx) },
-    ...c.agentPages.items.map((a) => ({ path: `intelligence/${a.slug}/`, render: (ctx) => agentPage(ctx, ctx.c.agentPages.items.find((x) => x.slug === a.slug)) })),
-    { path: 'request-quote/', render: (ctx) => quote(ctx) },
+    // MFT Intelligence and the Virtual CFO service retired (owner, 12 Dec 2026): their old URLs forward to the services page.
+    ...['intelligence/', 'intelligence/auditor/', 'intelligence/virtual-cfo/', 'request-quote/', 'services/virtual-cfo/'].map((p) => ({ path: p, render: (ctx) => ({ title: ctx.c.services.title, description: ctx.c.services.description, body: `<section class="section page-header"><div class="container narrow"><h1>${ctx.c.services.page.title}</h1><p class="cta-row"><a class="btn btn-navy" href="/${ctx.lang}/services/">${ctx.c.services.page.eyebrow}</a></p></div></section>`, bodyClass: 'page-moved', motion: false }), noindex: true, redirect: 'services/' })),
     { path: 'blog/', render: (ctx) => blog.index(ctx) },
     ...c.blog.posts.map((post) => ({ path: `blog/${post.slug}/`, render: (ctx) => blog.article(ctx, ctx.c.blog.posts.find((x) => x.slug === post.slug)) })),
     ...c.locations.items.map((l) => ({ path: `${l.slug}/`, render: (ctx) => locationPage(ctx, ctx.c.locations.items.find((x) => x.slug === l.slug)) })),
@@ -238,7 +234,7 @@ ${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${con
     '',
     `> ${en.meta.description}`,
     '',
-    'MFT (Modern Financial Technology) is an accounting, internal audit, Odoo ERP and Virtual CFO firm serving companies in Egypt and Saudi Arabia, led by a registered chartered accountant. It also builds Standard Enterprise Governance (SEG), a governance platform whose continuous audit product is SEG Audit (app.seg-audit.com). This site (seg-audit.com) is the company site of MFT.',
+    'MFT (Modern Financial Technology) is an accounting, internal audit, Odoo ERP and financial consulting firm serving companies in Egypt and Saudi Arabia, led by a registered chartered accountant. It also builds Standard Enterprise Governance (SEG), a governance platform whose continuous audit product is SEG Audit (app.seg-audit.com). This site (seg-audit.com) is the company site of MFT.',
     `Last updated: ${new Date().toISOString().slice(0, 10)}`,
     '',
     '## Platform: Standard Enterprise Governance (SEG) and SEG Audit',
@@ -259,11 +255,6 @@ ${config.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${con
     '',
     '## Services',
     ...en.services.items.map((sv) => `- [${sv.name}](${config.siteUrl}/en/services/${sv.slug}/): ${sv.definition || sv.short}`),
-    '',
-    '## MFT Intelligence AI agents',
-    `- ${en.intelligence.definition}`,
-    ...en.intelligence.agents.map((a) => `- ${a.name} (${en.intelligence.statusLabels[a.status]}): ${a.does[0]}. ${a.benefit}`),
-    `- Pricing: ${en.intelligence.plans.note} Request a quote: ${config.siteUrl}/en/request-quote/`,
     '',
     '## Where we work',
     ...en.locations.items.map((l) => `- [${l.name}](${config.siteUrl}/en/${l.slug}/): ${l.definition}`),

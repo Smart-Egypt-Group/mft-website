@@ -108,7 +108,7 @@ module.exports = {
         'Exit only as a last step, and only after checking that the fixed costs it carries will actually fall or be absorbed.'
       ] },
       { quote: 'Revenue tells you who your biggest customers are. Contribution after cost to serve tells you who your best customers are.' },
-      { p: 'MFT’s [[services/virtual-cfo/|Virtual CFO service]] includes profitability by product and customer in the monthly management pack. Our [[services/odoo-erp/|Odoo team]] sets up the analytic structure so the numbers come from the ledger rather than from spreadsheets. The results also feed the KPI page of the [[blog/board-reporting-pack/|board reporting pack]].' },
+      { p: 'MFT’s [[services/financial-consulting/|financial consulting team]] can build profitability by product and customer into the monthly management pack. Our [[services/odoo-erp/|Odoo team]] sets up the analytic structure so the numbers come from the ledger rather than from spreadsheets. The results also feed the KPI page of the [[blog/board-reporting-pack/|board reporting pack]].' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Odoo features vary by version and edition, so confirm them in Odoo’s documentation for your version before designing the setup.' }
     ],
     faq: [
@@ -233,7 +233,7 @@ module.exports = {
         'اجعل الخروج آخر خطوة، وبعد التأكد أن التكاليف الثابتة التي يحملها ستنخفض فعلًا أو تُستوعب.'
       ] },
       { quote: 'الإيراد يقول لك من هم أكبر عملائك. والمساهمة بعد تكلفة الخدمة تقول لك من هم أفضلهم.' },
-      { p: 'تتضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] الربحية حسب المنتج والعميل في التقرير الإداري الشهري، ويُعد [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] الهيكل التحليلي حتى تأتي الأرقام من الدفاتر مباشرة بدل جداول البيانات. وتغذي النتائج أيضًا صفحة المؤشرات في [[blog/board-reporting-pack/|التقارير المالية لمجلس الإدارة]].' },
+      { p: 'يمكن أن يُدرج [[services/financial-consulting/|فريق الاستشارات المالية في {lat}MFT{/lat}]] الربحية حسب المنتج والعميل في التقرير الإداري الشهري، ويُعد [[services/odoo-erp/|فريق {lat}Odoo{/lat} لدينا]] الهيكل التحليلي حتى تأتي الأرقام من الدفاتر مباشرة بدل جداول البيانات. وتغذي النتائج أيضًا صفحة المؤشرات في [[blog/board-reporting-pack/|التقارير المالية لمجلس الإدارة]].' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. وتختلف خصائص {lat}Odoo{/lat} حسب الإصدار والنسخة، فتحقق منها في وثائق {lat}Odoo{/lat} لإصدارك قبل تصميم الإعداد.' }
     ],
     faq: [

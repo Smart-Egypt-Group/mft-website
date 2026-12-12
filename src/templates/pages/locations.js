@@ -27,7 +27,7 @@ module.exports = function locationPage(ctx, item) {
       <ul class="check-list">${obligations}</ul>
       <h2>${t(L.how)}</h2>
       <ol class="num-list">${how}</ol>
-      <p class="cta-row">${btn(ctx, { label: L.cta, href: 'contact/' }, 'btn btn-primary btn-lg')}${btn(ctx, { label: L.quote, href: 'request-quote/' }, 'btn btn-link')}</p>
+      <p class="cta-row">${btn(ctx, { label: L.cta, href: 'contact/' }, 'btn btn-primary btn-lg')}</p>
     </article>
     <aside class="detail-side" aria-labelledby="loc-side-title">
       <h2 id="loc-side-title" class="footer-title">${t(ctx.c.footer.contactTitle)}</h2>
@@ -52,7 +52,6 @@ ${guidesBlock(ctx, item.slug)}
 ${seeAlso(ctx, [
     { label: ctx.c.services.page.eyebrow, href: 'services/' },
     { label: ctx.c.industries.page.eyebrow, href: 'industries/' },
-    { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' },
     ...ctx.c.locations.items.filter((x) => x.slug !== item.slug).map((x) => ({ label: x.name, href: `${x.slug}/` }))
   ])}
 ${ctaBand(ctx)}`;
@@ -63,7 +62,7 @@ ${ctaBand(ctx)}`;
       '@context': 'https://schema.org',
       '@type': 'Service',
       name: plain(item.headline),
-      serviceType: 'Odoo ERP implementation, internal audit and Virtual CFO',
+      serviceType: 'Odoo ERP implementation, internal audit and financial consulting',
       description: plain(item.definition),
       provider: { '@id': `${ctx.config.siteUrl}/#organization` },
       areaServed: { '@type': 'Country', name: plain(item.name), identifier: item.country },

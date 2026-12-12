@@ -24,7 +24,7 @@ module.exports = {
     shortName: 'MFT',
     tagline: 'Financial clarity, delivered',
     description:
-      'MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and acts as your Virtual CFO: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.'
+      'MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and offers financial consulting: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.'
   },
 
   ui: {
@@ -51,7 +51,6 @@ module.exports = {
     items: [
       { label: 'Services', href: 'services/' },
       { label: 'Industries', href: 'industries/' },
-      { label: 'MFT Intelligence', href: 'intelligence/' },
       { label: 'About', href: 'about/' },
       { label: 'Insights', href: 'blog/' },
       { label: 'Tools', href: 'tools/' },
@@ -62,7 +61,7 @@ module.exports = {
 
   footer: {
     blurb:
-      'A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.',
+      'A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and financial consulting from one team, with one set of numbers.',
     columns: [
       {
         title: 'Services',
@@ -70,7 +69,6 @@ module.exports = {
           { label: 'Odoo ERP Solutions', href: 'services/odoo-erp/' },
           { label: 'Innovative Tax Solutions', href: 'services/tax-solutions/' },
           { label: 'Internal Audit', href: 'services/internal-audit/' },
-          { label: 'Virtual CFO', href: 'services/virtual-cfo/' },
           { label: 'Financial Consulting', href: 'services/financial-consulting/' },
           { label: 'Business Analysis', href: 'services/business-analysis/' },
           { label: 'Claude for teams', href: 'services/claude-team/' }
@@ -88,7 +86,7 @@ module.exports = {
       {
         title: 'Where we work',
         links: [
-          { label: 'Egypt: Odoo, audit and Virtual CFO', href: 'egypt/' },
+          { label: 'Egypt: Odoo, audit and tax', href: 'egypt/' },
           { label: 'Saudi Arabia: ZATCA-ready Odoo and audit', href: 'saudi-arabia/' }
         ]
       },
@@ -96,10 +94,8 @@ module.exports = {
         title: 'Company',
         links: [
           { label: 'About MFT', href: 'about/' },
-          { label: 'MFT Intelligence AI Agents', href: 'intelligence/' },
           { label: 'Careers', href: 'careers/' },
           { label: 'Graduate Program', href: 'training/' },
-          { label: 'Request a quote', href: 'request-quote/' },
           { label: 'Free tools and templates', href: 'tools/' },
           { label: 'Insights (blog)', href: 'blog/' },
           { label: 'Contact', href: 'contact/' },
@@ -121,7 +117,7 @@ module.exports = {
 
   home: {
     title: 'Modern Financial Technology (MFT) | Standard Enterprise Governance (SEG), Odoo ERP & Internal Audit',
-    description: 'MFT is a firm led by a registered chartered accountant, with its own platform, Standard Enterprise Governance (SEG), and SEG Audit, its continuous audit product. We implement Odoo ERP, run internal audit and act as your Virtual CFO in Egypt and Saudi Arabia, expanding to the US.',
+    description: 'MFT is a firm led by a registered chartered accountant, with its own platform, Standard Enterprise Governance (SEG), and SEG Audit, its continuous audit product. We implement Odoo ERP, run internal audit and offer financial consulting in Egypt and Saudi Arabia, expanding to the US.',
     hero: {
       eyebrow: 'Financial Clarity, Delivered',
       headline: 'Decisions built on {accent}numbers{/accent}.\nNot on guesses.',
@@ -157,7 +153,7 @@ module.exports = {
         findings: [
           { text: 'Payment above materiality threshold, draft awaiting approval', tag: 'Auditor' },
           { text: 'Near-duplicate vendor detected: two codes, one tax id', tag: 'Auditor' },
-          { text: 'Cash runway recalculated after supplier terms changed', tag: 'Virtual CFO' }
+          { text: 'Cash runway recalculated after supplier terms changed', tag: 'Financial analysis' }
         ]
       }
     },
@@ -233,7 +229,7 @@ module.exports = {
 
     positioning: {
       eyebrow: 'One team. One set of numbers.',
-      title: 'ERP, audit and CFO. Usually three vendors. Here, one.',
+      title: 'ERP, audit and financial consulting. Usually three vendors. Here, one.',
       body:
         'Many Odoo partners stop at go-live. Many advisors write reports without opening the system. Audit software often flags exceptions and leaves you to explain them. MFT is one team that implements the ERP your numbers live in, audits the controls around it, and reads the results with you every month, with Egyptian e-invoicing and Saudi ZATCA compliance built in.',
       pillars: [
@@ -246,8 +242,8 @@ module.exports = {
           body: 'Smart audit: controls designed into the system so errors are prevented and caught as they happen, not discovered in the annual review.'
         },
         {
-          title: 'Virtual CFO',
-          body: 'Monthly profitability, cash-flow forecasting and the decisions that follow: CFO judgement without a full-time hire.'
+          title: 'Financial consulting',
+          body: 'Feasibility, restructuring, valuation and tax planning, built on your actual books rather than assumptions.'
         }
       ]
     },
@@ -256,7 +252,7 @@ module.exports = {
       eyebrow: 'Services',
       title: 'From the first journal entry to the board pack.',
       intro:
-        'Seven services, one accountable team. Start with a single report, or hand us the whole finance function.',
+        'Six services, one accountable team. Start with a single report, or hand us the whole finance function.',
       cta: 'Explore all services'
     },
 
@@ -325,7 +321,7 @@ module.exports = {
       tiers: [
         { name: 'Starter', body: 'One report, one system, one month. For teams that need a first clear picture.' },
         { name: 'Growth', body: 'Monthly reporting plus ERP support for companies scaling across entities or countries.' },
-        { name: 'Enterprise', body: 'Full finance function: ERP, audit programme and Virtual CFO under one agreement.' }
+        { name: 'Enterprise', body: 'Full finance function: ERP, audit programme and financial consulting under one agreement.' }
       ],
       note: 'Package pricing to be published.'
     },
@@ -339,14 +335,6 @@ module.exports = {
     }
   },
 
-  // Home teaser for the agents page
-  intelligenceTeaser: {
-    eyebrow: 'MFT Intelligence',
-    title: 'AI agents that review your books, checked by our accountants.',
-    body: 'An Auditor agent that tests your journal entries against an ISA 320-based materiality threshold, and a Virtual CFO agent that turns your ledger into board-ready reports. Available now, delivered from a ledger export; ten more agents in internal validation.',
-    cta: { label: 'Meet the agents', href: 'intelligence/' }
-  },
-
   ctaBand: {
     title: 'Talk to a CPA, not a sales rep.',
     body: 'A 30-minute call to understand your entity, your systems and what a decision-ready close would look like. Free, and you leave with one concrete next step.',
@@ -356,10 +344,10 @@ module.exports = {
   services: {
     title: 'Services | Modern Financial Technology',
     description:
-      'Odoo ERP Solutions, tax solutions, internal audit, Virtual CFO, financial consulting, business analysis and Claude for teams, from one team in Egypt and Saudi Arabia, led by a registered chartered accountant.',
+      'Odoo ERP Solutions, tax solutions, internal audit, financial consulting, business analysis and Claude for teams, from one team in Egypt and Saudi Arabia, led by a registered chartered accountant.',
     page: {
       eyebrow: 'Services',
-      title: 'Seven services. One accountable team.',
+      title: 'Six services. One accountable team.',
       intro:
         'Every engagement is led by a licensed accountant who also knows the system your numbers live in. Pick one service, or hand us the whole finance function.'
     },
@@ -492,35 +480,6 @@ module.exports = {
         ]
       },
       {
-        slug: 'virtual-cfo',
-        h1: 'Virtual CFO services for companies in Egypt and Saudi Arabia',
-        metaDescription: 'Virtual CFO for companies in Egypt and Saudi Arabia: a monthly management pack, a 13-week cash forecast and a monthly decision review, without a full-time hire.',
-        name: 'Virtual CFO',
-        short: 'Monthly reporting, cash forecasting and decisions: a CFO on your calendar, not your payroll.',
-        tagline: 'The reports a CFO would build. The questions a CFO would ask.',
-        body: [
-          'Every month you receive a concise management pack: profitability by product and customer, cash-flow forecast, working-capital position and the variances that matter. Then we sit with you and decide what to do about them.',
-          'The service scales from a single monthly review to a full finance-function lead with your team reporting to us. It works best on Odoo, but it does not require it.'
-        ],
-        deliverables: [
-          'Monthly management reporting pack',
-          '13-week cash-flow forecast',
-          'Budgeting and variance analysis',
-          'Pricing, margin and break-even analysis',
-          'Bank, investor and board reporting',
-          'Monthly decision review with management'
-        ],
-        forWho: 'Growing companies that need CFO-level judgement without a full-time hire, and founders who want to understand their own numbers.',
-        definition: 'Virtual CFO by MFT is a monthly finance-leadership service: an MFT accountant delivers a management pack, a cash-flow forecast and a decision review, with the Virtual CFO agent doing the analysis from your ERP.',
-        faq: [
-          { q: 'How many hours a month do we get?', a: 'It is scoped by deliverables, not hours: the monthly pack, the forecast and the review meeting are fixed; ad-hoc questions are answered within the engagement.' },
-          { q: 'Do we need Odoo?', a: 'No. A monthly trial balance and sub-ledger export from any system is enough to start; Odoo makes it faster.' },
-          { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
-          { q: 'I am a CFO. What do I get after the trial-balance check?', a: 'The service does not end at a PDF. Every month you receive a new pack compared with the one before, you sit with your MFT accountant in a decision review, and audit findings stay on record from one month to the next instead of starting from zero each time.' },
-          { q: 'I own a small company. What happens after the free trial-balance check?', a: 'A 30-minute diagnosis call with a licensed accountant that ends with one concrete next step, then, if you want it, a monthly pack with a defined scope. Nothing to install and no change to your system.' },
-        ]
-      },
-      {
         slug: 'financial-consulting',
         name: 'Financial Consulting',
         short: 'Restructuring, feasibility, valuation and tax planning grounded in your actual ledger.',
@@ -601,7 +560,7 @@ module.exports = {
   industries: {
     title: 'Industries | Modern Financial Technology',
     description:
-      'We serve activities classified under ISIC Rev.4 across four families: trading, retail and point of sale, manufacturing, and services and projects. Odoo ERP, audit and Virtual CFO in Egypt and Saudi Arabia.',
+      'We serve activities classified under ISIC Rev.4 across four families: trading, retail and point of sale, manufacturing, and services and projects. Odoo ERP, audit and tax in Egypt and Saudi Arabia.',
     // Source of the families and codes: seg-audit audit-engine/app/tenancy/industries.py (the list
     // the client picks from) and app/analysis/odoo_best_practice.py (family_of, FAMILY_RULES).
     // Do not add an activity here before the platform has rules for it.
@@ -700,7 +659,7 @@ module.exports = {
   about: {
     title: 'About | Modern Financial Technology',
     description:
-      'MFT started in financial audit, developed the smart-audit approach, and now implements Odoo ERP and acts as Virtual CFO for companies in Egypt and Saudi Arabia, expanding to the US.',
+      'MFT started in financial audit, developed the smart-audit approach, and now implements Odoo ERP and offers financial consulting for companies in Egypt and Saudi Arabia, expanding to the US.',
     page: {
       eyebrow: 'About MFT',
       title: 'Accountants who build systems. Technologists who read ledgers.',
@@ -770,7 +729,7 @@ module.exports = {
       items: [
         { key: 'eg', name: 'Egypt', body: 'Head office: Dr. Sayed Abdel Wahed Street, Korba, Heliopolis, Cairo. Delivery team for all services.' },
         { key: 'sa', name: 'Saudi Arabia', body: 'ZATCA-compliant Odoo implementations and audit engagements for Saudi companies, delivered on site and remotely.' },
-        { key: 'us', name: 'United States', body: 'Virtual CFO and Odoo services for US companies, expanding.' }
+        { key: 'us', name: 'United States', body: 'Odoo services for US companies, expanding.' }
       ]
     }
   },
@@ -1323,222 +1282,21 @@ module.exports = {
     ],
     updated: 'Last updated: November 2026'
   },
-
-  intelligence: {
-    title: 'MFT Intelligence AI Agents | Modern Financial Technology',
-    description:
-      'Twelve finance AI agents built by MFT’s accountants. Auditor and Virtual CFO available now as a managed service; ten more in internal validation. Every action stays a draft until a named person approves it.',
-    page: {
-      eyebrow: 'MFT Intelligence',
-      title: 'AI agents that work your numbers. Accountants who sign off.',
-      intro:
-        'MFT Intelligence is a set of twelve specialised finance agent roles built by our audit and Odoo teams; two are available to clients today. Each role does one job. Every finding cites the records it came from, every proposed action stays a draft until a named person approves it, and a licensed MFT accountant reviews what reaches you.'
-    },
-    definition: 'MFT Intelligence is a managed AI-agent service from Modern Financial Technology: MFT runs specialised audit, CFO and finance-operations agents on a client’s ERP data and delivers reviewed findings, draft entries and reports under a governance policy enforced in code.',
-    statusLabels: { available: 'Available now', validation: 'Internal validation, launching soon' },
-    benefitLabel: 'What it does for you',
-    agentsTitle: 'Twelve agents. Two selling today.',
-    agentsIntro: 'The Auditor and Virtual CFO agents are delivered now as a managed service. The other ten are built and in internal validation, and are promoted only after a written decision, never automatically.',
-    learnMore: 'Full details and pricing path',
-    agents: [
-      { slug: 'auditor', name: 'Auditor agent', status: 'available', page: 'intelligence/auditor/',
-        does: ['Review of your ledger against an ISA 320-based materiality threshold calibrated to your business', 'Flags transactions and balances above the threshold, classified by severity', 'Duplicate payments, near-duplicate vendors and unusual approvals'],
-        benefit: 'Problems surface during the year, not at the annual audit.' },
-      { slug: 'virtual-cfo', name: 'Virtual CFO agent', status: 'available', page: 'intelligence/virtual-cfo/',
-        does: ['Profitability, cash flow and budget-variance analysis every month', 'Board-ready reports in Arabic or English', 'Reviewed and presented by an MFT accountant'],
-        benefit: 'CFO-level visibility without the cost of a full-time hire, built for small and mid-sized companies.' },
-      { slug: 'accountant', name: 'Accountant agent', status: 'validation',
-        does: ['Complete month-end close checklist', 'Bank reconciliation and detection of entries above materiality', 'Drafts correcting entries for your approval, never posts automatically'],
-        benefit: 'A faster, more accurate monthly close with your team keeping the final say.' },
-      { slug: 'warehouse', name: 'Warehouse, inventory & production agent', status: 'validation',
-        does: ['Stock levels, reorder points, valuation and slow-moving items', 'Receipts matched to purchase orders; abnormal movements flagged', 'Bill-of-materials, manufacturing-order and quality-check consistency'],
-        benefit: 'Less capital locked in idle stock; receiving and production discrepancies caught early.' },
-      { slug: 'hr', name: 'HR agent', status: 'validation',
-        does: ['Headcount, probation periods and contracts approaching expiry', 'Payroll register reconciled against the employee master', 'Recruiting, performance, training and benefits reporting, with names and national IDs redacted'],
-        benefit: 'Payroll discrepancies surface early and no contract renewal is forgotten.' },
-      { slug: 'payroll', name: 'Payroll & workforce-cost agent', status: 'validation',
-        does: ['Workforce cost by department and project', 'Overtime trends', 'Indicative end-of-service and leave provisions, always flagged for accountant confirmation'],
-        benefit: 'You see where labour cost is going before the payroll run closes.' },
-      { slug: 'sales', name: 'Sales & CRM agent', status: 'validation',
-        does: ['Pipeline, conversion and customer concentration', 'Receivables ageing against credit limits', 'Discount and return patterns by customer and channel'],
-        benefit: 'Margin and credit exposure become visible per customer, not just per month.' },
-      { slug: 'procurement', name: 'Procurement agent', status: 'validation',
-        does: ['Purchase-order to receipt to invoice matching', 'Vendor master hygiene: duplicates, dormant vendors, changed bank details', 'Price variance against agreed terms'],
-        benefit: 'Leakage in the purchase cycle is caught at the order, not at the audit.' },
-      { slug: 'tax', name: 'Tax & compliance agent', status: 'validation',
-        does: ['VAT and withholding checks per country (Egypt 14%, Saudi 15%)', 'E-invoicing coverage (ETA, ZATCA) against the sales ledger', 'Filing calendar and exposure summary'],
-        benefit: 'Tax exposure is known before the return, not after the assessment.' },
-      { slug: 'treasury', name: 'Treasury & cash-flow agent', status: 'validation',
-        does: ['13-week cash-flow view from open receivables, payables and commitments', 'Bank balance and facility monitoring', 'Runway recalculated when terms change'],
-        benefit: 'No cash surprise reaches the board first.' },
-      { slug: 'fixed-assets', name: 'Fixed assets agent', status: 'validation',
-        does: ['Register completeness against purchases', 'Depreciation and disposal consistency', 'Physical-verification follow-up'],
-        benefit: 'The asset register matches reality and the depreciation charge is defensible.' },
-      { slug: 'projects', name: 'Project costing agent', status: 'validation',
-        does: ['Cost-to-complete and margin per project', 'Retentions, advances and subcontractor certificates', 'Progress billing against milestones'],
-        benefit: 'Project margin is known during the project, not at handover.' }
-    ],
-    governance: {
-      eyebrow: 'Governance, in code',
-      title: 'A written AI policy that the software enforces.',
-      body: 'Most AI governance is a document on a shelf. Ours is a table in the codebase: which model providers may process real client data, which are barred, how the default is chosen, and what every run must log. Changing the table requires a written decision from the CEO in the same commit. The full policy is available to clients on request.',
-      items: [
-        { title: 'Provider authorisation', body: 'Real client data may only be processed by providers the policy authorises. Unauthorised providers are refused even when technically configured, and automatic fallback stops rather than switching to one.' },
-        { title: 'Evidence or silence', body: 'Every finding must cite the record ids the agent actually retrieved. Findings that cite nothing, or a number not in the cited records, are rejected and shown struck through, never as facts.' },
-        { title: 'Run log, seven years', body: 'Each run records provider, model, whether it ran in the cloud, tokens, client and task. Retained seven years by default.' },
-        { title: 'Only the records a run needs', body: 'Agents read only the records a run needs as evidence; the full ledger is not copied. Those records are kept in the run log. During the current phase each run is processed by a cloud AI model provider that the policy authorises, and the run log records which one.' }
-      ]
-    },
-    execution: {
-      eyebrow: 'Execute after approval',
-      title: 'Agents draft. People approve. Then, and only then, it executes.',
-      body: 'The Accountant and Warehouse agents can carry an approved draft into Odoo so nobody re-keys it. The approval is tiered by your ISA 320 materiality threshold, approvers are registered by name, and mistakes are corrected by reversal, and nothing is ever deleted.',
-      steps: [
-        { title: 'Draft', body: 'The agent proposes a correcting entry or stock adjustment, with the evidence it cites.' },
-        { title: 'Named approval', body: 'One registered approver below your materiality threshold; two at or above it, the second a reviewer or manager.' },
-        { title: 'Execution & log', body: 'The entry is created in Odoo by a dedicated, restricted user and recorded in the run log with who approved, when, and the resulting entry id.' }
-      ],
-      note: 'Live Odoo write-back is delivered per client after their connector is configured; until then approved drafts are handed to your team as ready-to-post entries.'
-    },
-    segAudit: {
-      eyebrow: 'Inside SEG',
-      title: 'Coming next: AI review inside every SEG report.',
-      body: 'The Auditor and Virtual CFO agents are being built into the SEG report pipeline itself, not as a paid add-on. Their output enters the platform’s existing two-stage human approval chain as a draft, the requester never approves their own run, and nothing is released without a person’s decision. The integration is in final review and switches on only after the AI-processing disclosure is published in the platform’s terms.',
-      link: { label: 'About the SEG platform', href: 'https://app.seg-audit.com' }
-    },
-    faq: {
-      title: 'Direct answers',
-      items: [
-        { q: 'What is MFT Intelligence?', a: 'A managed AI-agent service from Modern Financial Technology. Twelve agent roles are built, and the Auditor and Virtual CFO agents work on your ledger today; MFT accountants review the output; a governance policy enforced in code controls what the agents may do and where your data goes.' },
-        { q: 'Which agents can I buy today?', a: 'The Auditor agent and the Virtual CFO agent, delivered as a managed service with monthly or weekly review. The other ten are in MFT’s internal validation programme and are offered as they are promoted.' },
-        { q: 'Does an agent ever post or pay anything by itself?', a: 'No. Agents only draft. A named, registered person approves every action; above your materiality threshold a second person must approve. Corrections are made by reversal entries, never deletion.' },
-        { q: 'Where does my data live?', a: 'Your ledger stays on your own Odoo or ERP. Today the agents work from a ledger export you send us; the live Odoo connector is being wired. They read only the records a run needs, and during the current phase each run is processed by a cloud AI model provider authorised by our policy; the run log records which one.' },
-        { q: 'How is it priced?', a: 'Per engagement, based on the agents you need, the number of entities and your monthly transaction volume. Request a quote and you receive a scoped proposal from an MFT accountant.' },
-        { q: 'Is this the same as SEG?', a: 'Standard Enterprise Governance (SEG) is MFT’s governance and audit platform. The same Auditor and CFO agents are being integrated into its report pipeline, so that once switched on each report gets an AI review before human review. MFT Intelligence is the standalone service you can engage directly, with or without seg-audit.' }
-      ]
-    },
-    plans: {
-      eyebrow: 'Engagement',
-      title: 'Scoped to you. Quoted by an accountant.',
-      intro: 'Three engagement shapes, priced per scope. Every one includes onboarding by an MFT accountant, materiality calibration for your business, and work from your Odoo (or other ERP) ledger, today by export, with every proposed action held as a draft for your approval.',
-      cta: 'Request a quote',
-      note: 'No fixed prices are published. Each engagement is priced to entity count, transaction volume and reporting scope.',
-      tiers: [
-        { name: 'Essential', summary: 'One agent, one monthly report.', features: ['Your choice of the Auditor or the Virtual CFO agent', 'One monthly report reviewed by an MFT accountant', 'Ledger export and onboarding; proposals delivered as drafts for your approval'] },
-        { name: 'Professional', summary: 'Audit and CFO together, every week.', features: ['Auditor and Virtual CFO agents together', 'Weekly review of your books', 'A weekly exception list of items above your materiality threshold', 'Monthly review call with your MFT accountant'], featured: true },
-        { name: 'Complete', summary: 'Every agent, as each is promoted.', features: ['All twelve agents, the validation-stage ones as they are promoted', 'Odoo integration across finance, inventory, HR and projects, once the live connector is in place', 'Custom reports and dashboards', 'Named MFT lead for the engagement'] }
-      ]
-    }
-  },
-
-  // ---- Agent sales pages (Auditor, Virtual CFO) ----
-  agentPages: {
-    labels: { deliverables: 'What you receive', cadence: 'Cadence', delivery: 'How it is delivered', forWho: 'Who it is for', faq: 'Questions buyers ask', cta: 'Request a quote', back: 'All agents', related: 'Related service' },
-    items: [
-      {
-        slug: 'auditor',
-        name: 'Auditor agent',
-        title: 'Auditor agent: ISA 320-based review of your whole ledger | MFT Intelligence',
-        description: 'The MFT Auditor agent tests your journal entries against your ISA 320-based materiality threshold, cites its evidence, and delivers findings reviewed by a licensed accountant. Available now.',
-        eyebrow: 'MFT Intelligence · Available now',
-        headline: 'The whole ledger tested. Every finding evidenced.',
-        definition: 'The Auditor agent is a continuous internal-audit service: an AI agent runs its checks on the whole ledger, not a sample, against an ISA 320-based materiality threshold calibrated to your business, and a licensed MFT auditor reviews and signs every finding before it reaches you.',
-        intro: 'An annual audit looks back once a year, on a sample. The Auditor agent reads the whole ledger export, every week or every month, classifies what it finds by severity, and cites the exact records, or says nothing.',
-        deliverables: ['Findings report classified by severity, each with cited record ids and an ISA classification', 'Materiality threshold calibrated at onboarding (benchmarks such as 1% of revenue or 5% of net profit, as illustrated in ISA 320) and recomputed at each year-end or when the basis changes', 'Duplicate and near-duplicate payment analysis, vendor-master hygiene and approval exceptions', 'A weekly exception list of items above your threshold (Professional and above)', 'Reviewer notes from a licensed MFT auditor on every report', 'Seven-year run log available to your external auditor'],
-        cadence: 'Monthly report (Essential) or weekly review with an exception list (Professional).',
-        delivery: ['Onboarding call: entity, ERP, chart of accounts, materiality calibration, registered approvers', 'Delivered today from a ledger export you send us; the live Odoo connector is being wired', 'Agent runs on schedule; a licensed MFT auditor reviews, annotates and signs the report', 'Monthly review call to decide what to do about the findings'],
-        forWho: 'Owner-managed companies and groups in Egypt and Saudi Arabia that want audit coverage between annual audits, and finance teams preparing for external audit, financing or acquisition.',
-        faq: [
-          { q: 'Does the agent replace our external auditor?', a: 'No. It is continuous internal review. Its run log and evidence trail can make the external audit smoother, though how far your auditor relies on it is their decision, and its findings are classified against ISA so your auditor can use them.' },
-          { q: 'What does “evidence or silence” mean in practice?', a: 'Each finding names the journal entries, payments or balances it is based on. If the agent cannot cite a record it retrieved, the finding is rejected and never shown as fact.' },
-          { q: 'Can it fix what it finds?', a: 'It drafts. It proposes correcting entries for your team to post, after approval by a registered person, or two people above your materiality threshold. Nothing is deleted; mistakes are reversed.' },
-          { q: 'Which systems does it read?', a: 'Today, a periodic ledger export from Odoo or any other ERP; the live Odoo connector is being wired.' }
-        ],
-        related: { label: 'Internal Audit service', href: 'services/internal-audit/' }
-      },
-      {
-        slug: 'virtual-cfo',
-        name: 'Virtual CFO agent',
-        title: 'Virtual CFO agent: monthly board-ready analysis | MFT Intelligence',
-        description: 'The MFT Virtual CFO agent analyses profitability, cash flow and budget variances from your ledger every month and produces board-ready reports reviewed by an MFT accountant. Available now.',
-        eyebrow: 'MFT Intelligence · Available now',
-        headline: 'A board pack every month. A CFO’s questions with it.',
-        definition: 'The Virtual CFO agent is a managed monthly reporting service: an AI agent analyses profitability, cash flow and budget variances from your ledger data, and an MFT accountant reviews the analysis and presents it to management.',
-        intro: 'Many small and mid-sized companies close the month and still cannot say where the margin went. The Virtual CFO agent produces the pack a CFO would build, by product, customer and cost centre, and MFT’s accountant sits with you to turn it into decisions.',
-        deliverables: ['Monthly management pack: P&L by product and customer, cash-flow statement and 13-week forecast, working-capital position, budget variances', 'Board-ready summary in Arabic or English with the three questions management should ask', 'Variance explanations tied to the underlying entries (cited, never asserted)', 'Monthly review call with an MFT accountant; quarterly with a partner', 'Seven-year run log'],
-        cadence: 'Monthly pack and review call; weekly cash view on Professional and above.',
-        delivery: ['Onboarding: entities, chart of accounts, budget upload, reporting currency and language', 'A monthly ledger export you send us; the live Odoo connector is being wired', 'Agent produces the analysis; an MFT accountant reviews, annotates and signs it', 'Review meeting with management; actions tracked to the next month'],
-        forWho: 'Growing companies in Egypt and Saudi Arabia that need CFO-level judgement every month without a full-time hire, and founders who want to understand their own numbers.',
-        faq: [
-          { q: 'Is this a dashboard or a person?', a: 'Both. The agent does the analysis from your data; a licensed MFT accountant reviews it, signs it and presents it. You are never handed raw AI output.' },
-          { q: 'Do we need Odoo?', a: 'It works best on Odoo, but a monthly trial balance and sub-ledger export from any system is enough to start.' },
-          { q: 'How fast is the trial-balance check?', a: 'Minutes: upload your trial balance and the balance checks appear; connecting Odoo read-only adds the entry-level checks. The full monthly pack starts from your next close.' },
-          { q: 'Can it prepare investor or bank reporting?', a: 'Yes. Bank, investor and board formats are part of the Professional and Complete engagements.' }
-        ],
-        related: { label: 'Virtual CFO service', href: 'services/virtual-cfo/' }
-      }
-    ]
-  },
-
-  // ---- Quote request ----
-  quote: {
-    title: 'Request a quote | MFT Intelligence',
-    description: 'Tell MFT your scope, from agents and ERP to entities and transaction volume, and receive a priced proposal from an accountant, which we aim to send within two business days.',
-    page: { eyebrow: 'Request a quote', title: 'Tell us the scope. We price it.', intro: 'No fixed price list, because no two ledgers are the same. Give us four facts about your scope and an MFT accountant returns a scoped proposal, which we aim to send within two business days.' },
-    form: {
-      heading: 'Scope',
-      agents: 'Which agents are you interested in?',
-      agentOptions: [
-        { value: 'auditor', label: 'Auditor agent (available now)' },
-        { value: 'virtual-cfo', label: 'Virtual CFO agent (available now)' },
-        { value: 'both', label: 'Auditor + Virtual CFO' },
-        { value: 'complete', label: 'Complete: all agents as they launch' },
-        { value: 'unsure', label: 'Not sure, advise me' }
-      ],
-      erp: 'Your ERP / accounting system',
-      erpOptions: [{ value: 'odoo', label: 'Odoo' }, { value: 'sap', label: 'SAP' }, { value: 'dynamics', label: 'Microsoft Dynamics' }, { value: 'quickbooks', label: 'QuickBooks / Xero / Zoho' }, { value: 'excel', label: 'Spreadsheets' }, { value: 'other', label: 'Other' }],
-      entities: 'Number of legal entities',
-      entityOptions: [{ value: '1', label: '1' }, { value: '2-3', label: '2 to 3' }, { value: '4-10', label: '4 to 10' }, { value: '10+', label: 'More than 10' }],
-      volume: 'Monthly transactions (approx.)',
-      volumeOptions: [{ value: '<500', label: 'Under 500' }, { value: '500-2000', label: '500 to 2,000' }, { value: '2000-10000', label: '2,000 to 10,000' }, { value: '10000+', label: 'Over 10,000' }],
-      cadence: 'Preferred cadence',
-      cadenceOptions: [{ value: 'monthly', label: 'Monthly report' }, { value: 'weekly', label: 'Continuous weekly review' }, { value: 'unsure', label: 'Advise me' }],
-      submit: 'Send scope and get a quote',
-      success: 'Received. An MFT accountant will send your scoped proposal; we aim to do it within two business days.',
-      aside: { title: 'What happens next', steps: ['We confirm the scope by email or WhatsApp, aiming for one business day.', 'An MFT accountant prices the engagement to your entities, volume and cadence.', 'You receive a written proposal: scope, deliverables, cadence, price, start date.'] }
-    }
-  },
-
-  // ---- Home: latest ----
-  latest: {
-    eyebrow: 'Latest from MFT',
-    title: 'Twelve finance agents, built by accountants, governed in code.',
-    body: 'MFT Intelligence is available as a managed service, delivered today from a ledger export you send us: the Auditor agent tests your journal entries against your ISA 320-based materiality threshold; the Virtual CFO agent turns your ledger into a board pack. Ten more agents are built and in internal validation. Every action stays a draft until a named person approves it.',
-    facts: [
-      { value: '12', label: 'agent roles built' },
-      { value: '2', label: 'selling today' },
-      { value: '7', label: 'years of run log, by default' }
-    ],
-    cta: { label: 'Meet the agents', href: 'intelligence/' },
-    quote: { label: 'Request a quote', href: 'request-quote/' }
-  },
-
   // ---- About: milestones ----
   milestones: {
     title: 'Recent milestones',
     items: [
-      { when: 'September 2026', title: 'MFT Intelligence v1.0', body: 'Twelve agent roles built. Auditor and Virtual CFO promoted to sellable; ten in internal validation.' },
       { when: 'September 2026', title: 'AI governance policy, enforced in code', body: 'Provider authorisation table, evidence gate, model policy and a seven-year run log, and changes require a written CEO decision in the same commit.' },
       { when: 'September 2026', title: 'Execute after approval', body: 'Approved drafts carried into Odoo by a restricted user; one or two named approvals by materiality; reversal-only corrections.' },
-      { when: 'September 2026', title: 'SEG integration, phase 1', body: 'Auditor and CFO drafts enter the platform’s existing two-stage approval chain. In final review; enabled after the AI disclosure is published.' },
+      { when: 'September 2026', title: 'SEG integration, phase 1', body: 'Agent drafts enter the platform’s existing two-stage approval chain. In final review; enabled after the AI disclosure is published.' },
       { when: 'August 2026', title: 'Continuous-audit campaign', body: 'Published anonymised findings from live engagements: transactions missed by manual review surfaced in weeks; a valuation gap caught before year-end close.' }
     ]
   },
 
   homeFaq: [
-    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and acts as Virtual CFO for growing companies, with the SEG (Standard Enterprise Governance) platform, its continuous audit product SEG Audit and the MFT Intelligence agents doing the coverage and licensed accountants signing the results.' },
+    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and offers financial consulting for growing companies, with the SEG (Standard Enterprise Governance) platform and its continuous audit product SEG Audit doing the coverage and licensed accountants signing the results.' },
     { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
-    { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Virtual CFO and Odoo work for US companies, in Arabic or English.' }
+    { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Odoo work for US companies, in Arabic or English.' }
   ],
   industriesFaq: [
     { q: 'Which industries does MFT serve?', a: 'We serve activities classified under ISIC Rev.4 across four families: trading (45 and 46), retail and point of sale (47 and 56), manufacturing (10 to 33), and services and projects, including construction (41 to 43) and healthcare (86), in Egypt and Saudi Arabia. These are the families SEG Audit has Odoo control rules for today.' },
@@ -1564,11 +1322,11 @@ module.exports = {
         country: 'EG',
         name: 'Egypt',
         city: 'Cairo',
-        title: 'Odoo ERP, Internal Audit and Virtual CFO in Egypt | MFT Cairo',
-        description: 'MFT is an audit firm and team of Odoo implementation experts led by accountants, headquartered in Cairo. Odoo ERP with ETA e-invoicing, internal audit programmes and Virtual CFO reporting for Egyptian companies.',
+        title: 'Odoo ERP, Internal Audit and Tax in Egypt | MFT Cairo',
+        description: 'MFT is an audit firm and team of Odoo implementation experts led by accountants, headquartered in Cairo. Odoo ERP with ETA e-invoicing, internal audit programmes and financial consulting for Egyptian companies.',
         eyebrow: 'Egypt',
-        headline: 'Odoo, audit and Virtual CFO for Egyptian companies, from Cairo.',
-        definition: 'MFT is a financial technology and audit firm, led by a registered chartered accountant, headquartered in Korba, Heliopolis, Cairo, serving companies across Egypt with Odoo ERP implementation, internal audit and Virtual CFO reporting, in Arabic and English.',
+        headline: 'Odoo, audit and tax for Egyptian companies, from Cairo.',
+        definition: 'MFT is a financial technology and audit firm, led by a registered chartered accountant, headquartered in Korba, Heliopolis, Cairo, serving companies across Egypt with Odoo ERP implementation, internal audit and financial consulting, in Arabic and English.',
         intro: 'Egyptian finance teams carry the Egyptian Tax Authority e-invoicing mandate, 14% VAT, withholding tax and a market where many ERP implementations stop at go-live. MFT’s Cairo team implements the system, audits the controls around it and reads the results with you every month.',
         obligations: [
           'ETA e-invoicing: every issued invoice submitted and validated, with the receipt mandate for B2C',
@@ -1580,8 +1338,7 @@ module.exports = {
           { title: 'Odoo ERP with ETA built in', body: 'Chart of accounts, e-invoicing submission, withholding and VAT configured by accountants, not just developers.', href: 'services/odoo-erp/' },
           { title: 'Innovative Tax Solutions', body: 'VAT return reconciled to the books, withholding tax review, ETA invoice follow-up, and the returns filed for you under your authorisation.', href: 'services/tax-solutions/' },
           { title: 'Internal audit, monthly or continuous', body: 'Risk-based programmes run inside your ERP, with findings ranked by impact and an owner for each.', href: 'services/internal-audit/' },
-          { title: 'Virtual CFO', body: 'A monthly management pack and a review call with an MFT accountant, from your first closed month.', href: 'services/virtual-cfo/' },
-          { title: 'MFT Intelligence agents', body: 'The Auditor and Virtual CFO agents, delivered as a managed service with human sign-off.', href: 'intelligence/' }
+          { title: 'Financial consulting', body: 'Feasibility, restructuring, valuation and tax planning built on your actual books.', href: 'services/financial-consulting/' }
         ],
         how: ['Discovery call at our Cairo office or remotely', 'A free check of your company’s trial balance that flags its risk points in minutes', 'On-site fieldwork across Egypt when the engagement needs it', 'Reports in Arabic or English, written for owners and boards'],
         faq: [
@@ -1595,11 +1352,11 @@ module.exports = {
         country: 'SA',
         name: 'Saudi Arabia',
         city: 'Riyadh',
-        title: 'ZATCA-ready Odoo ERP, Internal Audit and Virtual CFO in Saudi Arabia | MFT',
-        description: 'MFT delivers ZATCA phase-two Odoo implementations, internal audit and Virtual CFO reporting for Saudi companies, in Arabic and English.',
+        title: 'ZATCA-ready Odoo ERP and Internal Audit in Saudi Arabia | MFT',
+        description: 'MFT delivers ZATCA phase-two Odoo implementations, internal audit and financial consulting for Saudi companies, in Arabic and English.',
         eyebrow: 'Saudi Arabia',
-        headline: 'ZATCA-ready Odoo, audit and Virtual CFO for Saudi companies.',
-        definition: 'MFT serves Saudi companies with ZATCA phase-two compliant Odoo ERP implementation, internal audit programmes and Virtual CFO reporting, delivered on site and remotely in Arabic and English.',
+        headline: 'ZATCA-ready Odoo and internal audit for Saudi companies.',
+        definition: 'MFT serves Saudi companies with ZATCA phase-two compliant Odoo ERP implementation, internal audit programmes and financial consulting, delivered on site and remotely in Arabic and English.',
         intro: 'Saudi finance teams face ZATCA phase-two integration, 15% VAT, zakat and withholding rules, and a data-protection law that decides where client data may live. MFT builds all of that into the implementation and the audit programme, and its own tax and zakat research covers the Egypt and Saudi treaty position for groups operating in both.',
         obligations: [
           'ZATCA e-invoicing phase two: integration, clearance and reporting of invoices',
@@ -1611,13 +1368,13 @@ module.exports = {
           { title: 'Odoo ERP with ZATCA phase two', body: 'Integration, clearance and reporting configured as part of the standard build, with zakat and VAT set per entity.', href: 'services/odoo-erp/' },
           { title: 'Innovative Tax Solutions', body: 'ZATCA clearance and reporting follow-up, VAT reconciled to the books, the zakat base computed from them and reconciled to your return, and the returns filed for you under your authorisation.', href: 'services/tax-solutions/' },
           { title: 'Internal audit', body: 'Risk-based programmes with ISA-classified findings, run on site in the Kingdom or remotely.', href: 'services/internal-audit/' },
-          { title: 'Virtual CFO', body: 'Monthly management packs and cash forecasts in Arabic or English, with a review call each month.', href: 'services/virtual-cfo/' },
+          { title: 'Financial consulting', body: 'Feasibility, restructuring and valuation built on your actual books, in Arabic or English.', href: 'services/financial-consulting/' },
           { title: 'Cross-border structuring', body: 'Egypt and Saudi groups: treaty position, transfer of profits and consolidated reporting.', href: 'services/financial-consulting/' }
         ],
         how: ['Discovery call in Arabic or English; on-site visits arranged for fieldwork', 'A free check of your company’s trial balance that flags its risk points in minutes', 'Read-only access to your books; we change nothing in your system', 'Reports written for owners, boards and Saudi auditors'],
         faq: [
           { q: 'Is your Odoo implementation ZATCA phase-two compliant?', a: 'Yes. Integration, clearance and reporting are part of the standard implementation, and the configuration is tested against the ZATCA sandbox before go-live.' },
-          { q: 'Where does my data live?', a: 'Your ledger stays on your own Odoo or ERP, and we read it read-only. Files you upload to SEG are processed on the SEG platform server, and during the current phase MFT Intelligence agent runs are processed by a cloud AI model provider. Ask us for the processing details and have your legal adviser review them against the Personal Data Protection Law before you connect live data.' },
+          { q: 'Where does my data live?', a: 'Your ledger stays on your own Odoo or ERP, and we read it read-only. Files you upload to SEG are processed on the SEG platform server, and during the current phase agent runs are processed by a cloud AI model provider. Ask us for the processing details and have your legal adviser review them against the Personal Data Protection Law before you connect live data.' },
           { q: 'Do you have a Saudi office?', a: 'Engagements are delivered on site in Saudi Arabia and remotely from Cairo. Fieldwork visits are scheduled as part of the engagement.' }
         ]
       }

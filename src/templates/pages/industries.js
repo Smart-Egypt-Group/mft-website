@@ -41,7 +41,7 @@ module.exports = function industries(ctx) {
 ${sections}
 ${faqBlock(ctx, ctx.c.ui.faqTitle, ctx.c.industriesFaq)}
 ${guidesBlock(ctx, 'industries')}
-${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` })), { label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }])}
+${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
 ${ctaBand(ctx)}`;
   return { title: I.title, description: I.description, body, bodyClass: 'page-industries', jsonld: [faqSchema(ctx.c.industriesFaq)] };
 };

@@ -119,7 +119,7 @@ function orgSchema(ctx) {
       { '@type': 'ContactPoint', contactType: 'sales', telephone: config.contact.phones[0] && config.contact.phones[0].tel, email: config.contact.email, availableLanguage: ['ar', 'en'], areaServed: ['EG', 'SA'] }
     ],
     sameAs: Object.values(config.contact.social || {}).filter(Boolean),
-    knowsAbout: ['Odoo ERP implementation', 'Internal audit', 'Virtual CFO', 'ISA 320 materiality', 'ZATCA e-invoicing', 'Egyptian e-invoicing (ETA)', 'AI agents for finance']
+    knowsAbout: ['Odoo ERP implementation', 'Internal audit', 'Financial consulting', 'ISA 320 materiality', 'ZATCA e-invoicing', 'Egyptian e-invoicing (ETA)', 'AI agents for finance']
   };
 }
 
@@ -246,7 +246,7 @@ function renderClosed(html) {
 function waFloat(ctx, page) {
   const { c, config } = ctx;
   if (!config.contact || !config.contact.whatsapp || !c.ui.waFloat) return '';
-  if (/^(contact|request-quote|partners)\//.test(ctx.path) || page.noWhatsapp) return '';
+  if (/^(contact|partners)\//.test(ctx.path) || page.noWhatsapp) return '';
   const digits = config.contact.whatsapp.replace(/[^0-9]/g, '');
   const topic = plain(page.title || c.meta.siteName).split(' | ')[0];
   const text = encodeURIComponent(plain(c.ui.waFloatText) + topic);

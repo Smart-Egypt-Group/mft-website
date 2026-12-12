@@ -113,7 +113,7 @@ module.exports = {
         'Risks described in general terms with no owner, number or action.',
         'Decisions mixed into commentary instead of presented as separate papers.'
       ] },
-      { p: 'MFT’s [[services/virtual-cfo/|Virtual CFO service]] prepares the monthly management pack and board-ready summaries in Arabic or English, with an MFT accountant reviewing the analysis before it reaches management. For the choice between that model and a full-time hire, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. The cash section draws on the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]].' },
+      { p: 'MFT’s [[services/financial-consulting/|financial consulting team]] can help you design the pack and board-ready summaries in Arabic or English, built on your actual books. For the choice between a virtual CFO and a full-time hire, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. The cash section draws on the [[blog/thirteen-week-cash-flow-forecast/|13-week cash flow forecast]].' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Board information duties depend on the company’s legal form, its articles and any regulator that supervises it, so check the texts that apply to your company.' }
     ],
     faq: [
@@ -243,7 +243,7 @@ module.exports = {
         'مخاطر موصوفة بعبارات عامة بلا مسؤول أو رقم أو إجراء.',
         'قرارات مدمجة في التعليق بدل عرضها في أوراق مستقلة.'
       ] },
-      { p: 'تعد [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] التقرير الإداري الشهري وملخصات جاهزة للمجلس بالعربية أو الإنجليزية، ويراجع محاسب من {lat}MFT{/lat} التحليل قبل وصوله إلى الإدارة. وللمقارنة بين هذا النموذج والتعيين المتفرغ راجع [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]، ولقسم النقد راجع [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]].' },
+      { p: 'ويمكن أن يساعدك [[services/financial-consulting/|فريق الاستشارات المالية في {lat}MFT{/lat}]] في تصميم الحزمة وملخصات جاهزة للمجلس بالعربية أو الإنجليزية، مبنية على دفاترك الفعلية. وللمقارنة بين المدير المالي الافتراضي والتعيين المتفرغ راجع [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]، ولقسم النقد راجع [[blog/thirteen-week-cash-flow-forecast/|توقعات التدفق النقدي لثلاثة عشر أسبوعًا]].' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والتزامات تزويد المجلس بالمعلومات تتوقف على الشكل القانوني للشركة ونظامها الأساسي وأي جهة رقابية تشرف عليها، فتحقق من النصوص التي تنطبق على شركتك.' }
     ],
     faq: [

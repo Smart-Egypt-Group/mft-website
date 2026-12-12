@@ -93,7 +93,7 @@ module.exports = {
         'Allocate payroll cost through the analytic distribution of payroll entries rather than manual journals, so the [[blog/month-end-close-checklist-odoo/|month-end close]] does not depend on a spreadsheet.'
       ] },
       { p: 'Manufacturing companies use the same tools for production cost centres. Our guide to [[blog/odoo-manufacturing-costing/|manufacturing costing in Odoo]] shows where analytic accounting meets work centre costs. The [[tools/odoo-scope-estimator/|Odoo scope estimator]] helps size the analytic and budgeting work in a new implementation.' },
-      { p: 'MFT’s [[services/odoo-erp/|Odoo team]] designs analytic structures, budgets and management reports for companies in Egypt and Saudi Arabia. Our [[services/virtual-cfo/|virtual CFO service]] then uses them in monthly budget reviews for Egyptian clients.' },
+      { p: 'MFT’s [[services/odoo-erp/|Odoo team]] designs analytic structures, budgets and management reports for companies in Egypt and Saudi Arabia. Our [[services/financial-consulting/|financial consulting team]] then uses them in monthly budget reviews for Egyptian clients.' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Menus and features vary between Odoo versions and editions. Confirm them in your own database before relying on a step.' }
     ],
     faq: [
@@ -203,7 +203,7 @@ module.exports = {
         'وزّع تكلفة الرواتب من خلال التوزيع التحليلي لقيود الرواتب لا بقيود يدوية، حتى لا يعتمد [[blog/month-end-close-checklist-odoo/|الإقفال الشهري]] على جدول خارجي.'
       ] },
       { p: 'وتستخدم الشركات الصناعية الأدوات نفسها لمراكز تكلفة الإنتاج، ويبين دليل [[blog/odoo-manufacturing-costing/|تكاليف التصنيع في أودو]] أين تلتقي المحاسبة التحليلية بتكاليف مراكز العمل. وتساعد [[tools/odoo-scope-estimator/|أداة تقدير نطاق مشروع أودو]] في تقدير حجم أعمال المحاسبة التحليلية والموازنات في تطبيق جديد.' },
-      { p: 'يصمم [[services/odoo-erp/|فريق أودو في MFT]] الهياكل التحليلية والموازنات والتقارير الإدارية للشركات في مصر والسعودية، وتستخدمها [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]] بعد ذلك في مراجعات الموازنة الشهرية لعملائنا في مصر.' },
+      { p: 'يصمم [[services/odoo-erp/|فريق أودو في MFT]] الهياكل التحليلية والموازنات والتقارير الإدارية للشركات في مصر والسعودية، ويستخدمها [[services/financial-consulting/|فريق الاستشارات المالية]] بعد ذلك في مراجعات الموازنة الشهرية لعملائنا في مصر.' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. تختلف القوائم والخصائص بين إصدارات {lat}Odoo{/lat} وأنواع الاشتراك، فتحقق منها في قاعدة بياناتك قبل الاعتماد على أي خطوة.' }
     ],
     faq: [

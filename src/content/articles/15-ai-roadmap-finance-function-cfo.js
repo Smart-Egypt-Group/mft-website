@@ -142,7 +142,7 @@ module.exports = {
         'What the board is asked to approve, if anything.'
       ] },
       { quote: 'A roadmap the board can trust promises evidence by a date, not a percentage by a quarter.' },
-      { p: 'MFT supports CFOs on exactly this as part of our [[services/virtual-cfo/|Virtual CFO service]]: building the portfolio, the policy and the baseline, then running the pilots with the controls in place.' }
+      { p: 'MFT supports CFOs on exactly this through our [[services/financial-consulting/|financial consulting service]]: building the portfolio, the policy and the baseline, then running the pilots with the controls in place.' }
     ],
     faq: [
       { q: 'Where should a finance team start with AI?', a: 'Start with a use case that has real value, low risk if it is wrong and data that is already in good shape, such as bank reconciliation suggestions or drafting variance commentary for review. Take a baseline first and keep a person approving every output.' },
@@ -302,7 +302,7 @@ module.exports = {
         'المطلوب من المجلس اعتماده، إن وُجد.'
       ] },
       { quote: 'خارطة الطريق التي يثق بها المجلس تعِد بدليل في موعد، لا بنسبة في ربع سنة.' },
-      { p: 'وتدعم {lat}MFT{/lat} المديرين الماليين في هذا تحديدًا ضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]]: بناء المحفظة والسياسة وخط الأساس، ثم تشغيل التجارب والضوابط قائمة.' }
+      { p: 'وتدعم {lat}MFT{/lat} المديرين الماليين في هذا تحديدًا عبر [[services/financial-consulting/|خدمة الاستشارات المالية]]: بناء المحفظة والسياسة وخط الأساس، ثم تشغيل التجارب والضوابط قائمة.' }
     ],
     faq: [
       { q: 'من أين يبدأ الفريق المالي مع الذكاء الاصطناعي؟', a: 'ابدأ بحالة لها قيمة حقيقية ومخاطر منخفضة إن أخطأت وبيانات جيدة أصلًا، كاقتراحات التسوية البنكية أو صياغة تعليقات الانحرافات للمراجعة. خذ خط أساس أولًا، وأبقِ شخصًا يعتمد كل مخرج.' },

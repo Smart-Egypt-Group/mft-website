@@ -76,7 +76,7 @@ module.exports = {
       ]
     },
     'agents-draft-people-approve': {
-      answer: 'Human approval for AI in accounting means an AI agent may prepare an entry, adjustment or finding, but only a named, authorised person can turn it into a posting. In MFT Intelligence agents only draft, approval is tiered by your ISA 320 materiality threshold, findings must cite the records they came from, corrections are reversals, never deletions, and every run is logged.',
+      answer: 'Human approval for AI in accounting means an AI agent may prepare an entry, adjustment or finding, but only a named, authorised person can turn it into a posting. In our setup agents only draft, approval is tiered by your ISA 320 materiality threshold, findings must cite the records they came from, corrections are reversals, never deletions, and every run is logged.',
       takeaways: [
         'Agents only draft; a registered person approves every entry, and a second person at or above the materiality threshold.',
         'Findings must cite the records retrieved in that run, or the evidence gate rejects them.',
@@ -86,7 +86,7 @@ module.exports = {
       ],
       faq: [
         { q: 'Should AI be allowed to post journal entries automatically?', a: 'Not without a person’s decision. Accountability for the ledger cannot be delegated to software, and an entry posted without approval leaves nobody who can explain it to an auditor or tax authority. Let the AI prepare the draft and the evidence, and keep the posting decision with a named approver.' },
-        { q: 'Can MFT Intelligence post entries to Odoo on its own?', a: 'No. Agents only draft entries with evidence attached, and registered approvers must approve them. Live write-back to Odoo is configured per client once the connector is in place; until then approved drafts are handed to the team as ready-to-post entries.' },
+        { q: 'Can MFT’s AI agents post entries to Odoo on their own?', a: 'No. Agents only draft entries with evidence attached, and registered approvers must approve them. Live write-back to Odoo is configured per client once the connector is in place; until then approved drafts are handed to the team as ready-to-post entries.' },
         { q: 'How does materiality-tiered approval work?', a: 'A draft below your documented ISA 320 threshold needs one registered approver; a draft at or above it needs a second registered reviewer or manager. Reversals follow the tier of the original entry, and approvals from unregistered or self-approving users are refused.' },
         { q: 'What happens if an AI agent’s finding cites no evidence?', a: 'The evidence gate rejects it and shows it to the reviewer struck through, never as a fact. The agent may report that it found nothing, but it may not guess.' },
         { q: 'What should an AI run log contain?', a: 'Which model processed the data and whether it ran in the cloud, the tokens used, the client and task, and every approval, execution and reversal with the resulting entry id. MFT keeps it for seven years by default, in line with working-paper conventions.' }
@@ -165,7 +165,7 @@ module.exports = {
       ]
     },
     'agents-draft-people-approve': {
-      answer: 'الرقابة على الذكاء الاصطناعي في المحاسبة تعني أن الوكيل يجوز له إعداد قيد أو تسوية أو ملاحظة، لكن لا يحوّلها إلى ترحيل إلا شخص مسمّى مفوَّض. وفي {lat}MFT Intelligence{/lat} يُعدّ الوكلاء المسودات فقط، ويتدرج الاعتماد حسب حد الأهمية النسبية ({lat}ISA 320{/lat})، وتستشهد الملاحظات بسجلاتها، ويكون التصحيح بقيود عكسية لا بالحذف، وكل تشغيلة مسجّلة.',
+      answer: 'الرقابة على الذكاء الاصطناعي في المحاسبة تعني أن الوكيل يجوز له إعداد قيد أو تسوية أو ملاحظة، لكن لا يحوّلها إلى ترحيل إلا شخص مسمّى مفوَّض. ولدينا يُعدّ الوكلاء المسودات فقط، ويتدرج الاعتماد حسب حد الأهمية النسبية ({lat}ISA 320{/lat})، وتستشهد الملاحظات بسجلاتها، ويكون التصحيح بقيود عكسية لا بالحذف، وكل تشغيلة مسجّلة.',
       takeaways: [
         'الوكلاء يُعدّون المسودات فقط؛ وشخص مسجّل يعتمد كل قيد، وشخص ثانٍ عند حد الأهمية النسبية أو فوقه.',
         'الملاحظات يجب أن تستشهد بالسجلات المسترجعة في التشغيلة نفسها، وإلا رفضتها بوابة الأدلة.',
@@ -175,7 +175,7 @@ module.exports = {
       ],
       faq: [
         { q: 'هل يجوز السماح للذكاء الاصطناعي بترحيل القيود تلقائيًا؟', a: 'ليس دون قرار إنسان. فالمساءلة عن الدفتر لا تُفوَّض إلى برنامج، والقيد المرحّل دون اعتماد لا يترك أحدًا يستطيع شرحه لمراجع أو جهة ضريبية. دع الذكاء الاصطناعي يُعدّ المسودة والدليل، وأبقِ قرار الترحيل عند معتمِد مسمّى.' },
-        { q: 'هل تستطيع {lat}MFT Intelligence{/lat} ترحيل القيود إلى {lat}Odoo{/lat} من تلقاء نفسها؟', a: 'لا. الوكلاء يُعدّون مسودات القيود مرفقة بأدلتها فقط، ويجب أن يعتمدها معتمِدون مسجّلون. والكتابة الفعلية في {lat}Odoo{/lat} تُضبط لكل عميل بعد تهيئة موصّله، وحتى ذلك الحين تُسلَّم المسودات المعتمدة للفريق كقيود جاهزة للترحيل.' },
+        { q: 'هل تستطيع وكلاء الذكاء الاصطناعي لدى {lat}MFT{/lat} ترحيل القيود إلى {lat}Odoo{/lat} من تلقاء نفسها؟', a: 'لا. الوكلاء يُعدّون مسودات القيود مرفقة بأدلتها فقط، ويجب أن يعتمدها معتمِدون مسجّلون. والكتابة الفعلية في {lat}Odoo{/lat} تُضبط لكل عميل بعد تهيئة موصّله، وحتى ذلك الحين تُسلَّم المسودات المعتمدة للفريق كقيود جاهزة للترحيل.' },
         { q: 'كيف يعمل الاعتماد المتدرج حسب الأهمية النسبية؟', a: 'المسودة تحت حدك الموثّق وفق {lat}ISA 320{/lat} تحتاج معتمِدًا مسجّلًا واحدًا، والمسودة عنده أو فوقه تحتاج مراجعًا أو مديرًا مسجّلًا ثانيًا. والقيود العكسية تتبع مستوى القيد الأصلي، واعتمادات المستخدمين غير المسجّلين أو المعتمدين لأنفسهم تُرفض.' },
         { q: 'ماذا يحدث إذا لم تستشهد ملاحظة الوكيل بأي دليل؟', a: 'ترفضها بوابة الأدلة وتُعرض للمراجع مشطوبة، لا كحقيقة أبدًا. يُسمح للوكيل بأن يقول إنه لم يجد شيئًا، ولا يُسمح له أن يخمّن.' },
         { q: 'ماذا يجب أن يتضمن سجل تشغيل الذكاء الاصطناعي؟', a: 'أي نموذج عالج البيانات وهل عمل في السحابة، والتوكنات المستخدمة، والعميل والمهمة، وكل اعتماد وتنفيذ وعكس مع رقم القيد الناتج. وتحتفظ به {lat}MFT{/lat} سبع سنوات افتراضيًا وفق أعراف أوراق العمل.' }

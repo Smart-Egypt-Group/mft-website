@@ -208,7 +208,7 @@ module.exports = {
           'Accepting suggested reordering quantities without a cash or obsolescence review.'
         ] },
         { h2: 'Should these changes drive your upgrade?' },
-        { p: 'If inventory is material to your balance sheet and margin is a board-level number, they are a fair reason to plan the move, as set out in [[blog/odoo-20-upgrade-plan-17-18-19/|our Odoo 20 upgrade plan]]. Test them on a copy of your own data first and compare COGS for a closed month before and after. Where we act as [[services/virtual-cfo/|Virtual CFO]], that comparison is the evidence we want before any margin report is trusted.' }
+        { p: 'If inventory is material to your balance sheet and margin is a board-level number, they are a fair reason to plan the move, as set out in [[blog/odoo-20-upgrade-plan-17-18-19/|our Odoo 20 upgrade plan]]. Test them on a copy of your own data first and compare COGS for a closed month before and after. When our [[services/financial-consulting/|financial consulting team]] reviews a client’s margins, that comparison is the evidence we want before any margin report is trusted.' }
       ],
       faq: [
         { q: 'Does Odoo 20 change COGS on goods already delivered?', a: 'According to the Odoo 20 release notes, when a product’s cost changes after delivery, for example through a landed cost, the delivery’s value and, under perpetual accounting, the invoice cost are updated retroactively. Lock reported periods so such changes do not alter closed months without a documented adjustment.' },
@@ -430,7 +430,7 @@ module.exports = {
           'قبول كميات إعادة الطلب المقترحة دون مراجعة للنقد أو للتقادم.'
         ] },
         { h2: 'هل يجب أن تقود هذه التغييرات قرار الترقية؟' },
-        { p: 'إن كان المخزون جوهريًا في ميزانيتك والهامش رقمًا يُناقش على مستوى مجلس الإدارة، فهي سبب وجيه للتخطيط للانتقال، كما في [[blog/odoo-20-upgrade-plan-17-18-19/|خطتنا للترقية إلى {lat}Odoo 20{/lat}]]. اختبرها أولًا على نسخة من بياناتك وقارن تكلفة المبيعات لشهر مقفل قبل الترقية وبعدها. وحيث نعمل [[services/virtual-cfo/|مديرًا ماليًا افتراضيًا]]، تكون هذه المقارنة هي الدليل الذي نطلبه قبل الوثوق بأي تقرير هامش.' }
+        { p: 'إن كان المخزون جوهريًا في ميزانيتك والهامش رقمًا يُناقش على مستوى مجلس الإدارة، فهي سبب وجيه للتخطيط للانتقال، كما في [[blog/odoo-20-upgrade-plan-17-18-19/|خطتنا للترقية إلى {lat}Odoo 20{/lat}]]. اختبرها أولًا على نسخة من بياناتك وقارن تكلفة المبيعات لشهر مقفل قبل الترقية وبعدها. وحين يراجع [[services/financial-consulting/|فريق الاستشارات المالية لدينا]] هوامش العميل، تكون هذه المقارنة هي الدليل الذي نطلبه قبل الوثوق بأي تقرير هامش.' }
       ],
       faq: [
         { q: 'هل يغيّر {lat}Odoo 20{/lat} تكلفة بضاعة سُلّمت بالفعل؟', a: 'بحسب ملاحظات إصدار {lat}Odoo 20{/lat}، إذا تغيّرت تكلفة منتج بعد تسليمه، بسبب تكاليف إضافية مثلًا، تُحدَّث قيمة التسليم بأثر رجعي، ومعها تكلفة الفاتورة في المحاسبة المستمرة. اقفل الفترات بعد إصدار تقاريرها حتى لا تغيّر هذه التعديلات الأشهر المقفلة دون تسوية موثقة.' },

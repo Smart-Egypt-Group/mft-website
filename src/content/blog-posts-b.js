@@ -1,4 +1,4 @@
-// Blog batch B: six posts on internal audit, controls, Odoo reconciliation, Virtual CFO and cash forecasting.
+// Blog batch B: six posts on internal audit, controls, Odoo reconciliation, Virtual CFO vs full-time CFO and cash forecasting.
 // Same rules as blog.en.js / blog.ar.js: founder's voice, no client figures, no long dashes, {lat} in Arabic.
 // Expanded and sourced 30 Nov 2026 (updated, reviewer, metaTitle, keywords, about, sources).
 
@@ -621,7 +621,7 @@ module.exports = {
         { p: 'The first test of any finance lead is the year-end close; the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist]] shows what a well-run close looks like.' },
         { h2: 'Can you combine the two?' },
         { p: 'Yes, and many companies do. A Virtual CFO builds the reporting, the forecast and the controls; the company then hires a full-time CFO into a function that already works, with the Virtual CFO helping to define the role and hand over. Year-end is a natural checkpoint, because the [[blog/year-end-close-checklist-egypt-saudi/|year-end close]] shows quickly whether the function is ready. Where AI tools are part of the close, our guide to [[blog/ai-month-end-close-financial-reporting/|AI in the month-end close and reporting]] shows what a CFO should still review personally.' },
-        { p: 'At MFT the [[services/virtual-cfo/|Virtual CFO service]] starts with the ledger: the books are reviewed and the close is stabilised before the first management pack is issued, because every decision in the role depends on numbers the owners can trust.' }
+        { p: 'Whichever model you choose, start with the ledger: review the books and stabilise the close before the first management pack is issued, because every decision in the role depends on numbers the owners can trust. MFT’s [[services/financial-consulting/|financial consulting team]] can help with that review and with setting up the management reporting.' }
       ],
       faq: [
         { q: 'What is a Virtual CFO?', a: 'A Virtual CFO is a senior finance professional or team who performs the CFO role part-time and usually remotely, under an engagement with a defined scope, cadence and deliverables. The role covers cash, reporting, planning, controls and decision support.' },
@@ -758,7 +758,7 @@ module.exports = {
         ] },
         { quote: 'The point of a cash forecast is not to be right. It is to be wrong early enough to do something about it.' },
         { h2: 'Who should own the 13-week forecast?' },
-        { p: 'The forecast belongs to finance, but its inputs come from sales, purchasing and operations, and the decisions it prompts belong to the owners or management. In a [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO]] engagement it is reviewed in a short weekly cash meeting: the closing balance per week, the lowest point in the quarter, last week’s variances and the actions agreed to protect the tight weeks. That meeting is part of how MFT’s [[services/virtual-cfo/|Virtual CFO service]] runs from the first month.' }
+        { p: 'The forecast belongs to finance, but its inputs come from sales, purchasing and operations, and the decisions it prompts belong to the owners or management. In a [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO]] engagement it is reviewed in a short weekly cash meeting: the closing balance per week, the lowest point in the quarter, last week’s variances and the actions agreed to protect the tight weeks. MFT’s [[services/financial-consulting/|financial consulting team]] can help set up that meeting and the forecast behind it.' }
       ],
       faq: [
         { q: 'What is a 13-week cash flow forecast?', a: 'It is a week-by-week projection of cash receipts and payments over the next thirteen weeks, built with the direct method and updated every week. It shows the expected cash balance at the end of each week and highlights when a shortfall could occur.' },
@@ -1392,7 +1392,7 @@ module.exports = {
         { p: 'أول اختبار لأي قائد مالي هو إقفال السنة؛ وتعرض [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية]] شكل الإقفال المنضبط.' },
         { h2: 'هل يمكن الجمع بين النموذجين؟' },
         { p: 'نعم، وكثير من الشركات تفعل. يبني المدير المالي الافتراضي التقارير والتوقعات والضوابط، ثم توظف الشركة مديرًا ماليًا متفرغًا داخل وظيفة تعمل بالفعل، ويساعد المدير الافتراضي في تحديد الدور والتسليم. ونهاية السنة نقطة فحص طبيعية، لأن [[blog/year-end-close-checklist-egypt-saudi/|إقفال السنة المالية]] يُظهر سريعًا هل الوظيفة جاهزة. وحين تكون أدوات الذكاء الاصطناعي جزءًا من الإقفال، يوضح دليلنا عن [[blog/ai-month-end-close-financial-reporting/|الذكاء الاصطناعي في الإقفال الشهري والتقارير المالية]] ما يجب أن يراجعه المدير المالي بنفسه.' },
-        { p: 'وفي {lat}MFT{/lat} تبدأ [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]] من الدفاتر: نراجعها ونثبّت الإقفال قبل إصدار أول تقرير إداري، لأن كل قرار في هذا الدور يعتمد على أرقام يثق بها الملّاك.' }
+        { p: 'وأيًّا كان النموذج الذي تختاره، ابدأ من الدفاتر: راجعها وثبّت الإقفال قبل إصدار أول تقرير إداري، لأن كل قرار في هذا الدور يعتمد على أرقام يثق بها الملّاك. ويمكن أن يساعدك [[services/financial-consulting/|فريق الاستشارات المالية في {lat}MFT{/lat}]] في هذه المراجعة وفي إعداد التقارير الإدارية.' }
       ],
       faq: [
         { q: 'ما هو المدير المالي الافتراضي؟', a: 'متخصص مالي رفيع أو فريق يؤدي دور المدير المالي بدوام جزئي وغالبًا عن بُعد، بموجب تكليف له نطاق وإيقاع ومخرجات محددة. ويغطي الدور النقدية والتقارير والتخطيط والضوابط ودعم القرار.' },
@@ -1529,7 +1529,7 @@ module.exports = {
         ] },
         { quote: 'الغاية من التوقعات النقدية ليست أن تكون صحيحة، بل أن تخطئ مبكرًا بما يكفي لتفعل شيئًا.' },
         { h2: 'من يملك توقعات الأسابيع الثلاثة عشر؟' },
-        { p: 'التوقعات ملك المالية، لكن مدخلاتها تأتي من المبيعات والمشتريات والتشغيل، والقرارات التي تستدعيها ملك الملّاك أو الإدارة. وفي تكليف [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي]] تُراجع في اجتماع نقدية أسبوعي قصير: الرصيد الختامي لكل أسبوع، وأدنى نقطة في الربع، وانحرافات الأسبوع الماضي، والإجراءات المتفق عليها لحماية الأسابيع الضيقة. وهذا الاجتماع جزء من طريقة عمل [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]] لدى {lat}MFT{/lat} منذ الشهر الأول.' }
+        { p: 'التوقعات ملك المالية، لكن مدخلاتها تأتي من المبيعات والمشتريات والتشغيل، والقرارات التي تستدعيها ملك الملّاك أو الإدارة. وفي تكليف [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي]] تُراجع في اجتماع نقدية أسبوعي قصير: الرصيد الختامي لكل أسبوع، وأدنى نقطة في الربع، وانحرافات الأسبوع الماضي، والإجراءات المتفق عليها لحماية الأسابيع الضيقة. ويمكن أن يساعدك [[services/financial-consulting/|فريق الاستشارات المالية في {lat}MFT{/lat}]] في إعداد هذا الاجتماع والتوقعات التي يقوم عليها.' }
       ],
       faq: [
         { q: 'ما توقعات التدفق النقدي لمدة {lat}13{/lat} أسبوعًا؟', a: 'تقدير أسبوعي للمقبوضات والمدفوعات النقدية خلال الأسابيع الثلاثة عشر القادمة، يُبنى بالطريقة المباشرة ويُحدَّث كل أسبوع. ويُظهر الرصيد النقدي المتوقع في نهاية كل أسبوع، ويبرز متى قد يحدث عجز.' },

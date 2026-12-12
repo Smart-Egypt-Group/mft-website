@@ -82,7 +82,7 @@ module.exports = {
         'Decide where AI answers that support entries are filed, so the evidence outlives the 30-day conversation window.'
       ] },
       { p: 'If you are still planning the move, fold these checks into your [[blog/odoo-20-upgrade-plan-17-18-19/|Odoo 20 upgrade plan]], and follow the [[blog/odoo-20-ai-accounting-step-by-step/|step-by-step guide to applying AI accounting on Odoo 20]] for the rollout sequence. The series hub covers [[blog/ai-in-accounting-guide-2026/|what AI in accounting means in practice]], and a companion piece covers [[blog/connect-ai-to-odoo-continuous-audit/|connecting AI to Odoo for continuous auditing]].' },
-      { p: 'When MFT configures Odoo through our [[services/odoo-erp/|Odoo ERP implementation service]], this map is part of the design: which features are switched on, who owns their credits, and who approves their output. It is the same rule our own [[intelligence/|MFT Intelligence agents]] follow: agents draft, a named person approves, and nothing is posted automatically.' }
+      { p: 'When MFT configures Odoo through our [[services/odoo-erp/|Odoo ERP implementation service]], this map is part of the design: which features are switched on, who owns their credits, and who approves their output. It is the same rule our own [[services/|AI agents]] follow: agents draft, a named person approves, and nothing is posted automatically.' }
     ],
     faq: [
       { q: 'Do Odoo 20 AI features cost extra?', a: 'Yes. According to Odoo’s 20 release notes, all AI features require credits purchased through IAP (In-App Purchase). Credits are bought separately, so scheduled agents consume credits each time they run, whether or not they find anything useful.' },
@@ -177,7 +177,7 @@ module.exports = {
         'حدد أين تُحفظ إجابات الذكاء الاصطناعي التي تدعم القيود، حتى يبقى الدليل بعد انقضاء مدة الثلاثين يومًا.'
       ] },
       { p: 'وإن كنت ما زلت تخطط للانتقال، فأدرج هذه الفحوص في [[blog/odoo-20-upgrade-plan-17-18-19/|خطة الترقية إلى {lat}Odoo 20{/lat}]]، واتبع [[blog/odoo-20-ai-accounting-step-by-step/|الدليل العملي لتطبيق المحاسبة بالذكاء الاصطناعي على {lat}Odoo 20{/lat}]] في ترتيب التنفيذ. وللصورة الأوسع ابدأ من المقال المحوري للسلسلة عن [[blog/ai-in-accounting-guide-2026/|الذكاء الاصطناعي في المحاسبة كما يُمارَس فعلًا]]. وإن كنت تنوي ربط طبقة تحليل خارجية بالدفاتر، فاقرأ [[blog/connect-ai-to-odoo-continuous-audit/|ربط الذكاء الاصطناعي بـ{lat}Odoo{/lat} للمراجعة المستمرة]].' },
-      { p: 'وحين تُعدّ {lat}MFT{/lat} نظام {lat}Odoo{/lat} لعملائها من خلال [[services/odoo-erp/|خدمة تطبيق {lat}Odoo ERP{/lat}]]، تكون هذه الخريطة جزءًا من التصميم: أي الميزات تُفعَّل، ومن يملك رصيدها، ومن يعتمد مخرجاتها. وهي القاعدة نفسها التي يعمل بها [[intelligence/|وكلاء {lat}MFT Intelligence{/lat}]]: الوكيل يُعدّ المسودة، وشخص مسمّى يعتمد، ولا يُرحَّل شيء آليًا.' }
+      { p: 'وحين تُعدّ {lat}MFT{/lat} نظام {lat}Odoo{/lat} لعملائها من خلال [[services/odoo-erp/|خدمة تطبيق {lat}Odoo ERP{/lat}]]، تكون هذه الخريطة جزءًا من التصميم: أي الميزات تُفعَّل، ومن يملك رصيدها، ومن يعتمد مخرجاتها. وهي القاعدة نفسها التي يعمل بها [[services/|وكلاء الذكاء الاصطناعي لدينا]]: الوكيل يُعدّ المسودة، وشخص مسمّى يعتمد، ولا يُرحَّل شيء آليًا.' }
     ],
     faq: [
       { q: 'هل ميزات الذكاء الاصطناعي في {lat}Odoo 20{/lat} بتكلفة إضافية؟', a: 'نعم. بحسب ملاحظات إصدار {lat}Odoo 20{/lat}، تتطلب كل ميزات الذكاء الاصطناعي رصيدًا يُشترى عبر {lat}IAP{/lat}. لذلك يستهلك الوكيل المجدول رصيدًا في كل مرة يعمل فيها، سواء وجد ما يستحق العمل أم لم يجد.' },

@@ -116,7 +116,7 @@ module.exports = {
         'Report accuracy and bias to management monthly.',
         'Choose the next line to model, and repeat.'
       ] },
-      { p: 'MFT supports finance teams with forecasting and treasury routines as part of our [[services/virtual-cfo/|Virtual CFO service]], where the forecast is reviewed weekly with its owner.' }
+      { p: 'MFT supports finance teams with forecasting and treasury routines through our [[services/financial-consulting/|financial consulting service]], where the forecast is reviewed weekly with its owner.' }
     ],
     faq: [
       { q: 'Is machine learning better than a spreadsheet for cash forecasting?', a: 'Only on lines where history predicts the future, such as customer receipts and seasonal sales. For fixed lines like payroll and rent, a schedule is just as accurate and easier to explain. Prove the gain with a back-test before you switch.' },
@@ -248,7 +248,7 @@ module.exports = {
         'قدّم الدقة والانحياز للإدارة شهريًا.',
         'اختر البند التالي للنمذجة، وكرر.'
       ] },
-      { p: 'تدعم {lat}MFT{/lat} الفرق المالية في روتين التنبؤ والخزينة ضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]]، حيث يُراجع التنبؤ أسبوعيًا مع مالكه.' }
+      { p: 'تدعم {lat}MFT{/lat} الفرق المالية في روتين التنبؤ والخزينة عبر [[services/financial-consulting/|خدمة الاستشارات المالية]]، حيث يُراجع التنبؤ أسبوعيًا مع مالكه.' }
     ],
     faq: [
       { q: 'هل التعلم الآلي أفضل من جداول البيانات في تنبؤ النقدية؟', a: 'فقط في البنود التي يتنبأ فيها التاريخ بالمستقبل، مثل تحصيلات العملاء والمبيعات الموسمية. أما البنود الثابتة كالرواتب والإيجار فالجدول الزمني دقيق بالقدر نفسه وأسهل شرحًا. أثبت المكسب باختبار رجعي قبل التحول.' },

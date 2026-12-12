@@ -450,7 +450,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .step h3 { margin-bottom: 8px; }
 .step p { color: var(--on-navy-2); }
 
-/* Seven services: the odd card out spans the last row instead of orphaning */
+/* An odd number of services: the odd card out spans the last row instead of orphaning */
 @media (min-width: 900px) { .service-grid > li:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } }
 @media (min-width: 600px) and (max-width: 899px) { .service-grid > li:last-child:nth-child(2n + 1) { grid-column: 1 / -1; } }
 .service-grid > li:last-child:nth-child(3n + 1) p, .service-grid > li:last-child:nth-child(2n + 1) p { max-width: 62ch; }
@@ -568,7 +568,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .industry-checks h3 { margin-bottom: 12px; }
 .anchor-alias { display: block; position: relative; top: -96px; visibility: hidden; }
 
-/* ---------- MFT Intelligence ---------- */
+/* ---------- Agents, flows, FAQ and plans ---------- */
 .teaser { border-top: 1px solid var(--line); }
 .teaser-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .teaser h2 { margin-bottom: 14px; }

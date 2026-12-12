@@ -22,7 +22,7 @@
     var menu = null;
     var foot = document.querySelector('.site-footer');
     if (foot && !has(foot)) {
-      var after = foot.querySelector('a[href="/' + lang + '/intelligence/"]');
+      var after = foot.querySelector('a[href="/' + lang + '/about/"]');
       if (after && after.parentNode.parentNode) after.parentNode.parentNode.insertBefore(make(footLabel), after.parentNode.nextSibling);
     }
     // Careers: same bridge, placed before Training in the menu and the footer.

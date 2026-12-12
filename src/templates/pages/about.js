@@ -85,7 +85,7 @@ ${founder(ctx, A.founder)}
   </div>
 </section>
 ${faqBlock(ctx, ctx.c.ui.faqTitle, ctx.c.aboutFaq)}
-${seeAlso(ctx, [{ label: ctx.c.intelligence.page.eyebrow, href: 'intelligence/' }, { label: ctx.c.services.page.eyebrow, href: 'services/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
+${seeAlso(ctx, [{ label: ctx.c.services.page.eyebrow, href: 'services/' }, ...ctx.c.locations.items.map((x) => ({ label: x.name, href: `${x.slug}/` }))])}
 ${ctaBand(ctx)}`;
   return { title: A.title, description: A.description, body, bodyClass: 'page-about', jsonld: [faqSchema(ctx.c.aboutFaq)] };
 };
