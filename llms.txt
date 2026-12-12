@@ -3,7 +3,7 @@
 > MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and acts as your Virtual CFO: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.
 
 MFT (Modern Financial Technology) is an accounting, internal audit, Odoo ERP and Virtual CFO firm serving companies in Egypt and Saudi Arabia, led by a registered chartered accountant. It also builds Standard Enterprise Governance (SEG), a governance platform whose continuous audit product is SEG Audit (app.seg-audit.com). This site (seg-audit.com) is the company site of MFT.
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Platform: Standard Enterprise Governance (SEG) and SEG Audit
 - SEG Audit reads an Odoo ledger read-only (Odoo 17, 18, 19) and runs 388 checks across 22 reports; every finding cites the records it is based on, and an MFT reviewer signs off each report. Reports are decision support, not an audit opinion.
