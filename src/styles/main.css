@@ -1200,3 +1200,4 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hero-stat-label { display: block; margin-top: 8px; color: var(--on-navy-2); font-size: var(--fs-small); }
 @media (max-width: 899px) { .report-card, [dir="rtl"] .report-card { justify-self: stretch; max-width: none; } }
 @media (max-width: 479px) { .report-card { padding: 22px 18px 18px; } .report-rows li { font-size: 0.875rem; } }
+.hero-stat-unit { font-size: 0.5em; font-weight: 700; color: var(--cyan); }

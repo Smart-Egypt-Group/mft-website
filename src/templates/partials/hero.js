@@ -84,7 +84,7 @@ function heroC(ctx) {
   const rows = r.rows.map((x) => `<li><span class="report-label">${t(x.label)}</span><span class="report-status">${t(x.status)}</span></li>`).join('');
   const label = `${plain(r.title)}. ${plain(r.badge)}. ${r.rows.map((x) => `${plain(x.label)}: ${plain(x.status)}`).join('. ')}. ${plain(r.signoff)}`;
   const stats = (h.stats || []).length
-    ? `<ul class="hero-stats container">${h.stats.map((k) => `<li><span class="hero-stat-num lat"><span class="count" data-count="${esc(k.value)}">${esc(k.value)}</span>${esc(k.suffix || '')}</span><span class="hero-stat-label">${t(k.label)}</span></li>`).join('')}</ul>`
+    ? `<ul class="hero-stats container">${h.stats.map((k) => `<li><span class="hero-stat-num"><span class="lat">${esc(k.prefix || '')}<span class="count" data-count="${esc(k.value)}">${esc(k.value)}</span>${esc(k.suffix || '')}</span>${k.unit ? ` <span class="hero-stat-unit">${t(k.unit)}</span>` : ''}</span><span class="hero-stat-label">${t(k.label)}</span></li>`).join('')}</ul>`
     : '';
   return `<section class="hero hero-c" aria-labelledby="hero-title">
   <div class="container hero-c-inner">

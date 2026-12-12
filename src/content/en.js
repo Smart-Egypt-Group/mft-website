@@ -190,7 +190,12 @@ module.exports = {
       },
       // Real results strip: fill with audited figures (happy clients, value reviewed, exposures found).
       // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
-      stats: []
+      // Figures supplied by Ahmed Ashraf (founder), 12 Dec 2026. Both amounts in US dollars (assumed).
+      stats: [
+        { value: 1000, suffix: '+', label: 'happy clients' },
+        { value: 1, prefix: '$', suffix: 'B+', label: 'business volume we have reviewed' },
+        { value: 100, prefix: '$', suffix: 'M+', label: 'exposures uncovered for our clients' }
+      ]
     },
 
     // Trust: five guarantees that are built and tested in seg-audit today (audit ledger, tenant
@@ -727,7 +732,7 @@ module.exports = {
         'Odoo implementation experts led by accountants',
         { live: 'reports', text: 'Reports generated on SEG so far: {n}' },
         'Egyptian e-invoicing (ETA) and Saudi ZATCA phase-two experience',
-        `Standard Enterprise Governance (SEG) by MFT, with its continuous audit product SEG Audit: ${N(F.checks)} checks across ${F.reports} reports and more than ${N(F.testsFloor)} automated tests before every update`
+        `Standard Enterprise Governance (SEG) by MFT, with its continuous audit product SEG Audit, and more than ${N(F.testsFloor)} automated tests before every update`
       ]
     },
     team: {
@@ -1065,7 +1070,7 @@ module.exports = {
       eyebrow: 'Value for your firm',
       title: 'Review your clients faster. The judgement stays yours.',
       items: [
-        { title: 'The platform prepares, you judge', body: `${N(F.checks)} checks across ${F.reports} reports on each company’s books, with findings ranked by severity and each one tied to its evidence. You read the ten that matter instead of thousands of entries, and the professional judgement stays yours.` },
+        { title: 'The platform prepares, you judge', body: `Checks on each company’s books, with findings ranked by severity and each one tied to its evidence. You read the ten that matter instead of thousands of entries, and the professional judgement stays yours.` },
         { title: 'All your clients from one account', body: 'The Enterprise plan covers up to 25 companies and 100 reports a month on one account, with the same method for every client.' },
         { title: 'A named reviewer on every report', body: 'Every report is approved by a named MFT reviewer before it is released, and your firm reads it with your client.' },
         { title: 'A recurring monthly service', body: 'You read the approved report with your client before every close. A monthly relationship instead of a yearly visit.' }
@@ -1121,7 +1126,7 @@ module.exports = {
       title: 'What is available today.',
       items: [
         { title: 'One account, many companies', body: 'The Enterprise plan covers up to 25 companies and 100 reports a month on one account, so you run your clients from one place.' },
-        { title: `${N(F.checks)} checks across ${F.reports} reports`, body: 'Duplicate payments, near-duplicate vendors, approvals and segregation of duties, cut-off, inventory valuation, tax and e-invoicing (ETA and ZATCA), and the financial statements.' },
+        { title: 'What the platform checks', body: 'Duplicate payments, near-duplicate vendors, approvals and segregation of duties, cut-off, inventory valuation, tax and e-invoicing (ETA and ZATCA), and the financial statements.' },
         { title: 'A free trial-balance check for each client company', body: 'Every company starts with a free check of its trial balance that flags its risk points in minutes, so your client sees the value on their own numbers before any commitment.' },
         { title: 'A read-only connector module', body: 'The seg_audit_connector module is open source (LGPL-3) and runs on Odoo 17, 18 and 19: a dedicated read-only user, and a button that revokes access at once.' },
         { title: 'A named reviewer on every report', body: 'Every report stays a draft until an MFT reviewer approves it by name. Reports support decisions; they are not a formal audit opinion.' }
@@ -1249,7 +1254,7 @@ module.exports = {
           },
           {
             title: `More than ${N(F.testsFloor)} automated tests before every update`,
-            body: `No update reaches clients until all of them pass. The platform runs ${N(F.checks)} checks across ${F.reports} reports today; these figures are read straight from the platform code (${F.measuredOn}).`
+            body: `No update reaches clients until all of them pass.`
           }
         ]
       }

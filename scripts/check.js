@@ -161,7 +161,10 @@ if (!todo) ok('no TODO or placeholder markers in content files');
 let money = 0;
 const statutory = [];
 for (const lang of CONTENT_FILES) {
-  const src = fs.readFileSync(path.join(ROOT, `src/content/${lang}.js`), 'utf8').replace(/dashboard:\s*\{[\s\S]*?bars:/g, '');
+  const src = fs.readFileSync(path.join(ROOT, `src/content/${lang}.js`), 'utf8').replace(/dashboard:\s*\{[\s\S]*?bars:/g, '')
+    // Owner decision (Ahmed, 12 Dec 2026): the hero results strip shows firm-wide aggregate totals
+    // (all clients together, no client named), so amounts inside heroRisk.stats are allowed.
+    .replace(/stats:\s*\[[\s\S]*?\n\s*\]/g, '');
   const hits = src.match(/\b(EGP|SAR|USD|AED)\b|\$\s?\d|\d\s?(million|billion)|جنيه|ريال|مليون|مليار|دولار/g) || [];
   if (!hits.length) continue;
   // Owner decision (Ahmed, 8 Dec 2026): regulatory guides in articles/ may quote statutory thresholds,
