@@ -96,7 +96,7 @@ module.exports = {
         { p: 'Internal audit uses ISA 320 materiality as a borrowed, documented yardstick for ranking findings and scoping work, not as a legal obligation. ISA 320 is written for the external auditor’s opinion, but the IIA’s Global Internal Audit Standards, effective 9 January 2025, require internal auditors to evaluate the significance of each finding. A threshold derived the ISA 320 way gives that evaluation a number the board already understands, which is why we use it in [[blog/continuous-audit-eleven-months/|continuous review throughout the year]] and in [[blog/full-population-testing-ai-vs-sampling/|full-population testing]].' },
         { p: 'Two adjustments make it work for internal audit. First, combine size with nature: a small payment to a related party, or a manual entry by a user who should not post, can matter more than a large routine accrual. Second, use performance materiality, not overall materiality, as the trigger for review, because internal audit is trying to catch problems before they add up.' },
         { h2: 'How do we calibrate it in practice?' },
-        { p: 'At onboarding we compute the threshold from the client’s own ledger, annualised when the year is not yet closed: the benchmark, the percentage, and a performance materiality below it. We write the calculation down, and we recompute it at each year-end or when the basis changes, for example after an acquisition, a large change in revenue or a move from profit to loss. The Auditor agent in MFT Intelligence carries exactly this number, so the entries it tests are tested against your threshold, not a default.' },
+        { p: 'At onboarding we compute the threshold from the client’s own ledger, annualised when the year is not yet closed: the benchmark, the percentage, and a performance materiality below it. We write the calculation down, and we recompute it at each year-end or when the basis changes, for example after an acquisition, a large change in revenue or a move from profit to loss. Our Auditor agent carries exactly this number, so the entries it tests are tested against your threshold, not a default.' },
         { p: 'In Odoo the inputs are already there: the profit and loss and the balance sheet give the benchmark, and the trial balance export gives the figures to annualise. The point is not the software. It is that the figure is reproducible: anyone can take the memo, rerun the arithmetic and get the same threshold.' },
         { h2: 'What mistakes should you avoid when setting materiality?' },
         { ul: [
@@ -351,7 +351,7 @@ module.exports = {
         } },
         { p: 'Late manual journal entries deserve special attention because external auditors already must test them. ISA 240 requires auditors to test the appropriateness of journal entries, and the revised ISA 240, issued by the IAASB in 2025, applies to audits of periods beginning on or after 15 December 2026. Internal testing of the same population all year gives management the answer before the auditor asks the question.' },
         { h2: 'How does coverage change the review?' },
-        { p: 'With checks run on the whole population, the question changes from “which sample do we look at” to “which findings matter this week”. The Auditor agent in MFT Intelligence classifies each finding by severity, tests journal entries against your [[blog/materiality-isa-320-threshold/|ISA 320-based materiality threshold]] and cites the exact records. A licensed auditor reviews the list and signs the report. That is the division of labour: the machine covers, the accountant judges.' },
+        { p: 'With checks run on the whole population, the question changes from “which sample do we look at” to “which findings matter this week”. Our Auditor agent classifies each finding by severity, tests journal entries against your [[blog/materiality-isa-320-threshold/|ISA 320-based materiality threshold]] and cites the exact records. A licensed auditor reviews the list and signs the report. That is the division of labour: the machine covers, the accountant judges.' },
         { p: 'The reasoning behind moving from samples to populations, and where sampling still has a place, is set out in our guide to full-population testing versus sampling.' },
         { h2: 'How do you set up continuous internal audit in one quarter?' },
         { p: 'You set up continuous internal audit by starting narrow: one process, a handful of tests, a named reviewer and a fixed cadence, then widening once the first exception queue is cleared on time.' },
@@ -401,19 +401,18 @@ module.exports = {
       updated: '2026-11-30',
       title: 'Agents draft, people approve: human approval controls for AI in accounting',
       metaTitle: 'AI in Accounting: Agents Draft, People Approve',
-      dek: 'The one rule in MFT Intelligence that is not negotiable, how it turns AI from a report generator into a controlled part of the close, and the questions to ask any AI tool that touches your ledger.',
+      dek: 'The one rule for our AI agents that is not negotiable, how it turns AI from a report generator into a controlled part of the close, and the questions to ask any AI tool that touches your ledger.',
       description: 'Human approval controls for AI in accounting: why AI agents should only draft entries, how materiality-tiered approval works, and what to ask any AI tool.',
       keywords: [
         'human approval AI accounting',
         'human in the loop AI finance',
         'AI agents journal entries approval',
         'AI governance accounting controls',
-        'AI audit trail',
-        'MFT Intelligence'
+        'AI audit trail'
       ],
-      about: ['Artificial intelligence in accounting', 'Internal control', 'Audit trail', 'ISA 320', 'MFT Intelligence', 'Odoo'],
+      about: ['Artificial intelligence in accounting', 'Internal control', 'Audit trail', 'ISA 320', 'Odoo'],
       body: [
-        { p: 'The obvious way to build an AI accountant is to let it post. It is also the fastest way to lose the trust of an audit committee. When we designed execution into MFT Intelligence, we started from the opposite end: what would a careful reviewer need to see before letting a machine touch the ledger at all?' },
+        { p: 'The obvious way to build an AI accountant is to let it post. It is also the fastest way to lose the trust of an audit committee. When we designed execution into our AI agents, we started from the opposite end: what would a careful reviewer need to see before letting a machine touch the ledger at all?' },
         { p: 'Human approval for AI in accounting means that an AI agent may prepare a journal entry, adjustment or finding, but only a named, authorised person can turn it into a posting, and every step is logged. This article explains the rules we enforce, why each exists, how materiality-tiered approval works, and the questions any finance team should ask before connecting an AI tool to its books.' },
         { h2: 'Why should AI agents draft entries instead of posting them?' },
         { p: 'AI agents should draft rather than post because accountability for the ledger cannot be delegated to software. A model can be right ninety-nine times and confidently wrong the hundredth, and an entry posted without a person’s decision leaves nobody who can explain it to an auditor, a tax authority or a board.' },
@@ -466,9 +465,9 @@ module.exports = {
           'Keeping logs only as long as the vendor contract, instead of as long as the working papers.'
         ] },
         { p: 'The same principles apply to AI built into the ERP. If you are evaluating Odoo’s native agents, our notes on [[blog/odoo-20-ai-agents-finance-controls/|Odoo 20 AI agents and finance controls]] map these questions onto Odoo’s own settings.' },
-        { h2: 'Where is MFT Intelligence today?' },
+        { h2: 'Where are we today?' },
         { p: 'The Auditor and Virtual CFO agents are available as a managed service, delivered today from a ledger export, with MFT accountants reviewing every output. The execution path is built and tested; live write-back to Odoo is configured per client once their connector is in place, and until then approved drafts are handed to the team as ready-to-post entries. The same two agents are being built into the SEG report pipeline so that, once switched on, each report gets an AI review before a person reviews it. That integration switches on only after the AI-processing disclosure is published in the platform’s terms.' },
-        { p: 'You can see what the [[intelligence/auditor/|Auditor agent]] delivers, or talk to us through our [[services/internal-audit/|internal audit service]] if you want the reviewers as well as the coverage.' }
+        { p: 'To see what the Auditor agent delivers, or to get the reviewers as well as the coverage, talk to us through our [[services/internal-audit/|internal audit service]].' }
       ],
       sources: [
         { label: 'IAASB, “Project update: ISA 500, Audit Evidence” (exposure drafts on ISA 500, ISA 330 and ISA 520, August 2026)', url: 'https://www.iaasb.org/publications/project-update-isa-500-audit-evidence' },
