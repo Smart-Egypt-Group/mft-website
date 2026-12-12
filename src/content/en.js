@@ -168,30 +168,29 @@ module.exports = {
       // The hero hooks on the first line: a live "scanning" strip, then a question about real money, not audit jargon.
       // Customer-first hero (Dec 2026, customer pain and value report): the outcome and the feeling lead; MFT and SEG move to the proof lines.
       eyebrow: 'Modern Financial Technology',
-      liveStrip: `Live check of your books: ${N(F.checks)} checks across ${F.reports} reports`,
       headline: 'Numbers you can trust.\n{accent}A mind at rest.{/accent}',
       subhead: 'We set up your finance system and review your books every month, so you know where your company stands before the bank, the auditor or the tax authority asks.',
       assurance: ['Led by a registered chartered accountant (reg. 57986)', 'Egypt and Saudi Arabia', 'No number without evidence'],
       cta: { label: 'Check your trial balance free', href: SIGNUP },
       secondary: { label: 'See our services', href: 'services/' },
-      risk: {
-        title: 'Illustrative sample of a full check with Odoo connected. A trial-balance file alone gives part of these checks.',
-        badge: 'Illustrative example',
-        scanning: 'Scanning',
-        done: 'Check complete',
-        findings: [
-          { text: 'Same vendor bill paid twice', tag: 'Critical', level: 'critical' },
-          { text: 'One vendor registered under two names', tag: 'High', level: 'high' },
-          { text: 'Entry posted after the period was closed', tag: 'High', level: 'high' },
-          { text: 'Vendor bill with no purchase order', tag: 'Medium', level: 'medium' }
+      // Professional hero (Dec 2026): a clean monthly report card, the document the customer receives.
+      // Rows restate written service commitments; the card is marked as an illustration.
+      report: {
+        title: 'Monthly close report',
+        meta: 'Your company, month end',
+        badge: 'Illustration',
+        rows: [
+          { label: 'Month-end close', status: 'Done on time' },
+          { label: 'Tax return', status: 'Matches the books' },
+          { label: 'E-invoices', status: 'Accepted and tracked' },
+          { label: 'Audit findings', status: 'Each with evidence and an owner' },
+          { label: 'Cash forecast', status: 'Next 13 weeks' }
         ],
-        counters: [
-          { value: 3, label: 'Critical findings', level: 'critical' },
-          { value: 7, label: 'High findings', level: 'high' },
-          { value: 12, label: 'Medium findings', level: 'medium' }
-        ],
-        caption: 'Every finding has a clear source in your books. No number without evidence.'
-      }
+        signoff: 'Approved by a licensed accountant before it reaches you'
+      },
+      // Real results strip: fill with audited figures (happy clients, value reviewed, exposures found).
+      // Hidden while empty. Each item: { value: 120, suffix: '+', label: '...' }.
+      stats: []
     },
 
     // Trust: five guarantees that are built and tested in seg-audit today (audit ledger, tenant
