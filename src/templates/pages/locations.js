@@ -27,7 +27,7 @@ module.exports = function locationPage(ctx, item) {
       <ul class="check-list">${obligations}</ul>
       <h2>${t(L.how)}</h2>
       <ol class="num-list">${how}</ol>
-      <p class="cta-row">${btn(ctx, { label: L.cta, href: 'contact/' }, 'btn btn-primary btn-lg')}${btn(ctx, { label: L.quote, href: 'request-quote/' }, 'btn btn-link')}</p>
+      <p class="cta-row">${btn(ctx, { label: L.cta, href: 'contact/' }, 'btn btn-primary btn-lg')}</p>
     </article>
     <aside class="detail-side" aria-labelledby="loc-side-title">
       <h2 id="loc-side-title" class="footer-title">${t(ctx.c.footer.contactTitle)}</h2>

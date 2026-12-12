@@ -246,7 +246,7 @@ function renderClosed(html) {
 function waFloat(ctx, page) {
   const { c, config } = ctx;
   if (!config.contact || !config.contact.whatsapp || !c.ui.waFloat) return '';
-  if (/^(contact|request-quote|partners)\//.test(ctx.path) || page.noWhatsapp) return '';
+  if (/^(contact|partners)\//.test(ctx.path) || page.noWhatsapp) return '';
   const digits = config.contact.whatsapp.replace(/[^0-9]/g, '');
   const topic = plain(page.title || c.meta.siteName).split(' | ')[0];
   const text = encodeURIComponent(plain(c.ui.waFloatText) + topic);
