@@ -117,7 +117,7 @@ module.exports = {
         'Weeks 7 to 10: the first full monthly close on the new routine, with the VAT reconciliation to the ETA portal.',
         'Weeks 11 to 13: the first management pack, the open-items list and an agreed close calendar.'
       ] },
-      { p: 'MFT scopes outsourced accounting for companies in Egypt in Arabic and English. The engagement is built around the monthly close, the VAT and ETA reconciliation and a [[services/virtual-cfo/|Virtual CFO]] management pack, with returns prepared by our [[services/tax-solutions/|tax solutions team]] under your authorisation. If you first want to know how far the books are from reliable, read [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
+      { p: 'MFT scopes outsourced accounting for companies in Egypt in Arabic and English. The engagement is built around the monthly close, the VAT and ETA reconciliation and a monthly [[services/financial-consulting/|management pack]], with returns prepared by our [[services/tax-solutions/|tax solutions team]] under your authorisation. If you first want to know how far the books are from reliable, read [[blog/signs-company-accounts-unreliable/|signs your company accounts are unreliable]].' },
       { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Tax laws and their executive regulations change, so confirm the current text with the Egyptian Tax Authority or a licensed adviser before acting.' }
     ],
     faq: [
@@ -254,7 +254,7 @@ module.exports = {
         'الأسابيع من السابع إلى العاشر: أول إقفال شهري كامل بالروتين الجديد، مع مطابقة القيمة المضافة بالمنظومة.',
         'الأسابيع من الحادي عشر إلى الثالث عشر: أول تقرير إداري، وقائمة البنود المفتوحة، وتقويم إقفال متفق عليه.'
       ] },
-      { p: 'تحدد {lat}MFT{/lat} نطاق مسك الحسابات الخارجي للشركات في مصر بالعربية والإنجليزية، حول الإقفال الشهري ومطابقة القيمة المضافة بالمنظومة وتقرير [[services/virtual-cfo/|المدير المالي الافتراضي]]، مع إعداد الإقرارات عبر [[services/tax-solutions/|فريق الحلول الضريبية]] بتفويض منك. وإن أردت أولًا أن تعرف مدى بُعد دفاترك عن الموثوقية، فاقرأ [[blog/signs-company-accounts-unreliable/|علامات أن حسابات شركتك غير موثوقة]].' },
+      { p: 'تحدد {lat}MFT{/lat} نطاق مسك الحسابات الخارجي للشركات في مصر بالعربية والإنجليزية، حول الإقفال الشهري ومطابقة القيمة المضافة بالمنظومة و[[services/financial-consulting/|التقرير الإداري الشهري]]، مع إعداد الإقرارات عبر [[services/tax-solutions/|فريق الحلول الضريبية]] بتفويض منك. وإن أردت أولًا أن تعرف مدى بُعد دفاترك عن الموثوقية، فاقرأ [[blog/signs-company-accounts-unreliable/|علامات أن حسابات شركتك غير موثوقة]].' },
       { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والقوانين الضريبية ولوائحها التنفيذية تتغير، فتأكد من النص الساري لدى مصلحة الضرائب المصرية أو مع مستشار مرخص قبل التصرف.' }
     ],
     faq: [

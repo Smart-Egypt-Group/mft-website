@@ -347,7 +347,7 @@ module.exports = {
         { p: 'Both returns start from the closed financial statements, so a clean year-end close is the first zakat and tax control. See the [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]].' },
         { h2: 'How should a finance team prepare during the year?' },
         { p: 'Design the chart of accounts and analytic tags with both computations in mind, prepare a draft zakat base and income tax computation at each quarter close, and keep a reconciliation from the audited financial statements to every line of the returns. VAT, which runs alongside at 15%, draws on the same customer and vendor data, so the controls in [[blog/zatca-phase-two-odoo-checklist/|our ZATCA Phase 2 checklist for Odoo]] support this work too. The year-end steps are covered in [[blog/year-end-close-checklist-egypt-saudi/|our year-end close checklist for Egypt and Saudi Arabia]].' },
-        { p: 'MFT does this as part of [[services/tax-solutions/|our tax solutions]] and, where we act as Virtual CFO, within the quarterly close described in [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. When ZATCA asks a question during an assessment, the answer should already be in the file.' }
+        { p: 'MFT does this as part of [[services/tax-solutions/|our tax solutions]] and, where we support a client’s reporting through [[services/financial-consulting/|financial consulting]], within the quarterly close described in [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]]. When ZATCA asks a question during an assessment, the answer should already be in the file.' }
       ],
       faq: [
         { q: 'Do foreign-owned companies in Saudi Arabia pay zakat?', a: 'Generally not on the foreign-owned share, which is subject to corporate income tax instead. A company with both Saudi or GCC and foreign shareholders pays zakat on the Saudi and GCC share and income tax on the foreign share, in one combined return.' },
@@ -684,7 +684,7 @@ module.exports = {
           'Leaving the period open after review, so a later posting changes reported numbers.',
           'The same person preparing and approving the close.'
         ] },
-        { p: 'Run consistently, the checklist shortens itself: each month starts from reconciled balances instead of last month’s open questions. Where AI helps with matching and first drafts, keep a person on every approval, as explained in [[blog/ai-month-end-close-financial-reporting/|AI in the month-end close]]. MFT runs this close for clients as part of our [[services/virtual-cfo/|Virtual CFO service]].' }
+        { p: 'Run consistently, the checklist shortens itself: each month starts from reconciled balances instead of last month’s open questions. Where AI helps with matching and first drafts, keep a person on every approval, as explained in [[blog/ai-month-end-close-financial-reporting/|AI in the month-end close]]. MFT helps clients set up and review this close through our [[services/financial-consulting/|financial consulting service]].' }
       ],
       faq: [
         { q: 'How do I lock a period in Odoo?', a: 'Set the lock dates in Odoo’s accounting settings once the period has been reviewed, and restrict who can change them. Recent versions offer separate sales, purchases, tax return and lock everything dates, plus an irreversible hard lock for periods that are final.' },
@@ -1048,7 +1048,7 @@ module.exports = {
         { p: 'يبدأ الإقراران من القوائم المالية بعد الإقفال، فالإقفال السنوي السليم هو أول ضابط للزكاة والضريبة. راجع [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
         { h2: 'كيف تستعد الإدارة المالية خلال السنة؟' },
         { p: 'صمّم دليل الحسابات والوسوم التحليلية مع وضع الحسابين في الاعتبار، وأعدّ مسودة للوعاء الزكوي ولحساب ضريبة الدخل عند كل إقفال ربع سنوي، واحتفظ بمطابقة من القوائم المالية المدققة إلى كل سطر في الإقرارات. وضريبة القيمة المضافة التي تجري بجانبهما بنسبة {lat}15%{/lat} تعتمد على بيانات العملاء والموردين نفسها، لذا تدعم ضوابط [[blog/zatca-phase-two-odoo-checklist/|قائمة المرحلة الثانية من الفوترة الإلكترونية في {lat}Odoo{/lat}]] هذا العمل أيضًا. وخطوات نهاية السنة مفصّلة في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال السنة المالية في مصر والسعودية]].' },
-        { p: 'تقوم {lat}MFT{/lat} بهذا العمل ضمن [[services/tax-solutions/|الحلول الضريبية]] لدينا، وحين نعمل كمدير مالي افتراضي ضمن الإقفال الربع سنوي الموصوف في [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]. وحين تسأل الهيئة سؤالًا أثناء الربط، يجب أن يكون الجواب في الملف بالفعل.' }
+        { p: 'تقوم {lat}MFT{/lat} بهذا العمل ضمن [[services/tax-solutions/|الحلول الضريبية]] لدينا، وحين ندعم تقارير العميل عبر [[services/financial-consulting/|الاستشارات المالية]] ضمن الإقفال الربع سنوي الموصوف في [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]]. وحين تسأل الهيئة سؤالًا أثناء الربط، يجب أن يكون الجواب في الملف بالفعل.' }
       ],
       faq: [
         { q: 'هل تدفع الشركات المملوكة لأجانب في السعودية الزكاة؟', a: 'عمومًا لا على الحصة المملوكة لأجانب، فهي تخضع لضريبة الدخل بدلًا من ذلك. والشركة التي لها شركاء سعوديون أو خليجيون وأجانب تدفع الزكاة على الحصة السعودية والخليجية وضريبة الدخل على الحصة الأجنبية في إقرار موحد.' },
@@ -1385,7 +1385,7 @@ module.exports = {
           'ترك الفترة مفتوحة بعد المراجعة، فيغيّر ترحيل لاحق الأرقام المعلنة.',
           'أن يُعدّ الشخص نفسه الإقفال ويعتمده.'
         ] },
-        { p: 'ومع الانتظام تختصر القائمة نفسها: كل شهر يبدأ من أرصدة مطابقة لا من أسئلة الشهر الماضي المفتوحة. وحين يساعد الذكاء الاصطناعي في المطابقة والمسودات الأولى، أبقِ إنسانًا على كل اعتماد، كما نشرح في [[blog/ai-month-end-close-financial-reporting/|الذكاء الاصطناعي في الإقفال الشهري]]. وتنفّذ {lat}MFT{/lat} هذا الإقفال لعملائها ضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي]].' }
+        { p: 'ومع الانتظام تختصر القائمة نفسها: كل شهر يبدأ من أرصدة مطابقة لا من أسئلة الشهر الماضي المفتوحة. وحين يساعد الذكاء الاصطناعي في المطابقة والمسودات الأولى، أبقِ إنسانًا على كل اعتماد، كما نشرح في [[blog/ai-month-end-close-financial-reporting/|الذكاء الاصطناعي في الإقفال الشهري]]. وتساعد {lat}MFT{/lat} عملاءها في إعداد هذا الإقفال ومراجعته عبر [[services/financial-consulting/|خدمة الاستشارات المالية]].' }
       ],
       faq: [
         { q: 'كيف أقفل فترة في {lat}Odoo{/lat}؟', a: 'اضبط تواريخ القفل في إعدادات المحاسبة بعد مراجعة الفترة، وقصر صلاحية تغييرها. وتتيح الإصدارات الحديثة تواريخ منفصلة للمبيعات والمشتريات والإقرار الضريبي ولكل شيء، إضافة إلى قفل نهائي لا رجعة فيه للفترات الختامية.' },

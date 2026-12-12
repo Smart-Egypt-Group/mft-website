@@ -97,7 +97,7 @@ module.exports = {
       } },
       { p: 'Year-end readiness is covered in our [[blog/year-end-close-checklist-egypt-saudi/|year-end close checklist for Egypt and Saudi Arabia]], and how audit readiness affects the audit itself is in [[blog/external-audit-fees-readiness/|what drives external audit fees]].' },
       { quote: 'Banks lend against cash flow they can verify. Your job before applying is to make verification easy.' },
-      { p: 'MFT prepares financing files for companies in Egypt and runs financing readiness reviews for companies in Saudi Arabia. Through our [[services/virtual-cfo/|Virtual CFO]] and [[services/financial-consulting/|financial consulting]] teams we reconcile and test the figures, then build the cash flow forecast and the lender pack. We do not sign audit opinions, act as a lender or apply to Kafalah on your behalf. The application goes through your bank.' },
+      { p: 'MFT prepares financing files for companies in Egypt and runs financing readiness reviews for companies in Saudi Arabia. Through our [[services/financial-consulting/|financial consulting]] team we reconcile and test the figures, then build the cash flow forecast and the lender pack. We do not sign audit opinions, act as a lender or apply to Kafalah on your behalf. The application goes through your bank.' },
       { p: 'This article is general information as of 8 December 2026, not advice for a specific company. Kafalah’s products, eligibility rules and fees, and each bank’s requirements, are set by the program and the banks and can change. Confirm them on kafalah.gov.sa and with your bank.' }
     ],
     faq: [
@@ -215,7 +215,7 @@ module.exports = {
       } },
       { p: 'وجاهزية نهاية السنة مشروحة في [[blog/year-end-close-checklist-egypt-saudi/|قائمة إقفال نهاية السنة لمصر والسعودية]]، وأثر الجاهزية على المراجعة ذاتها في مقال [[blog/external-audit-fees-readiness/|ما الذي يحدد أتعاب المراجعة الخارجية]].' },
       { quote: 'البنوك تموّل التدفق النقدي الذي تستطيع التحقق منه، ومهمتك قبل التقديم أن تجعل التحقق سهلًا.' },
-      { p: 'تُعد {lat}MFT{/lat} ملفات التمويل للشركات في مصر، وتنفذ مراجعات جاهزية التمويل للمنشآت في السعودية: نطابق الأرقام ونختبرها، ونبني توقعات التدفق النقدي وملف المموّل عبر فريقي [[services/virtual-cfo/|المدير المالي الافتراضي]] و[[services/financial-consulting/|الاستشارات المالية]]. ولا نوقّع آراء مراجعة، ولا نعمل جهة تمويل، ولا نتقدم إلى كفالة نيابة عنك. فالطلب يمر عبر بنكك.' },
+      { p: 'تُعد {lat}MFT{/lat} ملفات التمويل للشركات في مصر، وتنفذ مراجعات جاهزية التمويل للمنشآت في السعودية: نطابق الأرقام ونختبرها، ونبني توقعات التدفق النقدي وملف المموّل عبر [[services/financial-consulting/|فريق الاستشارات المالية]]. ولا نوقّع آراء مراجعة، ولا نعمل جهة تمويل، ولا نتقدم إلى كفالة نيابة عنك. فالطلب يمر عبر بنكك.' },
       { p: 'هذا المقال معلومات عامة كما في {lat}8{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ومنتجات كفالة وشروط أهليتها ورسومها، ومتطلبات كل بنك، يحددها البرنامج والبنوك وقابلة للتغيير، فتأكد منها على موقع البرنامج ومع بنكك.' }
     ],
     faq: [

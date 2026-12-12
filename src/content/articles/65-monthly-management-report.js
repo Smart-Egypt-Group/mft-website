@@ -95,7 +95,7 @@ module.exports = {
         'Figures that change after issue because the period was not locked.'
       ] },
       { h2: 'Where MFT comes in' },
-      { p: 'MFT’s [[services/business-analysis/|business analysis team]] designs the reporting pack with the owner, maps it to the chart of accounts and analytic plans in Odoo, and builds the template. Our [[services/financial-consulting/|financial consulting team]] and [[services/virtual-cfo/|Virtual CFO service]] prepare and present the report each month, including the variance discussion with management. We report on your books and do not sign audit opinions. For the choice between outsourced and in-house finance leadership, see [[blog/virtual-cfo-vs-full-time-cfo/|virtual CFO vs full-time CFO]].' },
+      { p: 'MFT’s [[services/business-analysis/|business analysis team]] designs the reporting pack with the owner, maps it to the chart of accounts and analytic plans in Odoo, and builds the template. Our [[services/financial-consulting/|financial consulting team]] can help you read the results and the variances with management. We work from your books and do not sign audit opinions. For the choice between outsourced and in-house finance leadership, see [[blog/virtual-cfo-vs-full-time-cfo/|virtual CFO vs full-time CFO]].' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Management reports have no prescribed legal format, and the contents above are professional practice. The example figures are illustrative and invented for teaching.' }
     ],
     faq: [
@@ -209,7 +209,7 @@ module.exports = {
         'أرقام تتغير بعد الإصدار لأن الفترة لم تُغلق.'
       ] },
       { h2: 'ما تقدمه {lat}MFT{/lat} في التقرير الشهري' },
-      { p: 'يصمم [[services/business-analysis/|فريق تحليل الأعمال]] في {lat}MFT{/lat} حزمة التقارير مع صاحب الشركة، ويربطها بدليل الحسابات والخطط التحليلية في أودو، ويبني النموذج. ويعد [[services/financial-consulting/|فريق الاستشارات المالية]] وخدمة [[services/virtual-cfo/|المدير المالي الافتراضي]] التقرير ويعرضانه كل شهر، بما في ذلك مناقشة الانحرافات مع الإدارة. نحن نعد التقارير من دفاترك، ولا نوقّع آراء مراجعة. وللمفاضلة بين قيادة مالية خارجية وداخلية راجع [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]].' },
+      { p: 'يصمم [[services/business-analysis/|فريق تحليل الأعمال]] في {lat}MFT{/lat} حزمة التقارير مع صاحب الشركة، ويربطها بدليل الحسابات والخطط التحليلية في أودو، ويبني النموذج. ويمكن أن يساعدك [[services/financial-consulting/|فريق الاستشارات المالية]] في قراءة النتائج ومناقشة الانحرافات مع الإدارة. نعمل من دفاترك، ولا نوقّع آراء مراجعة. وللمفاضلة بين قيادة مالية خارجية وداخلية راجع [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المتفرغ]].' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. ولا يوجد شكل قانوني محدد للتقارير الإدارية، والمحتويات أعلاه ممارسة مهنية. وأرقام المثال توضيحية مختلقة لأغراض التعليم.' }
     ],
     faq: [

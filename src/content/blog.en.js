@@ -21,7 +21,7 @@ module.exports = {
     ahmed: {
       name: 'Ahmed Ashraf Mostafa Ahmed',
       role: 'Founder and CEO, Modern Financial Technology',
-      bio: 'Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and Virtual CFO business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.',
+      bio: 'Licensed auditor and the founder of MFT. Ahmed built the firm from a financial audit practice into an Odoo implementation and financial advisory business serving Egypt and Saudi Arabia, and still leads client engagements. He writes about what the ledger actually shows.',
       url: 'https://www.linkedin.com/company/92779112'
     }
   },
@@ -466,7 +466,7 @@ module.exports = {
         ] },
         { p: 'The same principles apply to AI built into the ERP. If you are evaluating Odoo’s native agents, our notes on [[blog/odoo-20-ai-agents-finance-controls/|Odoo 20 AI agents and finance controls]] map these questions onto Odoo’s own settings.' },
         { h2: 'Where are we today?' },
-        { p: 'The Auditor and Virtual CFO agents are available as a managed service, delivered today from a ledger export, with MFT accountants reviewing every output. The execution path is built and tested; live write-back to Odoo is configured per client once their connector is in place, and until then approved drafts are handed to the team as ready-to-post entries. The same two agents are being built into the SEG report pipeline so that, once switched on, each report gets an AI review before a person reviews it. That integration switches on only after the AI-processing disclosure is published in the platform’s terms.' },
+        { p: 'The Auditor agent is available as a managed service, delivered today from a ledger export, with MFT accountants reviewing every output. The execution path is built and tested; live write-back to Odoo is configured per client once their connector is in place, and until then approved drafts are handed to the team as ready-to-post entries. The same agent is being built into the SEG report pipeline so that, once switched on, each report gets an AI review before a person reviews it. That integration switches on only after the AI-processing disclosure is published in the platform’s terms.' },
         { p: 'To see what the Auditor agent delivers, or to get the reviewers as well as the coverage, talk to us through our [[services/internal-audit/|internal audit service]].' }
       ],
       sources: [

@@ -115,7 +115,7 @@ module.exports = {
         'Review results next month: did the days move, and did the cash arrive?'
       ] },
       { quote: 'Profit tells you whether the business works. The cash conversion cycle tells you whether you can afford to wait for it.' },
-      { p: 'Banks also look at these measures when they assess facilities, and our article on [[blog/financing-readiness-bank-kafalah/|financing readiness]] explains what a credit file usually needs. MFT’s [[services/virtual-cfo/|Virtual CFO service]] includes the working capital position in the monthly management pack, with the actions and owners tracked from one month to the next. If you are deciding how to staff this, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]].' },
+      { p: 'Banks also look at these measures when they assess facilities, and our article on [[blog/financing-readiness-bank-kafalah/|financing readiness]] explains what a credit file usually needs. MFT’s [[services/financial-consulting/|financial consulting team]] can build the working capital position into your monthly management pack, with the actions and owners tracked from one month to the next. If you are deciding how to staff this, see [[blog/virtual-cfo-vs-full-time-cfo/|Virtual CFO or full-time CFO]].' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. The worked example uses illustrative figures, so apply the formulas to your own reconciled ledger.' }
     ],
     faq: [
@@ -247,7 +247,7 @@ module.exports = {
         'راجع النتائج في الشهر التالي: هل تحركت الأيام، وهل وصل النقد؟'
       ] },
       { quote: 'الربح يقول لك هل النشاط ناجح. ودورة التحويل النقدي تقول لك هل تستطيع أن تنتظره.' },
-      { p: 'وتنظر البنوك أيضًا إلى هذه المقاييس عند دراسة التسهيلات، ويشرح مقالنا عن [[blog/financing-readiness-bank-kafalah/|الجاهزية للتمويل]] ما يحتاجه ملف الائتمان عادة. وتتضمن [[services/virtual-cfo/|خدمة المدير المالي الافتراضي من {lat}MFT{/lat}]] موقف رأس المال العامل في التقرير الإداري الشهري، مع متابعة الإجراءات والمسؤولين من شهر إلى آخر. وإن كنت تفكر في من يتولى هذا العمل، فاقرأ [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المدير المالي المتفرغ]].' },
+      { p: 'وتنظر البنوك أيضًا إلى هذه المقاييس عند دراسة التسهيلات، ويشرح مقالنا عن [[blog/financing-readiness-bank-kafalah/|الجاهزية للتمويل]] ما يحتاجه ملف الائتمان عادة. ويمكن أن يُدرج [[services/financial-consulting/|فريق الاستشارات المالية في {lat}MFT{/lat}]] موقف رأس المال العامل في تقريرك الإداري الشهري، مع متابعة الإجراءات والمسؤولين من شهر إلى آخر. وإن كنت تفكر في من يتولى هذا العمل، فاقرأ [[blog/virtual-cfo-vs-full-time-cfo/|المدير المالي الافتراضي أم المدير المالي المتفرغ]].' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. والمثال المحسوب يستخدم أرقامًا توضيحية، فطبّق المعادلات على دفاترك بعد مطابقتها.' }
     ],
     faq: [

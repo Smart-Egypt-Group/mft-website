@@ -88,7 +88,7 @@ module.exports = {
         'No link to the accounting system, so actual vs budget is compiled by hand and arrives late.'
       ] },
       { h2: 'MFT’s part in the budget' },
-      { p: 'MFT’s [[services/financial-consulting/|financial consulting team]] builds the driver model, runs the budget workshops with department heads and prepares the cash budget and budgeted balance sheet. Our [[services/business-analysis/|business analysis team]] loads the approved budget into Odoo and sets up the monthly budget-vs-actual reporting. For companies that need ongoing support, our [[services/virtual-cfo/|Virtual CFO service]] runs the quarterly forecast. The budget remains management’s plan. We facilitate and model it, and approval stays with management.' },
+      { p: 'MFT’s [[services/financial-consulting/|financial consulting team]] builds the driver model, runs the budget workshops with department heads and prepares the cash budget and budgeted balance sheet. Our [[services/business-analysis/|business analysis team]] loads the approved budget into Odoo and sets up the monthly budget-vs-actual reporting. For companies that need ongoing support, our [[services/financial-consulting/|financial consulting team]] helps with the quarterly forecast. The budget remains management’s plan. We facilitate and model it, and approval stays with management.' },
       { p: 'This article is general information as of 9 December 2026, not advice for a specific company. Example figures are illustrative and invented for teaching. Odoo features and menus differ between versions and editions, so confirm them for your version.' }
     ],
     faq: [
@@ -195,7 +195,7 @@ module.exports = {
         'لا ربط بالنظام المحاسبي، فتُجمع مقارنة الفعلي بالموازنة يدويًا وتصل متأخرة.'
       ] },
       { h2: 'أين تدخل {lat}MFT{/lat} في إعداد الموازنة' },
-      { p: 'يبني [[services/financial-consulting/|فريق الاستشارات المالية]] في {lat}MFT{/lat} نموذج المحركات، ويدير ورش الموازنة مع رؤساء الإدارات، ويعد الموازنة النقدية والمركز المالي التقديري. ويحمّل [[services/business-analysis/|فريق تحليل الأعمال]] الموازنة المعتمدة على أودو ويُعد تقارير الفعلي مقابل الموازنة شهريًا. وللشركات التي تحتاج دعمًا مستمرًا تتولى خدمة [[services/virtual-cfo/|المدير المالي الافتراضي]] التوقع الربعي. وتبقى الموازنة خطة الإدارة، فنحن نيسّر إعدادها وننمذجها، واعتمادها قرار الإدارة.' },
+      { p: 'يبني [[services/financial-consulting/|فريق الاستشارات المالية]] في {lat}MFT{/lat} نموذج المحركات، ويدير ورش الموازنة مع رؤساء الإدارات، ويعد الموازنة النقدية والمركز المالي التقديري. ويحمّل [[services/business-analysis/|فريق تحليل الأعمال]] الموازنة المعتمدة على أودو ويُعد تقارير الفعلي مقابل الموازنة شهريًا. وللشركات التي تحتاج دعمًا مستمرًا يساعد [[services/financial-consulting/|فريق الاستشارات المالية]] في إعداد التوقع الربعي. وتبقى الموازنة خطة الإدارة، فنحن نيسّر إعدادها وننمذجها، واعتمادها قرار الإدارة.' },
       { p: 'هذا المقال معلومات عامة كما في {lat}9{/lat} ديسمبر {lat}2026{/lat}، وليس مشورة لشركة بعينها. أرقام المثال توضيحية مختلقة لأغراض التعليم. وتختلف خصائص أودو وقوائمه بين الإصدارات والنسخ، فتحقق منها لإصدارك.' }
     ],
     faq: [
