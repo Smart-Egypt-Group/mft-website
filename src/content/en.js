@@ -24,7 +24,7 @@ module.exports = {
     shortName: 'MFT',
     tagline: 'Financial clarity, delivered',
     description:
-      'MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and acts as your Virtual CFO: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.'
+      'MFT is a firm led by a registered chartered accountant that implements Odoo ERP, runs internal audit and offers financial consulting: one team, one set of numbers, in Egypt and Saudi Arabia, expanding to the US.'
   },
 
   ui: {
@@ -61,7 +61,7 @@ module.exports = {
 
   footer: {
     blurb:
-      'A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and Virtual CFO from one team, with one set of numbers.',
+      'A financial technology and auditing firm led by a registered chartered accountant. Odoo ERP, internal audit and financial consulting from one team, with one set of numbers.',
     columns: [
       {
         title: 'Services',
@@ -69,7 +69,6 @@ module.exports = {
           { label: 'Odoo ERP Solutions', href: 'services/odoo-erp/' },
           { label: 'Innovative Tax Solutions', href: 'services/tax-solutions/' },
           { label: 'Internal Audit', href: 'services/internal-audit/' },
-          { label: 'Virtual CFO', href: 'services/virtual-cfo/' },
           { label: 'Financial Consulting', href: 'services/financial-consulting/' },
           { label: 'Business Analysis', href: 'services/business-analysis/' },
           { label: 'Claude for teams', href: 'services/claude-team/' }
@@ -87,7 +86,7 @@ module.exports = {
       {
         title: 'Where we work',
         links: [
-          { label: 'Egypt: Odoo, audit and Virtual CFO', href: 'egypt/' },
+          { label: 'Egypt: Odoo, audit and tax', href: 'egypt/' },
           { label: 'Saudi Arabia: ZATCA-ready Odoo and audit', href: 'saudi-arabia/' }
         ]
       },
@@ -118,7 +117,7 @@ module.exports = {
 
   home: {
     title: 'Modern Financial Technology (MFT) | Standard Enterprise Governance (SEG), Odoo ERP & Internal Audit',
-    description: 'MFT is a firm led by a registered chartered accountant, with its own platform, Standard Enterprise Governance (SEG), and SEG Audit, its continuous audit product. We implement Odoo ERP, run internal audit and act as your Virtual CFO in Egypt and Saudi Arabia, expanding to the US.',
+    description: 'MFT is a firm led by a registered chartered accountant, with its own platform, Standard Enterprise Governance (SEG), and SEG Audit, its continuous audit product. We implement Odoo ERP, run internal audit and offer financial consulting in Egypt and Saudi Arabia, expanding to the US.',
     hero: {
       eyebrow: 'Financial Clarity, Delivered',
       headline: 'Decisions built on {accent}numbers{/accent}.\nNot on guesses.',
@@ -154,7 +153,7 @@ module.exports = {
         findings: [
           { text: 'Payment above materiality threshold, draft awaiting approval', tag: 'Auditor' },
           { text: 'Near-duplicate vendor detected: two codes, one tax id', tag: 'Auditor' },
-          { text: 'Cash runway recalculated after supplier terms changed', tag: 'Virtual CFO' }
+          { text: 'Cash runway recalculated after supplier terms changed', tag: 'Financial analysis' }
         ]
       }
     },
@@ -230,7 +229,7 @@ module.exports = {
 
     positioning: {
       eyebrow: 'One team. One set of numbers.',
-      title: 'ERP, audit and CFO. Usually three vendors. Here, one.',
+      title: 'ERP, audit and financial consulting. Usually three vendors. Here, one.',
       body:
         'Many Odoo partners stop at go-live. Many advisors write reports without opening the system. Audit software often flags exceptions and leaves you to explain them. MFT is one team that implements the ERP your numbers live in, audits the controls around it, and reads the results with you every month, with Egyptian e-invoicing and Saudi ZATCA compliance built in.',
       pillars: [
@@ -243,8 +242,8 @@ module.exports = {
           body: 'Smart audit: controls designed into the system so errors are prevented and caught as they happen, not discovered in the annual review.'
         },
         {
-          title: 'Virtual CFO',
-          body: 'Monthly profitability, cash-flow forecasting and the decisions that follow: CFO judgement without a full-time hire.'
+          title: 'Financial consulting',
+          body: 'Feasibility, restructuring, valuation and tax planning, built on your actual books rather than assumptions.'
         }
       ]
     },
@@ -253,7 +252,7 @@ module.exports = {
       eyebrow: 'Services',
       title: 'From the first journal entry to the board pack.',
       intro:
-        'Seven services, one accountable team. Start with a single report, or hand us the whole finance function.',
+        'Six services, one accountable team. Start with a single report, or hand us the whole finance function.',
       cta: 'Explore all services'
     },
 
@@ -322,7 +321,7 @@ module.exports = {
       tiers: [
         { name: 'Starter', body: 'One report, one system, one month. For teams that need a first clear picture.' },
         { name: 'Growth', body: 'Monthly reporting plus ERP support for companies scaling across entities or countries.' },
-        { name: 'Enterprise', body: 'Full finance function: ERP, audit programme and Virtual CFO under one agreement.' }
+        { name: 'Enterprise', body: 'Full finance function: ERP, audit programme and financial consulting under one agreement.' }
       ],
       note: 'Package pricing to be published.'
     },
@@ -345,10 +344,10 @@ module.exports = {
   services: {
     title: 'Services | Modern Financial Technology',
     description:
-      'Odoo ERP Solutions, tax solutions, internal audit, Virtual CFO, financial consulting, business analysis and Claude for teams, from one team in Egypt and Saudi Arabia, led by a registered chartered accountant.',
+      'Odoo ERP Solutions, tax solutions, internal audit, financial consulting, business analysis and Claude for teams, from one team in Egypt and Saudi Arabia, led by a registered chartered accountant.',
     page: {
       eyebrow: 'Services',
-      title: 'Seven services. One accountable team.',
+      title: 'Six services. One accountable team.',
       intro:
         'Every engagement is led by a licensed accountant who also knows the system your numbers live in. Pick one service, or hand us the whole finance function.'
     },
@@ -481,35 +480,6 @@ module.exports = {
         ]
       },
       {
-        slug: 'virtual-cfo',
-        h1: 'Virtual CFO services for companies in Egypt and Saudi Arabia',
-        metaDescription: 'Virtual CFO for companies in Egypt and Saudi Arabia: a monthly management pack, a 13-week cash forecast and a monthly decision review, without a full-time hire.',
-        name: 'Virtual CFO',
-        short: 'Monthly reporting, cash forecasting and decisions: a CFO on your calendar, not your payroll.',
-        tagline: 'The reports a CFO would build. The questions a CFO would ask.',
-        body: [
-          'Every month you receive a concise management pack: profitability by product and customer, cash-flow forecast, working-capital position and the variances that matter. Then we sit with you and decide what to do about them.',
-          'The service scales from a single monthly review to a full finance-function lead with your team reporting to us. It works best on Odoo, but it does not require it.'
-        ],
-        deliverables: [
-          'Monthly management reporting pack',
-          '13-week cash-flow forecast',
-          'Budgeting and variance analysis',
-          'Pricing, margin and break-even analysis',
-          'Bank, investor and board reporting',
-          'Monthly decision review with management'
-        ],
-        forWho: 'Growing companies that need CFO-level judgement without a full-time hire, and founders who want to understand their own numbers.',
-        definition: 'Virtual CFO by MFT is a monthly finance-leadership service: an MFT accountant delivers a management pack, a cash-flow forecast and a decision review, with the Virtual CFO agent doing the analysis from your ERP.',
-        faq: [
-          { q: 'How many hours a month do we get?', a: 'It is scoped by deliverables, not hours: the monthly pack, the forecast and the review meeting are fixed; ad-hoc questions are answered within the engagement.' },
-          { q: 'Do we need Odoo?', a: 'No. A monthly trial balance and sub-ledger export from any system is enough to start; Odoo makes it faster.' },
-          { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
-          { q: 'I am a CFO. What do I get after the trial-balance check?', a: 'The service does not end at a PDF. Every month you receive a new pack compared with the one before, you sit with your MFT accountant in a decision review, and audit findings stay on record from one month to the next instead of starting from zero each time.' },
-          { q: 'I own a small company. What happens after the free trial-balance check?', a: 'A 30-minute diagnosis call with a licensed accountant that ends with one concrete next step, then, if you want it, a monthly pack with a defined scope. Nothing to install and no change to your system.' },
-        ]
-      },
-      {
         slug: 'financial-consulting',
         name: 'Financial Consulting',
         short: 'Restructuring, feasibility, valuation and tax planning grounded in your actual ledger.',
@@ -590,7 +560,7 @@ module.exports = {
   industries: {
     title: 'Industries | Modern Financial Technology',
     description:
-      'We serve activities classified under ISIC Rev.4 across four families: trading, retail and point of sale, manufacturing, and services and projects. Odoo ERP, audit and Virtual CFO in Egypt and Saudi Arabia.',
+      'We serve activities classified under ISIC Rev.4 across four families: trading, retail and point of sale, manufacturing, and services and projects. Odoo ERP, audit and tax in Egypt and Saudi Arabia.',
     // Source of the families and codes: seg-audit audit-engine/app/tenancy/industries.py (the list
     // the client picks from) and app/analysis/odoo_best_practice.py (family_of, FAMILY_RULES).
     // Do not add an activity here before the platform has rules for it.
@@ -689,7 +659,7 @@ module.exports = {
   about: {
     title: 'About | Modern Financial Technology',
     description:
-      'MFT started in financial audit, developed the smart-audit approach, and now implements Odoo ERP and acts as Virtual CFO for companies in Egypt and Saudi Arabia, expanding to the US.',
+      'MFT started in financial audit, developed the smart-audit approach, and now implements Odoo ERP and offers financial consulting for companies in Egypt and Saudi Arabia, expanding to the US.',
     page: {
       eyebrow: 'About MFT',
       title: 'Accountants who build systems. Technologists who read ledgers.',
@@ -759,7 +729,7 @@ module.exports = {
       items: [
         { key: 'eg', name: 'Egypt', body: 'Head office: Dr. Sayed Abdel Wahed Street, Korba, Heliopolis, Cairo. Delivery team for all services.' },
         { key: 'sa', name: 'Saudi Arabia', body: 'ZATCA-compliant Odoo implementations and audit engagements for Saudi companies, delivered on site and remotely.' },
-        { key: 'us', name: 'United States', body: 'Virtual CFO and Odoo services for US companies, expanding.' }
+        { key: 'us', name: 'United States', body: 'Odoo services for US companies, expanding.' }
       ]
     }
   },
@@ -1318,15 +1288,15 @@ module.exports = {
     items: [
       { when: 'September 2026', title: 'AI governance policy, enforced in code', body: 'Provider authorisation table, evidence gate, model policy and a seven-year run log, and changes require a written CEO decision in the same commit.' },
       { when: 'September 2026', title: 'Execute after approval', body: 'Approved drafts carried into Odoo by a restricted user; one or two named approvals by materiality; reversal-only corrections.' },
-      { when: 'September 2026', title: 'SEG integration, phase 1', body: 'Auditor and CFO drafts enter the platform’s existing two-stage approval chain. In final review; enabled after the AI disclosure is published.' },
+      { when: 'September 2026', title: 'SEG integration, phase 1', body: 'Agent drafts enter the platform’s existing two-stage approval chain. In final review; enabled after the AI disclosure is published.' },
       { when: 'August 2026', title: 'Continuous-audit campaign', body: 'Published anonymised findings from live engagements: transactions missed by manual review surfaced in weeks; a valuation gap caught before year-end close.' }
     ]
   },
 
   homeFaq: [
-    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and acts as Virtual CFO for growing companies, with the SEG (Standard Enterprise Governance) platform and its continuous audit product SEG Audit doing the coverage and licensed accountants signing the results.' },
+    { q: 'What does Modern Financial Technology (MFT) do?', a: 'MFT is a firm in Egypt and Saudi Arabia, led by a registered chartered accountant, that implements Odoo ERP, runs internal audit programmes and offers financial consulting for growing companies, with the SEG (Standard Enterprise Governance) platform and its continuous audit product SEG Audit doing the coverage and licensed accountants signing the results.' },
     { q: 'Is the trial-balance check really free?', a: 'Yes. A free check of your company’s trial balance that flags its risk points in minutes. Create a free account and upload your trial balance (CSV or XLSX) to get: imbalance, accounts on the wrong side, equity erosion and concentration in a single account. Connect Odoo read-only and it also checks suspense balances, backdated entries and heavy manual entries. Not a full audit report. No credit card, no commitment.' },
-    { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Virtual CFO and Odoo work for US companies, in Arabic or English.' }
+    { q: 'Do you work with companies outside Cairo?', a: 'Yes. Engagements run on site and remotely across Egypt and Saudi Arabia, and Odoo work for US companies, in Arabic or English.' }
   ],
   industriesFaq: [
     { q: 'Which industries does MFT serve?', a: 'We serve activities classified under ISIC Rev.4 across four families: trading (45 and 46), retail and point of sale (47 and 56), manufacturing (10 to 33), and services and projects, including construction (41 to 43) and healthcare (86), in Egypt and Saudi Arabia. These are the families SEG Audit has Odoo control rules for today.' },
@@ -1352,11 +1322,11 @@ module.exports = {
         country: 'EG',
         name: 'Egypt',
         city: 'Cairo',
-        title: 'Odoo ERP, Internal Audit and Virtual CFO in Egypt | MFT Cairo',
-        description: 'MFT is an audit firm and team of Odoo implementation experts led by accountants, headquartered in Cairo. Odoo ERP with ETA e-invoicing, internal audit programmes and Virtual CFO reporting for Egyptian companies.',
+        title: 'Odoo ERP, Internal Audit and Tax in Egypt | MFT Cairo',
+        description: 'MFT is an audit firm and team of Odoo implementation experts led by accountants, headquartered in Cairo. Odoo ERP with ETA e-invoicing, internal audit programmes and financial consulting for Egyptian companies.',
         eyebrow: 'Egypt',
-        headline: 'Odoo, audit and Virtual CFO for Egyptian companies, from Cairo.',
-        definition: 'MFT is a financial technology and audit firm, led by a registered chartered accountant, headquartered in Korba, Heliopolis, Cairo, serving companies across Egypt with Odoo ERP implementation, internal audit and Virtual CFO reporting, in Arabic and English.',
+        headline: 'Odoo, audit and tax for Egyptian companies, from Cairo.',
+        definition: 'MFT is a financial technology and audit firm, led by a registered chartered accountant, headquartered in Korba, Heliopolis, Cairo, serving companies across Egypt with Odoo ERP implementation, internal audit and financial consulting, in Arabic and English.',
         intro: 'Egyptian finance teams carry the Egyptian Tax Authority e-invoicing mandate, 14% VAT, withholding tax and a market where many ERP implementations stop at go-live. MFT’s Cairo team implements the system, audits the controls around it and reads the results with you every month.',
         obligations: [
           'ETA e-invoicing: every issued invoice submitted and validated, with the receipt mandate for B2C',
@@ -1368,7 +1338,7 @@ module.exports = {
           { title: 'Odoo ERP with ETA built in', body: 'Chart of accounts, e-invoicing submission, withholding and VAT configured by accountants, not just developers.', href: 'services/odoo-erp/' },
           { title: 'Innovative Tax Solutions', body: 'VAT return reconciled to the books, withholding tax review, ETA invoice follow-up, and the returns filed for you under your authorisation.', href: 'services/tax-solutions/' },
           { title: 'Internal audit, monthly or continuous', body: 'Risk-based programmes run inside your ERP, with findings ranked by impact and an owner for each.', href: 'services/internal-audit/' },
-          { title: 'Virtual CFO', body: 'A monthly management pack and a review call with an MFT accountant, from your first closed month.', href: 'services/virtual-cfo/' }
+          { title: 'Financial consulting', body: 'Feasibility, restructuring, valuation and tax planning built on your actual books.', href: 'services/financial-consulting/' }
         ],
         how: ['Discovery call at our Cairo office or remotely', 'A free check of your company’s trial balance that flags its risk points in minutes', 'On-site fieldwork across Egypt when the engagement needs it', 'Reports in Arabic or English, written for owners and boards'],
         faq: [
@@ -1382,11 +1352,11 @@ module.exports = {
         country: 'SA',
         name: 'Saudi Arabia',
         city: 'Riyadh',
-        title: 'ZATCA-ready Odoo ERP, Internal Audit and Virtual CFO in Saudi Arabia | MFT',
-        description: 'MFT delivers ZATCA phase-two Odoo implementations, internal audit and Virtual CFO reporting for Saudi companies, in Arabic and English.',
+        title: 'ZATCA-ready Odoo ERP and Internal Audit in Saudi Arabia | MFT',
+        description: 'MFT delivers ZATCA phase-two Odoo implementations, internal audit and financial consulting for Saudi companies, in Arabic and English.',
         eyebrow: 'Saudi Arabia',
-        headline: 'ZATCA-ready Odoo, audit and Virtual CFO for Saudi companies.',
-        definition: 'MFT serves Saudi companies with ZATCA phase-two compliant Odoo ERP implementation, internal audit programmes and Virtual CFO reporting, delivered on site and remotely in Arabic and English.',
+        headline: 'ZATCA-ready Odoo and internal audit for Saudi companies.',
+        definition: 'MFT serves Saudi companies with ZATCA phase-two compliant Odoo ERP implementation, internal audit programmes and financial consulting, delivered on site and remotely in Arabic and English.',
         intro: 'Saudi finance teams face ZATCA phase-two integration, 15% VAT, zakat and withholding rules, and a data-protection law that decides where client data may live. MFT builds all of that into the implementation and the audit programme, and its own tax and zakat research covers the Egypt and Saudi treaty position for groups operating in both.',
         obligations: [
           'ZATCA e-invoicing phase two: integration, clearance and reporting of invoices',
@@ -1398,7 +1368,7 @@ module.exports = {
           { title: 'Odoo ERP with ZATCA phase two', body: 'Integration, clearance and reporting configured as part of the standard build, with zakat and VAT set per entity.', href: 'services/odoo-erp/' },
           { title: 'Innovative Tax Solutions', body: 'ZATCA clearance and reporting follow-up, VAT reconciled to the books, the zakat base computed from them and reconciled to your return, and the returns filed for you under your authorisation.', href: 'services/tax-solutions/' },
           { title: 'Internal audit', body: 'Risk-based programmes with ISA-classified findings, run on site in the Kingdom or remotely.', href: 'services/internal-audit/' },
-          { title: 'Virtual CFO', body: 'Monthly management packs and cash forecasts in Arabic or English, with a review call each month.', href: 'services/virtual-cfo/' },
+          { title: 'Financial consulting', body: 'Feasibility, restructuring and valuation built on your actual books, in Arabic or English.', href: 'services/financial-consulting/' },
           { title: 'Cross-border structuring', body: 'Egypt and Saudi groups: treaty position, transfer of profits and consolidated reporting.', href: 'services/financial-consulting/' }
         ],
         how: ['Discovery call in Arabic or English; on-site visits arranged for fieldwork', 'A free check of your company’s trial balance that flags its risk points in minutes', 'Read-only access to your books; we change nothing in your system', 'Reports written for owners, boards and Saudi auditors'],

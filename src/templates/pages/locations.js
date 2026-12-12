@@ -62,7 +62,7 @@ ${ctaBand(ctx)}`;
       '@context': 'https://schema.org',
       '@type': 'Service',
       name: plain(item.headline),
-      serviceType: 'Odoo ERP implementation, internal audit and Virtual CFO',
+      serviceType: 'Odoo ERP implementation, internal audit and financial consulting',
       description: plain(item.definition),
       provider: { '@id': `${ctx.config.siteUrl}/#organization` },
       areaServed: { '@type': 'Country', name: plain(item.name), identifier: item.country },

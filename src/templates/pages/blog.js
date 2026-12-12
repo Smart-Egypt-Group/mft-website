@@ -16,11 +16,11 @@ function toolCallout(ctx, post) {
 }
 
 const LINK = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
-// The service a post sells: its own `service` field, else CFO / cash posts → Virtual CFO, else by topic
+// The service a post sells: its own `service` field, else CFO / cash posts → financial consulting, else by topic
 // (tax and compliance → tax solutions, Odoo → Odoo ERP, audit → internal audit). AI and Intelligence
 // posts have none: their article button goes to the plain contact form.
 const CFO_SLUG = /(cfo|cash-flow|liquidity|going-concern|aging)/;
-const postService = (post) => post.service || (CFO_SLUG.test(post.slug) ? 'virtual-cfo'
+const postService = (post) => post.service || (CFO_SLUG.test(post.slug) ? 'financial-consulting'
   : { tax: 'tax-solutions', compliance: 'tax-solutions', odoo: 'odoo-erp', audit: 'internal-audit' }[post.topic] || '');
 const unlink = (s) => String(s == null ? '' : s).replace(LINK, '$2');
 // t() has already escaped the text, so the href is unescaped once before esc() (else & in a query

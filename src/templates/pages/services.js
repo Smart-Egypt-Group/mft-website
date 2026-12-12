@@ -168,7 +168,7 @@ function detail(ctx, item) {
 </section>
 ${faqBlock(ctx, ctx.c.ui.faqTitle, item.faq)}
 ${guidesBlock(ctx, item.slug)}
-${proofBlock(ctx, { stories: item.slug === 'internal-audit' || item.slug === 'virtual-cfo' })}
+${proofBlock(ctx, { stories: item.slug === 'internal-audit' })}
 ${ctaBand(ctx)}`;
   const jsonld = [
     reviewSchema(ctx),

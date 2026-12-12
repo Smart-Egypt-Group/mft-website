@@ -119,7 +119,7 @@ function orgSchema(ctx) {
       { '@type': 'ContactPoint', contactType: 'sales', telephone: config.contact.phones[0] && config.contact.phones[0].tel, email: config.contact.email, availableLanguage: ['ar', 'en'], areaServed: ['EG', 'SA'] }
     ],
     sameAs: Object.values(config.contact.social || {}).filter(Boolean),
-    knowsAbout: ['Odoo ERP implementation', 'Internal audit', 'Virtual CFO', 'ISA 320 materiality', 'ZATCA e-invoicing', 'Egyptian e-invoicing (ETA)', 'AI agents for finance']
+    knowsAbout: ['Odoo ERP implementation', 'Internal audit', 'Financial consulting', 'ISA 320 materiality', 'ZATCA e-invoicing', 'Egyptian e-invoicing (ETA)', 'AI agents for finance']
   };
 }
 
